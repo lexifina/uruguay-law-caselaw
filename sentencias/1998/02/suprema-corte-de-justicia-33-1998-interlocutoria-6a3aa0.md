@@ -1,0 +1,15 @@
+# 33/1998 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1998-02-27
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge Angel MARABOTTO LUGARO Presidente de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - MONTO MINIMO HABILITANTE - Indeterminacion
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintisiete de febrero de mil novecientos noventa y ocho. VISTOS: Estos autos caratulados "CONZONI, Claudio E/A caratulados: "Massa, María del Carmen c/ Vignone y otra. Juicio Ejecutivo". (Fa. 2.356/81 del Juzgado Letrado de Primera Instancia en lo Civil de 16o. Turno). Tercería. CASACION". Ficha 144/97. RESULTANDO Y CONSIDERANDO: 1.- Que a fs. 19 - 22, Claudio Conzoni interpone Tercería de Mejor Derecho en los autos caratulados "Massa, Ma. del Carmen c/ Vignone y otra - Juicio Ejecutivo - Ficha 2.356/81. Solicitó que: "... se declare que los demandados (promitentes compradores) son titulares de un derecho posesorio y por ende de naturaleza inmueble, debiendo respetarse el orden de prelación de los embargantes sobre el inmueble objeto de la promesa para hacer efectivo el cobro preferente de su crédito y declarar asimismo que el mejor postor debe hacerse cargo de la obligación de pago del saldo del precio de la promesa, dado que asume la calidad activo - pasiva como sucesor de los promitentes compradores en su calidad de poseedores a título oneroso" - petitorio 3. La tercería es desestimada en primera instancia por Sentencia 1.037 del 2/6/95 - fs. 61 - 62 - y por Sentencia No. 159 del 29/11/96 del Tribunal de Apelaciones en lo Civil de 7o. Turno - fs. 110 - 111 -. Contra la misma interpone casación el tercerista a fs. 127 - 133 vto., franqueándose el recurso por interlocutoria No. 219 del 21/5/97 del referido Tribunal. 2.- Recibidos los autos por la Corporación, pasan en vista fiscal sobre la admisibilidad en relación al monto del asunto fs. 151 vto. y 155 - 155 vto., negándose el Sr. Fiscal de Corte a dictaminar por entender que en autos no se encuentra afectada la causa pública - fs. 153 y 158 - 160 vto. -. Posición que la Corporación no comparte. 3.- El recurso de casación será declarado inadmisible, toda vez que ni al interponer la tercería art. 117 nal. 6 del C.G.P. -, ni al recurrir en casación se acredita que el asunto asciende al monto mínimo habilitante requerido por la ley (Cf. Sentencia No. 877/96). Por lo expuesto, y atento a lo que establece el art. 276 del Código General del Proceso, la Suprema Corte de Justicia, RESUELVE: Declarar inadmisible el recurso de casación, con costas. Oportunamente, devuélvase.
