@@ -1,0 +1,40 @@
+# 1.054/2004 INTERLOCUTORIA - Suprema Corte de Justicia - CONTIENDA DE COMPETENCIA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2004-09-22
+- Ficha: 0-0/0
+- Procedimiento: CONTIENDA DE COMPETENCIA
+- Materias: DERECHO PROCESAL DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CONTIENDA DE COMPETENCIA - Negativa - Determinacion - PROCESO LABORAL - Jurisdiccion competente - Regimen legal - Aplicacion - JUZGADOS LETRADOS DE CONCURSOS - Competencia - Conceptualizaciones - QUIEBRA - Fuero de atraccion - Acciones laborales - Improcedencia - CREDITOS LABORALES - Cobro
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintidós de septiembre del dos mil cuatro.
+VISTOS:
+Estos autos caratulados: MANRIQUE CARDOZO, JUAN JOSE C/ JACKSON S.R.L. - LICENCIAS, SALARIOS, DESPIDO Y OTROS - CONTIENDA DE COMPETENCIA - FICHA 83-281/2003.
+RESULTANDO Y CONSIDERANDO:
+I.- Contienden negativamente para continuar conociendo en autos el Juzgado Letrado de Primera Instancia del Trabajo de Décimo Cuarto Turno y el Juzgado Letrado de Primera Instancia de Concursos de Primer Turno.
+En autos el accionante promueve demanda laboral contra Jackson S.R.L. (fs. 10 - 13).
+Por Decreto No. 1.201 de 20/4/2004 el Juzgado Letrado de Primera Instancia del Trabajo de 14o. Turno dispone: "Atento a la expresa solicitud de ambas partes, remítase los autos para ante la Sede de Concursos conforme a lo peticionado. Notifíquese personalmente" (f. 32).
+Recibidos los autos, por Resolución No. 1.476 de 3/6/2004 el Juzgado Letrado de Primera Instancia de Concursos de Primer Turno resuelve: "Declárase incompetente por razón de materia para entender en esta litis. Notifíquese personalmente a las partes, fecho, elévese a la Suprema Corte de Justicia" (fs. 35 - 38).
+II.- Recibidos los autos, por Decreto No. 896 de 13/8/2004 pasan en vista al Sr. Fiscal de Corte, quien dictamina a fs. 48 - 49, aconsejando declarar competente al Juzgado Letrado de Primera Instancia del Trabajo de 14o. Turno.
+III.- La Suprema Corte de Justicia, compartiendo el dictamen producido por el Sr. Fiscal de Corte, declarará competente para continuar conociendo en autos al Juzgado Letrado de Primera Instancia del Trabajo de 14o. Turno.
+IV.- En efecto. El régimen especialísimo del art. 11 del Decreto-Ley No. 14.188, - en cuanto prevé que el trabajador puede ejercer su acción sin necesidad de acudir a los procedimientos concursales -, no puede desatenderse salvo texto expreso que lo derogue o modifique total o parcialmente.
+Fuera de esas hipótesis, no puede caber la oposición de ninguna interpretación que se aparte del claro texto legal; sin obviar, además, que cualquier apartamiento importaría la consagración, por vía doctrinaria, de un régimen más gravoso para el trabajador.
+En materia laboral, pues, al existir una jurisdicción especializada, no cabe duda de que son competentes para entender en las controversias judiciales sobre procedencia y monto de los créditos laborales - etapa de conocimiento -, los juzgados laborales.
+Tratándose, por otra parte, la incompetencia en razón de materia de una incompetencia absoluta - o de falta de jurisdicción (art. 6 Ley No. 15.750) -, ella no podría ser modificada por acuerdo de partes; contrariamente a lo que entendieran éstas, en posición que fuera acogida por la Sede laboral (Auto No. 1.201, f. 32).
+V.- Tampoco el fuero de atracción previsto por el art. 13 de la Ley No. 17.292 obsta a este entendimiento.
+Tal como lo sostuviera la Corporación en Sentencia No. 1.227 del 4/12/2002: "El referido fuero de atracción es el previsto por los arts. 1575 el Código de Comercio y por el art. 457.5 del C.G.P., ya que así lo dispone el art. 13 de la nueva Ley, que se remite a los referidos artículos".
+"El primero de los referidos fueros de atracción es el previsto por el art. 1.575 del Código de Comercio, que dispone: ''El juicio de quiebra abarca la universalidad de los bienes, derechos, acciones y obligaciones del fallido y atrae al Juez de la quiebra todos los negocios judiciales pendientes o que se inicien después de la quiebra y en que el fallido sea demandado''".
+"Si bien es cierto que de una interpretación literal de la expresión ''todos los negocios judiciales pendientes o que se inicien después'', podrían entenderse comprendidos los reclamos por créditos laborales, tal interpretación nunca fue sostenida por la más recibida doctrina comercialista, ya que tal como lo señalara Rodolfo Mezzera Alvarez, el principio de atracción de los procedimientos de quiebra no deroga el régimen de delimitación de competencias por razón de la materia del asunto, rigiendo dicho fuero de atracción solamente para aquellos litigios que deban ser tramitados ante juzgados de la misma materia (Curso de Derecho Comercial, t. V, FCU, 1997, actualizado y ampliado por Rippe - citado por Alejandro Castello en R.D.L. No. 202, año 2001)".
+"El otro fuero de atracción al que se refiere la nueva Ley es el previsto por el art. 457 nal. 5 del C.G.P., que dispone que decretado el concurso, el tribunal resolverá: ''Requerir de los tribunales ante los que tramiten los procesos referidos en el artículo 454.3 el envío de los mismos para su incorporación a la ejecución colectiva, incluidos los procesos de ejecución hipotecaria, prendaria y de promesa de enajenación inscripta, los que deberán continuar o podrán iniciarse ante el tribunal del concurso''".
+"Y bien, durante la vigencia del referido artículo (antes de la nueva Ley), nadie sostenía que en virtud de lo dispuesto por el mismo las pretensiones impetradas por los acreedores laborales ante juzgados laborales resultaban atraídas al juez que estaba conociendo en el concurso; y no se advierte tampoco aquí por qué debe variar la interpretación del referido artículo del C.G.P. siendo que el mismo no resultó modificado".
+"Por lo que la Ley No. 17.292 no creó una nueva causa idónea para modificar la competencia atribuida a los Juzgados laborales por el art. 66 de la L.O.T. y art. 106 de la Ley No. 12.803".
+"Resultan compartibles los fundamentos desarrollados por Castello en R.D.L. No. 202, año 2001, ''Algunas reflexiones sobre la relación entre el fuero de atracción de los procesos concursales y los juicios laborales''".
+"Así, tal como lo señala el autor citado: ''La exclusión de las acciones laborales del fuero de atracción resulta confirmada por la propia redacción dada a la norma en estudio. En efecto el art. 13 de la Ley de Urgencia II establece que también caen dentro del fuero de atracción: a) las acciones sociales de responsabilidad promovidas contra los administradores o directores de sociedades (arts. 83 y 393 y sigs. de la Ley No. 16.060), b) las acciones reivindicatorias y revocatorias concursales previstas en el Código de Comercio...''. Y tal como lo señala el autor citado, si el fuero de atracción previsto por la nueva Ley atrajera a la totalidad (sin excepciones) de las acciones patrimoniales que se entablaran contra el concursado, no hubiese sido necesaria la referencia legal expresa a las acciones mencionadas en los literales (a) y (b) del referido artículo. ''...Si el legislador hubiese querido incluir a las acciones laborales en el fuero de atracción lo habría estipulado en forma expresa tal como lo hizo con las situaciones antes referidas...'' (ver op. cit.). E idénticas consideraciones corresponde formular respecto del art. 457.5 del C.G.P.".
+Por ello, de conformidad con lo dispuesto por las normas citadas y art. 331 del Código General del Proceso, la Suprema Corte de Justicia,
+RESUELVE:
+DECLARAR COMPETENTE PARA CONTINUAR CONOCIENDO EN AUTOS AL JUZGADO LETRADO DE PRIMERA INSTANCIA DEL TRABAJO DE DECIMO CUARTO TURNO, AL QUE SE REMITIRAN LOS AUTOS, CON NOTICIA DEL CONTENDOR.
