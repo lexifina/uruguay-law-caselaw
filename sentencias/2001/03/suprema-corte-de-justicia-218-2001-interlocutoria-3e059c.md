@@ -1,0 +1,15 @@
+# 218/2001 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2001-03-28
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Milton Hugo CAIROLI MARTINEZ Presidente de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Gervasio Enrique GUILLOT MARTINEZ Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - RECURSO DE CASACION - Improcedencia - Segunda instancia - Confirmacion - Discordia - Inexistencia - NORMAS PROCESALES - Aplicacion inmediata - Excepcion - Recursos - Procedencia - ESCRITO INTRODUCTORIO - Normas infringidas - Omision
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiocho de marzo de dos mil uno. VISTOS: Estos autos caratulados: "FORTUNATTO, JOSE LUIS Y OTROS C/ C.O.F.A.C. Auxiliatoria de Pobreza e Indemnización de Daños y Perjuicios. CASACION". FICHA 570/00. CONSIDERANDO: La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. De conformidad con lo dispuesto por el art. 268 del Código General del Proceso, en la redacción dada por el art. 37 de la Ley No. 17.243, de 29 de junio del 2000 - publicada en el Diario Oficial el día 6 de julio del 2000 -, no será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en un todo, y sin discordias, la sentencia de primera instancia. Esta norma, que establece como requisito de admisibilidad del recurso que la sentencia de segunda instancia no sea en un todo confirmatoria, sin discordias, de la de primera instancia, constituye una norma procesal, en cuanto reglamenta la competencia del órgano que debe resolver la impugnación, estableciendo el supuesto de su improcedencia. El art. 12 del C.G.P. dispone que las normas procesales son de aplicación inmediata; exceptuando, no obstante, de dicha solución, entre otras hipótesis, a "... los recursos interpuestos" (inc. 2). Se trata de una norma específica en materia de recursos, que prevé que para que la Ley procesal no sea de aplicación inmediata, éstos ya deben haber sido interpuestos. En la especie, en la medida en que la sentencia de segunda instancia confirmó en un todo, sin discordias, la de primer grado, y dado que la recurrencia fue introducida el día 2 de octubre del 2000 - con posterioridad a la vigencia de la Ley No. 17.243 -, debe concluirse que el recurso interpuesto resulta inadmisible (Cf. Sentencia No. 474/00). Finalmente, también la omisión en que se incurriera de dar cumplimiento a lo exigido por el art. 273 numeral 1 del Código General del Proceso, deberá conducir al rechazo del recurso (Cf. Sentencias Nos. 10/93, 16/93, 48/93, 56/93, 261/95, 361/95, 259/96, 903/96, 985/96 y 56/97 entre otras). Por todo ello, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION, CON COSTAS. Y DEVUELVASE.
