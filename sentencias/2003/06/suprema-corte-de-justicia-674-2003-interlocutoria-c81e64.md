@@ -1,0 +1,15 @@
+# 674/2003 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2003-06-11
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Roberto Jose PARGA LISTA Presidente de la Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Excepcion de Inconstitucionalidad - Rechazo - LEGITIMACION ACTIVA - Presupuestos - Interes directo, personal y legitimo - Inexistencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, once de junio de dos mil tres. VISTOS: Estos autos caratulados: "GARRIDO, DANIEL EN AUTOS: "PAIDON, ALEJANDRO Y OTRA C/ GARRIDO, DANIEL - ENTREGA DE LA COSA - FA. 112/02 C/ TRIBUNAL DE APELACIONES EN LO CIVIL DE 5o. TURNO. REC. DE QUEJA - DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD". FICHA 462/02. RESULTANDO Y CONSIDERANDO: I.- En autos la parte demandada conjuntamente con el recurso de casación contra la sentencia de segunda instancia No. 58 de 5/9/02 dictada por el Tribunal de Apelaciones en lo Civil de 5o. Turno, que falló: "I.- Confírmase la sentencia apelada en autos, con costas y costos de la alzada a cargo de la apelante" interpone excepción de inconstitucionalidad. La parte demandada, entendiendo que la Providencia No. 748 de 12/11/02 le deniega la excepción de inconstitucionalidad, interpone recurso de queja. Por Resolución No. 834 de 6/12/02 el Tribunal resuelve denegar el franqueo del recurso de casación y la defensa de inconstitucionalidad deducidos. Y por Resolución No. 835 de 6/12/02 ordena la elevación de la presente pieza a la Corporación con el informe previsto en el art. 264.1 del C.G.P.. II.- Recibidos los autos, por Decreto No. 49 de 10/2/03 los mismos pasan en vista al Sr. Fiscal de Corte, quien dictamina a fs. 57 - 58 vto. aconsejando hacer lugar al recurso de queja en vista. III.- La Suprema Corte de Justicia, no hará lugar al recurso de queja por denegación de excepción de inconstitucionalidad interpuesto. En efecto. El cuestionamiento de la parte refiere únicamente a que la norma impugnada determina la improcedencia de la casación cuando la confirmatoria es íntegra y sin discordia de la sentencia de segunda instancia, pretendiendo que no se le aplique la referida disposición legal. El excepcionante no cuestiona la norma impugnada en cuanto modifica el monto mínimo habilitante. El Tribunal estableció la improcedencia de la casación por insuficiencia del monto. Por lo que el excepcionante carece de un interés directo personal y legítimo en la declaración pretendida. Por lo expuesto, la Suprema Corte de Justicia; RESUELVE: NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD. Y DEVUELVANSE COMETIENDOSE LAS NOTIFICACIONES.
