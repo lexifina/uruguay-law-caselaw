@@ -1,0 +1,15 @@
+# 868/1994 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1994-10-26
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO ADMINISTRATIVO
+- Firmantes: Nombre Cargo Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Jorge RUIBAL PINO Ministro Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: CASACION - Aceptacion Parcial - DECISION ANTICIPADA - A.N.E.P - ERRONEA APLICACION - Norma de Derecho - Configuracion - ACTO ADMINISTRATIVO - Ilegitimo - T.C.A. - Anulacion - DAÑO MORAL - Reparacion Patrimonial - Trasmisibilidad - CREDITO - Sucesion hereditaria - Legitimacion - DAÑO CONSECUENCIA - Jubilaciones - Acogimiento forzoso - DAÑO MATERIAL - Diferencias salariales - Computo - INSPECTORES - Cesantias - FUNCIONARIOS DOCENTES - Enseñanza Publica - Precarios
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiséis de octubre de mil novecientos noventa y cuatro. VISTOS: Estos autos caratulados: "ODRIOZOLA DE BLANCO, MARIA YOLANDA Y OTRAS C/ADMINISTRACION NACIONAL DE EDUCACION PUBLICA. RESPONSABILIDAD POR ACTO ADMINISTRATIVO. CASACION". FICHA 337/93. CONSIDERANDO: Que conforme lo establece el art. 276.3 in fine del Código General del Proceso "... la Suprema Corte de Justicia, en los casos previstos por el art. 200 del mismo Código, podrá dictar decisión anticipada sobre el propio mérito del recurso o declararlo inadmisible". Por sentencia No. 245/94, la Corporación hizo lugar al recurso de casación deducido y anuló la sentencia impugnada en condiciones similares al caso de autos, en términos que por su adecuación, se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos, arts. 200 y 276 y ss. del Código General del Proceso la Suprema Corte de Justicia, FALLA: Anulando parcialmente, la sentencia recurrida y condenando al Estado (A.N.E.P.) a abonar a los actores como indemnización de daño económico las diferencias entre los haberes que debió percibir el causante como inspector jefe y los que percibió como jubilado hasta el momento de su fallecimiento, en tanto el pronunciamiento de primer grado, confirmado por el Tribunal, repara el daño material sobre la base de las diferencias de haberes percibidos desde el momento del cese hasta la fecha tope de su jubilación (f. 537), y modificando la fecha punto de partida conforme a lo peticionado en la demanda, con la actualización mensual de los créditos respectivos según el Decreto-Ley No. 14.500 y el interés legal desde la fecha de la demanda, lo que se liquidará conforme al art. 378.1 del C.G.P. Sin especial condenación, publíquese y oportunamente, devuélvase.
