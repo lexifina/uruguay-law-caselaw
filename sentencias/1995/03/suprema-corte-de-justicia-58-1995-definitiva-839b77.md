@@ -1,0 +1,15 @@
+# 58/1995 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1995-03-03
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO TRIBUTARIO DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dr. Raul Jose ALONSO DE MARCO Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Luis Alberto TORELLO GIORDANO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia Discordes Nombre Cargo Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Luis Alberto TORELLO GIORDANO Ministro de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - EJECUCIONES JUDICIALES - Timbres Judiciales - Alcance - Creditos documentarios - Pago - Oportunidad - AUXILIATORIA DE POBREZA - Conceptualizaciones - PRINCIPIO DE LEGALIDAD TRIBUTARIA - Exoneracion expresa - PRINCIPIO DE IGUALDAD - Conceptualizaciones - ACCESO A LA JUSTICIA - Condiciones - Razonabilidad - Efectividad - INCONSTITUCIONALIDAD LEY No. 16.170, ARTS. 480 A 487 (Similar Ley No. 15.809 arts. 554 a 560 derogada) - INDEFENSION - Requisitos - Legitimacion - Alegacion infundada - SOLVE ET REPETE - Semejanzas - Diferencias - DECISION ANTICIPADA Sentencias Similares Número Sede 431/95 Suprema Corte de Justicia 540/95 Suprema Corte de Justicia 541/95 Suprema Corte de Justicia 213/95 Suprema Corte de Justicia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, tres de marzo de mil novecientos noventa y cinco. VISTOS: Para sentencia estos autos caratulados: "DANCOTEX S.A. C/ KRYSZTAL, MARIO EXCEPCION DE INCONSTITUCIONALIDAD ARTS. 480 A 487 DE LA LEY No. 16.170" Ficha 499/94. CONSIDERANDO: que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema Corte de Justicia podrá resolver la cuestión acreditado que fuere ... 2o. que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). Por sentencias Nos. 53/92 de 23/11/92 y 80/93 de 3/12/93, la Corporación, por mayoría, desestimó la cuestión de inconstitucionalidad planteada contra las normas impugnadas en autos, en términos que por su exacta adecuación al caso, se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos. artículos 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia, por mayoría FALLA: DESESTIMASE LA PRETENSION DE INCONSTITUCIONALIDAD DEDUCIDA CONTRA LOS ARTS. 480 A 487 DE LA LEY No. 16.170, CON COSTAS. Y DEVUELVASE.
