@@ -1,0 +1,15 @@
+# 815/2004 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2004-07-28
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Presidente de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - RECURSO DE CASACION - Sentencias casables - Interlocutoria simple - Improcedencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiocho de julio de dos mil cuatro. VISTOS: Estos autos caratulados: ZAFFARONI, MARIA INES Y OTRO C/ BANCO ACAC S.A. - ACCION REVOCATORIA DE NULIDAD - P/S: "BCO. ACAC S.A. C/ ZAFFARONI, MA. INES Y OTROS - EJ. HIPOTECARIA" - CASACION - FICHA 6-161/2003. RESULTANDO Y CONSIDERANDO: I.- En autos los actores incidentales interponen recurso de casación contra la sentencia No. 11 de 18/2/2004 dictada por el Tribunal de Apelaciones en lo Civil de 6o. Turno que falló: "Confírmase la sentencia apelada, salvo en cuanto limitó los intereses moratorios al 12% anual, en cuya parte se revoca, debiendo estarse a la tasa de mora pactada en los vales. Sin especial condenación procesal. Y devuélvase" (fs. 202 - 210). A su vez, la sentencia de primera instancia No. 1 de 4/2/2003 dictada por el Juzgado Letrado de Primera Instancia en lo Civil de 12o. Turno había fallado: "Desechando las nulidades planteadas, haciendo lugar a la pretensión de limitación de los intereses al 12% anual, y en su mérito, disponiendo que en la etapa de liquidación éstos no superen dicho guarismo. Sin especial condenación en el grado. Consentida o ejecutoriada, cúmplase" (fs. 103 - 117). II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. La sentencia que desestima una pretensión incidental de nulidad deducida en la vía de apremio de una ejecución hipotecaria es de naturaleza interlocutoria, por cuanto si bien posee contenido decisorio, al resolver sobre una cuestión incidental conexa o vinculada con el objeto del proceso principal, no se pronuncia sobre el acogimiento o denegación de la actuación de la pretensión que constituye el objeto del proceso de ejecución. No puede sostenerse que la sentencia en recurso posea el carácter de interlocutoria con fuerza de definitiva, por cuanto no pone fin al proceso de ejecución haciendo imposible su continuación: parece claro que la desestimatoria de las nulidades planteadas no impiden la prosecución de la vía de apremio. En consecuencia, al no tratarse de sentencia definitiva ni de interlocutoria con fuerza de definitiva, la disposición del art. 268 C.G.P. torna inadmisible esta vía recursiva. Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO, CON COSTAS. Y DEVUELVANSE.
