@@ -1,0 +1,15 @@
+# 965/2003 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2003-08-06
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Roberto Jose PARGA LISTA Presidente de la Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - RECURSO DE CASACION - Monto Minimo Habilitante - Insuficiencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, seis de agosto de dos mil tres. VISTOS: Estos autos caratulados: BONOMO, SANDRA C/ PRAXAIR URUGUAY S.A. - Reclamos salariales e indemnización por despido - CASACION - FICHA 281/03. RESULTANDO Y CONSIDERANDO: I.- En autos la parte demandada interpone incidente de recusación, revocación y subsidiariamente casación contra la Sentencia No. 12 de 10.II.2003 dictada por el Tribunal de Apelaciones del Trabajo de Tercer Turno que falló: "Revócase la providencia recurrida y en su lugar, desestímase la excepción de prescripción opuesta sin condena procesal y devuélvase" (fs. 225 - 228). A su vez por la sentencia interlocutoria de primera instancia No. 998 de 7/5/02 el Juzgado Letrado de Primera Instancia del Trabajo Cuarto de Turno había resuelto: "Declarar prescripta la presente acción laboral. Ejecutoriada, oportunamente archívese. Sin especial condenación" (fs. 193 - 200). II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. De conformidad con lo dispuesto por el art. 269 numeral 3 del Código General del Proceso, en la redacción dada por el art. 38 de la Ley No. 17.243, de 29 de junio del 2000 -publicada en el Diario Oficial el día 6 de julio del 2000-, no resulta procedente el recurso de casación contra las sentencias recaídas en asuntos cuyo monto no supere el importe equivalente a 4.000 Unidades Reajustables. En la especie, habiendo sido introducida la recurrencia con posterioridad a la vigencia de la Ley No. 17.243, y dado que el monto del asunto, según fuera estimado en la demanda -$ 586.810- y que incluye el 50% de daños y perjuicios (f. 77), no supera el mínimo legal habilitante de 4.000 U.R. (valor U.R. marzo 2001: $ 205,10), debe concluirse que el recurso interpuesto resulta inadmisible. A mayor abundamiento, la Corporación se ha pronunciado reiteradamente en el sentido de que la sentencia que desestima la excepción de prescripción no integra el elenco de las interlocutorias que ponen fin al proceso -art. 268 del C.G.P.- (Cf. Sentencias I-2.983/92, 1.017/94, 795/95 y 263/00). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO, CON COSTAS Y COSTOS. Y DEVUELVANSE.
