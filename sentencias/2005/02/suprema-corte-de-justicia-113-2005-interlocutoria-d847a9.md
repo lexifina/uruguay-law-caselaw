@@ -1,0 +1,15 @@
+# 113/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-02-23
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - PROCEDIMIENTO ESPECIAL - Medio impugnativo - Apelacion - PROFESIONALES UNIVERSITARIOS - Regulacion de Honorarios
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintitrés de febrero del dos mil cinco. VISTOS: Estos autos caratulados: BRAUSE, ADRIANA Y MENDEZ, ALVARO C/ SARKISIAN, JOSE Y OTROS - REGULACION DE HONORARIOS - CASACION - FICHA 13-465/2003. RESULTANDO Y CONSIDERANDO: I.- En autos interponen recurso de casación a fs. 144 - 147 la parte demandada y a fs. 150 - 156 la parte actora contra la Sentencia No. 233 de 7/6/2004 dictada por el Tribunal de Apelaciones del Trabajo de 2o. Turno que falló: "Revócase la recurrida y en su lugar regúlanse los honorarios de los Doctores Adriana Brause y Alvaro Méndez en U$S 70.000 (dólares americanos setenta mil) más intereses legales del 12% (doce por ciento) anual, desde la fecha de interposición de la demanda. Sin especiales condenas procesales. Y devuélvase" (fs. 138 - 140). A su vez, la sentencia definitiva de primera instancia No. 59 de 10/6/2003 dictada por el Juzgado Letrado de Primera Instancia del Trabajo de 5o. Turno había fallado: "Regulando los honorarios profesionales que las co-demandadas SARKISIAN, JOSE; SARKISIAN, ADRIAN; SARKISIAN, SEBASTIAN; SARKISIAN, GARABED; TRANER S.A.; MEGA VIDEO HOME LTDA. Y ADRIMAR deberán abonar a los doctores ADRIANA BRAUSE y ALVARO MENDEA, en cantidad equivalente a U.R. 30.545,72 (son Unidades Reajustables treinta mil quinientas cuarenta y cinco con 72/100 intereses de acuerdo a lo dispuesto en el inciso B. Del art. 144 de la Ley No. 15.750 y Decreto-Ley 14.500, más I.V.A.. Sin especial condenación. Ejecutoriada, cúmplase. Oportunamente, archívese" (fs. 98 - 104). II.- La Suprema Corte de Justicia declarará inadmisibles los recursos de casación. En efecto. La Ley No. 16.699 en su art. 1 establece: "Agréganse al artículo 545 del Código General del Proceso los siguientes literales: "f) El proceso de regulación de honorarios establecido por el artículo 144 de la Ley 15.750, de 24 de junio de 1985". En la especie, se aplica el régimen impugnativo que previó el art. 144 inc. 11 de la Ley No. 15.750, que establece: "Contra la sentencia de regulación de honorarios sólo cabrá el recurso de apelación de interlocutorias", lo que torna inadmisibles los recursos de casación deducidos. Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLES LOS RECURSOS DE CASACION INTERPUESTOS, CON COSTAS. Y DEVUELVANSE.
