@@ -1,0 +1,15 @@
+# 262/1996 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1996-04-17
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO PROCESAL DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dr. Juan Mario MARIÑO CHIARLONE Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Luis Alberto TORELLO GIORDANO Ministro de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - INCONSTITUCIONALIDAD C.G.P. ART. 513.1, DECRETO-LEY No. 14.219 - ART. 36 Y LEY No. 15.750 ART. 72 - DESALOJO OCUPANTE PRECARIO - Legitimacion activa - Falta - PRESUPUESTOS HABILITANTES - Necesariedad - Aplicacion - Normas impugnadas - DECISION ANTICIPADA
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, diecisiete de abril de mil novecientos noventa y seis. VISTOS: Estos autos caratulados: "DOMINGUEZ ONETO, MABEL Y OTROS C/ SILVA VALLEJO, OMAR; SILVA, ADHEMAR W.; FERIA, JUAN CARLOS; RODRIGUEZ FLORES, NEVER; SILVA, ANA TERESA; ABADIA, ANA MARIA; FERIA, MARIA ANGELICA; SILVA, JULIO CESAR; GONZALEZ, PEDRO; JACINTO VARGAS, LOURDES. DESALOJO OCUPANTES PRECARIOS. EXCEPCION DE INCONSTITUCIONALIDAD ARTS. 513.1 DEL C.G.P., 72 DE LA LEY No. 15.750 Y 36 INC. FINAL DEL DECRETO-LEY No. 14.219". FICHA 114/96. CONSIDERANDO: Que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema Corte de Justicia podrá resolver la cuestión acreditado que fuere ... 2o. que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). Se declarará inadmisible la pretensión de declaración de inconstitucionalidad del art. 513.1 del C.G.P. por haber el a quo elevado los autos a la Corporación y en cuanto al art. 36 inc. final del Decreto-Ley No. 14.219 por no ser de inmediata aplicación en autos (Cf. Sent. No. 329/95). Por sentencia No. 904/94, la Corporación no hizo lugar a la declaración de inconstitucionalidad del art. 72 de la Ley No. 15.750, en términos que por su exacta adecuación al presente caso se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos, artículos 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia, resolviendo anticipadamente la cuestión, FALLA: NO DAR INGRESO A LA EXCEPCION DE INCONSTITUCIONALIDAD DEDUCIDA CONTRA LOS ARTS. 513.1 DEL C.G.P. Y 36 INC. FINAL DEL DECRETO-LEY No. 14.219. DAR INGRESO A LA EXCEPCION PLANTEADA CONTRA EL ART. 72 DE LA LEY No. 15.750, Y POR VIA ANTICIPADA, DESESTIMASE LA MISMA, CON COSTAS. HONORARIOS FICTOS $ 3.500. Y DEVUELVASE COMETIENDOSE LAS NOTIFICACIONES.
