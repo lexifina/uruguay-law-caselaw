@@ -1,0 +1,15 @@
+# 61/2004 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2004-03-08
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO COMERCIAL
+- Firmantes: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - RESCISION DE CONTRATO - Leasing - Incumplimiento - Usuario - Efectos - CONTRATO DE LEASING FINANCIERO - Contrato de Uso - Conceptualizaciones - LEYES - Regularidad constitucional - Presuncion - PRINCIPIO DE IGUALDAD - Vuneracion - Alegacion infundada - Categorias licitas - Conceptualizaciones - DECISION ANTICIPADA - CONDUCTA PROCESAL - Finalidad dilatoria - Condenaciones - NORMA IMPUGNADA - Vulneracion - Derechos Fundamentales - Agravio improcedente - Finalidad dilatoria - Configuracion - ENRIQUECIMIENTO INJUSTO - Acreedor - Leasing Financiero - Improcedencia - Principio de la autonomia de la voluntad - Aplicacion - INCONSTITUCIONALIDAD LEY No. 16.072 ART. 26
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, ocho de marzo de dos mil cuatro. VISTOS: Estos autos caratulados: "COOPERATIVA NACIONAL DE AHORRO Y CREDITO (COFAC) C/ ONIR S.A. - Entrega de la cosa - EXCEPCION DE INCONSTITUCIONALIDAD ART. 26 DE LA LEY No. 16.072", Ficha 1-208/2003, venidos a conocimiento de la Suprema Corte de Justicia en mérito a la cuestión de inconstitucionalidad deducida por vía de excepción, por entender que la norma impugnada viola principios y normas constitucionales que menciona en su escrito. CONSIDERANDO: Que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema Corte de Justicia podrá resolver la cuestión acreditado que fuere ... 2o. Que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). La hipótesis se verifica en la especie; por sentencia No. 21 de 19 de marzo de 2001, la Corporación, desestimó la cuestión de inconstitucionalidad planteada contra la norma impugnada en autos, en términos que por su exacta adecuación al caso, se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos y artículos 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia, por unanimidad, FALLA: DANDO INGRESO A LA EXCEPCION DE INCONSTITUCIONALIDAD DEDUCIDA CONTRA EL ART. 26 DE LA LEY No. 16.072. Y, POR VIA ANTICIPADA, DESESTIMASE LA MISMA, CON COSTAS. Y DEVUELVASE.
