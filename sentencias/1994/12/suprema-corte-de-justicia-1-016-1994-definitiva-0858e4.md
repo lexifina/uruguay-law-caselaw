@@ -1,0 +1,15 @@
+# 1.016/1994 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1994-12-21
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO CIVIL DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dr. Luis Alberto TORELLO GIORDANO Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: DERECHO DE PROPIEDAD - Expropiaciones - Conceptualizaciones - DERECHO A LA SEGURIDAD JURIDICA - Contratos en vias de ejecucion - Modificacion - Efectos - DERECHOS OBLIGACIONALES - Derecho de credito - Naturaleza juridica - TEORIA DE LA IMPREVISION - Aplicacion indirecta - INTERDICCIONES - Levantamiento - Fundamento - Finalidad - DERECHO A LA IGUALDAD - Categorias licitas - Caracteres - DERECHOS CONSTITUCIONALES - Relatividad - Limites - LEYES - Regularidad constitucional - Presuncion - REFINANCIACION DE DEUDAS - Endeudamiento interno - Quitas - Bonificaciones - Ejecuciones - Suspension - INCONSTITUCIONALIDAD LEY No. 16.243 ARTS. 1 A 8, 13 A 15 - INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - DECISION ANTICIPADA - BANCOS - PROFESIONALES UNIVERSITARIOS - Honorarios - Traslado - INTERES GENERAL - Motivos - Razonabilidad - Economia Nacional Sentencias Similares Número Sede 1.019/94 Suprema Corte de Justicia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiuno de diciembre de mil novecientos noventa y cuatro. VISTOS: Para sentencia estos autos caratulados: "BANCO PAN DE AZUCAR C/ CHOUY CUNHA, PEDRO Y OTROS. - EXCEPCION DE INCONSTITUCIONALIDAD ARTS. 5 Y 16 DE LA LEY No. 16.243, Ficha 396/94. CONSIDERANDO: que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema Corte de Justicia podrá resolver la cuestión acreditado que fuere ... 2o. que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). Por sentencias Nos. 42/93, de 30/9/93, 33/94, de 21/2/94 y 768/94, de 7/9/94, la Corporación desestimó la cuestión de inconstitucionalidad deducida contra las normas impugnadas en autos, en términos que por su exacta adecuación al presente caso se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos, artículos 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia, FALLA: DESESTIMANDO EN VIA ANTICIPADA LA EXCEPCION DE INCONSTITUCIONALIDAD DEDUCIDA EN AUTOS, CON COSTAS. HONORARIOS PROFESIONALES FICTOS: 20 U.R. Y DEVUELVASE.
