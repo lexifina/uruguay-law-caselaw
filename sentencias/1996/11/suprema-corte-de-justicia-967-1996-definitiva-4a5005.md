@@ -1,0 +1,15 @@
+# 967/1996 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1996-11-13
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO CIVIL DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dr. Juan Mario MARIÑO CHIARLONE Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Luis Alberto TORELLO GIORDANO Ministro de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - LEYES - Regularidad constitucional - Presuncion Proceso de elaboracion - Asamblea General - DECISION ANTICIPADA - BANCOS - ACTIVIDAD PUBLICA - Actividad privada - Normas reguladoras - Competencia - INTERES GENERAL - Motivos - Razonabilidad - DERECHOS OBLIGACIONALES - Derecho de credito - Naturaleza juridica - DERECHO A LA SEGURIDAD JURIDICA - Contratos en vias de ejecucion - DERECHO A LA IGUALDAD - Categorias licitas - Caracteres - DERECHOS CONSTITUCIONALES - Relatividad - Limites - REFINANCIACION DE DEUDAS - Endeudamiento interno - Ejecuciones - Suspension - INCONSTITUCIONALIDAD LEY No. 16.243 ARTS. 10 Y 16 INC. 3
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, trece de noviembre de mil novecientos noventa y seis. VISTOS: Para sentencia estos autos caratulados: "BANCO REAL DEL URUGUAY C/ PABLO A. BARALE ABETE Y MA. HORTENSIA JOVER DUFAU DE BARALE, EJECUCION HIPOTECARIA. EXCEPCION DE INCONSTITUCIONALIDAD, ARTS. 10 Y 16 INC. 3 LEY No. 16.243", FICHA 408/96. CONSIDERANDO: Que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema corte de Justicia podrá resolver la cuestión acreditado que fuere ... 2o. que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). Por sentencias Nos. 42/93 (30/9/93); 33/94 (21/2/94); 768/94 (7/9/94); 539/95 de fecha 9/8/95, entre otras, la Corporación desestimó la solicitud de declaración de inconstitucionalidad de la normas impugnadas en autos en términos que por su exacta adecuación al presente caso se tendrán por reproducidos y parte integrante de esta decisión. Los mismos fundamentos permiten desestimar la alegada inconstitucionalidad del art. 10 de la norma en cuestión, toda vez que se limita a determinar un plazo para la presentación de los deudores frente a los acreedores. Por estos fundamentos, arts. 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia , FALLA: DESESTIMASE LA PRETENSION DE INCONSTITUCIONALIDAD DEDUCIDA, CON COSTAS. A LOS EFECTOS FISCALES FIJANSE LOS HONORARIOS CORRESPONDIENTES A LA PARTE EXCEPCIONANTE EN $ 2.000 (DOS MIL PESOS URUGUAYOS). Y DEVUELVASE.
