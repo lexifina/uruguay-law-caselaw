@@ -1,0 +1,15 @@
+# 193/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-03-16
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - RECURSO DE CASACION - Improcedencia - Segunda intancia - Confirmacion - Discordia - Inexistencia - DEMANDA LABORAL - Indemnizacion por despido
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, dieciséis de marzo del dos mil cinco. VISTOS: Estos autos caratulados: WILKINS, RAUL Y OTROS C/ PATRON, CARLOS Y OTRA - INDEMNIZACION POR DESPIDO - CASACION - FICHA 79-176/2001. RESULTANDO Y CONSIDERANDO: I.- En autos la parte actora interpone recurso de casación contra la Sentencia No. 498 de 15/10/2004 dictada por el Tribunal de Apelaciones del Trabajo de 3o. Turno que falló: "Confírmase parcialmente la sentencia apelada. Revócase en cuanto condena al pago de indemnización por despido tasada, y en su lugar, desestímase dicha pretensión. Sin especial condena procesal. Y devuélvase" (fs. 323 - 327 vto.). A su vez, la sentencia de primera instancia No. 4 de 10/2/2004 dictada por el Juzgado Letrado de Primera Instancia del Trabajo de 10o. Turno había fallado: "Ha lugar parcialmente a la demanda, condenáse a Carlos Patrón a abonar a los actores la indemnización por despido tasada, de acuerdo a las pautas expuestas bajo el parágrafo IV, respecto al punto observado, su actualización e intereses, sin condenas en el grado" (fs. 293 - 297). II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. El art. 37 de la Ley No. 17.243 establece: "Incorpórase al artículo 268 del Código General del Proceso (Ley No. 15.982, de 18 de octubre de 1988), el siguiente párrafo final: "No será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en todo, y sin discordia, a la sentencia de primera instancia". En el ocurrente, la totalidad de los agravios planteados en la impugnación subexamine refieren a extremos de la pretensión que han sido objeto de pronunciamiento conforme en dos instancias - habiendo el pronunciamiento de segunda instancia revocado al de primer grado solamente en cuanto condenó al pago de indemnización por despido tasada -. Por tanto, y toda vez que el recurrente se agravia únicamente con respecto al despido abusivo, rubro cuyo desistimiento fue objeto de confirmatoria, el mismo carece de agravio pasible de ser sustentado en casación (Cf. Sentencias Nos. 1.071/2001 y 1.125/2001, entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO, CON COSTAS. Y DEVUELVASE.
