@@ -1,0 +1,15 @@
+# 1.242/2004 INTERLOCUTORIA - Suprema Corte de Justicia - OTROS
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2004-11-03
+- Ficha: Sin
+- Procedimiento: datos OTROS
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Presidente de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Apelacion - Inadmisibilidad - RECURSO DE APELACION - Jurisdiccion - Tribunal de Apelaciones - Suprema Corte de Justicia - Incompetencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, tres de noviembre del dos mil cuatro. VISTOS: Estos autos caratulados: "INVICOM S.R.L. E/A: "SEVERO, JULIO C/ PEREYRA, CARLOS Y OTROS - DEMANDA LABORAL - FICHA 82-104/2004" C/ TRIBUNAL DE APELACIONES DEL TRABAJO DE 2o. TURNO - RECURSO DE QUEJA POR DENEGACION DE APELACION - FICHA 13-27/2004. RESULTANDO Y CONSIDERANDO: I.- En autos el representante de INVICOM S.R.L. interpone recurso de queja por denegación de apelación contra la Resolución No. 275 de 29/9/2004 dictada por el Tribunal de Apelaciones del Trabajo de 2o. Turno que dispuso: "En forma reiterada se solicitó por este Tribunal la ratificación de la firma de la parte demandada (f. 63 vto. y 68 vto. y 72 vto.) no habiendo cumplido con ello, téngase por no presentado el recurso de apelación interpuesto a fs. 51. Notifíquese a domicilio" (fs. 75 vto.). Por Mandato Verbal de fecha 20/10/2004 el Tribunal ordena la formación de la presente pieza conjuntamente con el informe previsto en el art. 264.1 C.G.P. y su elevación a la Corporación (fs. 2 vto. - 5). II.- La Suprema Corte de Justicia no hará lugar al recurso de queja por denegación de apelación interpuesto. En efecto. El recurso interpuesto es inadmisible, toda vez que la queja por denegación de apelación tiende a que el superior de quien deniega la apelación, confirme o revoque lo decidido (art. 262 inc. 1 C.G.P.). Pero el órgano que deniega, debe ser entendido como el mismo que dictó la providencia apelada. En el caso, el superior es el Tribunal de Apelaciones. Pero es el mismo Tribunal de Apelaciones del Trabajo de 2o. Turno el que tiene por no presentado el recurso de apelación interpuesto. Lo procedente hubiera sido, por ende, que el recurrente impugnara en casación la providencia en cuestión. A mayor abundamiento, el recurso de apelación fue interpuesto por Carlos Pereyra Silva, y el recurso de queja por denegación de apelación lo fue por Juan Gargiullo en representación de INVICOM S.R.L., quien no había apelado la sentencia de primera instancia. Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE APELACION INTERPUESTO, CON COSTAS. Y DEVUELVANSE; COMETIENDOSE LA NOTIFICACION. DEBIENDO COMUNICARSE LA FECHA DE LA DILIGENCIA.
