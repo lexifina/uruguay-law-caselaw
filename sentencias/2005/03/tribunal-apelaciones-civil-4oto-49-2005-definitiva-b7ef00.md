@@ -1,0 +1,29 @@
+# 49/2005 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2005-03-02
+- Ficha: 26-466/2002
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Descriptores: Resumen B.S.E. satisfizo indemnización subrogándose en los derechos del damnificado. Reclamó actualización e interés.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+AUTOS: "AA C/ BB -- DAÑOS Y PERJUICIOS" Ficha Nº 26-466/2002.-
+
+I) El objeto de la instancia está delimitado por los contenidos del recurso de apelación interpuesto por la accionante contra la Sentencia Nº 35 de fecha 11 de mayo de 2004 dictada por la titular del Juzgado Letrado de Primera Instancia en lo Civil de 4º Turno Dra. Mary Alonso Flumini por la que, amparándose parcialmente la pretensión movilizada, se condenó al reclamado a abonar a la actora la suma de $ 165.682.- con más los intereses legales desde la interposición de la demanda, sin especiales sanciones procesales (fs. 106-110).-
+II) Sostuvo la recurrente, en lo concreto y sintéticamente, que no puede compartirse la decisión impugnada en cuanto no habilitó la imposición de los reajustes legales ex-D.L. 14.500 desde la fecha del pago al asegurado cuando su parte propuso el accionamiento en subrogación de este, de conformidad con la interpretación que patrocina de los textos legales con fundamento en las opiniones doctrinarias que convoca.-
+Por demás, que en supuesto de responsabilidad aquiliana debieron de aplicarse los intereses legales correspondientes al partir de la producción del hecho ilícito, conforme opiniones doctrinarias y jurisprudenciales que relaciona, al repararse integralmente el daño computado el dies a quo del cálculo de intereses desde el evento.-
+Solicita, en definitiva y en lo concreto, se revoque la sentencia apelada en los extremos precisos de agravio con las consecuencias inherentes al efecto (fs. 112-115).-
+III) Del recurso interpuesto se confirió legal traslado y al evacuarlo abogó la defensa de oficio convocada por la desestimatoria de los agravios contrarios en las fundamentaciones desarrolladas, se franqueó la correspondiente alzada, recibidos los autos en la Sede se dispuso para el pasaje a estudio necesario y, finalmente, se acordó el dictado de decisión anticipada (fs. 116, 118, 119, 123, etc.; arts. 200, 344.2 y conc. C.G.P.).-
+IV) La Sala con anterior integración en mayoría, lo que ratifica en la actualidad con la opinión unánime sus integrantes, y sin desconocer la posición sustentada por distinguidos magistrados entre los cuales se encuentra la sentenciante de primer grado, estima que cuando la promotora acciona en subrogación del asegurado (arts. 1468 y conc. C.C.; 669, 935 y conc. C. de Com.), como sucede en la especie en solución no controvertida (ver fs. 50-53, 63, etc.), fenómeno que reproduce exclusivamente mutación subjetiva activa del vínculo original sobre el que se aplica el cual permanece inalterado en sus restantes componentes, al no ejercer una pretensión a título personal sino que actúa en el lugar del asegurado, se coloca en la posición procesal de este y accede por ende a la totalidad de sus derechos y beneficios entre los que cabe anotar la indexación del D.L. 14.500 (de la Sede Sent. Nº 45/94, etc.; A.D.C.U., T. XXV, c. 432; T. XXVI, c. 309; T. XXVIII, c. 348; T. XXX, c. 368; T. XXXI, c. 387; T. XXXIV, c. 54, 354, etc.).-
+En cuanto al cómputo de intereses legales en la responsabilidad extracontractual, el Tribunal patrocina una interpretación estricta del art. 1348 C.C. y alicables C. de Com. por compartirse los fundamentos expuestos por el similar de 5to. Turno, al no existir argumentos para extender la regulación de la cuestión en el campo de la responsabilidad contractual, pues tratándose del incumplimiento del deber genérico de no dañar, la exigibilidad es inmediata, y la reparación debe comprender el perjuicio causado por el retardo (Gamarra, Responsabilidad contractual, T. I, p. 280-288; Larrañaga, en A.D.C.U., T. XXI, p. 435-440; T. XXV, p. 653-659; T.A.C. 5to. Sent. Nº 35/96; de la Sede Sents. Nos. 55/00; 46, 51/01, etc.).-
+Con tales entendimientos, deben de admitirse los agravios sobre aplicación de los reajustes e intereses legales (D.L. 14.500), pero estimándose que ambos rubros deben ser computados al partir de los efectivos desembolsos verificados por la promotora en beneficio de los asegurados-subrogados (fs. 41-49).-
+Por resultar el señalado, el momento que debe ser considerado para la recomposición patrimonial pretendida en sencilla actuación del principio general de la reparatoria integral, habida cuenta que de operarse los anexos, para el caso los intereses legales, al partir del hecho ilícito se estaría habilitando a favor de la reclamante aumento patrimonial indebido en tanto al evento no existió en su perjuicio detrimento alguno que deba de ser recompuesto y/o reparado.-
+V) No existen méritos para la imposición de especiales sanciones procesales en el grado (arts. 688 C.C.; 56, 261 C.G.P.).-
+Por los fundamentos expuestos, disposiciones enunciadas y aplicables, el Tribunal FALLA:
+Revocando la sentencia apelada en los extremos precisos de agravio y en su mérito, incrementando la suma de condena con más los reajustes e intereses legales del 6% anual (D.L. 14.500) computados al partir de los efectivos desembolsos verificados por la promotora y hasta la fecha del efectivo pago por la accionada, sin especiales condenaciones procesales.-
+Oportunamente, devuélvanse.-
