@@ -1,0 +1,36 @@
+# 2/2005 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2005-02-01
+- Ficha: 427-87/2002
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Eduardo Esteban LOMBARDI ESCAYOLA Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Jorge RUIBAL PINO Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DE LAS PENAS DERECHO PENAL->DE LAS PENAS->PENAS DERECHO PENAL->DE LAS PENAS->PENAS->CLASIFICACION DERECHO PENAL->DE LAS PENAS->PENAS->INDIVIDUALIZACION DERECHO PENAL->DE LAS PENAS->PENAS->INDIVIDUALIZACION->DETERMINACION Descriptores
+- Resumen: Pena de Multa en Unidades Reajustables que es calificada de excesiva por la Defensa.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para definitiva de segunda instancia esta causa seguida a AA; BB por "Caza Abusiva"; venida a conocimiento del Tribunal en mérito al recurso de apelación planteado por la Defensa de los encausados, contra la sentencia N° 66 de fecha 20 de agosto de 2003, dictada por la Sra. Juez Letrado de Primera Instancia de Chuy con la intervención de los Sres. Fiscales Letrados Dptales. de Chuy y Rocha respectivamente, el último en calidad de subrogante (Ficha 427-87/2002).-
+Se tendrá por reproducida e incorporada a la presente, la relación de actos procesales y hechos probados, contenida en la recurrida por ajustarse a las resultancias del proceso.-
+
+RESULTANDO:
+1) Que el fallo de primera instancia condenó a los encausados AA y BB como autores responsables del delito que se relaciona en el ácapite, a la pena de Multa de Ochenta (80) Unidades Reajustables. (fs.42-47).-
+2) La Defensa de Oficio, se alzó contra el referido fallo, y al expresar agravios concretó los que el misma le causa a sus patrocinados exclusivamente en relación al monto de la sanción de multa fijada, la que considera excesiva. Estima el apelante que de acuerdo a las circunstancias alteratorias relevadas, no se justifica la rigurosidad de la elevación del mínimo establecido para la figura imputada, fijándose una sanción de 80 Unidades Reajustables, cuando aquél es de 10 U.R., no pareciendo razonable hacer pesar tanto la reincidencia única agravatoria relevada. En definitiva considera que la pena de multa a imponer en la especie no debe superar las 20 Unidades Reajustables
+3) El representante del Ministerio Público al evacuar el traslado de los agravios, en enjundiosa pieza con apoyo de relevante doctrina y citas de jurisprudencia analiza las pautas para la individualización de la pena, aludiendo a los dos juicios que conforme al art.86 del C.P. implica la cuantificación en los casos concretos.
+4) El Juzgado de origen franqueó la alzada (fs.57) y una vez recibidos los autos en esta Sede, pasaron a estudio por su orden acordándose sentencia en legal forma previa citación de partes.-
+
+CONSIDERANDO:
+I) El único agravio que moviliza la presente instancia refiere al monto de la pena, el tema de fondo no mereció cuestionamiento alguno.-
+Si bien la Sala ha sostenido en anteriores decisiones que, la determinación de la pena a imponer al caso concreto, es una actividad discrecional del juzgador, esa potestad debe manejarse dentro de los parámetros previstos legalmente y las pautas específicas también prefijadas. Por consecuencia la valoración de las circunstancias atenuantes y agravantes, las hará el decisor en razón de las pautas que su experiencia le indique como más ajustadas a la peligrosidad del sujeto que se juzga (Cfm. CAIROLI Curso T.II. pág.190; BAYARDO; Derecho Penal T. II, pág.310). No obstante, ello, en el caso que se juzga se estima que la sanción impuesta, que recoge la propuesta en la demanda acusatoria resulta excesiva, apenas dos décimas por debajo del máximo previsto para la figura.-
+A criterio de la Sala, la peligrosidad de los encausados medida en función de una condena anterior por un delito de similar etiología, no parece ser de grado tal que aliente la imposión de una pena muy próxima al máximo legal establecido por el legislador. En efecto, no obstante tratarse ambos de reincidentes específicos (fs.25 a 28 y fs.36), son personas sin trabajo, que seguramente cazan para alimentar a su familia como lo declararon, y no cabe duda que tal situación incidió al momento de procesar, en tanto el mismo se dispuso sin prisión (fs.14).-
+En sus Notas y respecto del art.86 el Codificador dijo: El Juez determinará, en la sentencia , la pena que en su concepto corresponda, dentro del máximo y el mínimo señalado por la ley para cada delito, teniendo en cuenta la mayor o menor peligrosidad del culpable, sus antecedentes personales, la calidad y el número -sobretodo la calidad- de las circunstancias agravantes y atenuantes que concurran en el hecho" (Cfm. Código Penal Anotado y Concordado por A. Reta y O. Grezzi).-
+Sobre el tema de la pena dice MAGGIORE que: "...El mal no debe ser irrogado por capricho o crueldad o por venganza, sino justa compensación de otro mal injusto que se ha causado. Sin retribución no hay pena. Retribuir no significa rebelarse y reaccionar ciegamente sino pagar una cosa con su igual, formar una ecuación entre dos sufrimientos, restablecer el equilibrio de dos fuerzas, turbado por el delito. Esto implica que la pena sea proporcionada al delito; toda deficiencia es debilidad y es crueldad todo exceso; la una y el otro, tomados separadamente, son una injusticia. Las penas excesivas son tal maléficas como las penas no idóneas" (Cfm. Tratado de Derecho Penal T.II. pág.266).-
+En cuanto a la peligrosidad, elemento que debe valorarse al cuantificar la pena y como sostuvo el Codificador "... la incógnita la constituye la peligrosidad del agente , y los medios de despejarla, los antecedentes personales del mismo...", en pronunciamientos anteriores del Cuerpo se dijo: "No cabe duda que la valoración de este elemento resulta, las más de las veces una tarea llena de dificultades, pues supone ingresar a un terreno donde lo subjetivo suele tener incidencia. No existe ni puede existir una escala que abstractamente cuantifique el riesgo social que representa la conducta de un sujeto delincuente. Por ello es que la pauta legal de apreciarla a través de los antecedentes y las circunstancias que rodearon el delito, representa una aproximación al objetivo de determinar la pena en el caso particular" (Cfm. Sents. 90 bis/98; 169/98; 228/98).-
+Que a la luz de las consideraciones expuestas, la Sala considera que la sanción impuesta en primer grado, admite un importante abatimiento, no justificándose la imposición de un guarismo cercano al máximo legal, teniendo en cuenta las circunstancias relativas al hecho y las personales referentes a los encausados aludidas anteriormente. Se estima adecuado de acuerdo a las pautas individualizatorias del art. 86 del Código Penal la fijación de una pena de Multa de Cuarenta Unidades Reajustables.-
+Por los expresados fundamentos el Tribunal
+FALLA:
+Confirmando la sentencia de primera instancia, salvo en cuanto a la pena impuesta en cuya parte se revoca y se fija en una Multa de Cuarenta (40) Unidades Reajustables. Y oportunamente devuélvase.-
