@@ -1,0 +1,15 @@
+# 582/2004 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2004-05-26
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - RECURSO DE CASACION - Improcedencia - Segunda Instancia - Confirmacion - Discordia - Inexistencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiséis de mayo de dos mil cuatro. VISTOS: Estos autos caratulados: DOBAL, MARTA C/ SANDOZ QUIMICA Y FARMACEUTICA S.A. Y OTROS - HORAS EXTRA - CASACION - FICHA 12-175/2002. RESULTANDO Y CONSIDERANDO: I.- En autos el representante de la co-demandada Novartis Uruguay S.A. interpone recurso de casación contra la Sentencia No. 410 de 31.VII.2003 dictada por el Tribunal de Apelaciones del Trabajo de 1o. Turno que falló: "Confírmanse las sentencias apeladas; pero en forma parcial la definitiva, en cuanto ella limitó la prueba producible en la vía incidental liquidatoria a la documentaria obrante en autos, en cuya incidencia se decide, podrá adicionarse el diligenciamiento de otras probanzas (Consid. XLII ut supra). Costas a la codemandada apelante. Y devuélvanse" (fs. 557/571). Por Resolución No. 111 de 15.X.2003 el Tribunal dispone: "Por evacuado el traslado, habiéndose interpuesto el recurso de casación en tiempo y forma, concédese el mismo, elevándose a la Suprema Corte de Justicia con las formalidades de estilo" (fs. 636). II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. El art. 37 de la Ley No. 17.243 establece: "Incorpórase al artículo 268 del Código General del Proceso (Ley No. 15.982, de 18 de octubre de 1988), el siguiente párrafo final: "No será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en todo, y sin discordia, a la sentencia de primera instancia". En el ocurrente, la totalidad de los agravios planteados en la impugnación subexamine refieren a extremos de la pretensión respecto de los cuales el pronunciamiento de primera instancia ha sido confirmado en segunda instancia. Por consiguiente, la recurrente carece de agravio pasible de ser sustentado en casación. Ingresar por vía de un elemento que ni siquiera es motivo de agravio a cuestionar el pronunciamiento conforme de dos instancias contradice el espíritu de la norma modificativa (Cf. Sentencias Nos. 1071/2001 y 1125/2001, entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO, CON COSTAS. Y OPORTUNAMENTE, DEVUELVANSE.
