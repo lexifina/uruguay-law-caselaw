@@ -1,0 +1,65 @@
+# 43/1990 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1990-07-16
+- Ficha: 0-488/1988
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Nelson Julian GARCIA OTERO Presidente de la Suprema Corte de Justicia Dr. Armando Romulo TOMMASINO DE GREGORIO Ministro de la Suprema Corte de Justicia Dr. Rafael Jose ADDIEGO BRUNO Ministro de la Suprema Corte de Justicia Dr. Jorge Gabriel PESSANO DEAMBROSI Ministro de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Jorge Tomas LARRIEUX RODRIGUEZ Secretario Letrado de la Suprema Corte de Justicia
+- Redactores: Nombre Cargo Dr. Armando Romulo TOMMASINO DE GREGORIO Ministro de la Suprema Corte de Justicia
+- Descriptores: CASACION - Desestimacion - DOCUMENTOS PUBLICOS - Eficacia probatoria - Autenticidad - Alcance - CONTRATO DE SEGUROS - Asegurado - Indemnizacion - Reclamo - POLIZA DE SEGUROS - Requisitos - Solemnidad - Prueba -Acreditacion - Falta - PRUEBA - Valoracion - Sana Critica - Tribunal - Poder discrecional - B.S.E. - CONDUCTA PROCESAL - Malicia temeraria - Finalidad dilatoria
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, dieciséis de julio de mil novecientos noventa.
+VISTOS:
+Para sentencia definitiva estos autos rotulados "C.O.M.M.M.A. S.A. c/Banco de Seguros del Estado - Cobro de indemnización - CASACION" (F. No. 408/88), llegados a conocimiento de la Suprema Corte en mérito al recurso de casación deducido a fs. 759 y ss. por la parte actora, contra la sentencia No. 188, de fs. 723 y ss., dictada por el Tribunal de Apelaciones en lo Civil de Cuarto Turno.
+RESULTANDO:
+1o.- Que la sentencia recurrida confirmó con costas la de primer grado, dictada por el Juzgado Letrado de Primera Instancia en lo Civil de Primer Turno, que desestimó la demanda, sin especial condenación. (Fallos, fs. 676 y 730 v.).
+2o.- Que la actora interpuso recurso de casación en el fondo, afirmando la infracción y errónea aplicación de los artículos 350 y 434 Código de Procedimiento Civil; 33 de la Ley No. 13.355; y artículos 1.596, 1.574 y ss. Código Civil.
+En su escrito (fs. 759 y ss.), la recurrente afirma que el Tribunal aplicó erróneamente la prueba rendida en el juicio, especialmente la que emerge de los documentos glosados a fs. 1, 15 y 402, los que por ser documentos públicos acreditan -afirma- que la póliza de seguros existió y se encontraba vigente al tiempo del siniestro.
+Sostiene que se trata de prueba tasada que como tales hacen indiscutible la existencia del aludido contrato. Y agrega que en tanto no fueron invalidadas mediante el procedimiento del artículo 33 de la Ley No. 13.355, debió aceptarse por el Tribunal como plena prueba de la existencia de la póliza vigente.
+Tratándose de documentos públicos - agrega- "No se puede discutir entonces atento al art. 1.575 del Código Civil que hacen plena fe respecto al hecho de haberse otorgado y su fecha". (Fs. 767 v.).
+Finalizó su exposición solicitando a la Corte la anulación de la sentencia impugnada, amparando la demanda y condenando al Banco de Seguros al pago de U$S 2:965.850.00, más intereses, costas y costos. (Petitorio, fs. 783 v.-784).
+3o.- Que elevados los autos la Corte, dio ingreso al recurso y confirió traslado - fs. 784 v. y 786-, que fue evacuado por el organismo demandado a fs. 788 y ss., reiterando la posición asumida durante el juicio y solicitando el desglose de la documentación acompañada por el recurrente al interponer el recurso, y el rechazo de la casación interpuesta (petitorios, fs. 797 v.).
+La Corte tuvo por evacuado el traslado del recurso, desestimó la solicitud de desglose documental, y confirió vista al Sr. Fiscal de Corte (decreto de fs. 798).
+La institución demandada recurrió mediante reposición la decisión en lo relativo a los documentos presentados por la parte actora, y previa opinión del Ministerio Público que estimó improcedente la impugnación, se tuvo su dictamen por resolución (fs. 799 a 802).
+Luego dictaminó sobre el fondo el Señor Fiscal de Corte, aconsejando desestimar el recurso; y finalmente se convocó a las partes para sentencia , que se acordó en forma legal (fs. 804 y ss. 806 y ss.).
+CONSIDERANDO:
+I.- Que la Corte, por unanimidad de sus integrantes, desestimará el recurso de casación interpuesto por la sociedad demandante, ratificará el criterio sustentado en los pronunciamientos de primer y segundo grado -ambos de excelente factura técnica-, e impondrá a la recurrente las costas y costos del grado.
+Se impugna la sentencia de segunda instancia, mediante casación en el fondo, afirmando que la misma vulnera los artículos 350 y 434 Código de Procedimiento Civil, 33 de la Ley No. 13.355, 1.596, 1.574 y ss. del Código Civil.
+La sustancia del recurso consiste en afirmar que el Tribunal aplicó erróneamente las disposiciones legales sobre valoración de las pruebas, fundamentalmente las relativas a los documentos públicos.
+El "material de hecho" relevado por el Tribunal, puede sintetizarse en estos términos: comienza por afirmar que comparte la conclusión determinante en lo fundamental, del rechazo de la demanda. Esto es, que no se ormalizó entre los litigantes un contrato de seguro que de mérito al cobro de la indemnización que se reclama". (Fs. 727).
+Seguidamente: "No estando acreditada la existencia de la documentación originaria de la que el firmante de dicho recaudo habría extraído los datos que le habilitaban para afirmar la vigencia de los seguros, no puede concluirse que sea prueba de ésta. (Fs. 728 v.).
+Y concluye: "... en particular del original de la póliza obrante en la carpeta de fs. 667 resulta el no otorgamiento del documento (requisito de solemnidad)".
+"En definitiva, no hay prueba legal del cumplimiento de los requisitos de los artículos 644 y 645 del Código de Comercio. Hecho que incluso está admitido por la propia actora, al alegar la existencia de una "póliza material" en la que no constaría el premio (requisito esencial)". (Fs. 729 v.).
+Sobre estos presupuestos fácticos, la conclusión de ratificar el rechazo de la demanda es irreprochable.
+La parte actora pretende que el Tribunal ha equivocado la aplicación de las normas que regulan el valor probatorio de los documentos que las partes aportaron al juicio.
+Es indudable que padece error. Porque existe una cuestión previa, enteramente material (de hecho), que es imperativo acreditar, con prioridad a toda otra, para otorgar validez a un contrato de seguro, cuya solemnidad no se discute y, por lo demás, la Ley afirma a texto expreso, en términos categóricos e inequívocos (arts. 644 y 202 Código de Comercio). Cuestión fundamental, consistente en determinar si el contrato existió realmente, esto es si nació a la vida jurídica, y por ello está en condiciones de producir todos sus efectos, de ocurrir el siniestro a que refiere, mediante el pago del correspondiente premio.
+La Sala Civil sostiene, como hecho histórico que reconstruye en los párrafos precedentemente transcriptos, que la póliza de seguro nunca fue suscrita.
+De ello emana, como consecuencia ineludible, tratándose de un contrato solemne, que el vínculo no se perfeccionó, y si ello es así, el presunto asegurado no puede reclamar el pago del premio.
+La Corporación puntualiza que el criterio sustentado por los distinguidos Profesores consultados por la parte actora, Dres. VIERA Y ABAL OLIU, conforme al tenor de las interrogantes que les fueron planteadas, en general deja de lado el prealudido aspecto material, sin duda decisivo para la dilucidación del juicio. Véase, en efecto, el contenido de las interrogantes planteadas, a fs. 732 y 756.
+La parte recurrente, en síntesis, estima que los documentos que examina acreditan suficientemente que el contrato de seguro nació a la vida jurídica. Pero en concepto de la Corte, ello desconoce el real contenido de los textos que invoca.
+Ninguna norma del Código Civil establece que lo estampado en un documento público se debe tener necesariamente por cierto.
+Las disposiciones que se citan refieren a la prueba de las obligaciones, esto es, actos de voluntad, no de conocimiento, por los cuales alguien se obliga a hacer o no hacer ciertas cosas. Pero la Ley limita expresamente la eficacia total del documento público, en cuanto relato de conocimiento, no de voluntad, al hecho de haberse otorgado y su fecha (a. 1.575 Código Civil).
+Y el artículo 1.577 extiende a ciertas expresiones enunciativas lo que el artículo 1.576 refiere a obligaciones y descargos de las partes, lo que indica que se alude a obligaciones, (actos de voluntad), no a relatos, (actos de conocimientos).
+La actora parte de una generalidad inadmisible, que desconoce expresamente el texto en que se apoya.
+No existe norma legal que establezca que lo expresado en un documento público, se debe tener necesariamente por cierto.
+El artículo 1.574 del Código Civil, limita la eficacia probatoria de los documentos públicos a aquellos "extendidos por funcionarios competentes, según las formas requeridas y dentro del límite de sus atribuciones".
+La póliza de seguros debe emitirse por escritura pública o privada - a. 644 Código de Comercio -, por tanto la referencia a esa póliza, sin ser la póliza misma, aunque conste en documento público, no cumple con las formas requeridas por derecho, primer límite probatorio del artículo 1.574 Código Civil.
+Resumiendo: la Sala Civil valoró las probanzas conforme a las normas de la sana crítica (arts. 402 y 349 Código de Procedimiento Civil), como legalmente correspondía hacerlo. Porque para establecer si el contrato existió o no (perfeccionado), la Ley no provee otro camino. Si hubiera admitido la existencia de la póliza -es decir que el contrato se instrumentó como lo exige la Ley- su solemnidad hubiera determinado, obligadamente, a considerarlo como prueba tasada. Pero decidir si el contrato, en si mismo, llegó a perfeccionarse, esto es, reconstruir un hecho histórico afirmado en el proceso, constituye el relevamiento de hechos probados, lo que no puede cumplirse, a falta del contrato propiamente dicho, sino a través de la sana crítica, y acudiendo a todos cuantos medios de prueba permiten aceptar o negar la existencia de una ocurrencia puramente material: incluso, y fundamentalmente, por presunciones, indicios y circunstancias, como aún por prueba testimonial hábil.
+Lo que revela que para determinar si tal pacto nació a la vida y al derecho, el Tribunal acudió a los medios probatorios normales, y los aplicó correctamente.
+En consecuencia, la casación en curso debe rechazarse, ya que la parte recurrente pretende modificar las conclusiones probatorias admitidas por el Tribunal, lo que en casación es conocidamente improcedente.
+II.- Que cuanto antecede refiere a la existencia del presunto contrato de seguros, o sea de la póliza regular. Y es en sí mismo definitorio para el rechazo de la pretensión anulatoria.
+Pero asimismo, en otro aspecto, corresponde destacar que la parte actora ha adoptado en el proceso una doble actitud, que en casación descalifica su recurso.
+En efecto, ha invocado originalmente a determinados documentos, sosteniendo que en sí mismos constituyen "la póliza material", tesis o criterio que funda sus agravios contra la decisión de primer grado.
+Pero ante la contundencia de los argumentos del Tribunal, que demuestran que en tales instrumentos falta un elemento imprescindible -el premio- cuando recurre en casación modifica sustancialmente su argumentación, y pretende que ellos ya no constituyen "la póliza material", sino que son documentos públicos que por sí mismos prueban la realidad de la póliza de seguro.
+Es improcedente articular en el juicio defensas inconciliables entre si, mudando en rigor las excepciones, como cuando se afirma, al apelar, que determinada documentación es la póliza de seguro misma, y al recurrir en casación, que tan sólo demuestra su existencia.
+Como lo ha declarado la Corte, mencionando prestigiosa opinión doctrinaria, "..el agravio debe versar sobre una cuestión que fue oportunamente planteada y mantenida en las instancias ordinarias del proceso". (Sent. No. 31/1982: DE LA RUA, El Recurso de Casación, pág. 440).
+III.- Que por el conjunto de razones precedentemente expuestas, se desestimará el recurso deducido por la parte actora, con los tributos y costos del grado a su cargo. Lo que se explica en mérito a los aspectos destacados por los dos pronunciamientos anteriores, que hace presumir fundadamente el propósito deliberado de defraudar al ente público al intentar obtener el seguro. Pero asimismo por el comportamiento concretamente adoptado durante estos procedimientos, según así resulta, del Considerando que precede, todo ello claramente revelador de malicia temeraria (Código Civil, a. 688; Código de Procedimiento Civil, a.466).
+Por tales consideraciones, la Suprema Corte de Justicia,
+FALLA:
+DESESTÍMASE EL RECURSO DE CASACIÓN DEDUCIDO POR LA PARTE ACTORA, CON LAS COSTAS DEL GRADO A SU CARGO.
+Y DEVUÉLVANSE LOS AUTOS.
