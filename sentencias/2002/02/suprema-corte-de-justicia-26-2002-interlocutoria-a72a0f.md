@@ -1,0 +1,15 @@
+# 26/2002 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2002-02-13
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Gervasio Enrique GUILLOT MARTINEZ Presidente de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - DEMANDA - Monto - Acreditacion - Incumplimiento - RECURSO DE CASACION - Monto minimo habilitante - Indeterminacion - SENTENCIAS CASABLES - Interlocutoria simple - Improcedencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, trece de febrero de dos mil dos. VISTOS: Estos autos caratulados: "ETCHEVERRE CARLOS Y OTROS C/ FRIGORIFICO MATADERO CARRASCO. Demanda Laboral. CASACION". FICHA 567/00. RESULTANDO Y CONSIDERANDO: I.- En autos la parte demandada interpone recurso de casación contra la Sentencia Interlocutoria No. 1.150 de 22/12/1999 dictada por el Tribunal de Apelaciones del Trabajo de 1o. Turno, fs. 212/213 que falló: "Revócase la recurrida y en su lugar se dispone: Desestímase la excepción de prescripción opuesta por la demandada ...". A su vez la Resolución No. 1.411 de 14/5/1998 dictada por el Juzgado Letrado de Primera Instancia de Pando de 3o. Turno, fs. 180 - 184, había fallado: "1) Teniendo por acreditada la personería invocada por la representante de los actores. 2) Admitiendo la comparecencia de la actora en la audiencia preliminar representada por su apoderada. 3) Declarando que ha operado la prescripción de los créditos reclamados". II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. La sentencia que desestima la excepción de prescripción, no integra el elenco de las interlocutorias que ponen fin al proceso - art. 268 del C.G.P. - (Cf. Sentencias I. 2.983/92, 1.017/94, 795/95 y 263/2000). Por otra parte el monto del asunto debe ser estimado por el actor al demandar - art. 117 nal. 6 del C.G.P. - y si así no lo hiciere será el demandado quien deberá hacer notar la omisión al contestar la demanda - art. 130.1 del C.G.P. -. En autos las dos partes incumplieron la previsión del artículo 117 nal. 6 del C.G.P., al no declarar el monto del asunto en los actos de proposición. En este sentido, la Corporación ha sostenido reiteradamente que los requisitos de admisibilidad del recurso de casación deben configurarse al momento de la demanda (Cf. Sentencias Nos. 674/94, 769/96 y 114/97, entre otras), - y el monto o cuantía del asunto se acredita mediante el cumplimiento de la carga prevista en el art. 117 nal. 6 del Código General del Proceso - (Cf. Sentencias Nos. 876/96 y 999/96 entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO. Y DEVUELVASE.
