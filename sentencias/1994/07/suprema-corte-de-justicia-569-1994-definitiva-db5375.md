@@ -1,0 +1,15 @@
+# 569/1994 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1994-07-22
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO CONSTITUCIONAL DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Luis Alberto TORELLO GIORDANO Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Raul Jose ALONSO DE MARCO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Desestimacion - PROFESIONALES UNIVERSITARIOS - Honorarios - Traslado - TEORIA DE LA IMPREVISION - Aplicacion indirecta - INTERES GENERAL - Motivos - Razonabilidad - Economia Nacional - DERECHOS OBLIGACIONALES - Derecho de credito - Naturaleza juridica - DERECHO A LA SEGURIDAD JURIDICA - Contratos en vias de ejecucion - Modificacion - Efectos - DERECHO DE PROPIEDAD - Expropiaciones - Conceptualizaciones - DERECHO A LA IGUALDAD - Categorias licitas - Caracteres - DERECHOS CONSTITUCIONALES - Relatividad - Limites - LEYES - Regularidad constitucional - Presuncion - DECISION ANTICIPADA - INTERDICCIONES - Levantamiento - Fundamento - Finalidad - INCONSTITUCIONALIDAD LEY No. 16.322 ARTS. 3, 4 Y 6 - REFINANCIACION DE DEUDAS - Endeudamiento interno - Quitas - Bonificaciones - Ejecuciones - Suspension - INCONSTITUCIONALIDAD LEY No. 16.243 ARTS. 1 A 8, 13 A 15 - DEUDORES - Categorias - Forma de Pago Sentencias Similares Número Sede 869/94 Suprema Corte de Justicia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintidós de julio de mil novecientos noventa y cuatro. VISTOS: Para sentencia estos autos caratulados: "NOBLYR S.A. C/ CHEBI BASSADE, ALEJANDRO Y OTRO - MEDIDA REPARATORIA - EXCEPCION DE INCONSTITUCIONALIDAD", Ficha 3.518/92. CONSIDERANDO: que "en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, la Suprema Corte de Justicia podrá resolver la cuestión acreditado que fuere "... 2o. que existiere jurisprudencia en el caso planteado y se declarare por ese órgano judicial que mantendrá su anterior criterio" (Artículo 519 del Código General del Proceso). Por sentencia No. 95/94 de 13/4/94, la Corporación desestimó la cuestión de inconstitucionalidad deducida contra las normas impugnadas en autos, en términos que por su exacta adecuación al presente caso se tendrán por reproducidos y parte integrante de esta decisión. Por estos fundamentos, artículos 508 y siguientes del Código General del Proceso, la Suprema Corte de Justicia, FALLA: Desestimando en vía anticipada, la excepción de inconstitucionalidad deducida en autos, con costas. Honorarios profesionales fictos: 20 U.R. Y devuélvase.
