@@ -1,0 +1,15 @@
+# 651/1995 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1995-09-08
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Raul Jose ALONSO DE MARCO Presidente de la Suprema Corte de Justicia Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Luis Alberto TORELLO GIORDANO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: CASACION - Desestimacion - DECISION ANTICIPADA - EJECUCION DE SENTENCIA - Liquidacion - Improcedencia - I.M.SAN JOSE
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, ocho de setiembre de mil novecientos noventa y cinco. VISTOS EN EL ACUERDO: Estos autos caratulados: "ESTRADA, MARIA ELIDA Y OTROS C. INTENDENCIA MUNICIPAL DE SAN JOSE. EJECUCION DE SENTENCIA . CASACION". FICHA 268/95. RESULTANDO Y CONSIDERANDO: I) La parte demandada interpone recurso de casación, alegando la transgresión de los arts. 372.4, 377.1 y 379.1 al 3 del C.G.P. (normas erróneamente aplicadas por el Tribunal), y arts. 375.1, 378 y 321 del C.G.P. (normas que fueron -a su criterio- erróneamente inobservadas por el ad-quem). Expresa la recurrente que en autos debe seguirse un proceso incidental de liquidación y no el proceso de ejecución de sentencia en vía de apremio, tal y como si se tratare de cantidades líquidas o fácilmente liquidables. Señálase asimismo, que la discrepancia respecto a la fecha de actualización de la deuda (fecha del evento - fecha de la demanda) impide que este proceso liquidatorio pueda sustanciarse obviando la vía incidental. II) Vistos en el Acuerdo, se dispuso el dictado de decisión anticipada, conforme lo previsto en el art. 276.3 inciso segundo del Código General del Proceso. III) Adviértase que la sentencia recaída en el principal condenó el pago del rubro "lucro cesante de la madre" desde la fecha del evento dañoso, remitiéndose a la normativa del Decreto Ley No. 14.500, así fue dispuesto en primer grado y confirmado por la alzada, de modo entonces que en forma clara y expresa fue ordenado en ambas instancias que la actualización del rubro cuestionado opera desde el evento dañoso; este ítem ha quedado firme y no puede pretenderse reabrir el debate al respecto; las cantidades a cuyo pago se condena permiten su liquidación conforme el art. 372.4 del C.G.P., no existiendo fundamento alguno que permita sostener la correspondencia de la vía incidental que peticiona la demandada. IV) Las costas y costos son de precepto, conforme el art. 279 del Código General del Proceso. Por lo expuesto, dictamen fiscal que antecede, la Suprema Corte de Justicia, FALLA: DESESTIMANDO EL RECURSO DE CASACION INTERPUESTO EN AUTOS CON COSTOS Y COSTAS A LA RECURRENTE. Y DEVUELVASE.
