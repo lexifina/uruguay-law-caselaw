@@ -1,0 +1,50 @@
+# 17/2005 DEFINITIVA - Tribunal Apelaciones Civil 1ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 1ºTº
+- Fecha: 2005-02-23
+- Ficha: 396-921/2002
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Nilza SALVO LOPEZ DE ALDA Ministro Tribunal Dra. Alicia CASTRO RIVERA Ministro Tribunal Dr. Eduardo Jose VAZQUEZ CRUZ Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Alicia CASTRO RIVERA Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PRUEBA->PROPOSICION DE PRUEBA DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA DERECHO PROCESAL->RESOLUCION JUDICIAL->EFICACIA DE LAS RESOLUCIONES JUDICIALES DERECHO PROCESAL->RESOLUCION JUDICIAL->EFICACIA DE LAS RESOLUCIONES JUDICIALES->EFICACIA DE LA SENTENCIA INTERLOCUTORIA Descriptores
+- Resumen: El informe acompañado con la apelación no constituye una prueba sino que -de acuerdo con autorizada doctrina- integra las manifestaciones de la parte demandada apelante y, por tanto, no corresponde su rechazo. El acta notarial de comprobación que procura documentar el estado del predio sí tiene carácter probatorio y desde que no refiere a hechos nuevos, resulta extemporánea ya que nada impidió que se ofreciera y diligenciara una inspección judicial -o notarial- en la primera instancia (C.G.P.253.2). El peritaje que se ofrece o sugiere -si bien se justifica porque hay un aspecto de la controversia que tiene indudable carácter técnico- cabe relevar que tampoco puede ser diligenciado ni ordenado en esta instancia por las mismas razones (C.G.P.art.253.2).El apelante había ofrecido prueba pericial al contestar la demanda, prueba que se ordenó por la sede a-quo en audiencia preliminar y, por no haber depositado la suma para realizarla, se le tuvo por desistido, sin que hubiera impugnación. Correspondía al actor la carga de probar su afirmación.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS: Para sentencia de segunda instancia los autos "AA c/ BB - Cobro de pesos" ficha 396-921/2002 provenientes del Juzgado Letrado de Primera Instancia de Tacuarembó de 2ºTurno en virtud del recurso de apelación interpuesto contra la sentencia definitiva Nº63/2004 del 1/6/04 dictada por la Dra. Mirta Queijeiro (fs.137/146).
+
+RESULTANDO:
+1) Que por la decisión recurrida se amparó la demanda y se desestimó la reconvención, condenando al demandado a pagar al actor la suma de U$S 4.760 con intereses legales, sin especial condena procesal.
+Contra esa decisión el demandado interpuso recurso de apelación (fs.161/165) y conferido traslado de los agravios, fueron contestados por el actor (fs.173), sin adherir a la apelación.
+
+2) Que, franqueada la alzada, los autos fueron recibidos en este Tribunal el 1/10/04 y, luego del estudio sucesivo, conforme con lo dispuesto por la Ley Nº15.750 art.62 y el C.G.P.art.200, se acordó la sentencia de segunda instancia que, se dictará anticipadamente.
+
+3) Que, de acuerdo con los antecedentes -que reseña correctamente la recurrida- ambas partes admiten que hubo entre ellas un contrato verbal por el cual el actor se obligó a ralear un monte de eucaliptus del demandado, retirando la madera resultante del raleo y que además pagó al demandado la suma de U$S 4.760 en concepto de precio de la madera a retirar. Quedó también admitido que el demandado puso fin unilateralmente a los trabajos, vedando el acceso a su predio.
+La controversia quedó centrada en dos puntos: el alcance del raleo convenido -en especial, si habilitaba o no al actor a cortar y retirar también árboles adultos- y si la decisión del demandado de impedir los trabajos sobrevino -como sostiene el actor- "apenas comenzados los trabajos" impidiéndole retirar madera por el valor pagado por anticipado.
+Ante la decisión judicial favorable al actor, el demandado se agravió agregando un informe técnico y testimonio notarial de una inspección del predio, ofreciendo prueba pericial y argumentando que la valoración de la prueba fue incorrecta, ya que fueron preferidos los testimonios aportados por el actor. Insiste en que en lugar de ralear, el actor cortó y retiró los árboles que eligió por ser los mejores y eso hace su planteo rechazable.
+
+CONSIDERANDO:
+I) Que la Sala procederá a revocar la recurrida y en su lugar, desestimará la pretensión del actor, por las razones que se articulan seguidamente.
+
+II) Que, en primer lugar y con respecto a la oposición del actor a la prueba aportada al apelar, corresponde señalar que el informe del Ing. CC (fs.150/154) no constituye una prueba sino que -de acuerdo con autorizada doctrina- integra las manifestaciones de la parte demandada apelante y, por tanto, no corresponde su rechazo (KLETT-CARDINAL, "El informe del asesor técnico de la parte: su naturaleza jurídica y valoración" en IX Jornadas Nacionales de Derecho Procesal, p.209)
+En cambio, el acta notarial de comprobación (fs.155/160) que procura documentar el estado del predio sí tiene carácter probatorio y desde que no refiere a hechos nuevos, resulta extemporánea ya que nada impidió que se ofreciera y diligenciara una inspección judicial -o notarial- en la primera instancia (C.G.P.253.2). Por lo cual no corresponde su agregación y consideración para este fallo.
+A su vez, el peritaje que se ofrece o sugiere -si bien se justifica porque hay un aspecto de la controversia que tiene indudable carácter técnico- cabe relevar que tampoco puede ser diligenciado ni ordenado en esta instancia por las mismas razones (C.G.P.art.253.2). Advierte la Sala que el apelante había ofrecido prueba pericial al contestar la demanda (fs.18 vto), prueba que se ordenó por la sede a-quo en audiencia preliminar (fs.33) y, por no haber depositado la suma para realizarla, se le tuvo por desistido (auto Nº2697/2003 a fs.47) sin que hubiera impugnación.
+
+III) Que, en segundo lugar, conviene señalar que el actor no reclama el cumplimiento del contrato ni explícitamente su rescisión, sino que ambas partes aceptan la extinción del vínculo contractual atribuyéndose recíprocamente el incumplimiento como fundamento de sus respectivas pretensiones.
+De ese modo, correspondía al actor la carga de probar su afirmación de que el demandado "apenas comenzados los trabajos" le impidió retirar madera por el importe pagado por adelantado y, a su vez, correspondía al demandado probar que el actor cortó y retiró troncos gruesos, incurriendo en exceso depredatorio que alcanzaría a 2.082 árboles por un valor de U$S 20.000 y habría causado daños estimados en U$S 10.000 (C.G.P.art.139).
+
+IV) Que, a juicio de la Sala, con la prueba aportada no puede concluirse que el actor se haya visto impedido de cortar y retirar madera por el valor convenido, por lo cual no existe fundamento para amparar su pretensión restitución del precio pagado.
+En efecto, si bien existen discordancias apreciable entre los testigos ofrecidos por el demandado -DD a fs.95, EE a fs.97 y FF a fs.99- que informan que el actor estuvo trabajando, si bien en forma discontínua, por un período que oscila entre ocho meses y un año y lo que declaran los testigos aportados por el actor, que son trabajadores contratados por él -GG (fs.53), HH (fs.55), II (fs.92), JJ (fs.93), KK (fs.94)- quienes informan haber trabajado entre treinta y cuarenta y cinco días en el predio, ha quedado establecido que allí trabajó un equipo entre ocho y diez personas que se fueron sucediendo en el trabajo aunque cada uno no haya excedido de los 30 o 45 días.
+De todos modos, aún los testigos sobre quienes gravita la sospecha derivada de su vinculación laboral con el apelante permiten descartar la afirmación de la demanda de que los trabajos hubiera queado interrumpidos "apenas comenzados".
+A la vez, cabe acotar que no existe prueba sobre las características del raleo contratado, esto es, lo pactado por las partes. De las declaraciones aportadas por ambos litigantes resulta que el trabajo realizado, que según los técnicos puede calificarse como raleo, incluyó no sólo corte de brotes y ramas sino también de árboles adultos, practicada a veces con la finalidad de adecuar la densidad de ejemplares por hectárea a fin de que los árboles no compitan por nutrientes para su crecimiento. Es razonable suponer que si el actor, en lugar de cobrar por su trabajo, pagó por la madera a extraer estuviera autorizado a entresacar algunos ejemplares de un monte que se describe como particularmente denso en algunas zonas (fs.91).
+El actor admite que eligió y cortó "los troncos más gruesos" (fs.30) y su testigo Ing.Agr. LL lo corrobora (fs.30 y 90/92) señalando que el actor "cortó los mejores" "los que rinden más en aserradero" con lo que bajó la densidad del monte de 1000 a 800 árboles por hectárea. Agregó que el actor tiene aserradero y otros testigos -ofrecidos por el propio actor- indican que la madera cortada la cargaban con destino a ese aserradero (testigo MM a fs.93).
+En consecuencia, contrariamente a lo que afirma el actor, quedó acreditado que trabajó un tiempo que excedió al mes o mes y medio, durante el cual sacó bastantes árboles gruesos con destino a su aserradero. Por otra parte, como tampoco probó el valor de la madera sacada del monte no podría aceptarse su tesis de que lo sacado no cubría la suma entregada.
+Por lo que -como se adelantara- cabe concluir que la pretensión del apelante ha quedado sin sustento.
+V) Que corresponde acotar que ese es el único punto sobre el que debe expedirse la Sala, ya que el demandado no apeló la desestimatoria de la reconvención.
+
+VI) Que la decisión revocatoria a que se arriba implica que no se harán condenas procesales por el grado.
+
+POR CUYOS FUNDAMENTOS, EL TRIBUNAL FALLA:
+Téngase por incorporado al escrito de apelación el informe técnico del Ing. CC, deniégase la agregación de la prueba documental adjuntada y no se hace lugar a la práctica de una pericia en esta instancia. Revócase la recurrida y en su lugar, desestímase la demanda, sin condenas procesales por el grado. Notifíquese y devuélvase con copia para la Sra.Juez (H.fictos de segunda instancia $ 10.000).
