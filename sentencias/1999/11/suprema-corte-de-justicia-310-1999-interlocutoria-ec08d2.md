@@ -1,0 +1,15 @@
+# 310/1999 INTERLOCUTORIA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 1999-11-24
+- Ficha: Sin
+- Procedimiento: datos PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge Angel MARABOTTO LUGARO Ministro de la Suprema Corte de Justicia Dr. Juan Mario MARIÑO CHIARLONE Ministro de la Suprema Corte de Justicia Dr. Milton Hugo CAIROLI MARTINEZ Ministro de la Suprema Corte de Justicia Dr. Ricardo Cesar PEREZ MANRIQUE Secretario Letrado de la Suprema Corte de Justicia
+- Descriptores: INCONSTITUCIONALIDAD - Via de Excepcion - Inadmisibilidad - NORMA IMPUGNADA - Aplicacion definitiva - INCONSTITUCIONALIDAD C.G.P. ART. 228 - ACCION SIMULATORIA
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veinticuatro de noviembre de mil novecientos noventa y nueve. VISTOS: Estos autos caratulados: "LA CAJA OBRERA S.A. C/ RILAMAR S.A. Y OTROS. ACCION DE NULIDAD POR SIMULACION. EXCEPCION DE INCONSTITUCIONALIDAD ART. 228 C.G.P.". FICHA 411/99. RESULTANDO Y CONSIDERANDO: I.- A fs. 421 - 424 vto., se deduce excepción de inconstitucionalidad respecto al art. 228 del Código General del Proceso. Por Providencia No. 1.975 de 6/9/99, el Juzgado Letrado de Primera Instancia de Paysandú de 5o. Turno, suspende los procedimientos y eleva las actuaciones a la Corporación. Una vez recibidos por decreto No. 803 de 27/10/99, los autos previo a calificar el grado pasan en vista al Sr. Fiscal de Corte, quien dictamina a fs. 443 - 444, aconsejando que se declare inadmisible la excepción en vista. II.- La Suprema Corte de Justicia, declarará inadmisible la excepción de inconstitucionalidad en vista. El excepcionante impugna por inconstitucionalidad el art. 228 del C.G.P., al consagrar "la facultad omnímoda del actor de desistir de su pretensión sin requerir siquiera la conformidad de la contraparte ...". Sin embargo el Juez de la causa, por Sentencia de fs. 386, tuvo por desistidos a dos de los codemandados. Ante ello, el ahora excepcionante dedujo "oposición", rechazada a fs. 409, la que quedó consentida al no haberse interpuesto recurso de apelación - Resolución No. 1.822 de fs. 411 -. Como ha dicho la Corporación "al haberse omitido la impugnación correspondiente, la providencia quedó firme, y el pronunciamiento solicitado a la Corte respecto a la aplicabilidad o no de los artículos citados al caso concreto es estéril, desde que por la mentada firmeza adquirida por la Resolución No. 675 del 27/5/94, por función de haberse omitido impugnarla mediante los recursos ordinarios pertinentes se produjo la aplicación definitiva de la norma (Cf. Sentencias Nos. 410/86, 157/86 y 158/86, 103/85 y 180/85, 13/89 y 58/89, 503/93, 541/94 y 864/94)" (Cf. Sentencia No. 867/94). Por todo lo expuesto la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE LA EXCEPCION DE INCONSTITUCIONALIDAD, CON COSTAS Y COSTOS. Y DEVUELVASE.
