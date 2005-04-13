@@ -1,0 +1,16 @@
+# 123/2005 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2005-04-13
+- Ficha: 173-309/93
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal Dr. Dardo Hamlet PREZA RESTUCCIA Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL Descriptores
+- Resumen: Se dicta sentencia de unificación en 1er. instancia y se eleva en apelación automática
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia No. 123 año 2.005 Tribunal de Apelaciones en lo Penal de 2do turno.- Ministro redactor: Dr. Alfredo Gómez Tedeschi.- Ministros firmantes: Dr. Corujo. Dr. Gòmez. Dr.Preza Montevideo, 13 de abril de 2005.- VISTOS, para definitiva de segunda instancia y en etapa de unificación de penas, estas causas seguidas contra AA ; ficha 173/309/1993; venida a conocimiento de esta Sala en virtud del recurso de apelación automática, contra la sentencia No. 128, del 15 de noviembre de 2004 de fs. 105 y ss., dictada por el Señor Juez Letrado de Primera Instancia de Pando de Primer Turno, Doctor Huberto Alvarez; proceso seguido con la interven-ción de la Señora Fiscal Letrado Departamental de Pando de Primer Turno, Doctora Sylvia Gari y de la Señora Defensora (de Oficio), Doctora Luz Marina Dupetit García; RESULTANDO: I) Que, por ajustarse a las resultancias del proceso, se acepta y se da por reproducida, la relación de actos procesales que se formula en la sentencia en examen. II) Que, por la precitada decisión, se le impuso a AA , como pena única en el cúmulo, la de diez años y cuatro meses de peniten-ciaría, con descuento de las preven-tivas cumplidas, y de su cargo los gastos previstos en el literal e) del artículo 105 del Código Penal. El cúmulo se integró con las causas iniciadas el 13 de setiembre y 3 de noviembre de 1993, 1º de octubre de 1994 y 19 de octubre de 1996. No habiendo sido impugnada, los autos fueron elevados en apelación, de conformidad con lo establecido en el artículo 255 inciso 2do. del Código del Proceso Penal, siendo recibidos en esta Sala a fs. 111. Pasados a estudio por su orden, se citó a las partes para sentencia , la que se acordó en legal forma. CONSIDERANDO: Que, conforme al mecanismo automático de revisión es-tablecido por el artículo 255 inciso 2do. del Código del Proceso Penal, constituye poder-deber de la Sala reexaminar lo actuado, En lo formal, el tracto procesal desarrollado, ha observado las garantías del debido proceso. En lo sustancial, el cúmulo está integrado por los procesos que legalmente corresponden, conforme a los supuestos de reiteración delictiva y conexión subjetiva exigidos por los artículos 54 del Código Penal y 46 literal A) y 48 y ss. del Código del Proceso Penal. El tratamiento punitivo impuesto consulta las pautas edictadas por el precitado artículo 54, así como las estableci-das en el artículo 86 del Código Penal, retribuyendo adecuada-mente el quehacer del encausado. Por los fundamentos expuestos, el Tribunal, FALLA: Confírmase la sentencia de primera instancia. Y devuélvase.-
