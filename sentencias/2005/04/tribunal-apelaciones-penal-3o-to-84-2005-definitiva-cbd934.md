@@ -1,0 +1,49 @@
+# 84/2005 DEFINITIVA - Tribunal Apelaciones Penal 3º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 3º Tº
+- Fecha: 2005-04-13
+- Ficha: 395-200040/2003
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Ricardo Alberto HARRIAGUE SACCONE Ministro Tribunal Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Tribunal Dr. Eduardo Nicasio BORGES DUARTE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA->FALSO TESTIMONIO DERECHO PENAL->DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA->ENCUBRIMIENTO Descriptores
+- Resumen: El encausado obstaculizó la pesecución de la justicia hacia los autores de un delito de hurto
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Nº: 00084-05
+Tribunal de Apelaciones en lo Penal de Tercer Turno
+Ministro Redactor: Dr. Bonavota
+Ministros firmantes: Dr. R. Harriague - Dr. J. Bonavota - E. Borges
+Ministro Discorde Dr.
+
+SENT. Nro. 84
+Montevideo, 13 de abril de 2.005.-
+VISTOS para sentencia definitiva de segunda instancia éstos autos seguidos contra AA por la autoría de "un delito de encubrimiento en concurso formal con un delito de falso testimonio", venidos a conocimiento de éste Tribunal de Apelaciones en lo Penal de Tercer Turno en virtud del recurso de apelación interpuesto por la defensa contra la sentencia nro. 90 de 12 de agosto de 2.004 dictada por el Señor Juez Letrado de Primera Instancia en lo Penal y Menores de Tacuarembó de 1er. turno Dr. Daniel Erserguer.- Intervinieron en éste juicio en representación del Ministerio Público la Señora Fiscal Letrada Departamental Dra. Silvia Méndez Pascal y el Sr. Defensor de confianza Dr. Juan Antonio Otegui.- I.U.E. 395 - 200040/2.003.-
+RESULTANDO.-
+1) Que se acepta y da por reproducida la reseña de actos procesales contenida en la decisión de primer grado, por ajustarse a las resultancias de autos.-
+2) Que por el fallo de la referida sentencia de primera instancia, Nro. 90 de fs. 92/93 AA como autor penalmente responsable de un delito de "encubrimiento en concurso formal con un delito de falso testimonio" a la pena de 8 (ocho) meses de prisión con descuento de la preventiva sufrida y de su cargo los gastos accesorios del art. 105 lits. d y e del C. Penal.-
+En lo atinente a las alteratorias de la responsabilidad no se computó circunstancias agravantes y como atenuantes se le computó la específica del art. 181 nral. 1ro. del C. Penal o sea el haber prestado la falsa declaración en favor del reo y la analógica de la primariedad legal art.46 nral.13 del C. P..-
+3) Que contra el fallo mencionado la Defensa interpuso el recurso de apelación (fs. 94) y expresó agravios a fs. 96/97 diciendo, en apretada síntesis:
+Que la sentencia le agravia porque el imputado no cometió delito alguno.-
+En lo referido al delito de "Falso Testimonio" dice que del punto de vista procesal-formal, al imputado le son plenamente aplicables las excusas absolutorias establecidas en los arts. 42 y 43 del C. Penal ya que se consideran cónyuges con BB e incluso tienen un hijo que a la fecha de los hechos tenía 4 años.-
+En el aspecto sustancial tampoco se le puede imputar el falso testimonio desde que declaró los hechos de su conocimiento pleno, la sede valoró la pruebas en forma adversa al encausado por el antecedente que registra del cual fue beneficiado por la Gracia de la Suprema Corte de Justicia.-
+En lo referido al "Encubrimiento" dice que no se indicó en la sentencia cuales fueron los elementos probatorios que determinaron la atribución de esa figura típica ni cual de los verbos conjugó si ayudar, estorbar, sustraer, suprimir, ocultar, alterar y que del examen de las declaraciones surge que el imputado no cometió delito alguno.-
+Solicita se revoque la sentencia absolviendo a su defendido.-
+4) Que el Ministerio Público evacuando el traslado que del recurso le fuera conferido por dto. nro. 1811 de fs. 97 vta. contesta la motivación de los agravios y aboga por la confirmación de la sentencia (fs. 99/100).-
+5) Que concedido el recurso de apelación interpuesto (dto. Nro. 2024 de fs. 100), se franqueó la alzada y recibidos los autos en ésta Sede pasaron a estudio por su orden y se citó para sentencia la que se acordó en legal forma (fs. 103 y ss.).-
+CONSIDERANDO.-
+1) Que no obstante los agravios concretos de la Defensa, expuestos en su libelo de fs. 96/97 resumidos en el numeral 3 de los resultandos de ésta sentencia , los que esencialmente refieren en cuanto al "falso testimonio" en la existencia de las excusas absolutorias de los arts. 42 y 43 del C. P. y en cuanto al "encubrimiento" en que la conducta no estaría comprendida en los verbos típicos del art. 197 del C. P., el Tribunal, en uso de las facultades revisivas propias de la instancia, procederá al reexámen del proceso a los efectos de constatar su regularidad jurídica formal y material, sin perjuicio, obviamente, de analizar oportunamente los agravios de la Defensa.-
+2) En la tesitura premencionada, el Tribunal comprueba, en el aspecto formal, la total regularidad del proceso en cuanto se ha cumplido con todas las etapas que la ley adjetiva señala para el mismo, brindándosele a la justiciable todas las garantías del "debido proceso".-
+En el aspecto sustancial, al contrario de lo que opina la defensa en su expresión de agravios, para la Sala del estudio de la plataforma probatoria de autos se constata que los hechos imputados están plena y legalmente probados.-
+En efecto, de acuedo a los hechos relatados por el Sr. Juez en el considerando I titulado "Hechos probados en la causa", luego del hurto cometido por el coencausado CC y el menor DD en la finca sita en San Martín s/n., siendo alrededor de las 04.00 del 28 de abril de 2.003 éstos se encontraron en la vía pública con BB y mientras caminaban fueron interceptados por personal policial que logra la detención del menor FF mientras DD y CC logran darse a la fuga. BB llevó a CC a su domicilio donde junto con su pareja el encausado AA lo ocultan, reciben y guardan su bicicleta y le proporcionan una gorra y una campera para pasar disismulado sin ser reconocido por la policía cuando se retiró. Además, para el caso de ser descubiertos coordinaron como declarar.- Sobre la base de esa coordinación AA prestó sus declaraciones en el Juzgado afirmando entre otras cosas que su pareja no salió esa noche de la casa y que la bicicleta CC la había dejado alrededor de las 7 u 8 con la obvia intención de favorecer a su pareja y a CC.-
+La prueba de lo relacionado es plena.- Si bien tanto CC como FF, autores materiales del hurto, en sus declaraciones tienden a favorecer a BB, relatan que se encontraron con ella luego del hurto y mientras transportaban los efectos (FF fs. 12 y vta. y CC fs.14/15). CC a fs. 15 declara que esa noche concurrió a la casa de DD y allí dejó la bicicleta y le pidió prestada un gorra.- Además los policías observaron que las personas eran tres, una de ellas femenina (declaración de los funcionarios policíales GG fs.18 y vta. y HH fs. 19 y vta.) incluso el funcionario GG dice que el menor que lograron detener (FF) le indicó que los otros dos eran CC y DD y le indicó la casa, había luz pero no obstante golpear nadie atendió. Por último cabe precisar que hasta la propia DD admite que DD estuvo esa madrugada en la casa y dejó la bicicleta, aunque atribuye a AA haber conversado con CC en la ocasiónl (fs.35).-
+A juicio de la Sala existe plena prueba que AA realiza una declaración mendaz ocultando la salida de su pareja, quien esa noche primero sale con su amiga II (fs. 32) y luego sale nuevamene y se encuentra con CC y FF, y ocultando también que esa madrugada CC dejó la bicicleta en su casa.- En consecuencia AA, después de haberse cometido un delito y sin concierto previo, estorbó las investigaciones de las autoridades ayudadando a los responsables (CC y DD) a sustraerse a la persecución de la justicia o eludir el castigo, por lo que está incurso en los ilícitos que se le atribuye ya que encubrió a DD y a CC y junto con DD le facilitó a CC una gorra para poder retirarse sin ser reconocido y evadir la acción policial.-
+La calificación jurídica del comportamiento corresponde a la figura legislada en el art. 197 del C. Penal "Encubrimiento" entendiendo la Sala que la figura del falso testimonio, en el caso , queda absorbida en el encubrimiento ya que las declaraciones mendaces fueron el medio de estorbar las investigaciones de las autoridades.- Corresponde precisar que en lo atinente a la ayuda a DD la invocada excusa absolutoria de los arts. 42 y 43 por la defensa, no es de recibo ya que la misma refiere a parentesco en el que no está incluído el concubinato.-
+En referencia a las alteratorias corresponde convocar sólo la primariedad legal ya que habiéndose excluido el delito de "Falso testimonio "no corresponde la específica del art. 181 convocada por el Sr. Juez "a quo". En cuanto a la pena, ha criterio de la Sala, puede ser levemente abatida individualizándose en 6 (seis) meses de prisión guarismo que se considera adecuado y que contempla las pautas de los arts. 50, 53, 80 y 86 del C. Penal.-
+3) En conclusión, en autos se constata la regularidad del proceso y la justicia del pronunciamiento de primer grado por lo que, con las salvedades hechas al final del numeral anterior, corresponde confirmar el fallo.-
+Por los fundamentos expuestos el Tribunal
+FALLA: Confirmando la sentencia recurrida salvo en cuanto convocó el delito de "Falso Testimonio" y en cuanto a la pena en cuya parte se revoca y se condena a AA por un delito de "Encubrimiento" a la pena de 6 meses de prisión.-
+Y, oportunamente devuélvase al Juzgado de origen.-
