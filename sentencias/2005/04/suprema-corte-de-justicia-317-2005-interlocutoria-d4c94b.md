@@ -1,0 +1,15 @@
+# 317/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-04-20
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Casacion - Rechazo - SENTENCIAS CASABLES - Interlocutoria simple - Improcedencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veinte de abril del dos mil cinco. VISTOS: Estos autos caratulados: ANDONAL S.A. E/A: "DIRECCION GENERAL IMPOSITIVA C/ ANDONAL S.A. - SOLICITUD DE CLAUSURA - FICHA 2-40069/2004 C/ TRIBUNAL DE APELACIONES EN LO CIVIL DE 5o. TURNO - RECURSO DE QUEJA - DENEGACION DE CASACION - FICHA 4-2/2005. RESULTANDO Y CONSIDERANDO: I.- En autos la parte demandada interpone recurso de casación contra la Interlocutoria No. 961 de 22.XII.2004 dictada por el Tribunal de Apelaciones en lo Civil de 5o. Turno que resolvió: "I.- Revócase la providencia apelada, y en mérito de ello, con citación personal contraria, procédase a la clausura del establecimiento comercial de autos, por el plazo de seis días hábiles, cometiéndose a la promotora efectivizar la medida, con facultades legales; debiendo oportunamente acreditarse las actuaciones desarrolladas en cumplimiento de lo dispuesto; sin especial condena en costas ni costos de la alzada. II.- Oportunamente, devuélvase a la Sede de origen, con copia para la Sra. Juez actuante" (fs. 1/7). Por Decreto No. 82 de 2.III.2005 el ad quem dispone: "No siendo pasible de casación la impugnada, contra la cual se ha movilizado vía de oposición, previa notificación, devuélvase a la Sede a quo para proveer sobre la última" (fs. 14). A fs. 26/27 la parte demandada interpone recurso de queja por denegación de casación. Por Decreto No. 170 de 6.IV.2005 el Tribunal ordena la formación de la presente pieza conjuntamente con el informe previsto en el art. 264.1 C.G.P. y su elevación a la Corporación (fs. 29/30 y 33) II.- La Suprema Corte de Justicia no hará lugar al recurso de queja por denegación de casación interpuesto. En efecto. La sentencia que dispone la clausura de un establecimiento comercial, no integra el elenco de las interlocutorias que ponen fin al proceso - art. 268 del C.G.P. - (Cf. Sentencias I. 2983/92, 1017/94, 795/95 y 263/2000). Tal como lo señala el ad quem, tratándose la impugnada de la providencia inicial del procedimiento de clausura que específicamente prevé su impugnabilidad por vía de oposición (art. 202 C.G.P.), será el pronunciamiento que recaiga sobre ésta el que eventualmente tendrá dicha naturaleza (v. fs. 29). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE CASACION INTERPUESTO, CON COSTAS. Y DEVUELVASE.
