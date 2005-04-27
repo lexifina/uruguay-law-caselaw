@@ -1,0 +1,34 @@
+# 113/2005 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2005-04-27
+- Ficha: 175-1575/2001
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->CONTRATO DE COMPRAVENTA->SOLEMNIDAD Descriptores
+- Resumen: Las partes otorgaron contrato de compraventa verbal de mitad indivisa de bien inmueble.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+AA Y OTRA C/ BB Y OTRA -- CUMPLIMIENTO DE CONTRATO" -- Ficha Nº 175-1575/2001.-
+
+I) El objeto de la instancia está limitado por los agravios contenidos en el recurso de apelación interpuesto por la accionada, contra la Sentencia definitiva Nº 148 de 2 de setiembre de 2004, por la cual el titular del Juzgado Letrado de Primera Instancia de Pando de 3er. Turno, Dr. Juan Carlos Duarte, le condenó a otorgar la escritura pública correspondiente a la compraventa de la mitad indivisa del P. X.XXX de la 21a. sec. del Dpto. de Canelones en el plazo de 120 días (fs. 91-97).-
+Cuestionando la valoración probatoria expresa que la habitabilidad de la finca fue consecuencia de lazos familiares y circunstancias por las que atravesaba la actora, desalojada y sin tener donde vivir con hijos menores a cargo, por lo que se les prestó provisoriamente el terreno, extendiéndoles recibos por cuotas a efecto que obtuvieran crédito en barracas y establecer una relación con el terreno para la ayuda con personal en la construcción por parte de CC.-
+Agrega que no existió intención de celebrar un contrato de venta, y que la vivienda sería precaria para satisfacer temporalmente tales necesidades, por lo que solicita la revocatoria (fs. 99-101).-
+Sustanciado, el traslado es evacuado abogando por la confirmatoria (fs. 106-108), franqueándose ante el tribunal el recurso de apelación que, asumida competencia y previo estudio, acordó resolver anticipadamente (fs. 109, 113 y ss.; art. 200.1 CGP).-
+II) En lo preliminar y conforme a su actitud procesal, debe entenderse a la actora desistiendo o renunciando al recurso de apelación introducido en la audiencia preliminar del 12.3.2002 en cuanto a la denegatoria de inspección judicial, que le fuera concedido con efecto diferido (arts. 147, 251 nal. 3, 252.3 y conc. CGP).-
+III) Se pretende cumplimiento contractual y escrituración de cuota parte indivisa del Solar 1, Manzana D del P. Nº X.XXX de la 21a. Sec. Judicial del Dpto . de Canelones, donde construyera una vivienda, según negocio verbal de compraventa de fines de 1991 entre familiares y precio totalmente integrado, con fundamento de derecho en los arts. 398.1 y 4 CGP, 646, 758, 1245 a 1247, 1431 y 1661 (fs. 7-9v.).-
+En la audiencia preliminar se ratifica ello e interrogado el actor expresa que "hizo un negocio de compra del terreno, eso fue en el año 1990 pague $ 800.- total ..." (fs. 22-25).-
+Si bien no existe controversia sobre las construcciones realizadas (fs. 12-15), en la precariedad de la situación habitacional de la actora, con lanzamiento prorrogado por última vez para el 10.8.1990 (fs. 23v.-24 del acordonado de Paz Dptal de 19o. Turno Fa. 1879/88), expulsado en el mes de Diciembre de 1992 del programa habitacional de la Cooperativa Nº 3 (fs. 28, 50-55), los recibos por "venta terreno de mi propiedad" de Febrero y Marzo/1992 otorgados por la accionada (reconocidos en audiencia, fs. 1-2, 23-24) bien pueden reconocer una causa de emisión diferente conforme a exigencias de DD Nº 6 para apoyarlo en la construcción de una vivienda precaria y obtener crédito para compra de materiales (nota de fs. 22 del acordondado cit., testimonio de CC a fs. 61-63).-
+Pero, a criterio del Tribunal el proceso no se decide por el análisis de probanzas (arts. 137, 139, 140 CGP), y a pesar de la calificación del negocio por el Sr. Juez "a quo" como promesa de compraventa (fs. 96) en aplicación del iura novit curia puede procederse a la recalificación del acuerdo tal como propuso el actor, esto es: contrato verbal de compraventa (cosa por precio) de mitad indivisa del inmueble relacionado, con lo que la pretensión de ejecución forzada específica no podía progresar al ser absolutamente nulo (arts. 1264,1661, 1664 C.Civil).-
+La inobservancia de la forma solemne, requisito de validez del negocio impone esa consecuencia pues, si como argumenta el actor, hubo acuerdo sobre el intercambio de cosa por precio, estamos ante un contrato definitivo que no puede surgir, tratándose de inmuebles, al no formalizarse en escritura pública.-
+Como señala Gamarra: "Para la venta de bienes inmuebles, servidumbres, censos y de una sucesión hereditaria (art. 1664, 1º) la ley exige ad solemnitatem la escritura pública, la cual es requisito de validez para usar la terminología del Código. La ausencia de escritura pública, en estos casos, determina la nulidad absoluta del contrato (art. 1560)" (Tratado de derecho Civil Uruguayo T. III vol. I pág. 111de la 3a. ed.).-
+Para el caso, la solemnidad aparecía como requisito particular del consentimiento o sea que no era válido si no se manifestaba o exteriorizaba por medio de la forma prescripta por el legislador (Gamarra, ob.cit. T. VIII pág. 197-198, 203-214, 221-226 de la 4a. ed.).-
+IV) Si bien existen en la demanda referencias a un pacto de escrituración posterior (nal.II a fs. 7v-8), obligación que al decir de Gamarra en nuestro derecho no tiene ningún valor (ob.cit pág. 221-222) , y en la actualidad se admita la ejecución forzada específica de contratos preliminares típicos y de las promesas anómalas (que encubren contratos definitivos), pactados en instrumentos privados, no inscriptos pues a las argumentaciones anteriores, la previsión del art. 398.4 CGP robustece la tesis afirmativa -aún cuando la norma refiera a la ejecución de sentencias- (Blengio en ADCU T. XXIII pág. 461 y ss.), la cuestión a que refiere el proceso -obligación de transferir el dominio de cuota parte del inmueble emergente de una compraventa no formalizada en escritura pública- es ajena a la cuestión de conversión del negocio jurídico nulo pues regula aspectos de la ejecución forzada de la obligación de hacer (Rev. Judicatura Nº 35 pág. 233-235) y, como anota Blengio, los negocios de cuya ejecución en natura se trata son por hipótesis válidos (ob.cit. pág. 463).-
+V) No existe mérito para sanciones procesales en el grado (art. 261 CGP, 688 C.Civil).-
+Por tales fundamentos, normas citadas, el Tribunal FALLA:
+Revocando la Sentencia impugnada y en su lugar se desestima la demanda, sin especiales condenas procesales.-
+Devuélvase.-
