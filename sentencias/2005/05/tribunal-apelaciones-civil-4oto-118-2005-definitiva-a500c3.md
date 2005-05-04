@@ -1,0 +1,37 @@
+# 118/2005 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO DE EJECUCIÓN
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2005-05-04
+- Ficha: 175-27/2004
+- Procedimiento: PROCESO DE EJECUCIÓN
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL->INCUMPLIMIENTO->CLAUSULA PENAL->TITULO EJECUTIVO DERECHO PROCESAL->NULIDADES->NULIDAD DEL ACTO PROCESAL->VIAS PROCESALES PARA RECLAMAR LA NULIDAD->RECURSO DE APELACION DERECHO PROCESAL->NULIDADES->NULIDAD DEL ACTO PROCESAL->PRINCIPIOS QUE RIGEN LAS NULIDADES->PRINCIPIO DE CONSERVACION->ACTOS PROCESALES INDEPENDIENTES DERECHO PROCESAL->PROCESO DE EJECUCION->TITULO DE EJECUCION->TRANSACCION APROBADA JUDICIALMENTE DERECHO PROCESAL->RESOLUCION JUDICIAL->INMUTABILIDAD DE LA SENTENCIA Descriptores
+- Resumen: La decisión del Tribunal en la cuestión propuesta, no depende ni resulta afectada, por la ausencia del material probatorio faltante al tiempo de dictarse el pronunciamiento de primera instancia. La transacción alcanzada por las partes no conforma título de ejecución de la multa pactada por ausencia de exigibilidad.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+AUTOS: "AA C/ BB -- EJECUCION DE TRANSACCION" -- Ficha Nº 175-27/2004.-
+
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por la parte actora contra la Sentencia Nº 106 de 18 de junio de 2004, por la que el titular del Juzgado Letrado de Primera Instancia de Pando de 3er. Turno - Dr. Juan Carlos Duarte - desestimó la pretensión sin imposición de sanciones procesales (fs. 101 - 107).
+II) Sostuvo que la sentencia le agravia, en tanto resultaron extraídas del proceso piezas probatorias fundamentales (el testimonio notarial del expediente municipal A. 229.975 y un informe de CC) ambos oportunamente incorporados según invocación en oportunidad de alegar y constancias de autos que destaca.
+Agregó le agravia en lo sustancial, porque conforme al objeto del proceso debía pronunciarse sobre la idoneidad del título para ser ejecutado de acuerdo al art. 377 C.G.P., señaló que medió error en la valoración de los hechos al concluir que había habido omisiones de CC en la sustanciación del expediente administrativo sin analizar las tardanzas en que incurriera la demandada y el Ing. Agr. que la asistía.
+Solicitó diligenciamiento de prueba en segunda instancia y en definitiva la revocatoria de la sentencia impugnada (fs. 109, 110 - 114).
+III) Se dispusieron medidas administrativas en relación a la denuncia formulada en el recurso (fs. 114 vto., 115, 122 vto.), y jurisdiccionales en torno a la reconstrucción de las actuaciones faltantes (fs. 117 - 122, 123, 124 - 129, 130).
+IV) La demandada evacuó el traslado abogando por la confirmatoria (fs. 132 - 139), en providencia 3344 de 13 de setiembre de 2004 la sede a - quo declaró la nulidad de la sentencia atacada (fs. 142 - 143) que se notificó personalmente a las partes (fs. 145 - 147, 151 vto.) y en interlocutoria 4203 de 21 de octubre de 2004 franqueó el recurso interpuesto remitiéndose los autos a conocimiento de la sala (fs. 153). Asumida competencia, previo pasaje a estudio, se acordó emitir decisión anticipada (fs. 158 - 159).
+V) En lo formal, la declaratoria de nulidad de sentencias definitivas debe ser procurada por intermedio del recurso de apelación con finalidad de resolución por el tribunal ad quem (arts. 115, 116, 248, 249, 251 Nal. 1, 252.1, 253, 257.4 C.G.P.) lo que aconteció con el recurso interpuesto por la parte actora.
+Sin embargo, por decisión Nº 3344 se declaró la nulidad de la sentencia y notificada a ambas partes no fue impugnada por lo que de principio podría entenderse que tiene eficacia de cosa juzgada (art. 215 C.G.P.) haciendo que el recurso careciera de objeto.
+Pero en mérito que había precluido para la sede a - quo la posibilidad de actuación en orden a la sentencia impugnada, debiéndose limitar la misma al contralor de admisibilidad del recurso interpuesto (arts. 222, 248, 251.Nal.1, 250 Nal. 2, 255 C.G.P.) el Tribunal habrá de declarar de oficio la nulidad insanable de dicha providencia por haberse dictado fuera de los límites de su competencia (arts. 64, 71 ley 15.750; 22, 24 Nal. 9 C.G.P.).
+VI) Ciertamente que de las irregularidades procesales denunciadas solo se constató la que hace relación con el Of. 1057/03 de CC con documentación adjunta contestando el Of. 1832/03 de la sede a quo, superada en la reconstrucción dispuesta (art. 109 C.G.P.); no así en relación al testimonio expedido por la Esc. CC que desde su incorporación permaneció guardado en la caja fuerte del juzgado (fs. 85, 115, 117 - 122).
+En el análisis de la regularidad de los actos procesales de la primera instancia conforme a lo dispuesto en sede de recurso de apelación y nulidad (arts. 257.4, 113, 116 C.G.P.) la incurrida pudo tener incidencia en la evaluación probatoria a cargo del magistrado de primer grado, pero ha sido superada por la reconstrucción dispuesta y de configurarse como nulidad no hace imposible el aprovechamiento de los actos procesales posteriores, por cuanto la solución de la pretensión no reclama del análisis de la documentación en su momento faltante.
+La decisión del Tribunal en la cuestión propuesta, no depende ni resulta afectada, por la ausencia del material probatorio mencionado al tiempo de dictarse el pronunciamiento de primera instancia, por lo que a partir de principios de pronta y eficiente administración de justicia, concentración procesal (arts. 9, 10 ejusdem) abordará el tratamiento de la cuestión principal, en tanto se considera suficientemente instruido para ello y no vulnera el debido proceso o derecho de defensa cuya protección ha fundado la anulación (C.G.P. comentado, obra colectiva, T. 2, pág. 472)
+Abona la decisión del Tribunal la previsión de los arts. 257.5 C.G.P. sobre ineficacia de la actuación adelantada "en lo que dependa necesariamente" de la providencia revocada, y 277.3 C.G.P. sobre procedencia del reenvío sólo si se "estimare que la no admisión de prueba admisible afecta a la resolución sobre el mérito".
+VII) En lo sustancial, el Tribunal comparte la desestimatoria de la pretensión, por fundamentos distintos a los invocados en primer grado, en tanto la suma que se pretende en vía de apremio con fundamento en la transacción homologada es la pactada para "caso de incumplimiento de cualquiera de las obligaciones asumidas" (Cl. 11º en fs. 2).
+Por lo que se hacía necesario para su pretensión recorrer el proceso en el que se acreditara el supuesto de imposición de la multa y a partir de la sentencia de condena la eventual ejecución de la misma.
+En otros términos la transacción alcanzada por las partes no conforma título de ejecución de la multa pactada, precisamente por ausencia de exigibilidad (art. 377 C.G.P.; T.A.C. 1º, Sent. 161/97 en A.D.C.U., T. XXVIII y jurisprudencia ahí citada).
+VIII) La condena en costas y costos resulta de precepto (art. 392 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P., en decisión anticipada, el Tribunal FALLA:
+Confírmase, con costas y costos, la sentencia impugnada.
+Y devuélvase.
