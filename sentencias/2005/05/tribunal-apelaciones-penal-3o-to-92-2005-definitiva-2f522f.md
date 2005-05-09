@@ -1,0 +1,56 @@
+# 92/2005 DEFINITIVA - Tribunal Apelaciones Penal 3º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 3º Tº
+- Fecha: 2005-05-09
+- Ficha: 92-210/2001
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Tribunal Dr. Ricardo Alberto HARRIAGUE SACCONE Ministro Tribunal Dr. Eduardo Nicasio BORGES DUARTE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->AGRAVANTES->FACILIDADES DE ORDEN NATURAL NOCTURNIDAD DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->AGRAVANTES->REINCIDENCIA DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA->CIRCUNSTANCIAS AGRAVANTES ESPECIALES / APLICABILID->ARMAS O NARCOTICOS DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA->CIRCUNSTANCIAS AGRAVANTES ESPECIALES / APLICABILID->INTERVENCION DE DOS O MAS PERSONAS, O UNA SIMULAND DERECHO PROCESAL PENAL->PENA->INDIVIDUALIZACION DERECHO PROCESAL PENAL->PRUEBA carga probatoria Descriptores
+- Resumen: El Tribunal confirma la sentencia de primera instancia condenando al imputado a un "delito de rapiña especialmente agravado y un delito de amenazas en reiteración penal" a la pena de 7 años de penitenciaria con descuento de la preventiva sufrida y de su cargo los gastos del art. 105 lit. e del C.Penal. En cuanto a las alteratorias de la responsabilidad no se le computó circunstancias atenuantes y como agravantes se le computó en la rapiña las específicas del uso de armas y la pluriparticipación (art. 341 nrales. 1 y 3 del CP), las agravantes genéricas de la nocturnidad y la reincidencia (arts. 47 nral. 12 y 48 nral. 1 del CP). La defensa interpone recurso de apelación entendiendo que la prueba no es suficiente. Dice que si bien el encausado fue reconocido por el damnificado en sede judicial, el propio damnificado declara que el lugar donde acontenció el hecho no estaba bien iliminado. En efecto, y a juicio de la Sala, no existieron fundamentos de especie alguna para poner en tela de juicio el relato del daminificado quien radicó su denucnia policial en forma inmediata a los hechos, lo que implica una razonable inmediatez.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Nº: 00092-05
+Tribunal de Apelaciones en lo Penal de Tercer Turno
+Ministro Redactor: Dr. Bonavota
+Ministros firmantes: Dr. R. Harriague - Dr. J. Bonavota - E. Borges
+Ministro Discorde Dr.
+
+SENT. NRO. 92
+Montevideo, 9 de mayo de 2.005.-
+VISTOS, para sentencia definitiva en segunda instancia, estos autos seguidos a AA bajo la imputación de "un delito de rapiña especialmente agravado y un delito de amenazas en reiteración real" venidos a conocimiento de éste Tribunal de Apelaciones en lo Penal de 3er. Turno en virtud del recurso de apelación interpuesto por la Defensa, contra la sentencia Nro. 78 del 19 de julio de 2.004 de fs. 147/149 vta. dictada por el Sr. Juez Letrado de Primera Instancia en lo Penal de 17mo. turno Dr. Carlos García Guaraglia.- Intervinieron en el Juicio en representación del Ministerio Público la Señora Fiscal Letrada Nacional de 10mo. turno Dra. Diana Salvo Carbonaro y la Sra. Defensora de oficio Dra. Inés Martínez Moreira.- I.U.E. 92 - 210/2.001.-
+RESULTANDO.-
+1) Que se acepta y da por reproducida la reseña de actos procesales relacionada en la decisión de primer grado, por ajustarse a las resultancias de autos.-
+2) Que por el fallo de la sentencia mencionada se condenó a AA como autor penalmente responsable de "un delito de rapiña especialmente agravada y un delito de amenazas en reiteración real" a la pena de 7 (siete) años de penitenciaría con descuento de la preventiva sufrida y de su cargo los gastos del art. 105 lit. e del C. Penal.-
+En cuanto a las alteratorias de la responsabilidad no se le computó circunstancias atenuantes y como agravantes se le computó en la rapiña las específicas del uso de armas y la plurlipsrtilclipacilón (art. 341 nrales 1 y 3 del C. P.), las agravantes genéricas de la nocturnidad y la reincidencia (arts. 47 nral. 12 y 48 lnral. 1 del C. P.).-
+3) Que contra el mencionado fallo a fs. 151 la defensa interpuso el recurso de apelación y expresando agravios a fs. 154/157 dijo, en apretada síntesis:
+Que la sentencia le causa agravios en lo referido al delito de rapiña ya que a su respecto entiende que la prueba no es suficiente.-
+Dice que si bien en encausado fue reconocido por el damnificado en sede judicial, el propio damnificado declara que el lugar donde aconteció el hecho no estaba bien iluminado "...porque en esa parte empieza la oscuridad" y el reconocimiento en sede judicial fue posterior a igual diligencia en sede policial, en consecuencia no reune las condiciones de credibilidad necesarias para dar certeza de la autoría incriminada..-
+La Sra. Defensora luego de citar a BB en lo referido a la prueba antedicha, agrega que el menor Orcajo, que en sede policial admite su participación junto con AA en el ilicito, en sede judicial (fs. 37/38) declara que conoce a AA y que en la policía lo incriminó "...por que me pegaron...".-
+En base las precedentes argumentaciones la defensa concluye que no existe certeza que autoriza la solución condenatoria y solicita la revocación de la sentencia y absolución de su defendido.-
+4) La Señora Fiscal Lda. Nacional, evacuando el traslado que del recurso le fuera conferido, a fs. 158/159 contesta la motivación de los agravios de la defensa y aboga por la confirmación de la sentencia .-
+5) Por Dto. Nro. 3.052 de fs. 63 vta., el Señor Juez "a quo" franqueó la alzada y ordenó elevar los autos con las formalidades de estilo. Y, una vez los autos en ésta Sede, consta que pasaron a estudio por su orden y se convocó a las partes para sentencia , la que fue legalmente acordada (fs. 75 y ss.).-
+CONSIDERANDO.-
+1) Que los agravios de la Defensa de AA son los consignado en el respectivo libelo de fs. 154/157 resumidos en el numeral 3 de ésta sentencia , los que se centraron en la prueba de la rapiña atribuída que considera insuficiente para condenar y aboga por la revocación de la sentencia .-
+No obstante los agravios concreto de la defensa, la Sala, en uso de las facultades revisivas propias de la instancia, procederá al reexamen de todo lo actuado a efectos del debido control de mérito y legalidad asegurando así para el justiciable, las máximas garantías.-
+2) En la predicha tesitura, el Tribunal, en el aspecto formal, constata la total regularidad del proceso y que se ha cumplido con todas las etapas procesales dispuestas por la ley adjetiva, brindándosele al justiciabl todas las garantías del "debido proceso".-
+En el aspecto sustancial, a juicio de la Sala, los hechos que se consignan en el resultando I) 1) literales b) y c) de la sentencia en recurso, están plena y legalmente probados con los elementos de juicio obrantes en autos, que fueron correctamente valorados por el Magistrado "a quo" preopinante, lo que implica desestimar los agravios de la defensa.-
+En efecto, a juiciode la Sala, no existen fundamentos de especie alguna para poner en tela de juicio el relato del damnificado CC quien radicó su denuncia policial en forma inmediata a los hechos (8/10/2.001 fs. 3) y declaró en la sede judicial el 30 de octubre de 2.001, lo que implilca una razonable inmediatez.
+Además en sede judicial CC realizó un pormenorizado relato de los hechos y una minuciosa descripción de uno de los autores. Dice: "...uno era alto, de pelo corto, delgado, en ese momento vestía una campera de jean blanco un pantalón de jean y un gorro blanco, tenia como capucha y el gorro arriba, pero le vi bien la cara, más bien tirando a morocho". Reconoce que al otro no pudo ver bien.- Y, dispuesto el reconocimiento en rueda de personas reconoce a AA sin lugar a dudas, agregando que "esa cara no se me olvida".-
+Debe tenerse presente que el reconocimiento adquiere un mayor valor al estar precedido por una descripción previa, coincidente con los rasgos más salientes del encausado.-
+La prueba que emana de la declaración del damnificado CC y su reconocimiento se ve corroborada con una serie de indicios a tenor del art. 216 del C.P.P. tales:
+a) Por la admisión del menor DD en sede policial que efectuó la rapiña en perjuicio de CC con AA (fs.6), aunque luego en sede Judicial (fs. 36/38) niega y alega que esa declaracion en sede policial fue porque los funcionarios le pegaron (fs.37) para luego a fs. 38 agregar que dijo a la policía ue había cometido la rapiña "...porque me estaban pegando, me daban en la cabeza y en el estómago y fue en Jefatura..-" y, sintomaticamente, agrega "...pero no quiero describirlos...".-
+b) Las circnstancias bajo las cuales se logró su detención, que fue violenta resistiéndose a los funcionarios policiales y previamente, en otra diligencia policial, había mediado una fuga aún más violenta lo que corrobora el menor DD "(parte policial fs. 5 vta. y declarción de DD a fs. 37).-
+c) Es indicio también la personalidad del encausado al que en su trayectoria vital no le son ajenos los ilícitos contra la propiedad, véase la planilla de antecentes judiciales expedida por el I.T.F. donde constan tres anotaciones por delitos de igual etiología.-
+En conclusión, el relato detallado de los hechos y el reconocimiento por el damnificado, respecto al cual no se ha acreditado que existiera causade animadversión o enemistad que indujera a perjudicar en forma tan grave al encausado con declaración no ajustada a la verdad y teniéndose presente que el testimonio del damnificado es perfectamene válido ya que como enseña Bermúdez en "Curso sobre el C.P.P." p. 306/307 el art. 218 del C. P. P. establece que toda persona puede atestiguar sin perjuicio de la facultad del juez de apreciar el valor del testimonio, apreciación que se hará sujeto a los principios de la sana crítica, unido a los demás indicios mencionados, forman un entramado probatorio que permite tener por acreditado en forma suficiente el obrar contra legem del encausado Magallanes..-
+5) En cuanto a la calificación jurídica, así como el cómputo de las alteratorias, a juicio de la Sala la sentencia no amerita observación alguna, que por otra parte tampoco hace la defensa.-
+En cuanto a la pena, la misma se individualiza en base a la síntesis de un doble juicio: el de responsabilidad, que se desprende del evento y el de peligrosidad.-
+Dicho juicio, entiende la Sala, se ha realizado conforme a las pautas establecidas en nuestro ordenamiento por los arts. 50, 53, 80 y 86 del Código Penal habiéndose individualizado la pena en un guarismo adecuado.-
+4) En definitiva, constatándose la regularidad del proceso y la justicia del pronunciamiento de primer grado, corresponde confirmar la sentencia de primer grado.-
+Por los fundamentos expuestos y concordantes de los magistrados preopinantes, el Tribunal
+FALLA:
+Confirmando la sentencia de primera instancia apelada.-
+Y oportunamente, devuélvase al Juzgado de origen.-
