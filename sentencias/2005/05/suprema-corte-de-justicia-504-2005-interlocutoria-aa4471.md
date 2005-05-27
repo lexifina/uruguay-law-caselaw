@@ -1,0 +1,44 @@
+# 504/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE REVISION
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-05-27
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE REVISION
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Redactores: Nombre Cargo Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia
+- Descriptores: RECURSO - Oportunidad procesal - Interposicion - Extemporaneidad - RECURSO DE REVISION - Interposicion - Improcedencia - Prescripcion adquisitiva - Comparecencia - Ausencia - PRESUPUESTOS HABILITANTES - Plazo - Vencimiento - Configuracion - RECURSO DE REVISION - Inadmisibilidad
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintisiete de mayo de dos mil cinco.
+VISTOS:
+Para sentencia inter-locutoria estos autos caratulados: "GARCIA DIAZ, VALERIA JIMENA E/A: "VIOLA QUEVEDO, NERY CARLOS - Prescripción - FICHA 373-772/1993" C/ SENTENCIA DE PRIMERA INSTANCIA No. 5/2004 DICTADA POR EL JUZGADO DE PAZ DPTAL. DE SAN JOSE DE 2o. TURNO - RECURSO DE REVISION", Ficha 1-2/2005.
+RESULTANDO:
+I) Que a fs. 178 y ss., Valeria Jimena García Díaz interpone recurso de revisión contra la sentencia de primera instancia No. 5/2004 que fuera dictada el día 28 de mayo de 2004, por el Juzgado de Paz Departamental de San José de Segundo Turno, en los autos caratulados: "Viola Quevedo, Nery Carlos. Prescripción", I.U.E. 373-772/93.
+Afirma que a finales del mes de octubre del año 2004, el padre de la compareciente Sr. Amando Amador García Fernández, de forma accidental y a través de una charla que mantuvo con un vecino del lugar tomó conocimiento de la aparente existencia de los autos ya referenciados, razón por la cual con fecha 26/10/2004 presentó ante el Juzgado de Paz respectivo un escrito solicitando acceder al referido expediente.
+Luego de acceder a las actuaciones, aduce que pudo corroborar la existencia del proceso y de la sentencia ya mencionada, todo lo cual causa un muy serio perjuicio a la compareciente porque se trató de un proceso en el que la parte actora actuó con dolo, fraude y colusión, todo lo cual indujo en error a la Sede llevándola a dictar una sentencia errónea, sentencia que hoy pasa en autoridad de cosa juzgada, pero que en puridad se trata de lo que la doctrina ha denominado cosa juzgada fraudulenta.
+Funda el recurso inter-puesto en la causal prevista en el art. 283 del C.G.P., incisos 1 y 6.
+En definitiva, solicita que se haga lugar sin noticia de la contraria a la medida cautelar de no innovar solicitada, y se disponga la inscripción preventiva de la litis a los efectos de advertir a terceros de la existencia de este recurso y, fecho lo anterior, y cumplidos los trámites de estilo, se revise la sentencia definitiva objeto del presente recurso.
+II) Que por providencia No. 63, de fecha 14 de febrero de 2005, la Corte confirió vista al Sr. Fiscal de Corte (fs. 190), quien la evacuó, expresando que estima procede el rechazo de la recurrencia en vista, estándose, en cuanto a la medida cautelar, a lo manifestado en el numeral 7 del presente Dictamen (fs. 192/193 v.).
+CONSIDERANDO:
+I) Los integrantes de la Corporación que conforman este pronunciamiento declararán inadmisible el recurso de revisión inter-puesto por Valeria García Díaz.
+II) El Código General del Proceso establece dos plazos para la interposición válida del recurso dependiendo de que el recurrente haya tenido conocimiento de la existencia del motivo que funde la impugnación.
+Quiere decir que siguiendo a Santiago Pereira Campos pueden distinguirse dos situaciones, a saber: (a) que el recurrente hubiere conocido o debido conocer los motivos en que se fundare el recurso de revisión, en cuyo caso el plazo para la interposición es de 3 meses contados desde que se verifique dicho conocimiento por parte del impugnante, o desde que éste debiera haber conocido el motivo que fundamenta el recurso y (b) que el recurrente no hubiere conocido ni debido conocer los motivos en que se fundare el recurso de revisión, siendo el plazo en este caso de un año desde que hubiere quedado ejecutoriada la resolución impugnada (cf. autor citado, El Recurso de Revisión y la Acción Revocatoria en el Código General del Proceso, en R.U.D.P., No. 3, año 1990, pág. 456 y ss.).
+En el subexamine, se pide la anulación de la sentencia No. 5, de fecha 28 de mayo de 2004, dictada por el Juzgado de Paz Departamental de San José de Segundo Turno, fundándose en las causales descritas en los numerales 1) y 6) del art. 283 del C.G.P., en mérito a que la parte actora en el proceso de prescripción adquisitiva treintenal, según se aduce, actuó con dolo, fraude y colusión, induciendo en error a la Sede y, como consecuencia de ello, declaró la prescripción adquisitiva sobre un bien que forma parte del patrimonio de la compareciente.
+Tal como surge del edicto expedido en el proceso de prescripción adquisitiva (donde se hace saber expresamente que Sabina Quevedo promovió acción de prescripción adquisitiva sobre los inmuebles padrones 1189 y 1190 de la primera sección catastral de San José), se dispuso la citación, llamamiento y emplazamiento a todos los que se consideraren con derechos sobre los inmuebles referidos y en especial a los últimos propietarios, Pedro A. García y Pedro Irigoyen y/o sucesores a cualquier título y la propietaria lindera del padrón 745, Juana Gagneux Díaz para que comparezcan a estar a derecho dentro del término de 90 días (f. 21).
+La recurrente, sin efectuar observaciones al edicto, expresó ser bisnieta de Pedro A. García y dice -en referencia a uno de los padrones objeto de prescripción (el No. 1.189 antes mencionado)- que el mismo forma parte de su patrimonio (ver asteriscos, fs. 179 vto. - 180).
+Valeria García Díaz no compareció en el proceso de prescripción adquisitiva, extremo admitido a fs. 179 vto.. La sentencia objeto de la impugnación subexamine fue dictada el 28 de mayo de 2004 (fs. 74), en tanto, la interposición del recurso de revisión en análisis se concretó el 1o. de febrero de 2005 (ver nota de cargo, fs. 189).
+Así las cosas, si hubiera comparecido "a estar a derecho dentro del término de noventa días", como se consigna en el edicto, hubiera debido conocer los motivos en que se funda el Recurso de Revisión (supuesto normativo previsto en el art. 285.3 del C.G.P.).
+Entonces, al haber transcurrido más de tres meses a partir de la fecha en que la sentencia cuya revisión se pretende adquirió calidad de cosa juzgada (por consentimiento tácito), tal pretensión resulta inadmisible a la luz de lo establecido en la norma mencionada en el párrafo anterior.
+III) No obstante, aun en la hipótesis que maneja la impugnante, debe advertirse que si bien afirma haber tenido conocimiento certero de las actuaciones tramitadas y de la sentencia que declaró la prescripción adquisitiva a favor del Sr. Viola Quevedo, a finales de octubre del año 2004, no intenta siquiera probar tal requisito de admisibilidad.
+En efecto, aduce que a finales del mes de octubre del año 2004, el padre de la compareciente Sr. Amando Amador García Fernández, de forma accidental y a través de una charla que mantuvo con un vecino del lugar tomó conocimiento de la aparente existencia de los autos ya referenciados, razón por la cual con fecha 26/10/2004 presentó ante el Juzgado de Paz respectivo un escrito solicitando acceder al referido expediente.
+Sin embargo, no aporta el nombre del supuesto vecino que le advirtió del juicio de prescripción y, especialmente, en el capítulo respectivo, no ofrece ningún medio probatorio a efectos de acreditar sus dichos (ver fs. 187 - 188).
+Por tanto, siendo carga de la impugnante acreditar que se recurre en plazo, su inobservancia acarrea incumplimiento del presupuesto temporal exigido por la normativa adjetiva pertinente.
+De todos modos, ello carece de trascendencia jurídica, por lo consignado en el numeral II; en el subexamine, pasó a un segundo plano la circunstancia del efectivo conocimiento de los motivos en que se fundare la revisión, porque lo decisorio -se insiste- es que la recurrente si hubiera comparecido en los autos tramitados en el Juzgado de Paz Departamental de San José de Segundo Turno -lo que no hizo, a pesar del emplazamiento por edictos-, hubiera debido conocer tales motivos (parte final del art. 285.3 del C.G.P.).
+Por estos fundamentos, la Suprema Corte de Justicia,
+RESUELVE:
+DECLARAR INADMISIBLE EL RECURSO DE REVISION INTERPUESTO POR VALERIA GARCIA DIAZ.
+Y ARCHIVESE.
