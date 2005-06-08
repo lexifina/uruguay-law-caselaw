@@ -1,0 +1,15 @@
+# 526/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-06-08
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Excepcion de Inconstitucionalidad - Rechazo - JUICIO EJECUTIVO - DEFENSA DE INCONSTITUCIONALIDAD - Extemporaneidad - Conclusion de la causa - RECURSO - Impugnacion - Oportunidad procesal - Preclusion
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, ocho de junio del dos mil cinco. VISTOS: Estos autos caratulados: FELLER EUGUI, LYLIAN Y OTRO E/A: "REGO, JUAN C/ EUGUI Y EUGUI LTDA. Y OTROS - JUICIO EJECUTIVO - FICHA 382-466/2004" C/ JUZGADO LETRADO DE PRIMERA INSTANCIA DE DOLORES - RECURSO DE QUEJA - DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD - FICHA: 382-179/2005. RESULTANDO Y CONSIDERANDO: I.- En autos Lylian Cristina Feller Eugui por sí y en representación de "Eugui y Eugui Ltda." interpone excepción de inconstitucionalidad contra los arts. 480 a 486 de la Ley No. 16.170 (fs. 26 - 33). Por Resolución No. 1482 de 17.V.2005 el Juzgado Letrado de Primera Instancia de Dolores dispone el desglose y entrega del escrito al presentante (fs. 34 - 35). A fs. 36 - 41 la recurrente interpone recurso de queja por denegación de excepción de inconstitucionalidad. Por Decreto No. 1.635 de 30/5/2005 la Sede a-quo ordena la formación de la presente pieza conjuntamente con el informe previsto en el art. 264.1 C.G.P. y su elevación a la Corporación (fs. 42 - 45). II.- La Suprema Corte de Justicia no hará lugar al recurso de queja por denegación de excepción de inconstitucionalidad interpuesto. En efecto. En autos no se ha dado cumplimiento a lo dispuesto por los arts. 480 a 482 de la Ley No. 16.170 de 28/12/1990, y ha precluido la oportunidad hábil al efecto. A mayor abundamiento, el proceso en el que se promovió la excepción de inconstitucionalidad es un juicio ejecutivo, con sentencia ejecutoriada; debiendo concluirse que ha operado la preclusión de la facultad de impugnación (art. 511.1 C.G.P.). La Corporación se ha pronunciado reiteradamente declarando inadmisible, por extemporánea, la excepción de inconstitucionalidad deducida con posterioridad a la conclusión de la causa - art. 511.1 del C.G.P. - (Cf. Sentencias Nos. I 445/93, I 446/93, 94/95, 322/95, 382/96, 731/96, 991/01, 1.122/01, 46/03, 65/03 y 167/03). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD INTERPUESTO. Y DEVUELVANSE.
