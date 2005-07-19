@@ -1,0 +1,40 @@
+# 181/2005 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO INCIDENTAL
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2005-07-19
+- Ficha: 106-164/2005
+- Procedimiento: PROCESO INCIDENTAL
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Eduardo Esteban LOMBARDI ESCAYOLA Ministro Tribunal Dr. Jorge RUIBAL PINO Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge RUIBAL PINO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->NORMA PENAL DERECHO PROCESAL PENAL->NORMA PENAL->INTEGRACION DERECHO PROCESAL PENAL->JUEZ DERECHO PROCESAL PENAL->JUEZ->RECUSACION Descriptores
+- Resumen: Se dedujo incidente de recusación en audiencia convocándose como causal la "afectación de imparcialidad, igualdad de partes y equidad" de la Sra. Juez de primera instancia al advertirle un error técnico a la Sra. Fiscal que luego subsanaron entre las dos Magistradas. La Sala rechazó la acción incidental por intempestiva al promoverse fuera del plazo de tres días previsto en el art. 326.4 del CGP
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+
+Para sentencia , el presente incidente de recusación contra la Sra. Jueza Letrada de Primera Instancia en lo Penal de 14º. Turno, promovido por la parte denunciada, en los autos caratulados: "AA c/ BB y otros - Difamación e Injurias - Ficha original No. 101 - 110/2004", registrados con el IUE: 106 - 164/2005;
+
+RESULTANDO QUE:
+
+I.- El 20 de Junio de 2005, estando en audiencia la Sra. Jueza Letrada en lo Penal de 14º. Turno, y a la que comparecieron la Sra. Fiscal Nacional en lo Penal de 5º. Turno; la denunciante con su letrada patrocinante y los denunciados con sus abogados (fs. 16 ), los profesionales de tres de los denunciados, como cuestión previa, formalizaron incidencia de recusación de la titular de la Sede y conjuntamente, reclamaron la nulidad de lo actuado en la audiencia del día 13 de Junio anterior.-
+La situación que provocó la recusación, según se afirmó (en negrita en el original - fs. 14) refiere a que la Sra. Juez advirtió improcedentemente a la Sra. Fiscal, del error técnico en el que incurría, procediendo a salvarlo entre ambas. Estos hechos habrían ocurrido en el transcurso de la audiencia referida, llevada a cabo el día 13 de Junio de 2005, que no figura en la pieza mandada formar, que obra en ésta Sede.
+El escrito correspondiente, se presentó adjuntando dos copias (una escriturada al margen y subrayada y otra limpia) de la pieza presentada por la Sra. Fiscal, en la audiencia señalada (13 de Junio).-
+Se afirmó que la actuación de la recusada violó las normas de imparcialidad, igualdad de partes y equidad. Se reclamó prueba para acreditar los hechos referidos y se solicitó la suspensión de los procedimientos, hasta tanto se resolviera sobre la recusación. (fs. 13 a 15 vto.).-
+II.- En la audiencia, se recibió la recusación, se suspendió el curso ordinario de la misma y se convocó a las partes para otra, a realizarse el día 22 de Junio siguiente, (fs. 16).- En esa fecha, por providencia No.377, se suspendió la nueva audiencia convocada, se formó pieza por la incidencia de recusación, otra por la nulidad reclamada y se ordenó que se pusieran los principales al despacho para resolución.
+Con fecha 28 de Junio corriente, la Sra. Jueza rechazó la recusación y realizó el informe de precepto, (fs. 18 a 22), elevando los autos a la Sala el mismo día, (fs. 23, 24).- Recibidos y llevados al acuerdo, el Tribunal, por unanimidad, tomó decisión, en legal forma.-
+
+CONSIDERANDO QUE:
+
+I.- De acuerdo a la ley adjetiva relativa a la incidencia de recusación, el Tribunal tiene la posibilidad, al ingreso de la pieza, de calificar previamente la demanda, rechazarla de plano si la considerara manifiestamente infundada u ordenar el comienzo de las actuaciones. (art. 328.5 C. Gral. del Proceso).-
+Naturalmente y en aplicación de los principios generales, la Sala puede y debe analizar si se han cumplido con las formalidades prescriptas por la norma procesal, para tener por bien interpuesta la incidencia.- Entre ellas, se encuentra, en primer lugar, la proposición dentro del plazo legalmente establecido.
+II.- En el caso, tratándose de un supuesto de recusación ocurrido durante el trámite del proceso y en medio de una audiencia judicial, la hipótesis debe ingresar como "causal superviniente", puesto que hasta ese momento, no existía como tal. La "afectación de la imparcialidad" convocada como sustento de la recusación se habría producido en la audiencia del 13 de Junio de 2005.- En estos términos, el plazo previsto en la norma adjetiva, para formalizar la incidencia, es, según el texto: "dentro de los tres días de tenerse conocimiento de su existencia", (art. 326.4 C. Gral. del Proceso).-
+Con respecto a este extremo, la Sala ya se ha pronunciado con anterioridad, en más de una oportunidad, afirmando: "Resulta inconcuso que, tratándose la invocada, de una causa superviniente, debió el recusante promover la incidencia en un plazo no mayor de tres días a partir del conocimiento de la misma, según lo establecido en el art. 326.4 del Código General del Proceso, (Cfme. RUDP, Año 2000, No. 4, p. 619, casos 302 y 303)." (omissis) "La decisión fue notificada a las partes, incluido obviamente el Sr. Fiscal, el día 30 de Agosto siguiente. Y el presente incidente recusatorio fue promovido el 2 de Octubre de 2001, según consta en la nota de cargo respectiva." (Sent. No. 247/01).-
+Aplicado este razonamiento al caso que nos ocupa, se advierte que la formulación de la incidencia de recusación contra la Sra. Jueza, ha sido presentada fuera del plazo legal (dentro de los tres días).- En efecto no puede sostenerse seriamente que ninguno de los abogados firmantes tomó conocimiento de la ( a su juicio) agresión a la obligación de imparcialidad de la Jueza, en la misma audiencia del día 13 de Junio, sino luego de varios días, analizando la copia de la pieza fiscal (fs. 13 vto.).- Esto porque el principal argumento convocado deriva, justamente, del relato de lo ocurrido en la audiencia, que es en definitiva, el fundamento de la recusación. Y a ello se agrega que, al finalizar la audiencia multicitada, cada profesional tuvo oportunidad de llevarse una copia de la solicitud fiscal. Tal conclusión se desprende de lo expuesto en los numerales 1, 2 y 3 (primer párrafo), del introductorio. Allí se explicó lo que constataron en la diligencia judicial, qué leyó la Sra. Jueza antes de retirarse con la Sra. Fiscal, qué leyó después; cuando recibieron los recusantes, las copias de la pieza cuestionada y cuando conocieron que había una enmienda en el texto. Teniendo en cuenta la conclusión a la que llegaron los recusantes (en negrita en el original) y lo que dijeron advertir en la audiencia, así como en las copias que recibieron, es incuestionable que conocieron el presunto motivo de recusación, en el mejor de los casos para ellos, a la conclusión de la audiencia y al recibir las copias de la pretensión fiscal. Esto fue el día 13 de Junio corriente. Debieron movilizar su incidencia de recusación dentro de los tres días, a partir de aquel. Por tanto, su plazo venció indefectiblemente, el día 16 de Junio corriente, éste incluido. Y la presentación ocurrió el día 20 de Junio siguiente, al iniciarse la audiencia a la que los contendores y el Ministerio Público, fueron convocados.-
+III.- La conclusión a la que arriba el Tribunal impide que se proceda a la tramitación de la incidencia, pues el transcurso del plazo sin movilizar la acción pertinente, conlleva la sucumbencia del presunto derecho esgrimido, por ese sólo hecho.-
+Por los fundamentos expuestos, por lo dispuesto en los arts. 326.4 y 328.5 del C. Gral. del Proceso; arts. 5 y 6 del C. de Proceso Penal; el Tribunal,
+RESUELVE:
+
+Desestimar la incidencia de recusación por haber transcurrido el plazo hábil para su interposición idónea. En su oportunidad, devuélvase al Juzgado de origen.-
