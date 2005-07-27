@@ -1,0 +1,15 @@
+# 666/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-07-27
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Casacion - Rechazo - SOLICITUD DE AVOCACION - Improcedencia - S.C.J. - Pronunciamiento - Incompetencia - RECURSO DE CASACION - Improcedencia - Segunda Instancia - Confirmacion - Discordia - Inexistencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintisiete de julio del dos mil cinco. VISTOS: Estos autos caratulados: SORENSEN, MILTON E/A: "SORDO ALONSO, ITALO Y OTRA - DEMANDA INCIDENTAL DE NULIDAD - FICHA No. 23-14/2005" C/ TRIBUNAL DE APELACIONES EN LO CIVIL DE 5o. TURNO - RECURSO DE QUEJA - DENEGACION DE CASACION - FICHA 4-4/2005. RESULTANDO Y CONSIDERANDO: I.- En autos el representante de Italo León Sordo Alonso y de Susana Pareja Viñoly interpone recurso de queja por denegación de casación contra la Providencia No. 452 de 15/6/2005 dictada por el Tribunal de Apelaciones en lo Civil de 5o. Turno que dispuso: "Al petitorio 4o.: Fórmese pieza administrativa sin más trámite. A los restantes petitorios, estése a lo proveído en autos y a lo que al grado corresponda. Al recurso de casación, no ha lugar por improcedencia en el caso concreto" (f. 21). II.- De Mandato Verbal de fecha 29/6/2005 el Tribunal ordena la formación de la presente pieza. Por Resolución No. 520 de 29/6/2005 el ad quem ordena la elevación a la Corporación conjuntamente con el informe previsto en el art. 264.1 C.G.P. (f. 32). III.- La Suprema Corte de Justicia no hará lugar a la avocación impetrada ni al recurso de queja por denegación de casación interpuesto. En efecto. El pronunciamiento de la Corporación por vía de avocación resulta excluido por lo dispuesto por el art. 23 del C.G.P. No resulta pasible de casación, tampoco, la providencia impugnada (art. 268 C.G.P.). A mayor abundamiento, el art. 37 de la Ley No. 17.243 establece: "Incorpórase al artículo 268 del Código General del Proceso (Ley No. 15.982, de 18 de octubre de 1988), el siguiente párrafo final: "No será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en todo, y sin discordia, a la sentencia de primera instancia". En el ocurrente, la totalidad de los agravios planteados en la impugnación subexamine refieren a extremos de la pretensión que han sido objeto de pronunciamiento conforme en dos instancias (Cf. Sentencias Nos. 1.071/2001 y 1.125/2001, entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: NO HACER LUGAR A LA AVOCACION IMPETRADA NI AL RECURSO DE QUEJA POR DENEGACION DE CASACION, CON COSTAS. Y DEVUELVANSE.
