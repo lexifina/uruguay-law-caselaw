@@ -1,0 +1,50 @@
+# 241/2005 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2005-09-07
+- Ficha: 290-354/2001
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->CONTENCIOSO DE REPARACION->RESPONSABILIDAD ADMINISTRATIVA->RESPONSABILIDAD AQUILIANA Responsabilidad BHU DERECHO ADMINISTRATIVO->CONTENCIOSO DE REPARACION->PROCEDIMIENTO->LEGITIMACION->LEGITIMACION PASIVA->FUNCIONARIO DERECHO CIVIL->RESPONSABILIDAD DEL ESTADO->RESPONSABILIDAD POR HECHO DE LA ADMINISTRACION Prescripcion: Si // Caducidad: No. DERECHO PROCESAL->PARTES->ACTUACION POR REPRESENTANTE->REPRESENTACION LEGAL Presidente del Consejo Directivo de la Cooperativa autorizado por Estatuto.- DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACION Descriptores Sentencias Similares Número Sede 47/2005 Suprema Corte de Justicia
+- Resumen: Se accionó por responsabilidad extracontractual derivado de un accidente de tránsito. En primera instancia se condenó al pago de daño material, reajustes, intereses a liquidarse por el art. 378 CGP y por daño moral a pagar al actor y a su menor hija. Apela la accionada y se agravia por atribución de responsabilidad exclusiva en el accidente, invocando hecho de la víctima y por estimación excesiva de daño moral. Adhiere a la apelación el actor por sí y en representación de su menor hija por el monto del daño moral que entiende debería aumentarse. El Tribunal acepta la adhesión a la apelación de la menor que debió actuar representada por ambos padres y no sólo por el padre, privilegiando principios ( que la norma procesal está al servicio de los derechos sustanciales así como el de doble instancia). Revisa legitimación causal y declara la ausencia de la misma del funcionario (a quien absuelve) entendiendo que el titular de la misma es el Estado. Confirma en lo restante la apelada Entiende que la maniobra de giro a la derecha se realizó sin adoptar precauciones y no constata reproche alguno sobre la conducta de la víctima. Finalmente entiende acertada la condena por daño moral.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 241
+Montevideo, siete de setiembre de dos mil cinco.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Jorge T.Larrieux
+Ministros Firmantes: Dr.Juan P.Tobía Fernández
+Dr.Eduardo J.Turell
+
+AUTOS: "PEREYRA ALVARO Y OTROS C/ U.T.E. Y OTROS -- RESPONSABILIDAD EXTRACONTRACTUAL" -- Ficha Nº 290-354/2001.-
+I) El objeto de la instancia está limitado por los agravios contenidos en los recursos de apelación y de adhesión interpuesto por las partes, contra la Sentencia definitiva Nº 74 de 16 de agosto de 2004, por la cual la titular del Juzgado Letrado de Primera Instancia de Maldonado de 6º Turno, Dra. Alicia Moré, condenó a la accionada al pago del daño material, reajuste e intereses, a liquidarse en la vía del art. 378 CGP y por daño moral las sumas de U$S 6.000.- al actor y U$S 5.000.- a su menor hija , más intereses legales (fs. 286-303).-
+Se agravia la accionada por la atribución de responsabilidad exclusiva en el accidente, entendiendo hecho de la víctima al conducir una moto con una niña de dos años, sin casco protector, colocándose entre el camión propiedad de UTE y el cordón de la calle, y por la estimación del daño moral que entiende excesiva comparada con antecedentes similares (fs. 304-310).-
+Adhiere el actor por sí y en representación de la menor, por el monto del daño moral el que entiende debería aumentarse conforme a lesiones y sufrimientos padecidos (fs.315-322v.), franqueándose ante el Tribunal que, asumida competencia y previo estudio, acordó resolver en vía anticipada (fs. 328, 330 y ss.; art. 200.1 CGP).-
+II) En lo preliminar: 1º) se advierte que el recurso de adhesión a la apelación fue planteado por el accidentado actor por sí y por la menor hija, lo que pudiera entenderse perjudica la legitimación de ésta en tanto la menor reclama por daño propio y debe actuar representada por ambos padres en ejercicio de la patria potestad (testimonio de partidas a fs. 24 y 25, demanda a fs. 31-46v.; art. 252, 258 y conc. C.C.; 31, 32.1, 242 y conc. CGP).-
+No obstante, y como es criterio del Tribunal en casos similares (Sent. Nº 57, 213/00) al no verificarse cuestionamientos formales por la accionada y privilegiándose el principio que la norma procesal está al servicio de la efectividad de los derechos sustanciales y el de la doble instancia (arts. 14, 22.3 y conc. CGP) se entenderá utilitariamente movilizada la vía recursiva planteada.-
+Máxime que mayor rigor, en las consideraciones que se expresarán, resultaría en exceso en tanto sus agravios no se recibirán.-
+2º) se demandó acumulativamente a UTE y al funcionario que intervino en el accidente, conductor del camión, en situación tratada por la sentenciante sin cuestionamiento de su parte (nal.4, fs. 299) ni agravio de la accionada, pero que puede revisarse en el grado pues la legitimación causal constituye presupuesto de emisión de una Sentencia eficaz, siendo relevable ex-officio sin necesidad de expresa invocación (cf. Sentencia Suprema Corte de Justicia Nº 47/2005 ).-
+Como ha expresado el Tribunal : "En nuestro país, después de la Reforma Constitucional de 1952 (mantenida en la de 1966), se suprimió la responsabilidad personal de los funcionarios frente a terceros afirmándose la responsabilidad directa de la Administración, en todos los casos, sin perjuicio de la acción de repetición de ésta contra aquellos (Sayagués Laso, Tratado de Derecho Administrativo T.I numeral 444, p. 637 1ª edición)" (TAC 6 Sent. Nº 131/2002, ADCU T. 34 c. 639).-
+El art. 24 de la Constitución consagra el principio general de la responsabilidad del Estado por acto o hecho de la administración, al que inviste de la calidad de titular pasivo de la pretensión reparatoria ( TAC 5º Sent. Nº 249/1989, ADCU T. 20 c. 625) por lo que corresponde declarar la ausencia de legitimación causal del funcionario demandado, Néstor Hernández , en el caso.-
+III) Sobre responsabilidad en el evento el análisis probatorio se ajusta a los criterios legales de racionalidad de común aplicación (arts. 137, 139, 140 CGP) y tratándose de colisión entre vehículos en que las presunciones de culpabilidad-causalidad se neutralizan recobrando vigencia los principios generales (ex. art. 1319 C.C.), en la vía de los hechos resultantes cobra vigor una presunción relativa en contra de la accionada por la maniobra de giro a la derecha, la que se realiza en definitiva sin la adopción de precauciones sobre la presencia de otros rodados ubicados lateralmente.-
+Su versión inicial en cuanto a que la moto del actor no se encontraba detenida en la intersección por el semáforo en rojo sino en avance inadecuado por la derecha del camión a velocidad y con ausencia del dominio del rodado por la menor acompañante, no sólo no encuentra soporte probatorio sino que en sede de agravios se modifica, lo que descalifica el planteo.-
+Ambos rodados se encontraban detenidos a la espera del cambio de luz habilitante para el cruce, el del actor a la derecha próximo a la acera, sin prueba que el conducido por el funcionario del ente anunciara mediante señalero el giro (informe de Policía Técnica a fs. 222-229; testimonios presenciales según parte policial a fs. 216-220, 262-265, 265-267, y fs. 92-95, 207-211 que dan suficiente razón de sus dichos sobre presencia en la zona).-
+No hay elementos para reprochar la conducta del motonetista por estacionamiento indebido a la derecha del camión, cuyas dimensiones (altura de la cabina de conducción) sin duda dificulta la apreciación de un rodado de menor dimensión, ni tampoco por llevar como acompañante a una menor ya que ello no tiene relevancia causal sin perjuicio que se proponga tal hecho extemporáneamente, en agravios que por otra parte no traducen una crítica razonada y concreta de la Sentencia como es preciso (art. 253.1 CGP).-
+IV) En cuanto al daño moral la Sala tiene por criterio que la obligación de quien lo ocasionó no tiene carácter de resarcimiento del perjuicio como en el daño material, sino de satisfacción o reparación, procurando un subrogado que reintegra del daño mismo y ha elaborado una jurisprudencia que procura ser congruente al mantener equivalencia con las cuantías fijadas para casos similares.-
+Método sobre cuya validez se ha extendido en Sentencia Nº 24/93 a la que remite evitando inútiles reiteraciones, sin que sus fundamentos se conmuevan por la exposición adhesiva en relación a tendencias a reducir los montos y alteraciones en el valor de las monedas de condena (fs. 320-322).-
+La menor ingresó el 19.10.2000 al Centro Dptal. de Maldonado -MSP- con diagnóstico primario de politraumatizada leve, permaneciendo internada al 22.10.2000, no informándose de secuelas (fs. 27, 29, H.C. a fs. 129-134); el padre fue asistido en CTI del Sanatorio Mautone con egreso el 21.10 a Sala, politraumatizado, traumatismo de pelvis y miembro inferior derecho, erosión de muslo derecho que requirió de intervención con aplicación de injerto de piel, y alta al 15.11.2000 (fs. 26, 140-197), sin secuelas funcionales informadas pericialmente como es preciso.-
+Valorando las pautas antedichas y los antecedentes de la Sala (Sentencias Nº 100, 262/02, 5, 63, 104/03, etc..), no se encuentra mérito para apartarse de las sumas estimadas por la Sentenciante.-
+V) No se impondrán sanciones procesales en el grado (art. 261 CGP, 688 C.C.).-
+Por tales fundamentos, normas citadas, el Tribunal FALLA:
+Confirmando la Sentencia recurrida salvo en cuanto
+
+se condena al funcionario de la administración accionada al
+
+que se absuelve.-
+Sin especiales sanciones procesales.-
+Y devuélvase.-
