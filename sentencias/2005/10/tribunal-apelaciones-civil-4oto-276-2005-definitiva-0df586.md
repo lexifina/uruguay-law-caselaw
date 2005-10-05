@@ -1,0 +1,50 @@
+# 276/2005 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2005-10-05
+- Ficha: 32-436/2002
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->DAÑOS Y PERJUICIOS relacion de dependencia Descriptores
+- Resumen: Tribunal confirma sentencia impugnada salvo en cuanto condena al pago de viaticos que revoca y se deja sin efecto; en cuanto fija sumas liquidas de reparación por horas extras y diferencias salariales que se revoca, disponiendo su liquidación en proceso incidental, art.378 C.G.P. Recurre co demandado sosteniendo que ha pobado su falta de legitimación pasiva. La Sala entiende que pese al contrato de arrendamiento de servicio, el mismo encubre una relación de dependencia en tanto la recurrente era quien suministraba el camión (intervininte en el siniestro) y la carga indicando destino. Para el Tribuanl no puede discutirse la existencia de daño patrimonial derivado de la incapacidad qeu desarrolla el actor a partir del accidente. En cuanto a horas extras se tendrán en cuanta para el cálculo las realizadas en el período de octubre de 2000-a setiembre de 2001. Viáticos: fueron variables por lo que se descarta su naturaleza remunetaroria habitual.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 276
+Montevideo, cinco de octubre de dos mil cinco.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "PEREIRA DA SILVA CIRIACO ROBERTO C/ RINASUR TRANSPORTES Y OTROS -- DAÑOS Y PERJUICIOS" -- Ficha Nº 32-436/2002.-
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por un codemandado y la adhesión de la parte actora contra la Sentencia Nº 108 de 29 de octubre de 2004 por la que el titular del Juzgado Letrado de Primera Instancia en lo Civil de 7º Turno - Dr. José Lobelcho - amparó la demanda en forma parcial en su mérito condenó a Rinasur S.A. y a Juan A. Letra a indemnizar al actor en daños y perjuicios ocasionados (fs. 232 - 242).
+II) Se agravió Rinasur S.A. sosteniendo que ha probado su falta de legitimación pasiva por no ser propietaria del camión interviniente en el siniestro ni la empleadora del conductor, que trabajaba en forma independiente y detentaba un poder autónomo sobre el camión.
+Agregó que la contraria no aportó medios de prueba suficientes para acreditar los daños y en su momento se opuso al diligenciamiento de prueba de oficio lo que reitera en la oportunidad porque viola flagrantemente la equidad entre las partes.
+Señaló que el lucro cesante no fue acreditado debidamente, ni la realización de horas extras ni el pago de viáticos, que su contrario reconoció percibir renta por incapacidad a consecuencia del mismo accidente y que es socio cooperativista desde hace seis años y continuó trabajando en otras tareas sin reducción de ingresos; que el daño moral no se compadece con las lesiones sufridas ni con la situación económico - financiera del país (fs. 244 - 247).
+III) Al evacuar el traslado la parte actora adhirió al recurso que no fue sustanciado ni franqueado (fs. 255 y ss.). Asumida competencia, previo pasaje a estudio se convocó a las partes a audiencia y celebrada se señaló el día de la fecha para el dictado de fallo con sus fundamentos (fs. 241 y ss.).
+IV) La adhesión propuesta por la parte actora no fue sustanciada ni franqueada en solución que resultó consentida por la parte actora al no proponer la vía de impugnación correspondiente a partir de la notificación personal de la providencia que convocaba a audiencia en el grado que se dispuso con finalidad de sanear el proceso.
+V) El agravio, genéricamente expuesto, en relación a la providencia que dictada en audiencia preliminar (fs. 158) dispusiera una solicitud de informe al BPS sobre el dictamen de la Comisión Técnica Médica de fecha próximo - anterior a la audiencia (fs. 156) no es de recibo.
+Porque la información fue correctamente reclamada en ejercicio de poderes - deberes (arts. 24 Nal. 4, 25.2 y conc. C.G.P.) con finalidad de posibilitar que las decisiones judiciales se ajusten de la mejor manera posible a la realidad fáctica subyacente permitiendo la adecuada solución del conflicto y sin que haya significado alteración del principio de igualdad de las partes (arts. 4 y conc. ejusdem) o inadecuada sustitución de la actividad probatoria que correspondía a la parte (demanda, ofertorio de prueba en fs. 79 a vto.) (de la sede, Sent. 176/01, 25/05).
+VI) Tampoco se comparte el agravio por rechazo de la pretensa ausencia de legitimación pasiva.
+Porque el contrato de arrendamiento de servicio de 10 de noviembre de 1997 incorporado con la contestación de la demanda (fs. 116 y ss.) pese a cláusulas de asunción de responsabilidad como empresa unipersonal independiente (Quinto, lit. i, Séptimo) encubre una relación de dependencia en tanto la recurrente era quien suministraba el camión y la carga indicando destino y condiciones en su exclusivo beneficio, retribuyendo al conductor en una suma fina por cada día de efectivo cumplimiento del contrato (Cl. Segundo, Tercero, Quinto) (Conf., Gamarra, ?Tratado ...?, T. XX, Vol. 2, págs. 162 y ss., A.D.C.U. T. XXXIII c. 837, 839).
+Particularmente, el conductor cumplía actividades específicas de la recurrente (incluyendo la cobranza) de modo que se insertaba en la esfera interna de ejecución del giro de negocios habituales de la apelante y lo dicho se corrobora cuando su desvinculación está conectado con un despido y el pago de la indemnización correspondiente (declaración de A. Cosco en representación de Rinasur S.A. en fs. 217 y de D. Silva en representación de la codemandada Versinco S.A. en fs. 218).
+VII) En relación al lucro cesante el recurso es de parcial agravio.
+La sentencia dispuso la reparación de horas extras y viáticos no percibidos en régimen de lucro cesante pasado y lucro cesante futuro a repararse en capital calculado en método de matemática financiera. Teniendo en consideración la realización de 66 hs. 15'' de horas extras mensuales con una retribución de $66 la hora y hasta los 60 años de edad del actor y la percepción de $795,02 mensuales por concepto de viáticos.
+Dispuso también el pago de diferencias entre sus ingresos y lo que recibió del seguro durante el período de incapacidad en la suma pretendida en la demanda
+Conforme al material incorporado el accidente ocurrió el 11 de octubre de 2001 (fs. 5) experimentando traumatismos varios: encéfalo craneano sin pérdida de conocimiento, abdominal, de codo izquierdo, pierna derecha (fs. 19 a vto.); se le dio alta el 16 de mayo de 2002 con una hipoacusia mixta postraumática severa de oído izquierdo y pase a Medicina legal para evaluación de incapacidad (fs. 24, 28) que se declaró ?total y absoluta para todo trabajo ... a partir del 10/10/03 (fs. 156, 179 - 186), sin que ello significara corrección por parte del actor de las sumas de reparación pretendidas en razón de daño superviniente.
+Recibió indemnización del B.S.E. por valor de $22.584 y por un período de 88 días (fs. 32).
+No puede discutirse la existencia de daño patrimonial derivado de la incapacidad que desarrollara el actor a partir del accidente que se procesa. Pero la significación económica que en escrito de demanda se señala en las horas extras y viáticos no percibidos más la diferencia entre sus ingresos y lo que el B.S.E. le abonara durante la convalecencia (fs. 78 vto. - 79), cuyo amparo se corregirá en la instancia, es extremo que no resulta acreditado por lo que la suma de indemnización habrá de determinarse en proceso de liquidación de sentencia según pautas que se señalarán.
+Conforme a recibos de sueldos glosados (fs. 38 - 70) las horas extras se generaban con habitualidad razón por la que el rubro deberá ser mantenido disponiéndose la reparación no en el promedio de 66 hs. denunciadas según cálculo desde su ingreso a la actividad sino en el que corresponde a las realizadas en el período octubre de 2000 - setiembre de 2001. Las diferencias se liquidarán desde que se reintegró a la actividad fijando su valor unitario líquido a esa fecha a partir del que se calculará el lucro cesante pasado y futuro, con descuento de las sumas que por el mismo rubro percibiera desde su reincorporación hasta su jubilación por incapacidad.
+El rubro viáticos fue variable según idéntica documentación lo que descarta, junto a su propia naturaleza de reintegro de gastos, que tuviera naturaleza remuneratoria habitual por lo que su amparo habrá de revocarse.
+Las diferencias con lo percibido del B.S.E. cuya procedencia no fue discutida en el recurso habrá de liquidarse también en idéntico procedimiento.
+VIII) Sobre daño moral. Teniendo en cuenta las lesiones experimentadas y secuelas invalidantes, así como las pautas que el Tribunal ha asumido para la reparación del daño no patrimonial y antecedentes en casos similares (Sent. 262/02 y 229/05) se estima que la suma señalada en primera instancia, equivalente a U$S8.000 al tiempo de su estimación, setiembre de 2002, resulta absolutamente pruedencial y no habrá de ser modificada.
+IX) La conducta observada por las partes no merece sanciones procesales (arts. 688 C.C., 56 y 261 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas, el Tribunal FALLA:
+Confírmase la sentencia impugnada, salvo en cuanto condena al pago de viáticos que se revoca y se deja sin efecto, en cuanto fija sumas líquidas de reparación por horas extras y diferencias salariales que se revoca disponiendo su liquidación en proceso incidental (art. 378.C.G.P.).
+Sin sanciones procesales en la instancia.
+Y devuélvase.
