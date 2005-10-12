@@ -1,0 +1,15 @@
+# 944/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-10-12
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - DESCANSOS INTERMEDIOS - Reclamo - RECURSO DE CASACION - Improcedencia - Segunda Instancia - Confirmacion - Discordia - Inexistencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, doce de octubre del dos mil cinco. VISTOS: Estos autos caratulados: AGAZZI, SANTIAGO Y OTROS C/ AUTOMOVIL CLUB DEL URUGUAY (A.C.U.) - DESCANSOS INTERMEDIOS E INCIDENCIAS - CASACION - FICHA 80-286/2002. RESULTANDO Y CONSIDERANDO: I.- En autos la parte actora interpone recurso de casación contra la Sentencia No. 158 de 8/6/2005 dictada por el Tribunal de Apelaciones del Trabajo de Segundo Turno que falló: "Revócase la sentencia apelada y en su lugar, condenando a la demandada al pago a los actores los descansos intermedios que surgen de las planillas agregadas en autos, más el 15% por daños y perjuicios preceptivos, costas del grado de oficio, sin especial imposición de costos. Honorarios fictos: $ 10.000. Y devuélvase" (fs. 11.289 - 11.293). La parte demandada interpone recursos de aclaración y ampliación los que fueron resueltos por Interlocutoria No. 154 de 15/6/2005 (f. 11.296). A su vez, por sentencia definitiva de primera instancia No. 52 de 24/6/2004 el Juzgado Letrado de Primera Instancia del Trabajo de Décimo Primer Turno había fallado: "Desestimando la demanda, sin especial condenación. Ejecutoriada, oportunamente archívese. Honorarios a los efectos fiscales $ 5.000" (fs. 11.239 - 11.243). II.- La Suprema Corte de Justicia declarará inadmisible el recurso de casación interpuesto. En efecto. El art. 37 de la Ley No. 17.243 establece: "Incorpórase al artículo 268 del Código General del Proceso (Ley No. 15.982, de 18 de octubre de 1988), el siguiente párrafo final: "No será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en todo, y sin discordia, a la sentencia de primera instancia". En el ocurrente, la totalidad de los agravios planteados en la impugnación subexamine refieren a extremos de la pretensión que han sido objeto de pronunciamiento conforme en dos instancias. Por tanto, y toda vez que la parte revocatoria favorece a la recurrente, ésta carece de agravio pasible de ser sustentado en casación (Cf. Sentencias Nos. 1.071/2001 y 1.125/2001, entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: DECLARAR INADMISIBLE EL RECURSO DE CASACION INTERPUESTO, CON COSTAS. Y DEVUELVASE.
