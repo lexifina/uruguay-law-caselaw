@@ -1,0 +1,15 @@
+# 1.159/2005 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2005-12-14
+- Ficha: Sin
+- Procedimiento: datos RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Presidente de la Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro de la Suprema Corte de Justicia Dr. Pablo Roberto TROISE ROSSI Ministro de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Descriptores: RECURSO DE QUEJA - Denegacion de Casacion - Rechazo - RECURSO DE CASACION - Improcedencia - Segunda Instancia - Confirmacion - Discordia - Inexistencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, catorce de diciembre del dos mil cinco. VISTOS: Estos autos caratulados: MAÑEZ CASTRO, JOSE C/ RETAMAR PAREDES, JOSE LUIS Y OTRA - ENTREGA DE LA COSA - RECURSO DE QUEJA - DENEGACION DE CASACION - FICHA 317-550/2004. RESULTANDO Y CONSIDERANDO: I.- Por sentencia de primera instancia No. 172 de 10/11/2004 dictada por el Juzgado Letrado de Primera Instancia de Fray Bentos de 2o. Turno se había fallado: "Desestímase el excepcionamiento opuesto y en su mérito mantiénese firme el auto inicial de desapoderamiento. Sin especial condenación. Consentida o ejecutoriada, cúmplase, honorarios fictos a los efectos de la vicésima tres salarios mínimos nacionales" (fs. 32 - 42). Por Sentencia No. 150 de 15/6/2005 el Tribunal de Apelaciones en lo Civil de Segundo Turno falló: "Confírmase la recurrida con costas y costos" (fs.124 - 128). La co-demandada Viviana Andrea Retamar interpone recurso de casación. Por Resolución No. 453 de 19/10/2005 el Tribunal de Apelaciones en lo Civil de Segundo Turno resuelve: "No hacer lugar al franqueo del recurso de casación por no configurarse causal de admisión del mismo (art. 268 inc. final del C.G.P.). Notifíquese personalmente" (f. 175). A fs. 178 - 194 la recurrente interpone recurso de queja por denegación de casación. Por Decreto No. 517 de 16/11/2005 el ad quem dispone: "Previo informe del art. 264.2 del C.G.P., elévese a la Suprema Corte de Justicia" (f. 195). II.- La Suprema Corte de Justicia no hará lugar al recurso de queja por denegación de casación interpuesto. En efecto. El art. 37 de la Ley No. 17.243 establece: "Incorpórase al artículo 268 del Código General del Proceso (Ley No. 15.982, de 18 de octubre de 1988), el siguiente párrafo final: "No será procedente el recurso de casación cuando la sentencia de segunda instancia confirme en todo, y sin discordia, a la sentencia de primera instancia". En el ocurrente, la totalidad de los agravios planteados en la impugnación subexamine refieren a extremos de la pretensión que han sido objeto de pronunciamiento conforme en dos instancias (Cf. Sentencias Nos. 1.071/2001 y 1.125/2001, entre otras). Por lo expuesto, la Suprema Corte de Justicia, RESUELVE: NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE CASACION INTERPUESTO, CON COSTAS. Y DEVUELVASE.
