@@ -1,0 +1,38 @@
+# 115/2006 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO DE EJECUCIÓN
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2006-05-03
+- Ficha: 37-308/2003
+- Procedimiento: PROCESO DE EJECUCIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE EJECUCION->VIA DE APREMIO->OPOSICION DE EXCEPCIONES EN VIA DE APREMIO DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACION->ADMISIBILIDAD DEL RECURSO DE APELACION Tribunal declara mal franqueado recurso contra providencia que prescinde de prueba. DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACION->FUNDAMENTACION DEL RECURSO DE APELACION->AGRAVIO REQUISITOS Descriptores
+- Resumen: El Tribunal confirma la sentencia impugnada, la cual desestimó las excepciones opuestas. El CGP mantiene el criterio en cuanto al objeto de la apelación como demanda de revisión de la sentencia y no del proceso o instancia anterior, de donde la expresión de agravios impone al recurrente la fundamentación, en el sentido de contener una crítica razonada y concreta del fallo que puntualice y demuestre los errores de hecho o de derecho en que el Juez de Primer grado pudo haber incurrido. En cuanto a usura, el Tribunal admite la procedencia de la excepción en los procesos del tipo, por la aplicación de intereses compensatorios y moratorios con repercusión o consecuencia limitante de la ejecución participando del criterio que la cláusula penal queda comprendida dentro de los límites de la usura. Para determinar las tasas máximas en la negociación entre particulares ajenos al sistema de intermediación, como en el caso, hay que atender a la fecha de los negocios comprendidos, pues la prohibición se límita al momento de prometer o sea el del pacto. No existe usura en el caso porque a la fecha de los negocios involucrados subespecie regía la circular del BCU No.1695 del 2915/00 que suprimió los límites para las tasas de intereses para los préstamos de dinero realizados por particulares.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº115
+Montevideo, tres de mayo de dos mil seis.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "WOLFSOHN SESSLER SAMUEL C/ ELGARTE JUAN Y OTROS -- EJ. HIPOTECA" -- Ficha Nº 37-308/2003.
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por la demandada contra la Sentencia Nº 54 de 29 de julio de 2005 por la que la Sra. Juez Letrado Suplente, encargada del Juzgado Letrado de Primera Instancia en lo Civil de 17º Turno - Dra. María Cristina Cabrera - desestimó las excepciones opuestas (fs. 61 - 68).
+II) Sostuvo en confuso escrito que en audiencia complementaria anunció la interposición de recurso de apelación contra la resolución por la que se le tuvo por desistida del diligenciamiento de oficio al Area de Defensa del Consumidor, lo que le perjudica por no poder acceder al análisis de las tasas de interés aplicadas, gastos, comisiones y otros cargos. Agregó que reconoce no hallarse ante un pacto usurario, pero sí frente a lo que la doctrina define como intereses abusivos y solicitó que en alzada se disponga el diligenciamiento de prueba y en definitiva se revoque la sentencia impugnada (fs. 70 - 72).
+III) La contraria evacuó el traslado abogando por la confirmatoria (fs. 75 - 76) y franqueado el recurso se remitió los autos a conocimiento de la sede (fs. 77). Asumida competencia, previo pasaje a estudio, se acordó el dictado de decisión anticipada (fs. 82 - 83).
+IV) Con carácter general el CGP mantiene el criterio en cuanto al objeto de la apelación como demanda de revisión de la sentencia y no del proceso o instancia anterior, de donde la expresión de agravios -al tiempo que limita los poderes del Tribunal- impone al recurrente la fundamentación, en el sentido de contener una crítica razonada y concreta del fallo que puntualice y demuestre los errores de hecho o de derecho en que el Juez de primer grado pudo haber incurrido (Arts. 253.l, 257 CGP; Sent. Nº 20/98) , y sobre tal base parece claro, en el caso, que la confusión y generalidad con que se exponen descalifican la postulación, sin perjuicio que, como también es criterio del Tribunal, la garantía de los derechos sustanciales y el respeto al principio del doble grado de conocimiento permita ingresar a su análisis (Sent.Nº 67, 2l0/00, l24/02).
+V) El recurso de apelación con efecto diferido no es de recibo atento al claro tenor de lo dispuesto el 21 de mayo de 2004 en la audiencia preliminar sobre carga del diligenciamiento (fs. 40 - 41) a la denuncia de demora en el diligenciamiento con petitorio de desistimiento formulada por la actora en octubre de 2004 (fs. 50) y dispuesto en la providencia de 20 de abril de 2005 (fs. 55).
+Sin perjuicio que "cierta confusión" no es causa de justificación admisible, la sola mención a lo dispuesto en audiencia y las fechas involucradas pone de relieve que tampoco puede reconocerse la posibilidad de duda acerca de quien tenía la carga de diligenciar el oficio.
+VI) En cuanto a usura, la Sala admite la procedencia de la excepción en los procesos del tipo, por la aplicación de intereses compensatorios y moratorios con repercusión o consecuencia limitante de la ejecución (nulidad parcial), participando del criterio que la cláusula penal queda comprendida dentro de los límites de la usura, pues como se ha dicho, existe una íntima vinculación entre los institutos accesorios a una obligación principal y que tratan de cumplir similar función económica (Gorfinkiel, Los intereses de mora en las obligaciones civiles y comerciales, p. 32 y ss., etc.; de la Sede Sents. Nos. 83, 127/01; 109/02; 24/03; 91, 168/05, etc.).
+Y por demás sostiene que, para determinar las tasas máximas en la negociación entre particulares ajenos al sistema de intermediación financiera, como en el caso, hay que atender a la fecha de los negocios comprometidos, pues la prohibición se limita al momento de prometer o sea el del pacto (Gorfinkiel, Otro aspecto de la usura, en L.J.U., T. 126, p. 55 y ss.).
+Con tales entendimientos, no existe usura porque a la fecha de los negocios involucrados subespecie (fs. 4 - 6, 11) regía la Circular del B.C.U. Nº 1695 del 29/5/2000 que suprimió los límites para las tasas de intereses para los préstamos de dinero realizados por particulares (personas físicas o jurídicas) entre otras operaciones financieras, solución que continúa vigente según Circular Nº 1770/2001 y contenidos de ley Nº 17.569 (Gorfinkiel, en Los intereses..., op. cit., p. 99-105; en L.J.U., op. cit., p. 89 y ss., etc.).
+Por demás la inexistencia de usura es admitida por la recurrente que en el grado introduce la cuestión del "interés abusivo" de franco rechazo como excepción posible.
+VII) Las costas y costos son de imposición preceptiva sin perjuicio que igual corresponden por la malicia temeraria del recurso interpuesto (arts. 688 C.C., 392 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P., en decisión anticipada, el Tribunal FALLA:
+Confírmanse, con costas y costos, la sentencias impugnadas.
+Y devuélvase.
