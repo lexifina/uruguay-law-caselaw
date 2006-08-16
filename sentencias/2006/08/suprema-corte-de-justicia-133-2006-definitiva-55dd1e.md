@@ -1,0 +1,93 @@
+# 133/2006 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2006-08-16
+- Ficha: 72-190/1999
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO LABORAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Hipolito Nelson RODRIGUEZ CAORSI Presidente de la Suprema Corte de Justicia Dr. Roberto Jose PARGA LISTA Ministro de la Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro de la Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro de la Suprema Corte de Justicia Dra. Sara Auristela BOSSIO REIG Ministra de la Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretaria Letrada de la Suprema Corte de Justicia
+- Redactores: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministra de la Suprema Corte de Justicia
+- Descriptores: CASACION - Inadmisibilidad - PRINCIPIOS LABORALES - Principio de Primacia de la realidad - Configuracion - CONJUNTO ECONOMICO - Tribunal - Aplicacion erronea - Inexistencia - CONJUNTO ECONOMICO - Personalidad juridica - Prueba - Existencia - Conceptualizaciones - CONJUNTO ECONOMICO - Indicios - Configuracion - PRUEBA - Valoracion - Reexamen - Improcedencia - RECURSO DE CASACION - Improcedencia - Segunda Instancia - Confirmacion - Discordia - Inexistencia - CASACIÓN - Desestimacion - DECISION ANTICIPADA - Tribunal - Poder discrecional - Procedimiento legal - Vulneracion - Alegacion infundada - VALORACIÓN DE LA PRUEBA - Teoria del Absurdo - Error Inequivoco - Reglas legales - Infraccion - Alegacion improcedente - ESCRITO INTRODUCTORIO - Normas infringidas - Fundamentacion - Omision - DEMANDA LABORAL - Cobro - Procedencia
+- Resumen: Sin Datos
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, dieciséis de agosto de dos mil seis.
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "PERCOVICH, ALFREDO C/ PRODUINT S.R.L. Y OTROS - Demanda Laboral - CASACION", Ficha 72-190/1999.
+
+RESULTANDO:
+
+I La sentencia No. 76 de fecha 24 de agosto de 2004 del Juzgado Letrado de 1a. Instancia del Trabajo de 2o. Turno amparó la excepción de falta de legitimación pasiva opuesta por los co-demandados Reg. S.A., Federico Fasano, Alberto Grille Coronel, Sixto Amaro Delgado, Alberto Grille Motta, Produint S.R.L., Ayarden S.A., Pablo Fasano y Marcelo Ortega y amparó parcialmente la demanda, condenando a las demandadas Lindico S.A. y Dector S.A. a pagar al actor, los rubros de salarios impagos, diferencias en licencia, salario vacacional y aguinaldo, comisiones impagas reclamados, más el 10% por concepto de daños y perjuicios preceptivos (Ley No. 10.449), debiendo liquidarse por el procedimiento establecido por el art. 378 del C.G.P. y de conformidad a los considerandos. Las cantidades adeudadas deberán reajustarse conforme a lo dispuesto por el Decreto-Ley No. 14.500 y aplicarse los intereses legales desde la fecha de la demanda. Con costas a la demandada, (fs. 1227 pág. 5).
+
+II La sentencia No. 170 de fecha 15 de junio de 2005 del Tribunal de Apelaciones del Trabajo de 2o. Turno confirmó parcialmente la recurrida, salvo en cuanto hizo lugar a las excepciones de falta de legitimación pasiva de las co-demandadas Reg. S.A., Produint S.R.L. y Ayarden S.A., en lo que la revocó, condenando a esas empresas y a los socios de la S.R.L. por constituir un conjunto económico. Costas del grado de oficio y sin imposición en costos (fs. 1411).
+
+III A) Los representantes de las co-demandadas Dector S.A. interpusieron el recurso de casación sosteniendo que:
+
+1) Existió error de derecho al haber desconocido la Sala la complejidad del asunto, dictando una decisión anticipada.
+
+2) El Tribunal realizó una inadecuada valoración de la prueba. Se ha demostrado con la prueba testimonial que la ética periodística impide que un periodista cobre comisiones. El actor no logró acreditar que las cobraba y la prueba que considera el órgano de mérito resulta de la desgrabación del disco duro, en donde en una lista que dice "Informe de comisiones y premios", no figura el nombre del actor en la columna, que corresponde a comisiones sino en la de premios. En este aspecto tampoco consideró las declaraciones técnicas aportadas, respecto a la validez, autenticidad y autoría del disco referido; en tanto aseveran que cualquier documento sin clave de acceso puede ser adulterado.
+
+3) En definitiva, la sentencia recoge exclusivamente la prueba del actor (que es ostensible e insuficiente) y no toma en cuenta ninguna de las declaraciones de los testigos de la parte demandada. La prueba aportada por el actor se trata de una cinta que él grabó ilegalmente, sin consentimiento de su interlocutor, con obvia intención de producir prueba.
+
+B) Alberto Grille Coronel (por sí) y en calidad de representante de la demandada Produint S.R.L. interpuso el recurso de casación y sostuvo que:
+
+1) El Tribunal falló por decisión anticipada, omitiendo argumentar los fundamentos.
+
+2) La Sala realizó una inadecuada valoración de la prueba. Amparó la excepción de falta de legitimación pasiva de varias co-demandadas y las condenó por entender que constituyen un conjunto económico. Sin embargo, la declaración del testigo Martínez acredita la existencia de una relación laboral entre el actor y LINDICO y luego DECTOR; y prueba que PRODUINT S.R.L. es ajena a estas circunstancias de hecho. El órgano de mérito selecciona parte de esa declaración y omite considerar declaraciones de otros testigos del actor, que desconocen la existencia de la empresa, descalificando prueba de la demanda sobre la base de opiniones personales. Admite la posibilidad que el actor hubiera modificado el contenido del disco duro, y finalmente no considera esta prueba fundamental de la parte demandada.
+
+3) El Tribunal fundamenta la existencia del conjunto económico debido a una "supuesta contabilidad", en la que se relacionan los ingresos de Lindico, Produint y Dector. Ello demuestra que la Sala duda de su autenticidad; y, si duda del documento principal, su contenido también resulta dudoso. Resta importancia a la posibilidad de que cualquiera podía acceder a la computadora, en tanto no requería clave de acceso, y deja de lado pruebas que avalan lo dicho en cuanto a que Produint y/o sus socios jamás contrataron al actor. No considera declaraciones testimoniales que acreditan las diferencias e independencia entre las empresas. Con respecto a la pretendida comunidad de profesionales relacionados con las empresas, refiere a "elementos probatorios" de tal comunidad, pero no relaciona ninguno en particular.
+
+C) El representante de la co-demandada Reg. S.A. interpuso el recurso de casación sosteniendo que:
+
+1) La Sala aplicó erróneamente el art. 32 de la Ley No. 13.426 y demás normas relativas al "conjunto económico", en materia laboral.
+
+2) El Tribunal infringió las reglas relativas a la valoración de la prueba. La sentencia se basa fundamentalmente en declaraciones testimoniales y circunstancias fácticas para afirmar la existencia del conjunto económico, careciendo de pruebas contundentes y en contraposición a la jurisprudencia laboral, en cuanto exige una prueba inequívoca. Además, en autos se ha probado que no hay dependencia de empresas ni dirección única.
+
+IV Evacuados los traslados por el representante de la parte actora (fs. 1465, 1472 y 1480), pasaron los autos a estudio de los Ministros por su orden, acordándose sentencia .
+
+CONSIDERANDO:
+
+I La Suprema Corte de Justicia, considera que corresponde declarar inadmisible el recurso interpuesto por Dector S.A. y Marcelo Ortega y desestimar los recursos interpuestos por Alberto Grille, Produint S.R.L. y Reg. S. A.
+
+II El recurso interpuesto por Dector S.A. y Marcelo Ortega es inadmisible, pues refiere a extremos resueltos de modo idéntico en las dos instancias de mérito, siendo en consecuencia aplicable lo previsto por el art. 268 C.G.P. en la redacción dada por la Ley No. 17.243, según reiterada y conocida jurisprudencia de la Corporación.
+
+III Con relación al recurso de casación interpuesto por Alberto Grille y Produint. S.R.L., corresponde destacar que asiste razón a la actora cuando al evacuar el traslado del recurso de casación (fs. 1472) advierte que con relación a Sixto Amaro la decisión del Tribunal pasó en autoridad de cosa juzgada (art. 215.3 del C.G.P.), al no haber recurrido la sentencia de segunda instancia.
+Ahora bien, el recurso en examen cuestiona la valoración probatoria que realizara la Sala, y que el asunto se resolviera por decisión anticipada.
+Respecto a este último cuestionamiento, cabe indicar, que las circunstancias que viabilizan el dictado de una decisión anticipada resultan de apreciación exclusiva de la Sede de mérito (v. Sents. S.C.J. Nos. 53/93, 95/93, 35/94, 144/98, 311/99 299/04, entre muchas otras).
+Las partes carecen en absoluto de facultades, sea para requerir se siga una u otra vía, sea para impugnar el mecanismo elegido. La Ley subraya, entonces, con la utilización del vocablo "podrán", que es de exclusivo y privativo criterio facultativo del Tribunal la posibilidad de resolver anticipadamente un caso concreto (VESCOVI Y OTROS "C.G.P., Comentado, anotado y concordado", T. 6, págs. 136/137).
+
+IV En lo que refiere al cuestionamiento de la valoración probatoria que realizara el Tribunal respecto a la existencia del conjunto económico, corresponde señalar que, el recurrente, no menciona norma alguna como infringida (art. 273 No. 1 del C.G.P.), circunstancia ésta que conduce, sin más, al rechazo del agravio en examen (Cfme. Sents. Nos. 208/97, 149/98, 171/99 y 82/04, entre muchas otras).
+En el subexamine la Sala de mérito no vulneró ninguna norma de derecho que confiera validez a un género probatorio, ni sus conclusiones resultan absurdas ni arbitrarias sino que se apoya en proposiciones lógicas correctas y está de acuerdo con las máximas de experiencia.
+Y en tanto no reñida con las reglas de la sana crítica la valoración probatoria efectuada por el ad-quem resulta intangible en sede de casación como constantemente lo ha sostenido la Corporación, actualmente en mayoría.
+En opinión del Sr. Ministro Dr. Van Rompaey, aún cuando se prescindiera de la circunstancia referida, y se interpretara que el cuestionamiento del recurrente radica en sostener que la Sala se apartó de las reglas legales de la sana crítica al apreciar la prueba de autos, igualmente el agravio no podrá prosperar.
+En efecto, el recurrente cuestiona que la Sala tuviera en cuenta la documentación obrante a fs. 9/32. Tal crítica no resulta de recibo, pues esos documentos poseen especial relevancia probatoria, ya que, en los mismos, existen datos e información, (sobre facturas de pagos, tributos, datos de empleados de las distintas empresas, etc.), de Dector S.A., Lindico S.A. y Produint S.R.L., que revelan que, personas jurídicas aparentemente independientes y diferentes, integran las mismas bases de datos.
+Aún cuando tal circunstancia no resulte decisiva -por sí sola- para concluir que todas las empresas mencionadas en la base de datos constituyan un conjunto económico, se trata sí de un indicio, que, junto con los demás obrantes en autos evidencia la existencia del mismo.
+
+V El recurrente expresa (fs. 1441) que la declaración del testigo Martínez a fs. 947 relativa a que el actor lo habría contratado y que Alberto Grille le impartiera órdenes, no vincula a Produint S.R.L., pues Grille habría actuado en calidad de integrante de Dector S.A.
+Sin embargo, el impugnante no demostró -estando en inmejorables condiciones para hacerlo- que la vinculación del actor con Grille fue sólo a través de Dector S.A., sin que tuviera ninguna vinculación Produint S.R.L. por lo que no se verifica ninguna razón fundada que conduzca a concluir que Alberto Grille no actuara en su condición de socio de Produint S.R.L.
+Tampoco se advierte que la valoración del testimonio de Pasadore resulte contrario a las reglas de la experiencia ni del correcto entendimiento humano.
+En efecto, el recurrente admite expresamente a fs. 1443 que existió un acuerdo entre Dector S.A. y Reg S.A. para que esta última interviniera la caja de la primera; concluyendo que dicho acuerdo, probaría que eran personas jurídicas independientes. Tal conclusión no resulta razonable, pues tal como lo entendió el Tribunal, no se advierte la razón por la que una persona jurídica independiente admitiría que se intervenga su caja por otra. Este hecho, por el contrario, constituye un claro indicio de que ello obedeció a la sumisión de una (controlada) a la otra (controlante). El referido "acuerdo" revela la existencia de una única empresa unitaria, centralizadamente dirigida, constituyendo la diversidad una mera apariencia. (v. J. Dobson, "El abuso de la personalidad jurídica", p. 429, Ed. Depalma, 1991).
+Por otra parte, es llamativo que Alberto Grille, en su condición de integrante de Dector S.A., no esclareciera la situación colaborando con el Oficio en la averiguación de la verdad (arts. 5, 63 y 130 del C.G.P.), explicando las razones y las circunstancias que rodearon el referido acuerdo. En lugar de ello, se limitó a expresar a fs. 1443 vta.: "... es irrelevante lo que al sentenciante le parezca. Lo único que debe importar es que el acuerdo existió ...".
+Si bien es cierto, tal como lo señala el recurrente, que de la declaración de Pasadore no surge la intervención de Produint S.R.L., ello no impide relacionar tal circunstancia con dicha empresa, pues aceptada la vinculación entre Reg S.A. y Dector S.A., (explicable por la relación de control de la primera sobre la segunda); por empleados comunes -Zícari declaró trabajar para Reg S.A. y para Dector S.A.- y existiendo una estrecha vinculación entre Dector S.A. y Produint S.R.L. (directores y giros comerciales comunes), resulta razonable, y ajustado a las máximas de la experiencia, vincular también a Produint S.R.L. con Reg S. A.
+Por último, también constituye un indicio, el acta de conciliación ante el M.T.S.S. del 13/7/99 de donde surge que Dector S.A., Lindico S.A. y Produint S.R.L., comparecieron asistidas por el mismo letrado (Dr. Bellin) que, además, también lo hace asistiendo a Reg S.A. (v. acta ante el M.T.S.S. del 16/12/99), habiendo otorgado las referidas sociedades poder de representación al referido letrado y denunciado idéntico domicilio. Asimismo, resulta particularmente llamativo que todas las empresas formularan una declaración conjunta, y se refirieran a "la empresa".
+
+VI El recurso interpuesto por Reg S.A. se funda en la errónea aplicación del art. 32 de la Ley No. 13.246 y demás normas sobre conjunto económico en materia laboral, y en la infracción a las reglas de valoración de la prueba.
+El primer agravio, resulta de rechazo. En efecto, con relación a la configuración del conjunto económico la Corporación ha sostenido que cuando dos empresas aparentemente independientes están vinculadas en un todo complejo, pero integral, porque responden a un mismo interés, nos encontramos frente a una realidad, seguramente más económica que jurídica, la que ha sido recepcionada, aunque inorgánicamente por el derecho patrio, como lo señala la mejor doctrina nacional.
+Se trata de hacer prevalecer, por encima de las formas jurídicas, y teniendo en cuenta las especialísimas particularidades del derecho del trabajo frente al derecho común, a la realidad laboral que vive el trabajador, que, muchas veces no está en condiciones de conocer el complejo entramado de las relaciones empresariales y, actuando de buena fe, responde a quien le brinda trabajo, hecho que, por tanto, supone la atribución de personería en la materia. No se requiere, por consiguiente, para la aplicación del instituto, la prueba de fraude o dolo, exigencia propia del derecho comercial, que consagra el instituto de la inoponibilidad de la persona jurídica (art. 189 Ley No. 16.060), figura afín a la del conjunto económico pero con diferencias sustanciales en atención a los distintos bienes jurídicos tutelados, que determinan, en materia laboral, la incidencia de los principios antes mencionados (v. Sents. Nos. 330/97, 57/04 y 284/04).
+En el caso, la Sala tuvo por probado (fs. 1421) que los restantes demandados no eran independientes de Reg S.A., fundando su conclusión en la mención de las co-demandadas Lindico, Produint y Dector en la "supuesta contabilidad" de fs. 434 y en la prueba testimonial que menciona, y de la cual concluye que surge "el relacionameinto con diversas personas, que aparecen indistintamente vinculadas a las diversas empresas" (fs. 1.421/1.422).
+Precisamente, la Corte ha entendido que, si bien la prueba del conjunto económico surge de múltiples indicios que ha sistematizado la doctrina (Cf. Plá Rodríguez, Curso, t. I, Vol. 1, págs. 133 y ss.), la unidad de interés económico subyacente a las personas que formalmente aparecen como diversas, se plasma sin más exigencias, si dichas empresas utilizan, indistintamente, los servicios del trabajador (v. sent. No. 3/05). Resulta, entonces, decisiva la mención concreta del Tribunal de los testimonios de Laport que (entre otros testigos) afirmó haber trabajado para todas las empresas; de Zicari que trabajó antes para Dector S.A. y Lindico S.A. y ahora para Reg S.A., y de Esposto, a quien le pagaban por orden de "La República".
+Por tanto, y en la medida que se ha acreditado -según el juicio de la Sala- que hubo un continuo trasiego de trabajadores entre las empresas demandadas, no cabe reprochar legalmente al Tribunal la errónea aplicación del instituto "conjunto económico", lo que determina la desestimación del agravio.
+
+VII En cuanto al agravio fundado en la errónea valoración de la prueba, tampoco asiste razón al recurrente.
+Ello por cuanto, si bien se alega infracción a las reglas de valoración de la prueba (fs. 1452), no se invoca ningún error del órgano de mérito de tal magnitud que torne evidentemente incorrecta la apreciación por absurdo o arbitrariedad, determinando así la infracción a las reglas de la sana crítica (cf. Morales Molina, "Técnica de casación civil", pág. 157), según la posición de la mayoría de la Corporación. En opinión del Ministro Dr. Van Rompaey, el rechazo del agravio, debe fundarse exclusivamente en la circunstancia de que la Sala no vulneró las reglas legales de la sana crítica al valorar la prueba.
+Por tales fundamentos y las normas que se incluyeron, la Suprema Corte de Justicia,
+
+FALLA:
+
+DECLARASE INADMISIBLE EL RECURSO INTERPUESTO POR DECTOR S.A. Y MARCELO ORTEGA;
+DESESTIMANSE LOS RECURSOS INTERPUESTOS POR ALBERTO GRILLE, PRODUINT S.R.L. Y REG S.A., SIN ESPECIAL CONDENACION.
+Y EN SU OPORTUNIDAD DEVUELVANSE.
