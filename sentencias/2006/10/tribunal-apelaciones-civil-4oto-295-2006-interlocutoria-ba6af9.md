@@ -1,0 +1,35 @@
+# 295/2006 INTERLOCUTORIA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2006-10-25
+- Ficha: 2-52549/2004
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->CESION DE CREDITOS Relacion obligacional. Credito-deuda. DERECHO PROCESAL->COMPETENCIA->COMPETENCIA NACIONAL Acciones personales. Tribunal del lugar en que debe cumplirse la obligacion. DERECHO PROCESAL->COMPETENCIA->COMPETENCIA NACIONAL->FALTA DE COMPETENCIA Descriptores
+- Resumen: El Tribunal declaró la incompetencia por razón de lugar y ordenó la remisión de las actuaciones al Tribunal de la ciudad de Las Piedras que para el caso resulte competente. 22 S.A. cedió al accionante AA el crédito que tenía contra BB resultante del libramiento de título-valor sometido a ejecución, en el que se estipuló como lugar para el pago el domicilio del acreedor o el que este indicara como lugar de pago, resultando, en definitiva, que ambos lugares se ubican en Las Piedras. El art. 27 de la ley Nº 15.750 dispone que en materia de acciones personales debe conocer en forma principal el Tribunal, del lugar en que debe cumplirse la obligación. En el caso se pretende declaración de extinción hasta las sumas concurrentes por compensación de las obligaciones recíprocas; y al no resultar alterados sus componentes originales por los negocios de cesión de créditos (ya que la cesión entraña un caso de sucesión a título particular) concluye el Tribunal que el lugar de cumplimiento de la obligación provoca la incompetencia de la Sede Civil.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 295
+Montevideo, veinticinco de octubre de dos mil seis.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Juan P.Tobía Fernández
+Ministros Firmantes: Dr.Eduardo J.Turell
+Dr.Jorge T.Larrieux
+
+AUTOS: "RAINERI CABRERA WILSON JUAN C/ BIDEGAIN AUDI SERGIO Y OTROS - ACCION DECLARATIVA EXTINCIÓN DE DEUDA" -- Ficha Nº 2-52549/2004.
+VISTOS EN EL ACUERDO:
+Los agravios patrocinados por el coaccionado Bidegain (fs. 58-59) contra la Sentencia Nº 3494 de fecha 23/9/2005 recaída en los procedimientos recorridos ante el Juzgado Letrado de Primera Instancia en lo Civil de 17º Turno (fs. 56-57), se estiman contextualmente de recibo, razón por la cual, se arribará a decisión revocatoria del fallo apelado en los contenidos que se intentarán explicitar a continuación.
+Para el caso debe de verse, que por negocio de fecha 22/9/2004 (fs. 4-6) Riatel S.A. cedió al accionante Wilson Raineri el crédito que tenía contra Julio Solís resultante del libramiento el 1/7/1998 de título-valor sometido a ejecución en proceso paralelo, en el que se estipuló como lugar para el pago el domicilio del acreedor o el que este indicada como lugar de pago, resultando, en definitiva, que ambos lugares para el cumplimiento obligacional se ubican en la ciudad de Las Piedras (arts. 1465 inc. 1 y conc. C.C.; acord. ficha Nº 172-111/1999, fs. 2, 4-5, 6-8, etc.).
+Por demás, que el nombrado Julio Solís tiene la calidad de acreedor del indicado Wilson Raineri según decisiones de condena ilíquidas en la actualidad "accertadas" en las sumas líquidas correspondientes según decisiones pasadas en autoridad de cosa juzgada (acord. ficha Nº 172-649/1999, Nº 145 del 5/9/2001 complementada por Nº 5341 y 6200 del 13/9 y 12/10/2001 respectivamente a fs. 271-282, 285-286, 295; Nº 191 del 30/10/2002 a fs. 331-339; acord. ficha Nº 172-159/2003, Nº 950 del 23/12/2003 fs. 28-31), no resultando determinado en las estipulaciones negociales comprometidas (ni expresa o tácitamente) lugar del cumplimiento de la obligación (acord. ficha Nº 172-649/1999, fs. 4, 9-13) por lo que este debería determinarse según domicilio del deudor que es en la ciudad de Las Piedras (arts. 1465 inc. 3 y conc. C.C.; acord. cit., fs. 4, 9-13, 161-172, etc.); el que resultara cedido a favor de Sergio Bidegain por negocio perfeccionado el 7/1/2002 (acord. cit., fs. 341-343).
+Debe admitirse, que el art. 21 de la ley Nº 15.750 en cuanto dispone que en materia de acciones personales debe conocer en forma principal el tribunal del lugar en que debe cumplirse la obligación, contempla posibilidades de designación del lugar de cumplimiento tanto de origen convencional como de origen legal, es decir, que en ausencia de acuerdo negocial expreso sobre el lugar de pago, o tácito, por implícito según interpretación posible de las estipulaciones negociales, resulta de aplicación la norma legal subsidiaria en punto al lugar de cumplimiento de la obligación involucrada (ampliamente de la Sede Sents. Nos. 183/04, etc.).
+Y por igual, que la cesión de créditos entraña un caso de sucesión a título particular, pues opera respecto de una relación obligacional (crédito-deuda) singular, provocando una mutación que atañe exclusivamente al lado activo (crédito) del vínculo obligacional que permanece inalterado, perfeccionándose el contrato con el acuerdo de voluntades entre cedente y cesionario y la transferencia del crédito con la notificación de la cesión o la aceptación del deudor (arts. 1757, 1758, 1759 y conc. C.C.; Gamarra, Tratado, T. IV, 2da. ed., p. 185 y ss., etc.; op. cit., 4a. ed. actualizada, p. 357 y ss., etc.; de la Sede Sents. Nos. 115/98; 150/99; 197/00, etc.).
+Con tales entendimientos, cuando subespecie se pretende obtención de declaración de extinción hasta las sumas concurrentes por compensación (arts. 1499 y ss. y conc. C.C., ver fs. 8-12) de las obligaciones recíprocas supra relacionadas que debían originalmente extinguirse por operativa de la paga en el domicilio del acreedor en el primer caso y del deudor en el otro ambos ubicados en la ciudad de Las Piedras (arts. 1448, 1465 inc. 1 y 3 C.C.), al no resultar alterados sus componentes originales por los negocios de cesión de créditos señalados, debe de concluirse que el lugar de cumplimiento de la obligación ex-art. 21 texto citado (por disposición convencional y legal) provoque la incompetencia de la sede de primer grado para conocer en los presentes procedimientos.
+No existen méritos para la imposición de especiales sanciones procesales en el grado (arts. 688 C.C.; 56, 57 C.G.P.).
+Por los fundamentos expuestos, disposiciones enunciadas y aplicables, el Tribunal FALLA:
+Revocando la sentencia apelada y en su mérito, amparando la excepción de incompetencia por razón de lugar movilizada (fs. 18-24) y ordenando la remisión de las actuaciones al Tribunal de la ciudad de Las Piedras que para el caso resulte competente previa observancia de las formalidades de estilo, sin especiales condenaciones procesales.
+Oportunamente, devuélvanse.
