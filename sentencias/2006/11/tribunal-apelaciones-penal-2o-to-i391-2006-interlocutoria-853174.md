@@ -1,0 +1,43 @@
+# i391/2006 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2006-11-08
+- Ficha: 273-10234/2003
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. William CORUJO GUARDIA Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->PRESUMARIO->FACULTADES->DEFENSOR Descriptores
+- Resumen: En este grado, se anuló la sentencia, que no hizo lugar a la demanda incidental, en la que se reclamaba que la declaración de la indagada se le recibiera asistida de Abogado Defensor. Se aplicó el art 113 del Código del Proceso Penal.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTA:
+Para sentencia interlocutoria de segunda instancia esta causa "AA denuncia.- BB.-Antecedetnes. Ficha 273-10234/2003, venida a conocimiento del Colegiado en mérito a los recursos de reposición, apelación y nulidad , en subsidio, interpuestos por el Señor Fiscal Letrado Departamental de 2do turno de Lavalleja, contra la resolución número 657 del 22 de junio de 2.005 dictada por el Señor Juez Letrado de Primera Instancia de Lavalleja de Primer Turno, Dr.Nelson Dos Santos, con intervención de la Señora Defensora, Dra. XX.-
+RESULTANDO:
+1.-Por la referida decisión no se hizo lugar a la demanda incidental en la que se reclamaba que la declaración de la indagada se le recibiera asistida de abogado Defensor y no como a fs. 17-18 donde aquélla declaró "no tengo abogado y quiero declarar sola".-
+2.- Se adujo , en síntesis, los siguientes agravios: a) la declaración de la indagada se recibió sin las garantías del art. 113 CP.P. es decir, sin respetar, las garantías del debido proceso; b) el art. 113 ha derogado al art. 78 del C.P.P. y, en parte, al art. 126 C.P.P. pues a partir del nuevo artículo, no habrá más ratificación pues toda declaración será en presencia del Defensor; c) corresponde declarar, de oficio, la nulidad; d) solicita que se reciba integramente su pretensión.-
+3.- Corrido traslado a la Defensa expresó: a) no se aprecia cuál ha sido el daño procesal ya que se le intimó la designación de defensor de oficio; b) el art. 113 del C.P.P. no hace alusión alguna al art. 126 del citado cuerpo normativo; c) se encuentra en vigor el art. 75 inc. 2 del C.P.P.;d) solicita que se mantenga la decisión atacada.-
+4.- Por auto número 1083 el Señor Juez no hizo lugar al recurso de reposición franqueándose los recursos de apelación y nulidad.-
+5.- Recibidos los autos por la Sala, se citó a las partes para resolución, la que se acordó en forma legal.-
+CONSIDERANDO:
+1.- El artículo 113 del Código del Proceso Penal "no es un Código" empero tampoco es un artículo cuya aplicación se limita a su texto.-
+Ha modificado y derogado normas del propio Código, no sólo la prevista en el artículo 78 del C.P.P. sino la del propio artículo 75 inc. 2: la declaración de la persona " conducida o citada a una sede judicial como indagada....antes de tomarle la primera declaración se le intimará la designación de un defensor que lo patrocine y si no lo hiciere se designará defensor de oficio": se trata de una norma de orden publico, indisponible, cuya inobservancias acarrea, inexorablemente, disminución de las garantías del justiciable y, por ende, la nulidad absoluta (art. 101.3 C.P.P.).- Ello es independiente, y por ello ha sido derogado tácitamente, que existan tres abogados en el lugar del juicio: no existe lugar del país (para ser gráfico: si el único Juez Letrado en materia penal tuviera su sede en Montevideo y el crimen se comete en la villa más alejada del interior de la República, en 24 horas el Juez y el Señor Defensor llegarían al lugar o, en su caso, el imputado sería trasladado dentro del plazo constitucional a Montevideo, y donde no puede trasladarse en abogado Defensor para cumplir sus obligaciones funcionales ni tiene por qué el justiciable soportar la carga de declarar sin asistencia letrada, siendo el Estado quien deba soportar su responsabilidad.-
+El artículo 75 inc.2 está derogado.-
+Y disminuye las garantías porque no podrá comunicarse -con la expresa salvedad que el Sr. Ministro Dr. Gómez Tedeschi fundó discordia en el sentido que la incomunicación puede disponerse si la urgencia y necesidades de la instrucción así lo requieren -con su abogado, ni ser asesorado acerca de la prueba de cargo, ni si debe guardar silencio, etc, en clara mengua de sus garantías (art. 101 nal.3 C.P.P.).
+En efecto.-
+El artículo 113 ha ampliado y absorbido al artículo 126 del C.P.P. quedando derogado la expresión "si el indagado lo solicitase" ya que el art. 113 C.P.P. es imperativo.-
+Pero además es un derecho que no es consagra para "el Defensor" sino para el justiciable tal como lo consagra la Constitución de la República (arts. 7, 8, 10, 12, 15, 16, 17, 20, 21, 22, 23, 72, 332).-
+En función de los intereses de la parte sustancial el Defensor debe controlar las "pretensiones" y las "decisiones judiciales" (art. 79 C.P.P.) y esta nueva norma lo extiende esta , a los artículos 115 y 134.-
+Por ello tendrá ( al igual que el indagado) acceso al expediente durante todo el desarrollo del presumario salvo resolución fundada (interlocutoria) del Juez basada en la posible frustración de pruebas a diligenciar (y no otro fundamento).- (Permítaseme una disgresión estrictamente personal y que ha sido la posición junto al Señor Ministro Dr. José Balcaldi Tesaruo de la posición de la Sala, con la extensa discordia del Dr. Señor Ministro Dr. Alfredo Gómez Tedeschi.- Efectivamente , a nuestro modesto entender, la vía impugnativa es viable, por pieza separada y en vía incidental.-La indefensión- como el presente caso- y consecuente violación de las garantías del debido proceso autoriza esta vía para declarar la nulidad en la primera y más inmediata oportunidad que se disponga (art. 297 C.P.P.).- Así el artículo 103 del C.P.P. establece: "Los actos procesales irregulares podrán ser invalidados proponiendo demanda incidental, de acuerdo con lo dispuesto en este capítulo y en los artículos 299 y siguientes o deduciendo el correspondiente recurso.- El incidente debe promoverse dentro de los cinco (5) días de conocido el acto irregular".- En tanto el artículo 299 edicta: "Los actos procesales irregulares pueden invalidarse mediante demanda incidental de anulación, de acuerdo con lo dispuesto en el precedente capítulo".- Porque en un proceso (art. 113 C.P.P.) el principio es la recurribilidad.-
+En el año 1980 (R.U.D.P.Nº1- 1980) el actual decano de la Facultad de Derecho, Prof.Abal Oliú, analizaba el C.P.C (en tanto el C.P.P. era la norma procesal posterior) y acudía a estas normas del proceso penal para integrar un vacío legal que deben colmarse con las disposiciones procesales que reciban una situación análoga, esto es, con las previsiones contenidas en los artículos 299 a 301 y 103 del C.P.P.-
+De negarse este criterio se estaría olvidando los presumarios ("largos") reservados, y sustanciales durante un año, sin designación de Defensor, ¿ se negaría la posibilidad de atacar por el Ministerio Pública, vía incidental, por nulidad esas actuaciones? ¿ Se debería perder n año para declararla?
+Es por ello que, de manera alguna, a nuestro juicio es el incidente una vía muerta sino un torrente de agua viva donde la nulidad (por más que se dicte el procesamiento, mientras se sustancia aquél) será el norte que le de sentido y razón e ser).- Y lo será sin efecto suspensivo (art. 297 y 132 C.P.P.).-
+Por otra parte no basta, a nuestro juicio, con que formalmente se designe el Defensor, o se le comunique por cualquier medio eficaz su designación (ello salvará la responsabilidad funcional) sino que debe estar presente en la declaración de su defendido no sólo por la nulidad sino por la eventual responsabilidad funcional en la que puede incurrir.-
+Por ello el art. 113 C.P.P. cobra relieve para la constitución de domicilio del Defensor, porque salvo aquellas que están, por resolución fundada, comprendidas por la reserva, deberá notificársele aquél cada medida instructoria que se lleve a cabo.-
+Hechas estas puntualizaciones sólo cabe anular la decisión 657 del 22 de junio de 2.005.-
+2.- Por los fundamentos expuestos el Tribunal,
+RESUELVE:
+Anúlase la interlocutoria 657 del 22 de junio de 2.005, así como la declaración de fs. 17-18 debiendo declarar la Sra. BB en presencia de su abogado Defensor.-
+Y devuélvase.
