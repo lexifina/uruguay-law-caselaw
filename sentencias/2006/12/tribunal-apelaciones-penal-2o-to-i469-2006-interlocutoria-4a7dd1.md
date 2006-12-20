@@ -1,0 +1,45 @@
+# i469/2006 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2006-12-20
+- Ficha: 98-10138/2003
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->PRUEBA->VALORACION Descriptores
+- Resumen: El Tribunal resuelve, hacer lugar al pedido de la Defensa, en cuanto a la posibilidad de producir prueba, lo que se vincula directamente al debido proceso, la legislación procesal penal, no establece otro límite ala recepción de prueba que la de la licitud del medio que se ofrece.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS y CONSIDERANDO:
+Que, sobre el tema probatorio en el proceso penal, y, en especial, en el plenario, este Tribunal ya ha expuesto su opinión, en diversas oportunidades.
+A la luz de la discusión planteada, no corresponde otra cosa que reiterar esos conceptos que, plásticamente, resultan aplicables a la especie que nos ocupa.
+"...La posibilidad de producir prueba conforme a lo que la Defensa estima más convenientes para su patrocinado, es una cuestión medular en cualquier proceso, y primordialmente en el proceso penal, vistos los valores en juego.
+Es cuestión que atañe directamente al debido proceso y, valga el juego de palabras, alude a los requisitos mínimos que debe reunir un proceso para ser el debido, para no transformarse en una parodia procedimental.
+El procesado no sólo tiene derecho a ser oído por un juez im- parcial, sino a ser oído en condiciones de igualdad que el acusador, y a producir prueba de descargo.
+Derecho a ser oído y a producir prueba, no son sino aspectos del derecho de defensa, y constituyen el contenido mínimo, el piso, de tal derecho.
+La legislación procesal penal, en general, y, en particular en esta etapa procesal, no establece otro límite a la recepción de prueba que la de la licitud del medio que se ofrece, tal como lo preceptúa el artículo 173 del Código del Proceso Penal.
+Si se repara en el texto del artículo 241 del Código del Proceso Penal se advertirá que la intención del legislador fue amparar al procesado y su espíritu estuvo presidido por la amplitud y no por la restricción probatoria, lo que dejó claramente consignado en la historia de la sanción de la norma.
+En el informe de la Comisión de Constitución y Legislación del Consejo de Estado, se lee: "....La defensa en juicio no puede restringirse a la simple contestación de la acusación, es decir, a responder la pretensión penal ejercitada por el Ministerio Público [so lución inicial proyectada y que el Consejo de Estado modificó].
+La defensa en juicio supone, también e indisolublemente, la po sibilidad de pedir la producción de aquella prueba que, eventualmente, sea idónea para destruir, para retacear o para acotar los presupuestos de hecho sobre los que se apoya la demanda del Fiscal. Con otras palabras, la "forma de proceso" que debe preceder a la " sentencia legal" como requisito esencial para la imposición de la pena, no se agota -es más aún, no puede agotarse- en el mero planteo de la contienda. Requiere, además, que se conceda la oportunidad razonable de probar, positiva o negativamente y, en el primer caso, en grado de certeza, los hechos sobre los cuales debe construirse la decisión judicial....
+Contrariamente a lo que parece inferirse de la iniciativa, eso no se consigue con la facultad de pedir prueba en la ampliación del sumario. Recién después de conocida la acusación, la defensa podrá conocer los exactos alcances y límites de la pretensión del Ministerio Público.....Y recién entonces, también, el Defensor estará en condiciones de apreciar si con la prueba acumulada en la instrucción se encuentra en situación hábil para responderla o si, por el contrario, tiene la necesidad de producir otros medios en apoyo de su eventual antítesis.
+Este razonamiento, que no parece necesario desarrollar en extenso, pone de manifiesto que la posibilidad de producir prueba en el plenario, sobre todo por parte de la defensa del imputado, es de la misma esencia del proceso penal y, por lo tanto, es insuprimible..." (parágrafo 28, del referido informe, en Código anotado por el Doctor Jaime GREIF, págs. 32 y 33).
+Tan son las cosas de esta manera, que el inciso final del artículo 241, "...en lo demás...", se remite a lo preceptuado por los artículos 168 a 171 (Titulo III, Capítulo II), y, artículos 172 a 232 (Titulo IV del Libro III), de cuya remisión surge dos importan tes conclusiones.
+Una, la ya adelantada, sólo no es admisible, la prueba ilícita (artículo 173); y, la segunda, surge del texto del artículo 168 del Código del Proceso Penal.
+La referida norma, al igual que el viejo C.P.C. (artículo 334) admite la posibilidad del otorgamiento de un período de prueba extraordinario.
+Solamente, a texto expreso, y para este período extraordinario, se faculta al Juez a denegar el diligenciamiento de prueba si la "...considerare que no es admisible o útil para el mejor esclarecimiento del hecho...".
+Es decir, para los períodos ordinarios de prueba, y el del plenario lo es, el Juez carece de dicha facultad; porque, lo que se quiso por el legislador (como se vio) es que, reinara el principio de libertad de los medios probatorios.
+Y, en realidad, los inmensos poderes inquisitivos conferidos al Juez en presumario y sumario, deben equilibrarse con el principio de libertad de medios probatorios concedidos a la Defensa en plenario, por la razón anotada supra: debido proceso y proceso debido.
+Esta solución, por lo demás, tampoco era novedosa para la época, como tampoco lo es, la consagrada en el Código General del Proceso aunque, su léxico más acorde con los tiempos que corren, pudiera indicar lo contrario.
+Hace casi cien años, en 1914, el "Catedrático de Procedimientos Judiciales en la Facultad de Derecho", Doctor RAFAEL GALLINAL, escribía: "...Sólo examinando o analizando la prueba en conjunto, después de haberse producido. es que puede apreciarse con exactitud y certeza, si una prueba es no pertinente; por lo que es imposible y hasta peligroso que el juez resuelva aisladamente sobre la pertinencia de una prueba, con la agravante de que el pleito sería resuelto por partes y sin conocimiento perfecto del rol que en el juicio podría desempeñar la prueba materia de discusión.
+Por estas razones es que el Código no ha querido confiar a los jueces la facultad grave de rechazar las pruebas que estimen improcedentes o inútiles......
+Por último, la impertinencia de la prueba sólo puede ser juzgada al dictar sentencia : es la única oportunidad legal en al que el juez hará mérito de cada una de las partes pertinentes fijadas en la discusión. Si el juez aprecia antes de esa oportunidad la prueba, prejuzga o resuelve, por partes, el pleito, como antes lo hemos dicho.
+Es imposible o muy difícil formar criterio exacto sobre si una prueba aislada, separada del conjunto general que debe formar con las demás, es o no pertinente o eficaz para la justificación de que se trata. Sólo el abogado que ha formado su plan y que está en todos los secretos del asunto, se encuentra en condiciones de conocer la importancia de la prueba que se ofrece. El adversario en su alegato de bien probado y el juez en su fallo, pueden recién apreciar en conjunto la prueba rendida y desechar la inútil..." (Estudios sobre el Código de Procedimiento Civil, volumen: De las pruebas, pág. 85 y ss.).
+Por consecuencia, es muy claro, a la luz de lo que viene de exponerse, que la Sala ampara el derecho de la Defensa a producir la prueba que, a juicio del Defensor, mejor protege los derechos del justiciable.
+Pero, en autos, se presenta un escollo insalvable para acceder a lo peticionado en los ordinales 6º y 7º literal B) del escrito de fs. 394 y ss.
+En efecto, aunque se esgrimieron razones que la Sala no comparte, no puede soslayarse que las mismas peticiones ya se presentaron y fueron desestimadas por el Señor Juez a quo, a fs. 357 y 364; por lo que, como señala en su voto el Señor Ministro, Doctor José Balcaldi, "...precluyó la oportunidad procesal de obtener el diligenciamiento de la prueba que fuera rechazada....".
+En cuanto a la restante prueba, cuya negativa al diligenciamiento movilizó la impugnación: ordinal 7º literal A y ordinal 8º de fs. 395, conforme a lo expresado supra, la Sala no vislumbra fundamento alguno para desestimar el petitorio de la Defensa.
+Por los fundamentos expuestos, el Tribunal, RESUELVE: Revocar la providencia Nº 01069, en la parte objeto de impugnación, y en cuanto desestima el diligenciamiento de las pruebas solicitadas en el ordinal 7º literal A) y ordinal 8º (fs. 395), y, en su mérito, ordenando el diligenciamiento de las mismas.
+Y devuélvase.-
