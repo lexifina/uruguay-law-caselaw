@@ -1,0 +1,59 @@
+# 47/2007 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2007-02-07
+- Ficha: 2-14479/2004
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->RESOLUCIONES->PROVIDENCIAS APELABLES EN LA ACCION DE AMPARO->SENTENCIA DEFINITIVA EN ACCION DE AMPARO Descriptores
+- Resumen: Acción de amparo, acto administrativo denegada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia Nº47 Montevideo, 16 de Febrero de 2007
+VISTOS EN EL ACUERDO:
+Los autos caratulados "Ferreira Diaz, Noel Sabino y Larrosa Moreno, Alcides Ricardo c/ Jefatura de Policía de Lavalleja y Rodriguez Rodriguez, Daniel. Ac ción de Amparo" (F.Nº274/330/06) venidos en conocimiento de este Tribunal en mérito al recurso de apelación inter puesto contra la sentencia Nº 1 de 2 de enero de 2007 dic tada por la Sra. Juez Letrado de Primera Instancia de La-valleja de 2º Turno (Subrogante), Dra. Analía García Obregón, y,
+CONSIDERANDO:
+I.- Motiva las presentes actuaciones confor me argumentación de quienes la promueven -Noel Sabino Fe rreira Diaz por sí y conjuntamente con Alcides Ricardo La rrosa Moreno, ambos en representación de la Asociación de Funcionarios Policiales de Lavalleja en sus calidades de Presidente y Secretario- la circunstancia de que desempe ñándose Ferreira Diaz como funcionario policial bajo las órdenes del SubComisario Daniel Rodríguez Rodríguez, fue objeto de una sanción consistente en dos días de arresto simple en razón de que habría usufructuado su último des canso semanal sin haber notificado de ello a sus superio res inmediatos.
+La sanción disfraza una animadversión per sonal del SubComisario hacia el compareciente Ferreira Diaz enmarcándose en un entorno de persecución y discrimi nación que se viene padeciendo desde tiempo atrás y no tiene otro fundamento excepto su destacada actividad como dirigente sindical.
+Para agravar aún más la situación, el accio nante fue citado a concurrir a la Dirección de Seguridad de Jefatura de Policía de Lavalleja, donde por parte del Comisario Inspector Gonzalo Rodríguez se le notificó en forma verbal que en vista del enfrentamiento existente y "a fin de evitar males mayores" se le ordenaba cambio de destino, pasando a desempeñarse en la oficina de cómputos de Jefatura.
+Esta decisión intempestiva y absolutamente unilateral de trasladado constituye al entender del mismo un elemento violatorio más a sus derechos como trabaja- dor, ya que: a) por una parte se está ignorando su volun tad expresa de permanecer en el Grupo Especial Ejecutivo al que pertenece (voluntad que ha sido manifestada al Di rector de Seguridad en forma expresa y en reiteradas opor tunidades) y se lo desplaza a una función administrativa, constituyendo pues una doble sanción; y b) por otra par te, teniendo en cuenta que la persecución sindical sufri da se ha denunciado insistentemente ante la Jefatura de Policía de Lavalleja sin que el Comando de la misma haya aplicado ningún tipo de sanción disciplinaria contra el SubComisario Rodriguez a causa de su flagrante violación a la ley, y tomando en cambio medidas contra el denun- ciante como el traslado mencionado, únicamente cabe inter pretar que la propia Jefatura se está haciendo cómplice con sus decisiones de dicha ilegalidad y por tanto co-rresponde se la incluya como demandada en la presente ac ción en forma conjunta con el Oficial directamente respon sable de la sanción.
+Atento a lo que viene de relatarse, estima el accionante que su caso se encuadra dentro de lo pre ceptuado por los arts. 10 inciso segundo literal B) y 2 numeral 2) literal A) de la ley 17.940, por lo que proce de otorgarle la tutela especial allí dispuesta y aplicar "el procedimiento y los plazos establecidos para la ac-ción de amparo (artículos 4 a 10 de la ley 16.011 de 19 de diciembre de 1988), con independencia de la existencia de otros medios jurídicos de protección".
+En el petitorio de la demanda se solicita:
+1) En carácter de medida provisional y al amparo de lo dispuesto por el art. 7 de la ley 16.011, se disponga en forma inmediata el cese de la resolución que dispuso el arresto, devolviendo la libertad al accionan te.
+2) En definitiva, se falle decretando la nu lidad de la sanción impuesta y en su mérito decretando el cese inmediato de la misma así como el retiro de la ano tación respectiva en la foja de servicios del actor, sin perjuicio de las acciones indemnizatorias de carácter pe-cuniario que pudieren corresponder.
+3) Se exhorte asimismo a la parte demandada a no persistir en las actitudes discriminatorias denun-ciadas así como a no tomar ningún tipo de represalia con-tra el suscripto derivada directa o indirectamente del ejercicio de la presente acción (incluyendo sanciones in-fundadas, traslados involuntarios o cualquier otra forma de discriminación o perjuicio al accionante, tanto en su función policial como en su actividad gremial).
+II.- La Sra. Juez "aquo" desestimó la de-manda expresando en lo medular, que para el acogimiento de la pretensión objeto de estudio, debe existir una prue ba clara, inequívoca, de que tanto la sanción como el traslado impuesto, obedeció a un ilícito de la demandada, extremo éste que en la especie no acontece; existe la Ley Orgánica Policial que habilita a la demandada a imponer la sanción de autos así como disponer el traslado cuya anulación se solicita.
+III.- Entiende la Sala que la decisión de primer grado enjuiciada corresponde sea ratificada en la presente instancia.
+1.- Se señala en la apelación que no se es-tá accionando en el ámbito de la ley Nº 16.011 de 19 de Diciembre de 1988 sino, en el de la ley Nº 17.940 de 2 de enero de 2006.
+Y bien.
+En el espacio normativo en el que el accio namiento deducido se entiende fundar, doctrinariamente se ha analizado su aplicabilidad contra el Estado.
+En efecto.
+Se pregunta GARMENDIA ARIGON si la ley Nº 17.940 se aplica al Estado, y en tal sentido, teniéndose en cuenta que sublite el accionante refiere a la regulari dad jurídica de un acto administrativo, el mentado autor nos dice:
+A) En el plano sustantivo, parece claro que la declaración de nulidad absoluta de todo acto discrimi- natorio sindical, alcanza también a la actividad desarro llada por el Estado, pues este último no fue excluido del ámbito de la ley Nº 17.940, ni tampoco queda fuera de las normas a las que se remite el art. 1 de aquella (art. 57 de la Constitución, art. 1 del CIT Nº 98 y art. 9, lits. A y B de la Declaración Sociolaboral del Mercosur).
+Esto significa que si alguna autoridad esta tal incurriera en conductas discriminatorias tendientes a menoscabar la libertad sindical de un funcionario en rela ción con el empleo o con el acceso al mismo (hipótesis del primer inciso del art. 1 de la ley Nº 17.940), las mismas resultarían absolutamente nulas, por efecto de la declaración legal.
+Y si bien podría pensarse que la estabili dad de la que gozan los funcionarios públicos disminuye la trascendencia que puede tener la conclusión consisten- te en la aplicabilidad a su respecto de las disposiciones consagradas en la ley Nº 17.940, cabe recordar que esta ley no solamente protege contra el despido antisindical, sino contra toda discriminación, que desde luego, podría manifestarse a través de mecanismos o medidas persecuto- rias diferentes del despido (como sanciones, retrograda- ciones, traslados y otras similares) respecto de las que los funcionarios públicos no se encuentran inmunizados.
+B) En el plano procesal y jurisdiccional y en relación a la hipótesis en que la discriminación ten diente a menoscabar la libertad sindical del funcionario, estuviera consagrada en un acto administrativo, el mismo sería absolutamente nulo, pero la vía procesal que debe ría ensayarse para obtener la declaración de nulidad ne cesariamente tendría que ser la que está prevista en la Sección XVII de la Constitución de la República.
+Esto significa que con carácter previo a la promoción de la demanda anulatoria, sería necesario que el afectado por el acto administrativo antisindical agota ra la vía administrativa mediante los recursos correspon- dientes (art. 319 de la Constitución).
+No es difícil advertir que esta exigencia representa un serio condicionamiento para la efectiva tu tela de la libertad sindical lesionada mediante el acto administrativo y su presencia en el texto constitucional representa un problema.
+Sin embargo, su consagración en el texto constitucional no deja lugar a dudas respecto a su predo-minio con relación al texto legal.
+Pero además de que es necesario agotar pre-viamente la vía administrativa mediante los recursos co-rrespondientes, también debe tenerse presente que cuando la pretensión que habrá de promoverse tenga por objeto la anulación de un acto administrativo (por ser éste el que contiene la discriminación antisindical), será el Tri bunal de lo Contencioso Administrativo el órgano jurisdic cional competente para entender en su dilucidación. Esta atribución constitucional de competencia al TCA, hace ina plicable la norma del art. 3, lit. D) de la ley Nº 17.940 (que atribuye competencia para entender en los pro cesos reglamentados por la ley, a "los tribunales que, en su respectiva jurisdicción, entiendan en materia labo-ral").
+Entonces, cuando lo que deba promoverse sea la demanda de nulidad de un acto administrativo, por es-tar contenida en el mismo la discriminación antisindical, el funcionario afectado deberá agotar la vía administra tiva mediante los recursos correspondientes y una vez ob tenido un acto administrativo definitivo, la demanda de-berá presentarse ante el TCA, por ser éste el órgano que por atribución constitucional posee competencia privativa para entender en la anulación de actos administrativos (ampliamente, Algunas preguntas y otras tantas (Tentati- vas de) respuestas sobre la ley Nº 17.940 en XVII JORNA DAS URUGUAYAS DE DERECHO DEL TRABAJO Y DE LA SEGURIDAD SO CIAL, Vol. 1, FCU. 2006, pág. 49 a 53).
+2.- Fuera de lo señalado, es de coincidir con la sentenciante "aquo" que no se constata infolios que la actuación de la parte demandada en momento alguno fuere susceptible de calificarse discriminatoria en aten-ción a los posibles fueros sindicales que el accionante pudiere ostentar.
+Adviértase que el testigo García Agriela ma nifiesta que si no se solicita descanso es habitual la sanción (fs. 70); que pese a estar asociado al Sindicato no se ha sentido perseguido por ello; que la sanción im puesta por el SubComisario Rodríguez es normal; otros fun cionarios policiales han recibido este tipo de sanción; el traslado de Ferreira si bien le sorprendió al declaran te lo califica de normal; no escuchó al SubComisario Rodriguez pronunciarse ni a favor ni en contra del Sin-dicato (fs. 71).
+El testigo Vega Gonzalez no emite juicio so bre la sanción impuesta; se ha aplicado en otros casos; no ha constatado que Ferreira fuere presionado por su ac-tividad sindical ni tampoco el testigo escuchó al SubCo-misario Rodriguez pronunciarse ni a favor ni en contra del Sindicato (fs. 74 y 75).
+IV.- Corresponde emitir pronunciamiento con firmatorio del recurrido entendiéndose no mediar mérito para condena causídica.
+Es por lo expuesto, que el Tribunal,
+FALLA: Confírmase la sentencia recurrida sin condena procesal y devuélvase.
+
+Dr. Elías M. Piatniza Altman.
+Ministro.
+
+Dr. Roberto Hugo Molinari. Dra. Estela Gómez Franco.
+Ministro. Ministro.
+
+Esc. Rodolfo Benzano López
+Secretario Letrado.
