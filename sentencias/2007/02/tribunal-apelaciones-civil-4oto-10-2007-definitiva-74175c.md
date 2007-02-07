@@ -1,0 +1,52 @@
+# 10/2007 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2007-02-07
+- Ficha: 37-251/2000
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD PROFESIONAL DEL MEDIC0->RESPONSABILIDAD CONTRACTUAL MEDICA->ELEMENTOS->CULPA MEDICA DERECHO CIVIL->RESPONSABILIDAD PROFESIONAL DEL MEDIC0->RESPONSABILIDAD CONTRACTUAL MEDICA->ELEMENTOS->PRUEBA->VALORACION DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL->PRUEBA->MEDIOS DE PRUEBA->PERITAJE / TESTIGOS TECNICOS DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->CARGA DE LA PRUEBA EN LA RESPONSABILIDAD CONTRACTUAL->PRUEBA DEL NEXO CAUSAL Descriptores
+- Resumen: El Tribunal confirma la sentencia impugnada, sin sanciones procesales en el grado. En 1a. instancia se desestimó la demanda promovida por la actora para el cobro de daño extrapatrimonial o moral en cuanto el resultado negativo de la intervención quirúrgica con excimer láser en el ojo derecho no corresponde a actuación culposa de profesional.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 10
+Montevideo, siete de febrero de dos mil siete.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "MARTINEZ SANSONE GABRIELA C/ MEERHOFF ENRIQUE Y OTRA - COBRO DE PESOS POR RESPONSABILIDAD CONTRACTUAL" -- Ficha Nº 37-251/2000.
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por la parte actora contra la Sentencia Nº 47 de 21 de abril de 2006 por la que el Sr. Juez Subrogante en el Juzgado Letrado de Primera Instancia en lo Civil de 17º Turno - Dr. Alejandro Recarey - desestimó la demanda sin imposición de sanciones procesales (fs. 468- 478).
+II) Sostuvo que la sentencia le agravia porque se ha acreditado en autos la carencia de una información clara y completa en lenguaje suficiente y adecuado sobre las maniobras de la operación a una paciente que no se encontraba en situación normal; porque según la pericia practicada en autos la paciente sufrió una lesión - no importa su magnitud - y ha quedado acreditado que el demandado no tomó las medidas de prevención y precaución necesarias para evitar el riesgo.
+Destacó que el profesional declaró que operó a insistencia de la paciente, lo que significa un apartamiento de los patrones de conducta médica y que su conducta en el proceso fue pasiva y pese a que se encuentra en mejor posición no produjo prueba alguna para acreditar haber actuado con diligencia, prudencia y pleno conocimiento de las cosas.
+Solicitó la revocatoria de la sentencia en su lugar el amparo de la pretensión (fs. 480 - 482 vto.)
+III) La contraria evacuó el traslado abogando por la confirmatoria (fs. 486 - 491) y franqueado el recurso se remitieron los autos a conocimiento de la sede (fs. 492 y ss.). Asumida competencia, previo pasaje a estudio, se acordó el dictado de decisión anticipada (fs. 495 - 498).
+IV)En la demanda se pretendió la responsabilidad contractual del oftalmólogo por incumplimiento de la obligación de medios en la intervención practicada con excimer láser en el ojo derecho (fs. 56 - 62). Se afirmó la incursión en error inexcusable por parte del profesional que no adoptó las medidas necesarias para evitar el riesgo de una ablación excéntrica de la córnea de su ojo derecho (Hechos, Nal. 5 en fs. 56 vto., Fundamentos ..., Nal. 5 en fs. 57 vto. in fine - 58), específicamente sedación, anestesia, inmovilización de la cabeza, de los ojos, sin perjuicio de que la paciente le avisara en reiteradas veces que "no veía el punto verde" (Nal. 7 en fs. 58 a vto.).
+El objeto del proceso se fijó en genéricos términos de "responsabilidad contractual derivada de mala praxis médica" que hace opinable se hubieran incluido los extremos antedichos dentro del objeto del proceso y ambienta la incursión en cuestiones inicialmente ajenas a las propuestas por las partes (ampliación del informe pericial en audiencia - fs. 334 y ss. -, declaraciones de C. Solís en fs. 370 y ss.).
+V) En valoración unitaria y racional del material incorporado debe llegarse a la conclusión de que la actora no se desembarazó de la carga probatoria que la gravaba (arts. 137, 139 C.G.P.), específicamente en cuando debía acreditar- conforme a su acto de proposición - que la ablación excéntrica de la córnea está conectada con el incumplimiento de obligación de medios del accionado en la preparación de la paciente y según se habilitara con posterioridad por inadecuada implementación de la técnica laser.
+Pacientes sometidas a idéntica operación (C. Poulsen en fs. 352 y ss., M. Lagorio en fs. 355 y ss., D. Charletto en fs. 356 y ss.) y una instrumentista que se desempeña en Clínica del Parque declararon, en términos genéricos, acerca de la preparación que se brinda en forma previa a la intervención.
+Ese mismo asesoramiento fue prestado a G. Martínez según el material documental que acompañó la demanda (fs. 45 - 46). La propia declaración de parte actora (fs. 380 in fine - 381, 381 in fine - 382) descarta la posibilidad de una intervención sin preparación adecuada de la paciente, obsérvese que afirmó "yo tuve dos años de consulta con él porque soy precavida para todo" (fs. 382) y en la descripción del episodio en el que habría dado cuenta al Dr. Meerhoff "que no veía el círculo rojo, yo le dije que veía la mancha blanca, que no veía lo que me había indicado la enfermera en el repartido ..." (fs. 381) queda de manifiesto que había captado la información entregada.
+En forma concordante y en relación a indicaciones y prevenciones posteriores obra el testimonio de I. Leila en su calidad de enfermera asistente del Dr. Meerhoff en oportunidad de la intervención practicada a G. Martínez (fs. 358 - 360).
+Y lejos de considerarse inadecuada la intervención del profesional que en principio no quería hacer la cirugía, su decisión posterior habla de la decisión de la paciente, de la preparación necesaria y del convencimiento del profesional de que la hoy actora estaba en condiciones de observar la conducta reclamada (fs. 362 - 365, 377 - 384).
+Conclusión que se refuerza con la opinión del perito designado en autos sobre la suficiencia de la información entregada (fs. 344 in fine - 345).
+VI)Tampoco resulta acreditado que el oftalmólogo cometiera errores en la utilización de la tecnología laser
+Si bien el perito designado en autos informó que la dificultad de visión de la actora "se debe a un astigmatismo irregular, a un descentrado leve y a una regresión de la miopía" (fs. 28) y sobre el extremo se extiende y ratifica en oportunidad de la audiencia complementaria (fs. 334 y ss.) afirmando que el astigmatismo irregular tiene origen en la cicatrización inadecuada que es endógena y que la regresión de la miopía es un fenómeno posible (fs. 336, 336, 337, 339, 341, 345) y que la descentración solo tendría consecuencias menores (fs. 340, 341) lo que teóricamente beneficiaría la posición del demandado, éste niega que el astigmatismo tenga origen en la cicatrización inadecuada, que en su criterio no existió, y lo ubica en la descentración de la ablación (fs. 363) lo que impone el análisis de su origen.
+Sobre la descentración se afirmó en la pericia "que el descentrado leve ... puede ocurrir por la intervención quirúrgica" (fs. 336) aunque "es difícil que se talle la córnea en forma descentrada ..." (fs. 340) ... "puede darse porque el paciente no haya mirado, que haya movido el ojo y el médico no se haya dado cuenta, o que el médico no haya centrado bien el láser" (fs. 341) y "Yo pienso que no hubo error grosero del médico en su actuar" (fs. 345).
+No se precisa en la pericia cual de las posibles hipótesis pudo haber generado la descentración.
+Pero debe descartarse aquella que describe la actora en declaración de parte en el sentido de haber advertido al profesional "que no veía el círculo rojo, yo le dije que veía la mancha blanca, que no veía lo que me había indicado la enfermera en el repartido ..." (fs. 381), rechazada por la contraria en igual acto procesal (fs. 381) porque tal situación resulta, más que distinta, esencialmente contradictoria de la postulada en la demanda y debe ser rechazada.
+Y en estas circunstancias cobra particular relevancia las explicaciones brindadas por el demandado en audiencia sobre posibilidad de errónea fijación de la mirada por la paciente de forma que el aparato "lo toma como centro visual y hace la ablación y esto es lo que pasó, porque la paciente no miró la luz de fijación y el aparato hizo la ablación descentrada ..." (fs. 362 y ss., específicamente en fs. 363).
+Por demás es difícil interpretar a contrario sensu la expresión "no hubo error grosero del médico en su actuar" para concluir que existió otro tipo de error en la gestión, porque no se reclamó más precisión del giro tanto en la posibilidad de albergar otras implicancias como en el de conectarla con alguna de las hipótesis posibles para una correcta valoración del término.
+Y en definitiva el perito admite que el descentrado leve puede ocurrir en la intervención.
+En criterio reiterado de la Sala, el acto médico generador de responsabilidad por comisión u omisión, debe haberse desarrollado con culpa, esto es con errores graves que no puedan incluirse dentro del margen razonable de falla humana, obedeciendo ya a impericia (falta de conocimiento técnico y habilidad en el ejercicio), imprudencia (realización del acto médico sin tomar las debidas precauciones) o negligencia (actitud descuidada, violatoria de leyes o reglamentos), con desvíos respecto a la línea establecida para lograr el fin de curar (Sent. Nº l04/2002, 269/03).
+Por lo que sobre estos supuestos de hecho y de derecho la solución de primer grado desestimando la demanda debe ser compartida.
+VII)La conducta asumida por las partes no da mérito a la imposición de sanciones procesales (arts. 688 C.C., 56 y 261 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P. el Tribunal FALLA:
+Confírmase la sentencia impugnada.
+Sin sanciones procesales en el grado.
+Y devuélvase.
