@@ -1,0 +1,15 @@
+# 44/2007 DEFINITIVA - Tribunal Apelaciones Penal 3º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 3º Tº
+- Fecha: 2007-03-05
+- Ficha: 94-193/2004
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Bernadette Josefina MINVIELLE SANCHEZ Ministro Trib.Apela. Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Trib.Apela. Dr. Eduardo Nicasio BORGES DUARTE Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Bernadette Josefina MINVIELLE SANCHEZ Ministro Trib.Apela.
+- Descriptores: Resumen Un delito de homicidio en grado de tentativa. Se confirma la sentencia de primera instancia.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Nº 44 Montevideo, 5 de marzo de 2007. V I S T O S: Para sentencia definitiva de segunda instancia estos autos caratula­dos "AA. Un delito de homicidio en grado de tenta­tiva" (IUE 94-193/2004), provenientes del Juzgado Letrado de Primera Instancia en lo Penal de 9º Turno, seguidos con la intervención de la Fisca­lía Nacional en lo Penal de 1er. Turno y la Defensoría de confianza. R E S U L T A N D O: I.- Por sentencia definitiva de primera instancia, a cuyas correctas resultancias la Sala se remite, se condenó a AA con autor penalmente responsable de un delito de homicidio en grado de tentativa a la pena de tres (3) años y seis (6) meses de penitenciaría, con descuento de la preventiva cumplida, y de su cargo los gastos carcelarios (fs. 209-229). II.- No habiendo mediado recurso de apelación, atendido el quantum punitivo y lo dispuesto en el inciso segundo del art. 255 del CPP, se franqueó la alzada de manera automática. Elevados los autos para ante este Tribunal, previos los trámites de estilo, se acordó sentencia en legal forma. C O N S I D E R A N D O: I.- El Tribunal, con la voluntad coincidente de sus miembros natu­rales, proce­derá a la confirmatoria de la muy fundada sentencia objeto de revisión en la presente sólo a favor del encausado. II.- Desde el punto de vista formal, no existe observación alguna a realizar, habiéndose dado cumplimiento a las garantías del debido proceso. Desde el punto de vista sustancial, los hechos objeto de juzga­miento se ajus­tan a los historiados en la requisitoria fiscal; se encuentran plenamente probados y de acuerdo a las reglas de la sana crítica, mediante los certificados médicos de fs. 73 y 202; pericia de fs. 20 a 36, 50-52 y 53-53 vta; estudio criminalístico de fs. 37-39v; informe balístico de fs. 182-184; reconstrucción de fs. 77 a 98 e informativo testimonial y declaración del encausado. La calificación jurídica y cómputo de alteratorias es correcta; y en cuanto a la pena no sólo es legal sino que además se ajusta cabalmente al reproche que el hecho merece (gravedad) y en el marco -principalmente- de la naturaleza de las alteratorias concurrentes (art. 86, C.P.). Por los fundamentos expuestos, el Tribunal, F A L L A: Confirmase la sentencia de primera instancia. Devuélvase.
