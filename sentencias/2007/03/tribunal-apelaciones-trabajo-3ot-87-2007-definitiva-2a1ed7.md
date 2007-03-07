@@ -1,0 +1,40 @@
+# 87/2007 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2007-03-07
+- Ficha: 2-41886/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal
+- Descriptores: Resumen Se llego a mejoraciones por el sindicato con la empresa por el pago de eventuales horas extras de los chóferes. El actor las realizo y el demandado no probo cuantas horas extras realizaba. Se hizo lugar parcialmente a la demanda a pagar horas extras. Camionero de empresa láctea.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Ministro Redactor
+Dra. Estela Gómez Franco
+
+Montevideo, marzo 7 de 2007.
+VISTOS;
+En segunda instancia para sentencia definitiva estos autos "FORTS, Sergio Ruben c/ LACTOSAN URUGUAY S.A." Créditos salariales. (F.2-41886/2005) venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte demandada contra la sentencia No.19 de fecha 21 de abril de 2006 dictada por la Sra. Juez Letrado de Primera Instancia del Trabajo de 1er. turno Dra. Rita Patrón.
+RESULTANDO:
+I) Por dicho pronunciamiento, a cuya exacta relación de antecedentes se remite la Sala, se acogió parcialmente la demanda y en su mérito condenó a la demandada a abonar al actor una suma de dinero por 2.072 horas extras e incidencias, cuyos montos se liquidarán por la vía del art.378 del CGP. intereses y reajustes en función del decreto-ley 14.500 más un 10% por los daños y perjuicios preceptivos, sin especial condenación.
+II) Apeló la parte demandada (fs.133-138) agraviándose, en síntesis, por cuanto considera en la recurrida se hizo una equivocada valoración de la prueba de autos ya que no puede darse por cierto el número de horas extras alegado, debiendo haberse diferido cuantificar las mismas a la vía de liquidación de sentencia . Exigirle a la empresa, dijo, probar el cuantum exacto de las horas extras trabajadas, para no estar a las declaradas por el actor, es exigirle una prueba imposible y dadas la dificultades se debió bajar el promedio a una cifra razonable.
+III) Evacuado el traslado de la apelación (fs.141-145) se concedió la alzada, recibiéndose los autos en el Tribunal con fecha 18 de setiembre de 2006.
+Pasaron a estudio por su orden y se acordó sentencia en legal forma que se dicta en vía de decisión anticipada conforme a la previsión del art.200 del CGP.
+CONSIDERANDO:
+I) La Sala, por opinión coincidente de todos sus integrantes naturales (art.61 de la ley No.15.750) procederá a confirmar la bien fundada sentencia de primera instancia en tanto los argumentos expuestos en sede de apelación por la parte demandada resultan insuficientes para alterar el fallo resistido, habiéndose realizado en la sentencia un acertado análisis de las probanzas aportadas al proceso.
+II) La demandada al contestar la demanda dijo que "...a partir de la fecha en que se creara el sindicato de la empresa se llevaron a cabo diversas negociaciones por distintos temas, entre los cuales figuraba el pago de eventuales horas extras a los choferes ... como consecuencia de esa reivindicación, la empresa decidió comenzar a controlar los horarios de los choferes, quienes como los demás trabajadores empezaron a marcar tarjeta a partir del 1 de julio de 2005. Agregamos las tarjetas que firmó el actor en los meses de julio, agosto y setiembre de las que surge que el promedio de horas realizadas diariamente es muy inferir a las reclamadas ... como se puede observar no llega a trabajar ni una hora extra por día..." etc. etc.
+En concreto, la empresa está admitiendo que el actor hacía y hace horas extras, aunque se alegue que en menor número del reclamado por el período anterior a que la empresa implementara control de horario y por el cual se reclama.
+Sobre la prueba de las horas extras ha dicho el profesor Plá Rodríguez (Curso...t.III, vol.I, ed. 1988, pág.46-47) "...Es el trabajador el que debe producir la prueba pero ella debe ser examinada objetiva e imparcialmente, teniendo en cuenta las dificultades existentes para la obtención de esa prueba y la obligación de los empleadores de suministrar los elementos documentales que tienen a su disposición y que sirvan para esclarecer el punto."
+"Muchas veces, el trabajador justifica que ha trabajado horas extras pero no puede demostrar el número exacto de horas extras cumplidas. Generalmente los Jueces, apreciando las dificultades del caso y los elementos de juicio aportados al expediente, admiten un cálculo global sobre la base de una cifra promedial diaria que se estima factible."
+"Está en las manos del empleador suministrar la demostración concluyente que conduzca a otra solución, si posee la documentación necesaria o si puede demostrar que tal estimación no se compadece con los hechos".
+En el caso, estando admitido que el actor realizaba horas extras, lo que además fue ampliamente corroborado por los testimonios recibidos infolios, debe señalarse que en cuanto al número de horas extras trabajadas, si la demandada empleadora no prueba el mismo, hay que estar a lo dicho por el trabajador en virtud del principio de disponibilidad del medio probatorio.
+El concepto de trabajo extraordinario es global y no admite fraccionamiento por días, es decir, que una vez constatada o admitida la infracción de la normativa protectora (horario limitado de trabajo y pago especial de las horas extras), y no habiendo cumplido la demandada con su carga de probar el quantum del trabajo extraordinario, debe estarse a lo alegado por el trabajador en el escrito de proposición.
+En la doctrina especializada, De la Cueva sostiene que si se probó la existencia de trabajo extraordinario aún en forma vaga y general, será al patrón a quien corresponda probar que las horas extras trabajadas fueron menos, porque tiene los medios para probar que la empresa no se excedió en las horas de la jornada ordinaria.
+"La jurisprudencia laboral ha adoptado este criterio de la teoría de las cargas dinámicas, que en su más sencilla concepción significa que tiene la carga de la prueba quien está en mejores condiciones para probar el hecho y ello tiene su fundamento en los principios de lealtad, buena fe, probidad y moralidad en el proceso que también se traducen en otros, como el deber de veracidad y colaboración de las partes con la justicia para poder llegar al conocimiento de la verdad..." (ver: Néstor de Buen, "Derecho del Trabajo", t.2, pág.155; Larrañaga Zeni, "Horas extras", págs.84-85; Van Rompaey "La teoría de las cargas probatorias dinámicas en el derecho procesal uruguayo", L.J.U. t.111).
+La demandada apelante no cumplió con su carga probatoria en tanto los indicios a que hace referencia no resultan suficientes para demostrar el número de horas extra que trabajaba el actor y la prueba testimonial aportada al proceso le es francamente adversa. El detenido análisis de los testimonios recibidos que realiza la Sra. Juez a quo es perfectamente compartible.
+Véase que el control que realizaba la empresa de vigilancia y en el que hace hincapié la apelante refiere a la entrada y salida de los camiones y no de los choferes que los conducían y el horario anotado de ingreso, siendo variable, ninguna seguridad aporta y la hora de salida tampoco se puede contabilizar como factor determinante porque se afirmó por los testigos que el actor, después de llegar descargaba y lavaba el camión lo que le significaba mayor horario al de la conducción. En cuanto a los litros de leche recolectada ni siquiera puede darnos una pauta del tiempo trabajado así como el número de camiones y choferes que se modificó en el transcurso de la relación.
+Por lo expuesto y según los arts. 197, 198, 200, 261 y 344 del CGP el Tribunal
+FALLA:
+CONFIRMASE LA SENTENCIA RECURRIDA SIN ESPECIAL SANCION PROCESAL Y DEVUELVASE.
