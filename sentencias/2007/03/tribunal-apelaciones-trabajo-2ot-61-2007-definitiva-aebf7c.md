@@ -1,0 +1,37 @@
+# 61/2007 DEFINITIVA - Tribunal Apelaciones Trabajo 2ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 2ºT
+- Fecha: 2007-03-08
+- Ficha: 2-5445/2005
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Jose ECHEVESTE COSTA Ministro Tribunal Dr. Pedro Gregorio KEUROGLIAN BARSOUMIAN Ministro Tribunal Dr. Luis Domingo TOSI BOERI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Luis Domingo TOSI BOERI Ministro Tribunal
+- Descriptores: Resumen Créditos laborales
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS EN EL ACUERDO:
+Estos autos caratulados "CABRERA SUAREZ, MIGUEL ANGEL Y OTROS C/PATRONATO DEL PSICOPATA - LICENCIAS, SALARIOS VACACIONALES, DESPIDOS, DAÑOS Y PERJUICIOS, OTROS" FICHA 2-5445/2005, venidos en apelación del Juzgado Letrado de Primera Instancia del Trabajo de 12º Turno.-
+RESULTANDO:
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada y dicta decisión anticipada en base a lo dispuesto por el artículo 200.1 Nº 1 del Código General del Proceso.-
+2) La sentencia definitiva de primera instancia Nº51 de 9 de junio de 2006, no se hizo lugar a la demanda, sin especiales condenas procesales (fojas 568-573).-
+3) Apelaron los actores a través de su representante agraviándose por la desestimatoria de la relación laboral invocada y por los rubros reclamados (fojas 584-592).-
+4) Por auto Nº2071 de 11 de agosto de 2006 se otorgó traslado del recurso de apelación a la demandada (fojas 593) quien lo evacuó por medio de su representante impetrando se confirme la sentencia apelada (fojas 596-602).-
+5) Por auto Nº2527 de 25 de setiembre de 2006 se franqueó la alzada (fojas 605).-
+6) Llegaron los autos al Tribunal con fecha 20 de octubre de 2006, disponiéndose el 6 de noviembre de 2006 el pase a estudio en forma sucesiva (fojas 610) lo que se efectivizó el 16 del mismo mes y año (fojas 611).-
+CONSIDERANDO:
+I) Respecto al agravio de los actores por la desestimatoria de la relación laboral invocada al hacerse lugar a la excepción de falta de legitimación pasiva que opone la Comisión Honoraria del Patronato del Psicópata, el Tribunal entiende, con el Dr. Véscovi, que la misma es la consideración especial en que tiene la ley, dentro de cada proceso, a las personas que se hallan en una determinada relación con el objeto del litigio, y en virtud de la cual, exige para que la pretensión de fondo pueda ser examinada, que sean dichas personas las que figuren como partes dentro de tal proceso. La legitimación se resuelve, pes, en una situación determinada: posición del sujeto frente al objeto. Es ajena a la condición de parte, y deriva de la situación jurídica o relación sustancial (Derecho Procesal Civil, tomo II Ed.1974 pág.162) ( Sentencia de la Suprema Corte de Justicia Nº914 de 21.10.1996 caso Nº 1207 Anuario de Jurisprudencia Laboral 1996-1997) (Conf. Sentencia Nº280/2000 entre otras de la Sala) (Conf. Sentencia Nº236 de 22.10.2001 según caso Nº652 Anuario de Jurisprudencia Laboral 2001 pág. 283).
+Y se entiende, que "Para la configuración de la relación laboral es necesario la existencia de por lo menos dos elementos esenciales que lo son la subordinación y la remuneración, como así también, pueden tenerse en cuenta, aunque no en calidad de las referidas, otras como la ajenidad y la profesionalidad, de quien aduce la relación de trabajo. Siguiendo a Cabanellas ("Compendio de Derecho Labora" Tomo I pág.398) la Sala ha sostenido que la subordinación es un estado de hecho que debe ser probado por quien lo afirma y no por quien lo niega, en tanto comparta el elemento diferenciador del contrato de trabajo de otras figuras jurídicas que se le asemejan, tales, el mandato, la locación de obras, la locación de servicios o la sociedad.
+La prueba ha de versar sobre hechos capaces de configurarla, a tal fin se han de aportar como elementos indicadores todas aquellas que constituyan un estado revelador de subordinación en sus múltiples manifestaciones (Conf. Sentencia Nº262/97; 151/2000; 186/2000; 306/2000 de este Tribunal).-
+La subordinación o dependencia, elemento esencial para la configuración de la relación laboral "...es una situación en que se encuentra el trabajador que tiene que obedecer o acatar las órdenes que le imparta su empleador o quien lo represente, dentro de los límites del contrato de trabajo" (Julio J. Martínez Vivot: "Elementos del derecho del trabajo y de la seguridad social" pág.97; Sentencia Nº185 del 4 de setiembre de 1998 de la Suprema Corte de Justicia) ( Sentencia del Tribunal Nº9 de 5.2.2002 según caso Nº568 A.J.L. 2002 pág.277).-
+En el caso, los actores en su demanda refieren a que con fecha 18 de junio de 1997 se firmó un convenio entre las autoridades de ASSE del M.S.P. y los dirigentes sindicales de la Federación de Funcionarios de la Salud Pública por el cual se obligó ASSE a transferir al Patronato del Psicópata a partir del 1 de julio de 1997 a los funcionarios del Hospital Vilardebó acordándose incentivos y compensación por trabajo nocturno y demás rubros salariales, cumpliendo el Patronato alguno de ellas quedando impagos licencia, salario vacacional, nocturnidad y feriados, los que reclaman hasta el 31 de marzo de 2004 conjuntamente con el despido porque a partir del 1 de abril de 2004 comenzó una nueva relación laboral (fojas 8 vuelto-9 vuelto).-
+La demandada al oponerse a la demanda expresa carecer de legitimación pasiva ya que es persona de derecho público no estatal y que los actores son funcionarios públicos del MSP no existiendo para con ella relación laboral (fojas 274-277).-
+De la prueba producida, testimonial y la documentación aportada, surge claro que los actores siempre revistaran calidad de funcionarios públicos dependientes del MSP ya que si bien se les concedió ciertos incentivos al pasar al Patronato y luego volver a depender directamente del Ministerio, está probado que los actores nunca figuran como dependientes de este que tiene sus propios trabajadores.
+Si bien se abonó a los actores a través de la demandada, según recibos adjuntos, no es menos cierto que estos siempre estuvieron regidos por la normativa del MSP que los reubicaba, fijaba horarios y controlaba sus asistencias e inasistencias a través de la Dirección del Hospital Vilardebó.
+Pero a juicio del Tribunal, el hecho decisivo par negar la relación laboral de los actores para con la demandada es que aún pasando a desempeñarse un período en ella, nunca dejaron de ser funcionarios del MSP y aún finalizado el convenio siguieron prestando funciones dentro del marco de funcionarios públicos y otro hecho relevante es que según los testigos declarantes el reclamo por incentivos y otros beneficios siempre se efectuaron ante el MSP por parte del gremio, negociándose incluso con el entonces Ministro. Este hecho propio de los actores lleva con el conjunto probatorio, bien analizado por la Sr. Juez "a quo" al rechazo del agravio.-
+II) Corresponde determinar las costas del grado de oficio, no ameritándose especial imposición de costos (artículos 56 CGP y 688 CC).-
+Por los fundamentos expuestos y por lo dispuesto en los artículos 139, 140, 197, 198 y 344 del Código General del Proceso, el Tribunal,
+F A L L A:
+CONFIRMASE LA SENTENCIA APELADA. COSTAS DEL GRADO DE OFICIO, SIN ESPECIAL IMPOSICION DE COSTOS. HONORARIOS FICTOS $15.000.- Y DEVUELVASE.-
