@@ -1,0 +1,117 @@
+# 70/2007 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2007-03-08
+- Ficha: 2-45016/2005
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO ADMINISTRATIVO DERECHO CIVIL DERECHO LABORAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dra. Maria Rosina ROSSI ALBERT Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Maria Rosina ROSSI ALBERT Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->ACTO ADMINISTRATIVO fundado en la ilegitimidad. Vinculo contractual. Extemporaneidad DERECHO ADMINISTRATIVO->SEGURIDAD SOCIAL SUBSIDIO POR INCAPACIDAD. SUPERPOSICIÓN DE PRESTACIONES. CONTRIBUCIÓN COMPUTO DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL->PRUEBA CARGA debe situarse sobre que se encuentra en mejores condiciones: en el caso, los accionantes. DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->ESPECIALIDADES Diferencias con el arrendamiento de servicios. DERECHO PROCESAL->PROCESO DE EJECUCION->VIA DE APREMIO->MEDIDA CAUTELAR EN PROCESO DE EJECUCION->EMBARGO->EFICACIA DEL EMBARGO VIGENCIA. REINSCRIPCION Descriptores
+- Resumen: En la presente, el Consejo Honorario de la Caja de Jubilaciones y Pensiones Bancarias, resolvió que corresponde la afiliación a ese Organismo de la co-actora por los servicios que presta a la actora y encomendó a la Administración que le reclamara los aportes correspondientes desde el 7-7-95. La contienda tuvo como tema principal, la calificación jurídica del vínculo contractual: si laboral -en el sentido de compromiso de trabajo subordinado a cambio de salario- o, de arrendamiento de servicios -compromiso de trabajo sin subordinación y también a cambio de un precio calificado como honorarios-. El hecho generador es el trabajo dependiente prestado por "todos los trabajadores de las empresas, instituciones y entidades afiliadas, así como los de de la propia Caja de Jubilaciones y Pensiones Bancarias que sean remuneradas por su actividad personal en régimen de subordinación ". En autos no se cuestionó el trabajo, sino la calidad: si es dependiente o independiente. Un elenco de hechos que se deducen ilustrados, el trabajo comprometido y cumplido en autos califica en términos de dependencia. En consecuencia, como contrato de trabajo y por ende, la calidad de la co-actora, de trabajadora dependiente y sujeto de amparo del sistema de la Caja accionada. La atacada, sobre la base de la conclusión de la laboralidad del vínculo dispuso encomendar a la Administración el reclamo de los aportes correspondientes. El plazo de prescripción extintiva es de cinco años o de diez años en caso de existir fraude. Conforme lo analizado, no se relevó ninguna de las situaciones que determinan que el plazo se extienda a 10 años; haciendo lugar a la demanda en este aspecto y anulando parcialmente la resolución.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 70/07.-
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+MINISTRA REDACTORA: DRA. MA. ROSINA ROSSI.
+MINISTROS FIRMANTES: DR. J.C. CHALAR, DRA. R. ROSSI, DRA. M. ALONSO
+Montevideo, 9 de marzo de 2007.-
+
+Vistos:
+Para sentencia de primera instancia estos autos caratulados "IFE- Banco Rural Uruguay S.A. Contencioso Anulatorio. Anulación de resolución N. 2650/2005-1/586", IUE 2-45016/2005.
+
+Resultando:
+1. Ife Banco Rural (Uruguay) S.A. e Inés Díaz Rial promovieron acción anulatoria de la R. N. 2650/2005-1/586 del Consejo Honorario de la Caja de Jubilaciones y Pensiones Bancarias.
+2. Se tramitó bajo la forma del proceso ordinario, y concluído y realizado el estudio individual por cada uno de los integrantes de la Sala, se acordó sentencia a dictarse en decisión anticipada (art. 200.1 CGP).
+
+Considerando:
+1. Con el número de voluntades legalmente requeridas, reunidas entre los miembros naturales, se acogerá parcialmente la pretensión anulatoria movilizada, por los fundamentos que se explicitarán.
+2. El caso de autos.
+La R. 2650/2005 del Consejo Honorario de la Caja de Jubilaciones y Pensiones Bancarias resolvió en lo medular "Declarar que corresponde la afiliación al Instituto de la Contadora Inés Diaz Rial por los servicios que presta en IFE Banco Rural (Uruguay) S.A. desde el 7 de julio de 1995" (fjs. 3)
+Y encomendó a la Administración que le reclamara los aportes correspondientes.
+IFE Banco Rural pretendió la nulidad de la R. al amparo del art. 29 del Acto Institucional N. 9 fundando la ilegitimidad del acto en los siguientes puntos:
++falta de motivación de la resolución.
++ prescindencia de las circunstancias fácticas y de las normas jurídicas aplicables.
+En definitiva debaten los contendientes, la naturaleza jurídica del vínculo trabado entre la Contadora Díaz e IFE Banco Rural (Uruguay) S.A. Ya que, sólo de ser considerada trabajadora dependiente, se situaría en el supuesto de hecho previsto en 2 de la ley 16.565 - "todos los trabajadores de las empresas instituciones y entidades afiliadas, así como los de la propia Caja de Jubilaciones y Pensiones Bancarias, que sean remunerados por su actividad personal en régimen de subordinación" - y en consecuencia, integraría el sistema de seguridad social administrado por la Caja de Jubilaciones y Pensiones Bancarias.
+Y se deduce del planteo de los accionantes que calificaron el negocio jurídico que los vinculaba, como un arrendamiento de servicios.
+De allí que, la contienda tiene como tema principal la calificación jurídica del vínculo contractual entre la Contadora Inés Díaz Rial e Ife- Banco Rural (Uruguay) S.A.: si laboral - en el sentido de compromiso de trabajo subordinado a cambio de salario - o, de arrendamiento de servicios - compromiso de trabajo sin subordinación y también a cambio de un precio calificado como honorarios-.
+3. La carga de la prueba.
+Un debate del tenor de autos, comunmente se sucinta en el ámbito de los juicios laborales y en Sede de la justicia laboral, con la característica de que los sujetos contendientes son el supuesto trabajador y el supuesto empleador.
+Pero, no es esa la situación de autos. Por cuanto quienes son los habituales contentores del juicio laboral, en el subcausa se encuentran en una misma situación procesal en tanto conforman un litisconsorcio activo cuyos intereses se oponen a los de la Caja de Jubilaciones y Pensiones Bancarias.
+Y el punto tiene su trascendencia a la hora de justipreciar los antecedentes jurisprudenciales que las partes han invocado, por cuanto y en atención a la diferencia anotada, sus soluciones no podrán traspolarse enteramente.
+La particularidad anotada se refleja principalmente sobre la carga probatoria, que como se señalará, adquiere un sesgo también particular.
+En el juicio laboral típico - supuesto trabajador contra supuesto empleador - la jurisprudencia especializada entiende que la carga probatoria pesa sobre quien promueve la acción invocando la naturaleza laboral del vínculo. (Mangarelli, Cristina. "Arrendamiento de servicios" en Cuarenta y dos estudios sobre descentralización empresarial. pag. 276)
+Pero tal criterio, no es trasladable al debate de autos, justamente porque los sujetos cuyos intereses están contrapuestos, son otros. Entiende la Sala que en autos la carga probatoria de los hechos reveladores de la naturaleza del vínculo, debe situarse en cabeza del sujeto que se encuentra en mejores condiciones para probarlo.
+En el caso, los hoy accionantes. Estos, razonablemente, tendrían a su alcance o, razonablemente deberían tener, los medios probatorios reveladores de la sustancial naturaleza del vínculo que dijeron ostentar. Estando a su propuesta el arrendamiento de servicios que desplazaría el laboral. Ya que, la Caja de Jubilaciones y Pensiones Bancarias respecto de tal vínculo, claramente sería un tercero.
+En consecuencia, y discrepando con la distinguida Defensa actora, la Sala concluye que la carga probatoria de la naturaleza del vínculo, recaía sobre los hoy accionantes y en tal sentido habrá de evaluarla.
+4. La fundabilidad de la R. 2650/2005.
+Basta la lectura de la resolución atacada para advertir que, un elenco de hechos dados por ciertos por la Caja a través de las constataciones de su cuerpo de inspectores, así como la conexión de estos con un conjunto de normas jurídicas que expresamente invocara, constituyeron el sustento de la decisión.
+Que, podría la accionante no compartir o incluso, como es el caso, disentir en punto a la trascendencia de cada evento particular o del cúmulo, pero, carece de sustento la pretendida infundabilidad del dispositivo.
+5. La naturaleza del vínculo trabado entre la Contadora Inés Días e IFE Banco Rural (Uruguay) S.A.
+5.1. Las normas de derecho objetivo en juego.
+En el diferendo de autos, la naturaleza del negocio jurídico que interelaciona a los accionantes, tiene sus proyecciones sobre el particular sistema de Seguridad Social que administra a la accionada.
+De allí que a la hora de considerar las normas en juego, el punto de partida debe situarse en las normas jurídicas de mayor jerarquía que se refieren a los bienes en pugna: por un lado, el derecho subjetivo a la Seguridad Social y el derecho a la garantía de protección legal del trabajo dependiente, y por otro, el derecho de libertad en su versión de libertad contractual.
+Entre las primeras, las del bloque de constitucionalidad - los arts.54 y siguientes, y 67 y las que ingresan a través del art. 72 de la Constitución, y en cuanto a la segunda, el art. 10 de la Carta.
+El art. 67 de la Constitución, por un lado reconoce expresamente el derecho subjetivo y por otro, sienta las bases del sistema de Seguridad Social nacional. Y el Estado es su garante. Aunque, en algunos casos como éste y otras paraestatales, el servicio no lo presta el Estado sino que lo prestan particulares bajo el control del Estado. Pero es el Estado quien tiene un débito con el habitante, que delegó en otro sujeto. Este otro sujeto, en el caso la Caja de Jubilaciones y Pensiones Bancarias.
+Ello explica el carácter de orden público de las normas de Seguridad Social: herramienta indispensable que utiliza el Estado para asegurarse que, a través de la reglamentación por el ordenamiento jurídico inferior y su aplicación por los particulares, cuya autonomía de la voluntad se verá marginada, habrá de realizarse plenamente el derecho humano fundamental que el bloque de constitucionalidad constitucional reconoce. (Garmendia, Mario. Orden Público y Derecho del Trabajo. pag. 79)
+5.2. Identificación del punto en debate.
+El hecho generador de la afiliación que correspondía según versión de la Caja, y sustento de la atacada, es el trabajo dependiente prestado por "todos los trabajadores de las empresas, instituciones y entidades afiliadas, así como los de la propia Caja de Jubilaciones y Pensiones Bancarias que sean remunerados por su actividad personal en régimen de subordinación". (art. 2 de la ley 16.565)
+En autos no está cuestionado el trabajo, sino la calidad del trabajo: si es dependiente o independiente.
+Ahora bien. El bloque de constitucionalidad contiene una batería de normas de claro corte protector para quien presta trabajo para otro en relación de dependencia, cuya instrumentación el constituyente reservó a la ley.
+Entonces, aisladamente considerado ese elenco de normas, podría deducirse que, quien se encuentra en tal situación - de dependencia - no podrá verse marginado de tal protección, ni por obra del legislador, ni por obra de su renuncia, ni por obra del acuerdo con quien se sirve de la prestación comprometida.
+Empero, el problema puede situarse en un estadio anterior: si es posible dejar librado a la voluntad de los sujetos la forma contractual y como consecuencia directa el desplazamiento de la protección constitucional. Esto es, situar la cuestión en el área de la calificación negocial por los sujetos que se vinculan.
+El punto debe considerarse en conjunto con el mentado art. 10 de la Constitución.
+En tal sentido, el problema a resolver quedaría centrado en si, por acuerdo entre quien presta el trabajo y quien lo recibe y respecto a la no-dependencia, el vínculo jurídico podría sustraerse a la protección del bloque de constitucionalidad encabezado por el art. 54 de la Constitución. Admitiendo así la calificación contractual de figuras que, comprometen trabajo humano- como el arrendamiento de servicios por ejemplo, por citar la involucrada en autos - pero que no encartan en la tipología del contrato de trabajo.
+La Sala entiende que en el juego de los bienes jurídicos involucrados, derivados de la misma fuente jerárquica, tal supuesto resulta admisible. Empero, el insoslayable designio protector de una de las dos situaciones determina que deba hilarse muy fino en el análisis del caso para poder concluir, fundadamente, que la calificación contractual es otra distinta a la del contrato de trabajo y en consecuencia, se ve marginada de la especial protección constitucional.
+Claramente, el punto central reside en el concepto de dependencia que evoca el art. 54 de la Constitución con el giro "relación de trabajo o servicio como obrero o empleado"
+"Si existe prestación de trabajo, en los términos descriptor por el art. 53 de la Constitución, el contrato será de trabajo y no de derecho común. Esto es así porque de acuerdo a la citada disposición constitucional, el trabajo está bajo la protección especial de la ley" (Mantero Alvarez, Ricardo. Gauthier Guazzoni, Gustavo. Autonomía de la voluntad y contrato de trabajo." en XII Jornadas Uruguayas de Derecho del Trabajo y de la Seguridad Social. pag. 92)
+Es este entonces, el punto cardinal del debate de autos: si el trabajo profesional de la Contadora Díaz para IFE Banco Rural (Uruguay) S.A. involucró trabajo a secas. O trabajo dependiente. En el primer caso, y como éstos postularan calificable como arrendamiento de servicios regulado entonces por el Derecho Civil (arts. 1831 y sgts.) Y, en el segundo, como sostuviera la Caja, trabajo dependiente y en su mérito, contrato de trabajo disciplinado por el Derecho del Trabajo.
+5.3. La calificación negocial.
+La voluntad de las partes no alcanza para calificar el negocio jurídico.
+Por el contrario, prestigiosa doctrina y jurisprudencia la entienden irrelevante. La calificación contractual "no se encuentra en el ámbito de libertad de las partes de un negocio jurídico (autonomía privada), esto es, no es calificable por las partes del contrato. Se trata de la operación que se encuentra dentro de la competencia textual del juez. No son las partes quienes pueden decidir que normas generales rigen el contrato, sólo tienen competencia para la creación de normas particulares. El juez en consecuencia, no está obligado a calificar al contrato como lo han hecho las partes en el propio contrato. "(Mariño, Andrés. "La interpretación judicial del contrato en el derecho uruguayo. Estudio del sistema de reglas hermenéuticas del Código Civil." en ADCU T.XXVIII pag. 616; ADCU T.XI caso 130)
+La voluntad de los contrayentes habrá de tenerse en cuenta (art. 1298 del C.Civil) pero en íntima conexión lógica con lo que resulte del contenido obligacional del contrato. Y tal contenido obligacional surgirá, no sólo de lo pactado, sino también y en relación armónica con los hechos posteriores de los contrayentes. (art. 1301 C.Civil)
+Simplificando la cuestión, no alcanzaría con lo que quisieron sino, que resultaría imprescindible apreciar lo que hicieron.
+Pues bien. Detectar la dependencia muchas veces no es cuestión fácil. Cuanto más técnica la labor servida, mas turbia aparece la nota de subordinación o dependencia. Como en el caso de autos, en el que está comprometido un trabajo de corte profesional prestado por un profesional universitario, cuyas características -"la autonomía técnica y las reglas de la profesión" - tienden a empujarlo fuera del esquema de la vinculación empleador - empleado. (Barbagelata, Héctor Hugo. Especialidades y modalidades de los contratos de Trabajo. pag. 153)
+¿Qué habría que indagar? ¿Cuáles podrían ser los indicios cuando el debate se centra entre un contrato de trabajo y un arrendamiento de servicios que involucra la actividad de un profesional universitario con las características apuntadas?
+Los otrora indicios de la subordinación han dado paso a un enfoque nuevo y necesariamente aggiornado a las nuevas realidades de empleo del trabajo humano.
+La doctrina laboralista sobre la base de la proliferación de las situaciones de fuga de la regulación de relaciones jurídicas del Derecho del Trabajo, y la preocupación en torno a la desprotección que ello trae aparejado, ha profundizado el estudio del punto.
+Exponentes de ello son Ermida y Hernández quienes expresan que "subordinación y ajenidad son dos de las características más esenciales del tipo de trabajo regulado por el Derecho Laboral. Pero es necesario señalar que el concepto de subordinación requiere ser examinado a la luz del marco que plantean las nuevas realidades laborales, revisándose los criterios que la doctrina y la jurisprudencia han venido empleando tradicionalmente para determinar los supuestos de hecho que la configuran. La determinación de la subordinación no debería apoyarse exclusivamente en hechos como la obligación de cumplir horarios previamente establecidos (...) o de prestar servicios en la sede de la empresa, atendiendo las órdenes e instrucciones emitidas por la misma a través de capataces o supervisores. (...) Por ello, un nuevo criterio para definir la subordinación, debe centrarse en el sometimiento personal a la potestad de dirección del empleador, (...) en la obligación de acatar el poder de organización cuyo titular es el patrono" (Ermida Uriarte, Oscar. Hernández Alvarez, Oscar. "Crítica de la subordinación" en Revista de Derecho Laboral N. 206 pag. 249)
+También la doctrina civilista, aunque enfocando la responsabilidad extracontractual del empresario, sufraga por un nuevo concepto de subordinación, centrado en la debilidad de un sujeto frente a su contraparte contractual y en la dependencia económica. (Gamarra, Jorge. TDCU T. XX pag. 238; Berdaguer, Jaime. "El concepto de dependencia económica en la responsabilidad extracontractual del empresario. (art. 1324)" en ADCU T.XXXIV pag. 475)
+5.4. Hechos de autos que colaboran en la calificación contractual.
+Un elenco de hechos que se deducen ilustrados, resultan para la Sala reveladores de que, sin perjuicio del contrato que la Cra. Díaz e IFE Banco Rural S.A. pactaron rotulado como arrendamiento de servicios (fjs. 93 y sgts.), el trabajo comprometido y cumplido por la Sra. profesional, califica en términos de dependencia. En consecuencia, como contrato de trabajo y por ende, la calidad de la Cra. Díaz de trabajadora dependiente y sujeto de amparo del sistema de la Caja accionada.
+Entre ellos:
++ La contadora trabaja en interés y por cuenta de IFE Banco Rural S.A.
++ Desde el año 1995 cumple funciones como Contador General; es responsable de la contabilidad y sistema contable de la empresa, emisión de balances e informes para el Banco Central del Uruguay.
++ Realiza actividades propias del Banco.
++ Lo representa.
++Tiene acceso máximo a los programas contables del banco: equipos y claves.
++ Desarrolla su labor profesional prioritariamente en sede del banco, ya que el sistema contable se encuentra radicado en el banco.
++ Cobra un honorario fijo mensual.
++ Colabora con ella María Fernanda Díaz, una dependiente del banco. (fjs. 298)
++ La Contadora supervisa las tareas de María Fernanda Díaz, junto con el gerente general del banco, Gerardo Ribeiro (Díaz fjs. 299; Ribeiro 296, 297)
++ Revisa los asientos realizados por Gerardo Ribeiro. (su declaración fjs. 297)
++ Utiliza los insumos proporcionados por la demandada cuando desarrollar su labor en sede de la demandada.
++ Posee tarjeta de presentación con membrete del Banco.
+Pues bien.
+Los datos de la realidad reseñados habilitan concluir ciertos características del trabajo prestado, que se estiman decisivos: la Contadora Díaz integra la estructura funcional de IFE Banco Rural Uruguay S.A., y además de encontrarse inmersa en su organización, se somete a su poder organizativo.
+Ello, a pesar de su incuestionada independencia técnica y de la invocada prestación de servicios profesionales para otros en régimen de arrendamiento de servicios.
+En consecuencia.
+En primer término, se ve habilitada la calificación negocial como contrato de trabajo, desplazando el arrendamiento de servicios.
+Y en segundo término y en tanto la prestación del servicio se lleva a cabo a favor de una empresa del elenco de las previstas por el art. 2 de la ley 15.565, la Contadora Díaz se encuentra amparada al Sistema de Seguridad Social que administra la demanda.
+Con tal conclusión, lejos está la Sala de postular una situación de fraude en el sentido de intención de la Sra. Profesional y el banco para eludir su afiliación a ésta. Por el contrario, reside la decisión en la calificación del vínculo jurídico derivada de la apreciación de ciertos datos de la realidad ocurridos en etapa de ejecución, que resultaron no coincidentes con lo formalmente consignado en el contrato y aún eventualmente querido por los contratantes.
+Esto es, y en los términos planteados precedentemente: lo que quisieron en la etapa de creación del vínculo, no fue lo que en definitiva hicieron en la etapa de ejecución. Que la Sala releva, y categoriza como contrato de trabajo, abriendo paso al estatuto constitucional protector que incluye el de la Seguridad Social.
+Cabe agregar que los restantes datos de la realidad ilustrados, no modifican la calificación señalada - no cumplimiento de horario, retribución fija, facturación - en tanto, justamente, la profesionalidad del servicio prestado desplaza el clásico concepto de subordinación para dar paso al redescubrimiento del mismo bajo las coordenadas de la actual tan compleja organización del trabajo humano.
+6. La prescripción.
+La atacada, sobre la base de la conclusión de la laboralidad del vínculo dispuso encomendar a la Administración para reclamar los aportes correspondientes a la afiliación de la Contadora Díaz desde el 7.7.1995.
+El aporte previsto por el art. 2 de la ley 16.565 constituye una contribución especial de seguridad social, por ende reglada por el C.Tributario.
+El plazo de prescripción extintiva previsto en el art. 38 lit. a inc. 1ro es de cinco años, o de diez años en caso de existir fraude.
+Conforme lo analizado precedentemente, y más allá de la diversa calificación contractual, no se relevaron ninguna de las situaciones que determinan que el plazo se extienda a diez años.
+De allí que el plazo correspondiente sea de cinco años contados a partir de la terminación del año civil en que se produjo el hecho gravado, correspondiendo entonces hacer lugar a la demanda en este aspecto anulando parcialmente la resolución.
+Por los fundamentos expuestos, el Tribunal de Apelaciones en lo Civil de Tercer Turno,
+
+FALLA:
+1. Acógese parcialmente la demanda y en su mérito anúlase la R. 2650/2005 del Consejo Honorario de la Caja de Jubilaciones y Pensiones Bancarias declarándose la prescripción de los créditos anteriores al 7.7.1999.
+2. Desestímase la demanda en lo restante, confirmándose la resolución impugnada.
+3. Costas y costos en el orden causado. Honorarios fictos tres unidades de B.P.C. Oportunamente archívese.
