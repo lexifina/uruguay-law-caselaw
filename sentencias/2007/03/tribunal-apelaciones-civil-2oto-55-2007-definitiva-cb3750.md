@@ -1,0 +1,49 @@
+# 55/2007 DEFINITIVA - Tribunal Apelaciones Civil 2ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 2ºTº
+- Fecha: 2007-03-14
+- Ficha: 109-27/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Mariela SASSON BALLETTO Ministro Tribunal Dr. Jorge Omar CHEDIAK GONZALEZ Ministro Tribunal Dr. Tabare SOSA AGUIRRE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Tabare SOSA AGUIRRE Ministro Tribunal
+- Descriptores: Resumen Recurso de apelación interpuesto por la parte accionante contra sentencia que desestima la demanda sin especiales condenas procesales. El Tribunal habrá de confirmar la sentencia apelada, por considerar que el estado de buena fe no puede invocarse toda vez que provenga de un comportamiento culposo del sujeto. La buena fe requiere la ausencia de culpa: al no solicitarse la información registral, previo al otorgamiento de la promesa, la actora no se condujo con la diligencia de un buen padre de familia, esto es, sin culpa. Dicha transgresión inevitablemente ha de sancionarse y la sanción específica, no puede ser otra que impedir al culpable invocar la buena fe. Las enajenaciones efectuadas por Rilca SA constaban en los índices patronímicos llevados por enajenante, pero esa información no fue solicitada en los certificados; desde 1975 en adelante, la búsqueda se efectuaba por padrón y así se solicitó en los certificados; por el período 1947-74 se debía indicar nombres de adquirentes y enajenantes y así se solicitó en los certificados; no se pidió información por la citada sociedad comercial por el período desde que adquirió hasta 1974, justamente, lapso en que el enajenó.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+No. 55
+Tribunal de Apelaciones en lo Civil de Segundo Turno
+Ministro redactor: Dr. Tabaré Sosa
+Ministros Firmantes: Dra. Mariela Sassón, Dr. Jorge Chediak, Dr. Tabaré Sosa
+
+Montevideo, 14 de marzo de 2007.
+V I S T O S:
+para definitiva en segunda instancia este proceso que por RESPONSABILIDAD POR OMISIÓN DE LA ADMINISTRACIÓN sigue NORYLUNA SA y OTRO contra MINISTERIO DE EDUCACIÓN Y CULTURA y OTRO (F. 109-27/2003), venido a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte accionante contra la sentencia No. 98 de 19 de diciembre de 2005 dictada por la Señora Juez Letrado de Primera Instancia de lo Contencioso Administrativo de Primer Turno Dra. María Cristina Cabrera y
+R E S U L T A N D O:
+I.- La apelada (fs. 485-497), a cuya exacta relación de antecedentes procesales útiles se hace remisión, desestima la demanda sin especiales condenas procesales.
+II.- Contra la misma se alza la parte perdidosa y expresa agravios a fs. 504-511; en síntesis, manifiesta que discrepa con la atribución de culpa a su parte ya que se adoptaron todos los recaudos necesarios para obtener la información de quien era el "ultimo titular" de los padrones; en reiteradas oportunidades surge que los inmuebles eran de propiedad de Rilca SA por lo que es claro que el compareciente actuó de buena fe, con ánimo de adquirir dichos inmuebles y que incurrió en error por la información errónea del registro de Maldonado; en forma equivocada se informó que los 8 padrones pertenecían a la citada sociedad comercial, sin constatar una compraventa posterior, lo que por si solo causa un perjuicio a los comparecientes y lo induce a realizar un negocio basado en dicha información ; se pidió al amparo de la ley 16871 y requiriendo la ampliación de la búsqueda por titular de los padrones por nota de 28 de enero de 2000; además de este error, el registro reitera su error inscribiendo la compraventa de los ocho padrones, sin observare el tracto sucesivo indicado en el art. 57 de la ley, sin constatar la inscripción precedente
+III.- Se contestaron los agravios (fs. 517-521) y se franqueó la alzada (fs. 524).
+IV.- Recibido el proceso en el Tribunal, los autos se giraron a estudio en forma sucesiva, acordándose luego, adoptar decisión anticipada al estar comprendido el caso en lo normado por el art. 200.1 num. 1 del CGP.
+C O N S I D E R A N D O:
+I.- Que no se hará lugar al recurso interpuesto.
+En tal sentido, la Sala estima que la decisión impugnada, efectivamente, no adolece de los motivos de sucumbencia que informan los agravios; por el contrario, la fundamentación de la distinguida "a quo" no se ha logrado conmover de manera alguna, siendo ello así por lo subsiguiente.
+II.- En cuanto al régimen legal aplicable se coincide con jurisprudencia que ha señalado: "...la normativa jurídica correspondiente a la situación de autos, no es otra que la previsión del art. 24 de la Constitución de la República (conf. Berdaguer "Certificado registral erróneo" en ADCU T. XII p. 119-120), encarada la publicidad registral como "...un servicio público, una institución pública que tiene por función constante hacer cognoscibles las situaciones jurídicas que constituyen su objeto...a los integrantes de la comunidad, porque existe un interés esencial en que ellas no permanezcan ocultas y puedan ser por todos conocidas..." (cf. Blengio: "Certificado registral erróneo. Sus vinculaciones con el conflicto entre la tutela de los derechos adquiridos y la seguridad del tráfico y los efectos de la publicidad", ADCU T. XII p. 135). Y en ese marco, el Estado es civilmente responsable en caso de que se configure una falta en el servicio a su cargo que implique un "daño causado a terceros" (art. 24 Constitución) y siempre que exista un nexo de causalidad entre tal falta y el perjuicio" (LJU c. 14204).
+Lo relevante in folios en que las partes son contestes en cómo fue solicitada la información registral (por titulares fundamentalmente) y que cuando en el año 2001 la accionante se entera "extraoficialmente" de la enajenación de uno de los padrones, entonces se comienza a pedir la información de otra manera (por padrones). Cabe preguntarse entonces por qué se atribuye responsabilidad al Estado, por qué se pretende que haya actuado de determinada manera el Registro cuando el propio interesado no lo hizo. Sin duda cabe relevar la existencia de propia culpa del interesado.
+Es enteramente trasladable la discordia del Dr. Olagüe (LJU c. 14023) cuando establecía: " ...hipótesis de ignorancia del registro anterior causada por la negligencia (culpa)..., extremo que destruye la buena fe. El estado de buena fe no puede invocarse toda vez que provenga de un comportamiento culposo del sujeto. La buena fe requiere la ausencia de culpa: al no solicitarse la información registral, previo al otorgamiento de la promesa, la actora no se condujo con la diligencia de un buen padre de familia, esto es, sin culpa. Dicha transgresión inevitablemente ha de sancionarse y la sanción específica, no puede ser otra que impedir al culpable invocar la buena fe (GAMARRA, Trat...T. XVIII, 1977, 251-252) (ADCU T. XX c. 95 p. 34, T. XXII c. 140 p. 46, T. XXIV c. 129 p. 55, T. XXV c. 114-115, p. 46; VIERA-CAFARO "Certificado registral erróneo" Rev. AEU, 1982 p. 407-429".
+Atento a la forma y fecha de las solicitudes es correcta la conclusión de la instancia anterior en el sentido de que las enajenaciones efectuadas por Rilca SA constaba en los índices patronímicos llevados por enajenante, pero esa información no fue solicitada en los certificados; desde 1975 en adelante la búsqueda se efectuaba por padrón y así se solicitó en los certificados; por el periodo 1947-74 se debía indicar nombres de adquirentes y enajenantes y así se solicitó en los certificados; no se pidió información por la citada sociedad comercial por el periodo transcurrido desde que adquirió hasta 1974, justamente, lapso en el que enajenó.
+Las alegaciones de la parte posteriores a la demanda relativa a su corrección de procederes (notas aclaratorias, lo relativo a la prohibición de inscribir cualquier acto de persona distinta de la que figure en la inscripción) no pueden ser atendidas ya que el MEC no pudo argumentar sus defensas y prueba en forma tempestiva y asimismo lo obtura irremisiblemente lo normado por el art. 257.2 CGP -parte primera: "El tribunal no podrá decidir sobre puntos no propuestos al tribunal de primera instancia. En conceptos trasladables de PALACIO (Trat... T. V p. 46) el ámbito de conocimiento de los tribunales de alzada está limitado por el contenido de las cuestiones propuestas a la decisión del inferior. Y el juez no se encuentra sólo limitado por los hechos alegados, sino también por la pretensión deducida, le está impedido sustituir la acción interpuesta o sus fundamentos por otros distintos, así como tampoco podrá elaborar conclusiones que signifiquen alterar las pretensiones que sirvieron de base para la articulación de la relación procesal (DE HEGEDUS, El Principio de Congruencia y el Principio "iura novit curia". Su alcance., en Estudios en memoria de Gelsi Bidart, p. 517 y ss.)
+Por último y en cuanto a la prohibición de inscribir cualquier acto de persona distinta de la que figure en la inscripción (control de tracto sucesivo -arts. 55 y 57 Ley 16871), el MEC aclaró al contestar los agravios que no se indica a qué reserva de prioridad se refiere ni a qué compraventa, por lo cual es imposible analizar la actuación concreta del Registro; además la reserva de prioridad en cuanto a lo que aquí interesa, sólo asegura la inalterabilidad de cierta situación registral.
+En suma, la recurrente no ha logrado desvirtuar la fundamentación de la solución desestimatoria de la demanda.
+III.- Costas y costos de la presente instancia por su orden (arts. 56 y 261 [red. L. 16699] CGP y 688 C. Civil).
+Por los expresados fundamentos y preceptos que se incluyen el Tribunal, F A L L A:
+Confírmase la sentencia apelada, sin especiales condenaciones.
+Oportunamente, devuélvase.
+
+Dra. Mariela Sassón
+Ministro
+Dr. Jorge Chediak
+Ministro
+
+Dr. Tabaré Sosa
+Ministro
