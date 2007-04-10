@@ -1,0 +1,42 @@
+# 82/2007 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-04-10
+- Ficha: 2-22338/2006
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->DIFAMACION->INTIMIDAD-HONOR-IMAGEN-DERECHO AL HONOR DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->DIFAMACION->DIRECTOR RESPONSABLE O EDITOR-RESPONSABILIDAD, CEN Descriptores
+- Resumen: Los denunciantes formularon denuncia por Difamación e Injurias contra un diario. En su oportunidad, el Ministerio Público pidió el sobreseimiento del denunciado e inmediatamente la Defensa de los ofendidos manifestó que iría: "por la acción privada". En su intervención la parte invocó el derecho al honor, sin siquiera mencionar alguno de los requisitos de la acusación exigidos por el art. 239 del C.P.P.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para sentencia definitiva de segunda instancia, estos autos caratulados: "AA y otros c/ Diario XXX (Ley de Prensa). I.U.E.: 2-22338/2006", venidos a conocimiento del Tribunal en mérito al recurso de apelación interpuesto por la Sra. Defensora costosa de los denunciantes, Dra. Graciela Mendoza, contra la sentencia definitiva Nº 171 de 20/11/06 dictada por el Sr. Juez Letrado de Primera Instancia en lo Penal de 17º Turno, Dr. Carlos García, con intervención del Defensor costoso de la denunciada, Dr. Carlos Durán.
+RESULTANDO:
+1º) Aceptando y dando por reproducida la relación de antecedentes procesales de la apelada, porque se ajusta a las resultancias del proceso. Por la misma se dispuso la clausura y archivo de la causa que: "...por los delitos de Difamación e Injurias se le sigue al redactor responsable del diario XXX, BB" (fs. 79 a 83).
+2º) Los ofendidos interpusieron recurso de apelación, que se franqueó por el "a quo" en régimen de la Ley Nº 16.099 (fs. 85 a 93 vta.).
+3º) En esta Sede se convocó a la audiencia de precepto, en la que expresó agravios el apelante y se escuchó a la Defensa del denunciado (fs. 100 a 103, respectivamente).
+4º) La apelante, refirió al procedimiento y al fondo y pidió que: "...sé de trámite a la acción privada impetrada y se condene por los delitos de Difamación e Injurias al señor BB, con la circunstancia agravante del artículo 335 del Código Penal y se le imponga la pena de dos años de penitenciaría, de acuerdo a lo establecido legalmente".
+5º) El denunciado pidió que se confirmara la apelada.
+6º) Designado Ministro de la Suprema Corte de Justicia el Dr. Jorge Ruibal Pino, la Sala se integró con el Ministro Dr. William Corujo, según sorteo de "integración condicional", efectuado en audiencia (fs. 103).
+CONSIDERANDO:
+I) La Sala legalmente integrada, confirmará en todos sus términos la fundada sentencia de primera instancia.
+Los ofendidos a través de su Defensa, no cumplieron con su carga para superar el valladar formal en el ejercicio de la acción penal en lugar del Ministerio Público, lo que impide considerar el fondo del asunto, según se pretende en el grado (art. 33, Ley 16.099).
+Dicha norma otorga al ofendido en casos de difamación e injurias, la facultad de "ejercer por sí la acción" penal en casos en que el Ministerio Público pida el sobreseimiento. Pero la excepcional facultad, no exime al ofendido de cumplir con todos los extremos formales correspondientes a dicho acto en la etapa correspondiente al proceso acusatorio que se tramita. Allí también fincan las garantías del debido proceso para nuestro sistema legal, las que deben cumplirse y respetarse por todos los sujetos del proceso en sus diferentes roles (art. 12, 18 y 22 de la Constitución, 1, 85 y 86 C.P. y 2 y 10 del C.P.P.).
+II) Surge de autos, que el 5 de abril de 2006, comparecieron los denunciantes formulando denuncia por Difamación e Injurias contra el diario "XXX". En su oportunidad, el Ministerio Público pidió el sobreseimiento del denunciado e inmediatamente la Defensa de los ofendidos manifestó que iría: "por la acción privada" (fs. 4, 67 y 69, respectivamente). En su intervención la parte invocó el derecho al honor, sin siquiera mencionar alguno de los requisitos de la acusación exigidos por el art. 239 del C.P.P. (fs. 69 a 72). Por su parte, la Defensa de los denunciados no hizo mención a las cuestiones formales (fs. 72 a 77).
+Finalmente, se dictó la recurrida que anota las omisiones formales de la pretensión de los ofendidos y dispone la clausura y archivo de la causa sin entrar al fondo del asunto (fs. 79 a 83).
+III) En tales términos, como bien se dispuso en primera instancia, sólo corresponde clausurar las actuaciones por defecto de forma.
+En el régimen penal acusatorio vigente, la acción penal debe ser ejercida de acuerdo y con los requisitos que establece el art. 239 del C.P.P. (cf. Stipanicic, E., "Curso sobre el C.P.P.", p. 329 literal "c". En igual sentido, ver sentencia Nº 230 de 9/8/06 del T.A.P. de 2º Turno, con su actual integración).
+Si no se cumplen los requisitos de la norma, la acción es inexistente y es imposible que el Juez sustituya a las partes, subsanando los defectos de la pretensión acusatoria, para romper su naturaleza y función de tercero imparcial (cf. Tommasino, A., "El juicio penal. Manual teórico práctico", p. 9 y ss.).
+La acusación contiene una concreta hipótesis fáctica que el actor penal somete al órgano jurisdiccional como base del juicio, de modo que sobre ella incide todo el examen ulterior: la defensa del imputado, la prueba, la discusión y la decisión definitiva del tribunal. Es una hipótesis que inspira, determina y circunscribe la actividad de los sujetos procesales, de suerte que éstos no pueden traspasar sus límites. Es una plataforma que suministra las bases del juicio y cuando ello no ocurre, como en el caso, la litis no resulta trabada y el principio acusatorio, de vigencia plena en esta etapa del proceso, impide al sentenciante definir de oficio los términos de la controversia. Y menos aún puede el oficio, delimitar una pena que no ha sido solicitada por el titular de la acción, su ausencia derriba las garantías constitucionales y legales del debido proceso, constatándose la inexistencia de la pretensión penal (cf. sentencia Nº 96 de 17/5/95 del T.A.P. de 2º Turno, en especial, bibliografía allí citada).
+En el régimen especial de la Ley 16.099, el ofendido puede sustituir al Ministerio Público en el ejercicio de la acción. Pero sí lo hace, tiene la carga de cumplir con los requisitos que formalicen el litigio legalmente, atendiendo a que es el titular de la acción penal en las particulares circunstancias que la ley admite. Si no cumple con ello -al igual que si se tratare del acusador público-, no existe pretensión acusatoria y consecuentemente es imposible dictar sentencia sobre el fondo.
+IV) Los vagos agravios de la apelante, no enervan lo expuesto. Estrictamente, los mismos se fundan en "sobreentendidos" referidos a la forma, que de manera alguna pueden ser tales.
+No pueden en el caso "sobreentenderse" todos los requisitos del art. 239 del C.P.P. En particular cuando no se articularon hechos; no se calificaron legalmente; no se determinó la participación de los denunciados; no se establecieron circunstancias alteratorias y no se pidió pena. Ésto no puede subsanarse con el pedido de una pena al tiempo de expresar agravios y menos puede pretenderse que el Juez o el Tribunal, sustituyan a la parte rompiendo el equilibrio entre las mismas y asumiendo un papel de acusador inconstitucional e ilegal, para suplir todas las omisiones del "extraordinario" acusador.
+No cambian las conclusiones, las dificultades que invoca la letrada apelante para asumir el rol del acusador o las referencias a defectos procedimentales que consintió y que no son revisables en este estado (art. 97 a 104 del C.P.P.).
+En conclusión, no son de recibo los agravios de la apelante y sólo corresponde rechazarlos.
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los art. 255 del C.P.P. y 33 y concordantes de la Ley 16.099, EL TRIBUNAL,
+FALLA:
+CONFIRMANDO LA SENTENCIA APELADA. OPORTUNAMENTE DEVUÉLVASE AL JUZGADO DE ORIGEN.
