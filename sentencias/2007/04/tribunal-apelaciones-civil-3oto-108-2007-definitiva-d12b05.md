@@ -1,0 +1,72 @@
+# 108/2007 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2007-04-26
+- Ficha: 35-99/2002
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO ADMINISTRATIVO DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Maria Rosina ROSSI ALBERT Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->FUNCIONARIO PUBLICO->DERECHOS DEL FUNCIONARIO credito por desempeño de tareas de cargo superior DERECHO ADMINISTRATIVO->CONTENCIOSO DE REPARACION->PROCEDIMIENTO->PLAZO PARA ACCIONAR->PRESCRIPCION DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA Descriptores
+- Resumen: Se hizo lugar a la declaración de precripción impetrada respecto de la condena al pago de las diferencias por salario. El emplazamiento de la demanda no se vió interrumpida por el proceso conciliatorio. Se recibe el agravio articulado por la parte demandada y que dice relación con la ausencia de un presupuesto para considerar la equiparación pretendida y a que se vincula, fundamentalmente, el reclamo por diferencias procesado en autos. No se logró la prueba con respecto de la pretendida equiparación por trabajadores que realizan una misma tarea y están ubicados en una misma categoría retributiva; cabe decir que tal prueba ni siquiera se intentó y, todavía, que tampoco en la demanda se ha afirmado. La fijación de las categorías retributivas, función o tareas, se determina por la evaluación de un conjunto de factores: funciones, capacitación y antecedentes. La presunción de legitimidad de las actos administrativos, entre ellos los discresionales, determina la carga de la parte que pretende la anomalía, de describir los fundamentos fácticos de la misma y, de ser controvertidos, probarlos. Se acoge el recurso de apelación, desestimando la adhesión a la apelación y, en su mérito, revocando la sentencia apelada. Se declaran prescriptos los créditos alegados.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº108/07.-
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+MINISTRO REDACTOR: DR. JULIO CESAR CHALAR
+MINISTROS FIRMANTES: DR. CHALAR, DRA. ROSSI, DRA. ALONSO.
+
+Montevideo, 26 de abril de 2007.-
+
+VISTOS:
+Para sentencia en segunda instancia, en decisión anticipada, estos autos caratulados "Delgado, Olga y otra c/ U.T.E. - daños y perjuicios", IUE 35-99/2002, venidos a conocimiento del Tribunal en razón de los recursos de apelación interpuesto por la Administración demandada y de adhesión a la apelación interpuesto por la actora contra la de primera instancia n° 16, de 7 de abril de 2006, del Juzgado Letrado de Primera Instancia en lo Civil de 9º Turno.
+
+RESULTANDO:
+El objeto de la alzada está delimitado, en primer término, por la pretensión revisiva actuada por la demandada quien en su escrito de apelación de fs. 701 y ss. opusiera la excepción de prescripción y solicitara de este Tribunal una sentencia revocatoria, afirmando que la recurrida le agravia "en tanto extiende el pago de las diferencias hasta la fecha de la sentencia " y en tanto esa decisión concluye "que no se justifica la percepción de un salario menor a otros funcionarios que integran la misma categoría retributiva, ya que lo que ha de tenerse en cuenta no es categoría retributiva, sino la escala salarial en la que esa categoría está comprendida"; y en segundo término, por similar pretensión de la actora, quien en escrito de adhesión a la apelación de fs. 712 y ss., ha solicitado se condene "a UTE en los términos peticionados en el literal b, numeral I del Capítulo Petitorio de la demanda".
+
+CONSIDERANDO:
+I) El Tribunal, con el voto coincidente de sus miembros, declarará la prescripción opuesta, desestimará el recurso de adhesión a la apelación interpuesto y acogerá el de apelación y, en su mérito, revocará la sentencia apelada.
+Y lo hará en decisión anticipada por tratarse de cuestiones simples y, en su caso, anteriormente consideradas por la Sala (art. 200.1 Código General del Proceso).
+II) Se hará lugar a la declaración de prescripción impetrada, toda vez que se constata en obrados que habiéndose solicitado en la demanda la condena al pago "de las diferencias por salario, sueldo base, prima por antigüedad, sueldo anual complementario y productividad", "desde el año 1994", el emplazamiento de la demanda recién se verificó el 13 de mayo de 2003 (fs. 478), no surtiendo efecto interruptivo el proceso conciliatorio llevado a cabo el 22 de octubre de 2002 (fs. 472), habida cuenta que la demanda no se presentó hasta el 9 de diciembre de ese año (fs. 470 vto.).
+En tal sentido, en sentencia de 12 de agosto de 2005, entre muchas otras, esta Sala ha dicho: "en relación a las diferencias salariales reclamadas por la actora conforme a lo que se viene de reseñar, ... es aplicable el régimen establecido por la Ley nº 16226 por cuyo art. 8º se establece que ''''los créditos por concepto de remuneraciones personales de los funcionarios públicos ... prescribirán a los cuatro años, contados desde la fecha en que pudieron ser exigibles''''".
+Consecuentemente, se declarará por la presente que se han extinguido por prescripción todos los alegados créditos que fueron exigibles hasta cuatro años antes del 13 de mayo de 2003 (esto es, todos los que fueron exigibles antes del 13 de mayo de 1999).
+III) Respecto de los agravios que conforman el tema de la alzada, se comenzará por desestimar la impugnación adhesiva.
+No resulta posible hacer aplicación, aun por vía analógica, y respecto de los funcionarios del Estado, de lo edictado en art. 4 de la Ley nº 10449.
+En sentencia nº 45/06, ha dicho la Sala:
+"ley 16.621 incorporó a los funcionarios del Parque de Vacaciones al presupuesto de U.T.E., importando entonces su indudable calificación como funcionarios públicos.
+El trabajoaparece como un bien preexistente y especialmente tutelado en la Constitución (arts. 7, 53, 54 y sgtes.), pero la Carta contiene además una regulación precisa, adicional y particular, cuando se trata del trabajo de los funcionarios públicos. (arts. 58 y sgtes.)
+Las normas constitucionales sobre los derechos, deberes y garantías de las persona o de los habitantes, se aplican a los funcionarios públicos por la sencilla razón de que éstos son personas y habitantes de la República. No hay reserva constitucional alguna que permita excluir a los funcionarios públicos como titulares de ningún derecho laboral, sin perjuicio que, en el ámbito específico de su función, se les apliquen las normas pertinentes. (Cassinelli Muñoz, Horacio. "Régimen jurídico general de los trabajadores y estatuto de los funcionarios." en R. D.J.A. t. 58 pág. 231.)
+El vínculo entonces entre el Estado y los funcionarios públicos, - entre U.T.E. y los funcionarios del Parque de Vacaciones - es de naturaleza laboral pero sujeto a una regulación constitucional específica. Lo que significa que los funcionarios públicos son titulares de los derechos que derivan de la regulación general, salvo cuando exista una excepción constitucional expresa en la materia, o dentro de los parámetros que la Constitución autorice al ordenamiento inferior a establecer diferencias. (Risso, Martín. "La responsabilidad laboral del Estado: vías procesales." en R.D.L. 191 pag. 780 )
+Así, la laboralidad del vínculo con sus especialidades de origen constitucional, determinan que no pueda compartirse con la sentencia de primera instancia, la aplicación en bloque del ordenamiento jurídico protectorio que rige las relaciones labores entre particulares a las relaciones jurídicas en las que es parte el Estado.
+Sino, a partir de un examen previo y puntual de la compatibilidad de aquél con las particularidades de los sujetos involucrados.
+Lo propio, respecto de los principios del Derecho del Trabajo y de las normas del ordenamiento infraconstitucional. Porque está involucrado un trabajador con un perfil especial y un empleador también especial; especialidades ambas de fuente constitucional: un trabajador con derechos y obligaciones asimilables a las del trabajador privado y con otras, diversas, más o menos extensas; y un empleador, cuya polifuncional actuación que va mas allá de la laboral, se encuentra minuciosamente reglada por normas de ineludible cumplimiento, que por un lado, lo distancian inexorablemente del empleador privado y por otro, convocan su articulación armónica con la ya señalada protección constitucional del trabajocomo bien jurídico fundamental".
+Si bien la norma nada precisa respecto de tales trabajadores, se debe concluir en el sentido señalado, en razón de una interpretación integral y contextual de la Ley preindicada, por la que se crearon los llamados consejos de salarios, enderezada a la fijación de salarios mínimos, por categorías, para los empleados en la actividad privada, refiriendo a éstos todas sus previsiones.
+IV) En cambio, se hará lugar al agravio articulado por U.T.E. y que dice relación con la ausencia de un presupuesto para considerar la equiparación pretendida y a que se vincula, fundamentalmente, el reclamo por diferencias procesado en autos.
+Conforme la propia actora lo expresara en su demanda, la igualdad de remuneración que se postula por fundamento del reclamo de obrados, tiene por supuesto la igualdad de tareas en una misma categoría retributiva.
+Esto es, para decirlo con palabras de la actora, que la equiparación de remuneraciones -que es lo realmente pretendido por esa parte- ha de aplicarse a "todos aquellos trabajadores que realizan una misma tarea y están ubicados en una misma categoría retributiva" (fs. 466 vto. a 467).
+Ahora bien: la ocurrencia de este presupuesto, en cuya necesidad para el progreso de la demanda coinciden las partes, ha sido negada por la accionada, determinando ello que el punto quedara incluido en el objeto de la prueba cuya carga, obviamente, grava a la actora.
+Y esa prueba no se logró. Más aún: cabe decir que tal prueba ni siquiera se intentó y, todavía, que tampoco en la demanda se ha afirmado, realmente y conforme a lo requerido en nal. 4) art. 117 cód. cit., que las actoras cumplan las mismas tareas que los funcionarios de la demandada cuyas retribuciones entienden deben ser las que se les abonen a ellas.
+V) Resultan convocables en el caso, entonces, conclusiones expuestas en la sentencia de la Sala que se viene de citar, en tanto se dijo en ella:
+"incorporación de los funcionarios del Parque de Vacaciones al presupuesto del Ente fue dispuesta por la ley 16.621.
+Ni expresa ni implícitamente importó un mandato en el sentido de que se asimilaran las categorías retributivas de ambos.
+Como contrapartida, tampoco los funcionarios incorporados, ostentaban un derecho subjetivo a que sus antiguas categorías retributivas se parificaran a las de los de U.T.E.
+Cabe razonar que respecto de esta nueva camada de funcionarios, el Ente estaba sujeto al mandato del art. 63 de la Constitución, inclusivo de las reglas de garantía previstas en la propia Carta respecto de los funcionarios en lo que fuere conciliable con sus fines específicos.
+No cabe duda que la fijación de las categorías retributivas, función o tareas - salario, se determina por la evaluación de un conjunto de factores: funciones, capacitación y antecedentes.
+Y tal decisión valorativa, así como la que contiene la R. 94-2464 (fjs. 123) tiene naturaleza discrecional.
+Y en tanto discrecional supone la libre apreciación de la autoridad para dictar el acto oportuno, escogiendo aquella que, entre varias soluciones posibles, mejor corresponda en cada ocasión atendiendo a las circunstancias del caso.
+Que, cierto es, no escapa a la necesidad de su motivación y fundabilidad y adecuación a los fines buscados.
+Postulando este alcance de la discrecionalidad, vinculada a una facultad de un ente del Estado, ha expresado el Tribunal de lo Contencioso Administrativo que ella ''''no implica que pueda actuar con arbitrariedad, pues no puede decidir ni actuar caprichosamente, por lo que no poder entonces vulnerar los principios de razonabilidad, de igualdad'''' (A.D.A. IX casos 140,142)
+Concretamente, en sentencia redactada por el Dr. Bermúdez, respecto de la fijación de categorías y salarios, la Corporación también se pronunció en el sentido de que convoca una facultad discrecional de la Administración, inclusiva de la fijación de retribuciones diferenciales conforme a los principios y fines de acuerdo a sus necesidades y la naturaleza de los servicios a su cargo, sin que ello importe un distingo arbitrario. (sent. 934/98 A.D.A caso 145)
+Ahora bien. La presunción de legitimidad de los actos administrativos, entre ellos los discrecionales, como la R. 94-2464, determina la carga de la parte que pretende la anomalía, de describir los fundamentos fácticos de la misma y, de ser controvertidos, probarlos.
+En el sub-causa, la imprecisa demanda no afirma que los accionantes desempeñaran las mismas tareas que funcionarios de U.T.E. que integrando el modelo retributivo de éste, tuvieran igual categoría numérica pero diversa retribución.
+Por el contrario, no sin dificultades interpretativas, podría deducirse que pretenden una equiparación lineal de categorías y salarios entre los funcionarios del Parque de Vacaciones y los de U.T.E., sin siquiera sustentarse en el principio de equiparación salarial: igual tarea _ igual remuneración".
+VI) Por último, es de destacar que el hecho de que se respetara la retribución de una funcionaria de la demandada quien pasara a cumplir tareas en el Parque de Vacaciones, no es indicio de discriminación que quepa hacer valer en pro de la pretensión actuada en autos, ni revela otra cosa que lo señalado: simplemente, la no modificación de la situación salarial de dicha funcionaria.
+VII) Las costas y los costos del grado serán soportados en el orden causado (arts. 688 Código Civil y 261 Código General del Proceso).
+Por tales fundamentos, el Tribunal
+FALLA:
+Acogiendo el recurso de apelación y desestimando el de adhesión a la apelación y, en su mérito, revocando la sentencia apelada y desestimando la demanda.
+Declarando que ha operado prescripción respecto de los alegados créditos indicados en Considerando II).
+Sin especial condenación en las costas y los costos del grado.
+Oportunamente, devuélvase.
