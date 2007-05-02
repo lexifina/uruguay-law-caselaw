@@ -1,0 +1,45 @@
+# 159/2007 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2007-05-02
+- Ficha: 73-209/2002
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Luis Domingo TOSI BOERI Ministro Tribunal Dra. Beatriz Maria DE PAULA CABRERA Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Discordes Nombre Cargo Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO EJECUTIVO CAMBIARIO->OPOSICION DE EXCEPCIONES->EXCEPCIONES->FALTA DE LEGITIMACION->LEGITIMACION PASIVA Descriptores
+- Resumen: Se exonera a co-demandado por falta de legitimación pasiva porque al momento del cese de la relación laboral no integraba la asociación. Se condeno a los restantes en créditos salariales. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Ministro Redactor
+Dra. Estela Gómez Franco
+
+Montevideo, mayo 2 de 2007.
+VISTOS;
+En segunda instancia para sentencia definitiva estos autos "DI PASCUA, Claudia c/ ASOCIACION POR LA VIDA y otros." Créditos salariales e indemnización por despido. (F.73-209/2002) venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte demandada contra la sentencia No.113 de fecha 23 de diciembre de 2005 (F.73-209/2002) dictada por la Sra. Juez Letrado de Primera Instancia del Trabajo de 3er. turno Dra. Magela Lizaso.
+RESULTANDO:
+I) Por dicho pronunciamiento, a cuya exacta relación de antecedentes se remite la Sala, se condenó a los integrantes de la parte demandada a abonar a la actora las sumas adeudadas por concepto de los rubros que se demandan y que lucen relacionados en el acta de fs.102 con más el 15% por daños y perjuicios preceptivos sobre los rubros de naturaleza salarial, reajustes e intereses. Sin sanción procesal.
+II) Apeló el codemandado Orlando Sabini (fs.178-180) agraviándose en síntesis por cuanto no se hizo lugar a la excepción de falta de legitimación pasiva que opusiera, insistiendo en que en la demanda no se hace referencia a que realizara actos de dirección o de manejo de personal en general, siendo sólo un miembro de la asociación y que la actora conocía bien la estructura y normativa aplicable a la empleadora así como la responsabilidad de sus integrantes. Agrega que los integrantes de la Asociación Civil o su Directiva no son responsables personalmente por las obligaciones contraídas por la misma.
+III) Evacuado el traslado de la apelación (fs.183) se concedió la alzada, recibiéndose los autos en el Tribunal con fecha 29 de junio de 2006.
+Pasaron a estudio por su orden y surgiendo discordia entre los miembros naturales del Tribunal se realizaron dos integraciones a efectos de lograr el acuerdo que habilita el dictado de sentencia .
+Se convocó a las partes para la audiencia del día de la fecha.
+CONSIDERANDO:
+I) Efectivamente, entre los miembros del Cuerpo surgieron diferencias que sin embargo, luego de discutir detenidamente el caso con los Srs. Ministros integrantes permitió se llegara a un acuerdo total al punto que la sentencia será dictada por la unanimidad de participantes.
+La Sala integrada y en definitiva por opinión coincidente de todos los Ministros habrá de confirmar la sentencia de autos salvo en cuanto no hizo lugar a la excepción de falta de legitimación pasiva opuesta por el apelante Sr. Orlando Sabini, quien se ve asistido de razón atendiendo a los términos en que fue planteada la demanda.
+II) La actora que dijo haber trabajado "...como psicóloga para los demandados en régimen de subordinación..." desde el 8 de mayo de 2000 hasta el 10 de octubre de 2001 dirigió su reclamo contra la Asociación Civil "ASOCIACION POR LA VIDA" conocida públicamente como "FUNDACION POR LA VIDA" con domicilio en Colonia 1456 apto.301 y/o Agraciada 2309; Asociación Civil "FUNDACION POR LA VIDA" o "ASOCIACION POR LA VIDA" con domicilio fiscal en el departamento de Maldonado en Edificio Torre Artigas apto.307; Agustín Sebastián Sosa Golder, argentino, con domicilio laboral en Colonia 1456 apto.301 y/o Agraciada 2309; "SENDEROS" continuadora y/o sucesora de la Asociación Civil "FUNDACION POR LA VIDA" o "ASOCIACION CIVIL POR LA VIDA" domiciliada en Agraciada 2309; Orlando Sabini domiciliado en Agraciada 2309; y Elsa Rodríguez Kornicki domiciliada en Agraciada 2309.
+Dijo también que sus lugares de trabajo fueron en la finca de calle Agraciada 2309, una chacra de Piriápolis, una residencia de Lagomar Norte y en Colonia 1456 esc.301 y que según la documentación aportada por el Registro de Asociaciones y Fundaciones del Ministerio de Educación y Cultura, la Asociación Civil denominada "ASOCIACION POR LA VIDA" se encuentra vigente y de acuerdo al estatuto entre los integrantes de Directiva se encuentran el lic. Sosa Golder y Sabini.
+Manifestó también que los integrantes de la Comisión Directiva son responsables subsidiarios de la insolvencia de la Asociación. (fs.41, num.9.4). El único codemandado que compareció a contestar la demanda fue el Sr. Orlando Sabini quien opuso excepción de falta de legitimación pasiva, habiéndose desinteresado del juicio por completo los restantes co-demandados.
+De los estatutos de la Asociación de fecha 30/4/1997 (fs.29) surge que Orlando Sabini integró la Comisión Directiva como tesorero y a fs.64 de los testimonios de las actas de la Asamblea Ordinaria de la Asociación de fecha 5/12/2000 surge a su vez, que el Sr. Sabini no integra más la Comisión Directiva (testimonio certificado notarialmente fs.66).
+Ahora bien, de la prueba testimonial recibida en autos surge lo siguiente: La testigo Isabel Robello fs.118 dijo en forma genérica que "la actora trabajó con ellos" y que cree que dejó de hacer esas tareas porque la empresa cerró.
+El Ministerio de Salud Pública por su sección registros informó que "Senderos" no cuenta con habilitación y que el Sr. Sosa Golder tampoco está habilitado ni como licenciado en psicología ni como psicólogo y de la inspección realizada en Agraciada 2309 resulta que actualmente allí funciona un club político (fs.123-126) aunque los vecinos informan que funcionó un centro de atención a pacientes con adiciones.
+La testigo Susana Giacobone fs.154 que dijo haber sido compañera de trabajo de la actora en Lagomar y "en una casa en Agraciada" declara que los dos encargados eran Agustín Sosa y Enrique Rodríguez, "...eran los directores nuestros, la asociación aparentemente se habían separado los socios..." y que a "...Orlando muy pocas veces lo pude ver, se hizo presente un poco cuando se dio la disolución civil entre los dos directores principales, él era integrante de la asociación civil ...", y preguntada de quién recibían las directivas de trabajo, contestó: de Agustín Sosa y Enrique Rodríguez.
+Véase que la Asociación demandada es persona jurídica (fs.35) y que Orlando Sabini a la fecha de cese de la actora (10/10/2001) no integraba la Asociación.
+Tampoco hay la menor prueba o indicio que esta persona hubiera actuado como empleador directo, dando órdenes, de acuerdo a las claras manifestaciones de la testigo Giacobone que identifica a Sosa y a Rodríguez como los únicos que daban órdenes de trabajo, con lo cual queda claro que el Sr. Sabini no se manifestó como patrono ejerciendo poder de contralor, o de fiscalización o que actuara dirigiendo la actividad de la actora ya que fue visto pocas veces en la Asociación.
+Por tanto aplicando el principio de la realidad, tan caro al derecho laboral, la conclusión es inversa a la asumida en sede de primer grado, y en aplicación de la teoría de la personería laboral del empleador se debe exculpar al compareciente.
+Es de considerar con el profesor Véscovi que la legitimación pasiva es la consideración especial en que tiene la ley, dentro de cada proceso, a las personas que se hallan en una determinada relación con el objeto del litigio, y en virtud de la cual, exige para que la pretensión de fondo pueda ser examinada, que sean dichas personas las que figuren como partes dentro de tal proceso. La legitimación se resuelve pues, en una situación determinada: particular posición del sujeto frente al objeto. Es ajena a la condición de parte, y deriva de la situación jurídica o relación sustancial. (Derecho Procesal Civil, t.II, pág.162).
+Por tanto el codemandado recurrente, que se lo pretende responsabilizar en forma subsidiaria como integrante de una asociación civil resulta que no lo es y tampoco en forma directa.
+Por lo expuesto y según los arts. 197, 198, 200, 261 y 344 del CGP el Tribunal
+FALLA:
+CONFIRMASE LA SENTENCIA RECURRIDA SALVO EN CUANTO ADMITIO LA LEGITIMACION PASIVA DE ORLANDO SABINI Y EN SU LUGAR SE LO EXONERA DE LA CONDENA IMPUESTA. SIN ESPECIAL SANCION PROCESAL Y DEVELVASE.
