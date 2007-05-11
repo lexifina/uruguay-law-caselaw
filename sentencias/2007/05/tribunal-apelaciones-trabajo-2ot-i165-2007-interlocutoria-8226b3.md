@@ -1,0 +1,39 @@
+# i165/2007 INTERLOCUTORIA - Tribunal Apelaciones Trabajo 2ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 2ºT
+- Fecha: 2007-05-11
+- Ficha: 2-25347/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Jose ECHEVESTE COSTA Ministro Tribunal Dr. Pedro Gregorio KEUROGLIAN BARSOUMIAN Ministro Tribunal Dr. Luis Domingo TOSI BOERI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Pedro Gregorio KEUROGLIAN BARSOUMIAN Ministro Tribunal
+- Descriptores: Resumen Representación por poder. Abogado o procurador
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para sentencia interlocutoria de segunda instancia en autos: "MAGALLANES RICARDO C/ CONFITERIA PORVENIR S.R.L. Y OTROS F. 2.25347.2006", venidos a conocimiento del Tribunal en mérito al recurso interpuesto por la parte demandada (fs.46 - 52), contra la Sent. Int. Nro.1578/2006 del 22/8/2006 (fs.33), dictada por el titular del Jdo. Ltdo. de Primera Instancia del Trabajo de 6º Turno, Dr. Walter Carmona
+RESULTANDO:
+1) La demandada se agravió respecto a que se tuvo en el grado anterior por no presentada la contestación de la demanda en relación a la codemandada CONFITERIA PORVENIR S.R.L. Expresó que el a quo invocó el a 38 del C.G.P. según el cual la parte podrá actuar representada por apoderado Abogado o Procurador, pero no tuvo en cuenta los arts. 32.3 y 37 del C.G.P. Este preceptúa que las personas jurídicas actuaran por intermedio de sus órganos o sus representantes o de las personas autorizadas conforme a derecho. Sin perjuicio del deber de comparecer asistida por Abogado.
+2) En la sub causa la codemandada CONFITERIA PORVENIR S.R.L. compareció representada con LUIS PATITUCCHI y asistida por el Dr. ALVARO GARCIA. En relación a que se tuvo por no presentada la contestación de la demanda por CONFITERIA PORVENIR S.R.L. estimándose en la recurrida que la notificación ocurrió el 17/7/06 a fs. 14 la recurrente afirmó que el notificador "al darse cuenta del error escrituró errose" "dando cuenta de su no notificación en la fecha preestablecida que selló" (17/7/06); pero por razones que se desconocen, no pudo cumplir, haciéndolo posteriormente.
+3) Agregó: "que en la fecha de devolución de la cédula citatoria donde habiendo notificado un 17 de julio la cédula vuelve el 21 de julio, mientras que la cédula notificada el 20 de julio fue devuelta con fecha 26 de julio. Resulta evidente que habiendo vuelto la cédula citatoria con fecha 24 de julio la misma fue notificada con fecha 19 de julio".
+4) Concluyó que habiéndose notificado el 17 y el 19 de julio a la misma persona jurídica, se estará a la notificación del 19 de julio de modo que el término para la contestación era el 18 de agosto del 2006 fecha elegida para contestar la misma.
+5) Concerniente a que no se tuvo por contestada la demanda por los codemandados LEIVA, ABATE, PATITUCCHI y CONFITERIA PORVENIR S.R.L. por haberse notificado el 17/7/06 y contestado el 18/8/06 entendiéndose vencido el plazo del a 338.1 del C.G.P. , manifestó la recurrente que, de acuerdo al a 93 del C.G.P., no aludiendo la ley a qué debe entenderse por plazos comunes, no procede interpretar en forma desfavorable, entendiendo la apelante que el plazo para contestar es común a ambas partes, y habiendo varios codemandados el plazo comienza a correr el día hábil siguiente al de la última notificación.
+6) Si la demanda le fue notificada dijo, al último codemandado PATITUCCHI el 20/7/06 el vencimiento del plazo para contestar los restantes codemandados vencía el 21/8/06 habiéndose presentado la contestación antes, el 18/8/06. Por otra parte, afirmó que en la sub causa se está ante un litisconsorcio pasivo necesario, en el cual las actuaciones procesales de cada litisconsorte favorecen al resto. Citó el a 46 del C.G.P.
+7) La actora evacuó el traslado a fs. 58 - 59.-
+8) Recibidos los autos en el Tribunal (fs.66 ) y pasaron a estudio de sus integrantes (fs.67 ) para la redacción del Sr. Ministro Dr. Pedro G. Keuroglián Barsoumián.
+
+CONSIDERANDO:
+I) La Sala por la unanimidad de votos de sus integrantes naturales confirmará parcialmente la sentencia interlocutoria recurrida.
+II) Respecto a la comparecencia de la CONFITERIA PORVENIR S.R.L. la Sala entiende, dado que en la comparecencia el representante de CONFITERIA PORVENIR S.R.L. es el Dr. ALVARO GARCÍA (fs. 46) y en virtud de lo preceptuado por el arts. 44 del C.G.P., constando la firma de dicho Abogado a fs. 52, es de recibo el agravio correspondiente interpuesto, de modo que no se desacata el precepto del a 38 del C.G.P. el cual faculta a actuar en el proceso representado por apoderado - Abogado o Procurador -. Como tampoco se desatendió el art. 32.3 del mismo cuerpo legal; éste manda que las personas jurídicas actúen por sus órganos o sus representantes o - como en el caso - "las personas autorizadas conforme a derecho", que lo es en la sub causa el Dr. ALVARO GARCIA por lo antes expresado.
+III) En consecuencia, la codemandada CONFITERIA PORVENIR S.R.L. cumplió con las formalidades de precepto acreditantes de la representación.
+IV) Concerniente a haberse estimado en el grado anterior vencido el plazo establecido por el a 338.1 del C.G.P., habiéndose tenido en consecuencia por no presentada la contestación por LEIVA, ABATE, PATITUCCHI y CONFITERIA PORVENIR S.R.L. , contrariamente a lo afirmado en el recurso y compulsados particularmente las cédulas obrantes desde fs. 14 a 17 inclusive, no surge la prueba de que la CONFITERIA PORVENIR S.R.L. hubiere sido notificada el 19 de julio de 2006 como reiterada e incorrectamente se sostiene en el ap. B) a fs. 48.
+V) Adicionalmente, y también para solventar el repelimiento de este agravio, no es congruente sostener (fs. 48 ap. B) 3º pfo.) que habiendo vuelto la cédula citatoria el 24 de julio - sin duda la referida a fs. 15 - con el testado "errose", por ello, resultare evidente que "la misma fue notificada con fecha 19 de julio"; notificación ésta se reitera que no se comprueba en ninguna de las actuaciones procedimientales predichas.
+VI) Respecto a la tesis conforme a la cual el plazo para contestar la demanda es común, y que si el codemandado PATITUCCHI fue notificado el 20/7/06 la presentación de la contestación por ende, operó antes del transcurso de los 30 días de precepto, la Cámara entiende que no se configura en autos un litisconsorcio pasivo necesario; pues para la configuración de este instituto, de acuerdo al a 46 del C.G.P., el dictado de sentencia en forma útil no se ve obstaculizado por la relación jurídica sustancial objeto del proceso. Más concretamente: el actor pudo demandar a unos u otros de los codemandados; por otra parte, la sentencia a recaer sobre el fondo no necesariamente será uniforme, dicho ello parafraseando la cita del Dr. Alonso De Marco del 3º pfo. a fs. 51.-
+VII) En consecuencia es relevante en juicio, la notificación de 17/7/06 de fs. 14, desde cuya fecha se computó el plazo legal para la contestación por los codemandados agraviados, quienes presentaron extemporáneamente su contestación de demanda el 18 de agosto de 2006, como surge de las notas de cargo de fs. 29v. y 32v. siendo correcto lo decidido en el grado anterior por auto nº 1578/06 de 22/8/06 de fs. 33, al respecto.
+VIII) Costas del grado de oficio. Costos sin especial imposición (57 C.G.P. y 688 C.C.).
+IX) Por los hechos y fundamentos premencionados y de conformidad con lo preceptuado por el art. 61 de la Ley 15750, los arts. 56, 344 del CGP, y el art. 688 C. C, el Tribunal:
+RESUELVE:
+CONFIRMASE PARCIALMENTE LA SENTENCIA INTERLOCUTORIA RECURRIDA. REVOCANDOSELA EN CUANTO EN ESTA INSTANCIA SE DECIDE QUE LA CODEMANDADA CONFITERIA PORVENIR S.R.L. CUMPLIO CON EL APERCIBIMIENTO DEL PREDICHO DECRETO CONCERNIENTE A SU REPRESENTACION PROCESAL.
+SIN ESPECIAL CONDENACION. Y DEVUELVANSE
