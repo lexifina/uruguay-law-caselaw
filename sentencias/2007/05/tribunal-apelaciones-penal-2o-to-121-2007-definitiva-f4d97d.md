@@ -1,0 +1,57 @@
+# 121/2007 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2007-05-23
+- Ficha: 169-10443/1999
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->CONCURSO DELITOS Y DELINCUENTES->CONCURSO DE DELITOS->REITERACIÓN REAL->CONCEPTO DERECHO PENAL->CONCURSO DELITOS Y DELINCUENTES->CONCURSO DE DELITOS->CONCURSO FUERA DE LA REITERACION->CONCEPTO DERECHO PENAL->DELITOS CONTRA LA LIBERTAD->VIOLACIÓN DE DOMICILIO->CONCEPTO Alteratorias art. 295, nrales. 1, 2, 3. DERECHO PENAL->DELITOS CONTRA LA LIBERTAD->VIOLENCIA PRIVADA->CONCEPTO DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->DAÑO->CONFIGURACION / REQUISITOS->DESTRUIR, DETERIORAR O INUTILIZAR EN TODO O EN PAR DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->ESTAFA->CONFIGURACION / REQUISITOS->PARA PROCURARSE PARA SI O UN TERCERO, UN PROVECHO Descriptores
+- Resumen: El análisis y valoración de probanzas incorporadas al informativo sumarial, no permiten vislumbrar otra interpretación de los hechos que aquella sostenida por el pronunciamiento en estudio.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS,
+para definitiva de segunda instancia esta causa seguida contra AA, por un delito continuado de ESTAFA, y BB por un delito continuado de ESTAFA, en reiteración real, con un delito de VIOLENCIA PRIVADA, ficha 169/10443/1999; venida a conocimiento de esta Sala, en virtud del recurso de apelación interpuesto por la Defensa contra la sentencia Nº 275, del 29 de agosto de 2006, de fs. 232 y ss., dictada por el Señor Juez Letrado de Primera Instancia de Las Piedras, Doctor Gerardo Martínez Adipe; proceso seguido con la intervención de la Señora Fiscal Letrado Depar tamental de Las Piedras de Primer Turno, Doctora Laura Llambí y del Señor Defensor, Doctor XX;
+
+RESULTANDO:
+I) Que, por ajustarse a las resultancias del proceso, se aceptan y se dan por reproducidas la relación de hechos y actos procesales que se formulan en la sentencia impugnada.
+II) Que, por la precitada decisión, se condenó a AA y como autor de un delito continuado de estafa, y a BB como autora responsable de un delito continuado de estafa, en reiteración real, con un delito de violencia privada, a la pena de dos años de penitenciaría, para cada uno de ellos, con descuento de las preventivas sufridas y de sus cargos las prestaciones legales de rigor.
+Mitiga la responsabilidad de AA, la primariedad, y como agravante, para ambos encausados, se relevó el carácter público de los agentes.
+III) Que a fs. 239 - 244 y ss., impugnando con apelación el pronunciamiento en estudio, la Defensa señala que la sentencia no se ajusta a la realidad fáctica que surge de autos.
+Sus patrocinados no indujeron en error a diferentes personas, sino que, por el contrario, no obtuvieron provecho alguno, siendo además víctimas del escarnio público.
+Tampoco realizaron una "administración de solares", ni tampoco obtuvieron un provecho económico o un rédito político, ni surge probado que AA haya ordenado y dirigido la destrucción de la casilla, por lo que, el delito específico imputado a su patrocinada, no se compadece con la realidad fáctica.
+Se agravia que no se considere a BB primario absoluto, cuando el hecho concreto fue protagonizado en una dictadura militar, cuyos actos son considerados totalmente nulos. Asimismo, señala que el referido imputado no reviste la calidad de funcionario público.
+Otro error del pronunciamiento en estudio, lo constituye el no otorgamiento de la suspensión condicional de la pena, ya que los encausados cumplieron en su totalidad con la medida sustitutiva impuesta.
+Analiza la prueba producida, detallando un cúmulo de hechos, los que sumados a que CC es un individuo con antecedentes penales, le permite afirmar que AA es inocente.
+En los delitos imputados a ambos defendidos existió un móvil político, señalando que la denuncia presentada por Ediles es nula y no debió haberse tomado en cuenta, destacando que los Ediles DD y EE se presentaron en una dependencia de la Policía de Canelones, la que actuó como si fuera la autoridad judicial.
+Concluye señalando que sus defendidos han sido víctimas de una maniobra pergeñada en forma política y luego continuada por malos funcionarios policiales que, abusando de sus funciones, elucubraron una trama maquiavélica que espera sea descubierta en alguna etapa procesal.
+IV) Que, evacuando el traslado conferido (fs. 250), el Ministerio Público aboga por el mantenimiento de la recurrida.
+Manifiesta que no basta afirmar que los hechos no son ciertos o que no participaron en ellos, cuando la prueba es abrumadora en el sentido contrario, habiendo sido correctamente valorada en la sentencia .
+La calidad de funcionario público de BB resulta incuestionable a la luz de lo dispuesto por el artículo 175 del Código Penal, y, su antecedente penal, surge de un Registro que está en la órbita del Poder Judicial y así lo informa en el año 2005. El delito fue extinguido por prescripción, y el cómputo o no de la primariedad resulta irrelevante, dada la entidad y continuidad de la maniobra.
+Tratándose de pena de penitenciaría, el otorgamiento de la suspensión condicional es una facultad del juez y de ningún modo una imposición legal.
+Las afirmaciones de supuestas maniobras pergeñadas por razones políticas resultan desvirtuadas por el diverso origen de las denuncias, así como la contundencia de los hechos probados.
+Franqueada la alzada, los autos vinieron a conocimiento de esta Sala a fs. 252. Pasados a estudio por su orden, se citó a las partes para sentencia , la que se acordó en legal forma, citadas las partes.
+
+CONSIDERANDO:
+Que el Tribunal considera que los agravios expuestos por la Defensa no logran conmover los sólidos argumentos expuestos, al acusar, por el Ministerio Público y, al sentenciar, por el Señor Juez a quo.
+En efecto, como primera cuestión, es menester precisar que una expresión de agravios constituye un juicio crítico de la sentencia y, en autos, más bien, el recurrente se ha limitado a efectuar un conjunto de afirmaciones que, como señala con acierto la Señora Fiscal, contravienen lo que surge de una abrumadora prueba en contrario.
+A juicio de la Sala, el análisis y valoración de las probanzas incorporadas al informativo sumarial, no permiten, siquiera vislumbrar, otra interpretación de los hechos que aquélla sostenida por el pronunciamiento en estudio.
+Más allá de la aseveración de una suerte de conspiración de sectores políticos y policiales para perjudicar a los encausados, no se constata en el decurso de las actuaciones, siquiera indicios de la existencia de tan prolija como maquiavélica trama.
+Por el contrario, tal como señala el Ministerio Público, la multiplicidad de denuncias, la contundencia de los hechos dados por probados, permiten concluir que la argüida confabulación, no constituye otra cosa que un intento (fallido) de justificación del proceder ilícito de los justiciables.
+En efecto, como señala en su voto el Señor Ministro, Doctor William Corujo: "?.Está ampliamente probado que los imputados tenían conciencia que los predios, o, eran propiedad de CC, o, eran propiedad del Municipio; y, no obstante ello, tuvieron la voluntad de desarrollar la estratagema artificiosa para inducir en error a los diversos damnificados, a quienes les "vendían" los terrenos, o los "servicios" profesionales, para fraccionamiento y regularización?".
+Pero, además, y como se relató en la acusación: "?varios de los ocupantes de los solares, manifestaron haber sido presionados por BB, incluso amenazándolos con dar intervención a un hermano suyo que sería jefe de la Guardia de Coraceros y con traer maquinaria vial para tirarles la casa abajo si no pagaban los dineros que se les exigían para ocupar los terrenos, para "trámites" y "abogados" y $ 2000 para los "títulos". Debían además construir casas de material por que la Comisión no quiere "ni marginales, ni rancheríos".
+Efectivamente, a algunos ocupantes se les tiró la casa abajo, como quedó demostrado en el caso de FF (fs. 23), que apareció inicialmente como un caso aislado, desconociéndose entonces las maniobras que habían detrás de la ocupación de esos predios. Pero no fue el suyo el único caso en que se les destruyó la vivienda precaria (fs. 72). Otros que no pudieron pagar fueron expulsados, y otros que no construyeron en el plazo que ellos establecían se vendió el terreno a otra persona, como fue el caso de GG y HH" (fs. 205).
+A la luz de los hechos referidos en el primer párrafo del dictamen supra transcripto, en el parecer del Cuerpo, BB debe responder como co-autor de un delito de violencia privada (artículos 60 y 288 del Código Penal).
+Y, conforme a lo narrado en el siguiente párrafo de la referida acusación en estudio, tanto BB como AA, deben responder como co-autores de un delito de violación de domicilio y daño, en los casos de los hechos cometidos en perjuicio de GG y HH, respectivamente (artículos, 54, 56, 294 y 358 del Código Penal).
+En torno a esta cuestión, consigna en su voto el Señor Ministro, Doctor José Balcaldi que: "?.estimo que no se trata de un delito progresivo, ya que el obligar a alguien a abandonar una vivienda, incluye que se saque los efectos de su interior, pero ello es independiente de luego destruirla, pero además no es imprescindible ingresar a la misma contra la voluntad del ocupante, ya que pudo la víctima ser paciente de la violenta situación, pero ingresar él y retirar sus cosas, previo a la destrucción de la vivienda por el agente?".
+La responsabilidad de BB se atenúa, en vía analógica, por la primariedad legal.
+Los tratamientos punitivos individualizados en primer grado, a criterio del Colegiado, resultan benignos, atendiendo a la magnitud de los comportamientos reprochados a los encausados.
+El otorgamiento de la suspensión condicional de la pena, en la hipótesis de autos: pena de penitenciaría menor a tres años, constituye una facultad del Magistrado, "?podrá conceder?" (inciso 2º del artículo 11 de la Ley 17.726), fundada en informe del Instituto Técnico Forense, requisito que no se ha cumplido y cuyo producción tampoco reclamó la Defensa.
+En materia de condenaciones accesorias, se advierte que el Señor Juez a quo, no ha observado lo preceptuado por los artículos 105 y 106 del Código Penal y 249 del Código del Proceso Penal.
+El principio de non reformatio in pejus impide, en este aspecto, la corrección de la sentencia .
+Por los fundamentos expuestos, el Tribunal, FALLA: Confírmase la sentencia de primera instancia, salvo en cuanto no imputa, además de los reatos atribuidos en primer grado, a BB, la co-autoría del delito de violencia privada, en reiteración real, con un delito de violación de domicilio, el que concurre fuera de la reiteración, con un delito de daño, y, a AA, la co-autoría de un delito de violación de domicilio, que concurre fuera de la reiteración con un delito de daño; y en cuanto no computa, respecto de BB la atenuante, en vía analógica, de la primariedad legal.
+Téngase presente lo expuesto en materia de condenaciones accesorias.
+Y devuélvase.-
