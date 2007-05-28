@@ -1,0 +1,44 @@
+# 655/2007 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE QUEJA
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2007-05-28
+- Ficha: 10-1/2007
+- Procedimiento: RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->RECURSO DE QUEJA POR DENEGACION DE EXCEPCION DE IN->PLAZO DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->CONTROL DE ADMISIBILIDAD->EXTEMPORANEIDAD->CONCLUSION DE LA CAUSA DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE QUEJA->RESOLUCION DEL RECURSO DE QUEJA Descriptores
+- Resumen: El Tribunal informa que se ha declarado inadmisible el recurso de inconstitucionalidad por haber concluído la causa; por lo que no se hace lugar al recurso de queja por denegación de excepción de inconstitucionalidad interpuesto.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintiocho de mayo del dos mil siete.
+
+VISTOS:
+
+Estos autos caratulados: BIANCULLI OSTOLAZA, RAUL C/ TRIBUNAL DE APELACIONES DE FAMILIA DE 1o. TURNO - ENRIQUECIMIENTO SIN CAUSA - RECURSO DE QUEJA - DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD - FICHA: 10-1/2007.
+
+RESULTANDO Y CONSIDERANDO:
+
+I.- En los autos que se sustanciaban ante el Tribunal de Apelaciones de Familia de Primer Turno originados en la causa que por enriquecimiento sin causa sigue Susana Romero Pujado contra RAUL BIANCULLI OSTOLAZA, el demandado interpuso por vía de defensa excepción de inconstitucionalidad, expresando en síntesis:
+El Tribunal de Apelaciones en su sentencia ha establecido que sin perjuicio de las dos notificaciones que se hicieron de la demanda, corresponde, en aras del principio de finalismo e idoneidad de las formas procesales recogido en el art. 64 del C.G.P., tomar en cuenta la fecha de la primera notificación; recogiendo lo que fuera expuesto por la sentencia de primera instancia.
+Se trata de dos notificaciones realizadas administrativamente (no existe notificación voluntaria de la parte), donde se reconoce la existencia de "error" por parte de la Oficina Actuaria de la "segunda notificación" que fuera realizada. No obstante, y a pesar de reconocerse el error, igualmente se sanciona a la parte, teniendo por no contestada la demanda.
+Si se interpreta que el legislador uruguayo en el art. 64 del C.G.P., recogiendo el principio de finalismo de las normas procesales, entiende que ante dos notificaciones de similar o igual naturaleza, la que vale es la primera y no la segunda, contraría preceptos constitucionales y Tratados Internacionales con igual rango. Para que una norma jurídica sea válida no sólo es necesario que sean compatibles los diversos conceptos dentro de la norma jurídica sino que ella sea compatible con las demás normas del ordenamiento. Siendo un todo tutelado por la Constitución y normas de igual o inferior rango, sucesivas notificaciones de similar o igual naturaleza deben de seguir el mismo principio de las Leyes en lo que refiere a la incompatibilidad horizontal, aceptándose la validez de la posterior en el tiempo, contrariamente a lo preconizado en estos autos.
+Con la interpretación realizada en ambas sentencias, se ha vulnerado el derecho a tener "...una jurisdicción adecuada e imparcial y el derecho al debido proceso" consagrados en el art. 72 de la Constitución y en una amplia normativa tanto a nivel internacional como nacional, al haber ratificado Uruguay los distintos instrumentos internacionales que regulan cada uno de dichos derechos (arts. 8vo. y 10mo. de la Declaración Universal de los Derechos Humanos y arts. 8 y 25 de la Convención Americana sobre Derechos Humanos -Pacto de San José de Costa Rica-).
+Normativa a la que se debe agregar lo que dispone nuestra Constitución, que dentro de los derechos, deberes y garantías de que goza el individuo destaca la garantía judicial del "debido proceso" a la que tiene derecho todo habitante.
+Por Auto No. 67 de fecha 7 de marzo de 2007 la Sede actuante resuelve declarar inadmisible el recurso de inconstitucionalidad interpuesto, por haberse presentado con posterioridad a la conclusión de la causa en esa instancia, fs. 153 (art. 511.1 C.G.P.), y de acuerdo con lo dispuesto por el art. 513.1 del C.G.P. (fs. 10).
+El demandado Raúl Bianculli Ostolaza interpone recurso de queja por denegación de excepción de inconstitucionalidad, señalando que no comparte la decisión del tribunal, por entender que cuando el legislador refiere a la conclusión de la causa en esta instancia, en el caso concreto en estudio, se debe de referir a la primera instancia, que como surge claramente se encuentra en trámite y aún no se ha fijado siquiera audiencia preliminar (art. 340 del C.G.P.); no compartiendo el criterio sustentado por resultar restrictivo de los derechos y en los hechos imposibilitar la promoción de este tipo de recursos, que como surge del propio C.G.P. es autónomo y no subsidiario de ningún otro (fs. 13).
+A fs. 17 el Tribunal informa que se ha declarado inadmisible el recurso de inconstitucionalidad a la luz de lo expuesto por el art. 511.1 del C.G.P. en el sentido de que habiendo concluido la causa la presentación del recurso fue extemporánea.
+II.- La Suprema Corte de Justicia no hará lugar al recurso de queja por denegación de excepción de inconstitucionalidad interpuesto.
+En efecto. Basta con examinar las actuaciones para advertir la sinrazón del quejoso, y la correcta decisión adoptada por el Tribunal de alzada con relación a la extemporaneidad del planteamiento de inconstitucionalidad deducido.
+Respecto de la oportunidad procesal de tal petición, corresponde observar que el art. 511.1 del C.G.P. prevé que "la solicitud de declaración de inconstitucionalidad, como excepción o defensa, podrá ser promovida por el actor, por el demandado o por el tercerista, en los procedimientos correspondientes, desde que se promueve el proceso hasta la conclusión de la causa, en la instancia pertinente".
+El concepto de instancia debe entenderse como el ejercicio de la acción ante el mismo juez de la sentencia definitiva (Cfme. Tarigo, Lecciones de Derecho Procesal Civil, T. II, págs. 265 y ss.).
+Ahora bien. La norma que se pretende impugnar referida al principio de finalismo e idoneidad de las formas procesales fue impugnada extemporáneamente, por cuanto la causa en trámite a efectos de determinar a cuál de las notificaciones se le debe dar preeminencia culminó con la decisión adoptada en el segundo grado de mérito, el día 29 de noviembre del 2006, respecto de la cual aún se interpusieron recursos de aclaración y ampliación que fueron desestimados el 20 de diciembre del 2006, habiéndose deducido defensa de inconstitucionalidad recién el día 7 de marzo del 2007.
+A ello debe adicionarse que de ésta forma se pretende la declaración de inconstitucionalidad respecto de una disposición que ya fue definitivamente aplicada. Como se señalara anteriormente, al surgir de autos que la defensa fue ejercitada luego de dictada la Sentencia de segunda instancia confirmatoria de la adoptada en el grado antecedente respecto a la extemporaneidad de la contestación de la demanda, resulta improcedente peticionar la declaración de inconstitucionalidad del art. 64 del C.G.P., al no ser susceptible la modificación de una sentencia que ha adquirido definitividad, lo que determina su declaración de inadmisibilidad, como lo resolviera adecuadamente la Sala a fs. 10. Y en este ámbito, el rechazo de la queja deducida contra tal decisión.
+Se advierte, en realidad, la falta de legitimación del compareciente en impugnar la referida disposición, pues no puede existir un interés tutelado jurídicamente en una declaración que carece de efectos -correspondiendo remitirse a la Sentencia No. 335/97 que explicita su alcance-. Debiendo concluirse que en la medida en que la impugnación ejercitada se encamina hacia la declaración de inaplicabilidad de una disposición respecto de la cual ya no existe la posibilidad de su aplicación posterior atento a la etapa procedimental de actuación, no se advierte la existencia del interés tutelado jurídicamente en una declaración carente de efectos. Por lo que la petición formulada no cumple con las características de revestir el interés directo, personal y legítimo que la admisibilidad del excepcionamiento requiere.
+Por lo expuesto, la Suprema Corte de Justicia
+
+RESUELVE:
+
+NO HACER LUGAR AL RECURSO DE QUEJA POR DENEGACION DE EXCEPCION DE INCONSTITUCIONALIDAD INTERPUESTO, CON COSTAS.
+Y DEVUELVANSE.
