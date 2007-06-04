@@ -1,0 +1,65 @@
+# 68/2007 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2007-06-04
+- Ficha: 39-106/2000
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dr. Jorge RUIBAL PINO Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ
+- Redactores: Nombre Cargo Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->POSESION->ELEMENTOS->ANIMUS DOMINI DERECHO CIVIL->PRESCRIPCION->PRESCRIPCION ADQUISITIVA->DE BIENES INMUEBLES DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->PRESCRIPCION ADQUISITIVA DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->ERROR EN LA VALORACION DE LA PRUEBA->CONSECUENCIAS DEL ERROR EN LA VALORACION DE LA PRU->CAUSAL DE CASACION (ART. 277.3 DEL C.G.P.) (VEASE RECURSO DE CASACION)->ABSURDO EVIDENTE DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->DECLARACION DE PARTE->VALORACION DE LA DECLARACION DE PARTE DERECHO PROCESAL->DEMANDA->CONTRALOR DE LA DEMANDA->PRESUPUESTOS PROCESALES->FALTA DE LEGITIMACION PROCESAL DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE CASACION->CAUSAL DE CASACION->INFRACCION DE LA NORMA DE DERECHO EN LA FORMA->REGLA LEGAL DE VALORACION DE LA PRUEBA->MATERIAL FACTICO INMODIFICABLE->VALORACION ABSURDA->REGLAS DE SANA CRITICA Descriptores
+- Resumen: Se desestimó el recurso interpuesto, por entender la Corporación que no existió absurdo evidente en la valoración probatoria realizada en la instancia anterior, en autos no se acreditó el "animus domini", necesario para la posesión, que permite la adquisición por prescripción. En cuanto a la legitimación procesal, la misma fue admitida en varias oportunidades, por lo que no se puede cuestionar en ésta instancia.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, cuatro de junio de dos mil siete
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "SILVERA SILVERA, MARIO - PRESCRIPCION ADQUISITIVA TREINTENAL - CASACION", Ficha 39-106/2000.
+
+RESULTANDO:
+
+I Por sentencia definitiva de primera instancia No. 36 de fecha 6 de mayo de 2004 (fs. 210), dictada por el Juzgado Letrado de Primera Instancia en lo Civil de 19o. Turno, se falló: "Amparando la demanda y en su mérito declarando que los gestionantes han adquirido por prescripción adquisitiva el bien inmueble padrón No. 60674 de la 10a. Sec. Judicial del departamento de Montevideo. Sin especial condenación...".
+II Por sentencia definitiva de segunda instancia No. 122/2006 de fecha 17 de mayo de 2006 (fs. 271 y ss.), dictada por el Tribunal de Apelaciones en lo Civil de Cuarto Turno se falló: "Revócase la sentencia impugnada, en su mérito desestímase la prescripción propuesta. Sin sanciones procesales en el grado...".
+III El representante del actor interpuso recurso de casación a fs. 278 y ss. por entender que se infringieron o aplicaron erróneamente los arts. 137, 139 y 140 del C.G.P. y los arts. 1.196 y 1.198 del C.C., expresando en síntesis:
+Que se ha demostrado en autos que el promotor ha poseído por más de treinta años, con ánimo de dueño, el predio que disputa, es decir ha cumplido con las dos nociones fundamentales para poder prescribir un inmueble: el tiempo y el hecho posesivo.
+Se demostró con documenta-ción apropiada y testimonios contestes y convincentes que cumplió con los dos requisitos exigidos: el tiempo y el ánimo: de los documentos aportados al presentar la demanda (planillas de contribución inmobiliaria, servicios de luz, teléfono, etc.) y en segundo lugar de la prueba testimonial presentada durante el proceso.
+En cuanto al ánimo, funda-mento de la revocación que entiende no ha demostrado la retroversión, señala que todos los actos efectuados por Silvera desde que entrara en posesión del inmueble se corresponden con lo requerido por el art. 1.196 del C.C. es decir posesión continua (más de 30 años), no interrumpida, pacífica (nadie le inició ninguna acción legal para despojarlo del bien que ocupaba), pública (todos los vecinos de la localidad lo conocen y le tenían por dueño del inmueble), y en concepto de propietario (siempre realizó actos propios del propietario: pagar los impuestos y contribuciones, alambrar el predio, edificar en el mismo, explotar la tierra, etc.).
+La parte demandada se agravió expresando que Silvera entró en el bien como arrendatario, circunstancia no probada, ni alegada por ellos al oponerse a la demanda, por lo que procesalmente no se puede esgrimir en la segunda instancia (art. 257.2 C.G.P.).
+Considera que se produjo la interversión del título, desde que nunca firmó contrato alguno de alquiler, pagó arriendos ni rentas a nadie ni pidió permiso alguno para realizar las obras y mejoras efectuadas en el inmueble, que hasta instalarse él era un terreno baldío.
+Es falsa la afirmación de que se les trató de comprar el inmueble, no encontrando respaldo probatorio alguno de lo afirmado.
+Se demostró que se produjo la interversión del título de acuerdo a lo preceptuado por el art. 1.196 del C.C., en tanto además la conducta del actor se demostró cuando se opuso al desalojo precario que le fuera promovido, caso en el cual la oposición al derecho del propietario configura interversión del título cuando es pública y notoria.
+Por todo lo cual considera que el Tribunal no ha aplicado al revisar la sentencia de primera instancia las reglas de la sana crítica postuladas en los arts. 140 y 141 del C.G.P., cometiendo infracción a las reglas legales de valoración de la prueba.
+También entiende infringidos los arts. 679 del C.C. y 46 del C.G.P. en tanto la contraparte no pudo ofrecer la certeza de que quienes comparecen son los únicos propietarios del bien, habiéndose interpuesto falta de legitimación al no haberse acreditado debidamente sus derechos de propiedad sobre el bien, lo que viola flagrantemente el principio edictado por el art. 679 del C.C.
+Por tales razones, solicita se case la sentencia de segunda instancia y se desestime el fallo recurrido.
+IV A fs. 294 comparece la Defensora de Oficio designada en autos, evacuando el traslado del recurso que le fuera conferido y a fs. 299 lo hacen los demandados, estos últimos, abogando por el mantenimiento de la sentencia impugnada.
+V Por interlocutoria No. 410/ 2006 (fs. 303) se dispuso el franqueo del recurso y la elevación de los autos para ante esta Corporación, donde fueron recibidos el 29 de agosto de 2006 (fs. 310).
+VI Mediante el dictamen No. 4408/2006 (fs. 314) la Sra. Fiscal de Corte (Interina) sostuvo que el agravio referido al debido proceso no es de recibo.
+
+CONSIDERANDO:
+
+I La Suprema Corte de Justicia, por unanimidad de sus miembros naturales, desestimará el recurso de casación interpuesto, por considerar que los agravios articulados contra la sentencia de segunda instancia no son de recibo, en tanto no demuestran que el órgano de segundo grado de mérito haya incurrido en la vulneración de las disposiciones de derecho sustantivo y adjetivo que enuncia.
+II En primer lugar plantea la vulneración de los arts. 140 y 141 del C.G.P., cuestionando la sentencia del Tribunal en cuanto revocó la anterior fundándose tan sólo en que no se demostró tener ánimo de dueño, al no haberse producido la interversión del título, cuando en realidad entiende que la Sala incurrió en error al no calificar los actos realizados por el actor como configurantes del "animus domini".
+Pero en definitiva lo que el recurrente pretende con su impugnación es una revalorización del material probatorio arribado al proceso, postulando una modificación de la plataforma fáctica considerada por el Tribunal de mérito, actitudes que, en principio, son ajenas a las potestades de este cuerpo en sede de casación.
+El impugnante cuestiona la valoración efectuada por la Sala de mérito sin invocar la existencia de absurdo o ilogicidad en sus conclusiones, lo que para la mayoría de los miembros de la Corporación sería suficiente para desestimar el agravio en estudio.
+En efecto, el juez debe apreciar las pruebas conforme a las reglas de la sana crítica, pero es libre de calibrar la eficacia de aquéllas, pudiendo preferir unas en desmedro de otras, siempre que la selección no sea absurda (Conf. Fernando de la Rúa, "El recurso de casación", 1968, págs. 173, 177 y Sentencia No. 21/93).
+El mismo autor en dicha obra señala que "Es cuestión ajena, en principio, a la competencia de la casación la apreciación de la prueba, su análisis o su ponderación, pues ello constituye una facultad privativa de los jueces de mérito, que son soberanos en este aspecto..." (pág. 366 y Sentencia No. 69/2004).
+En la posición del Dr. Van Rompaey se arriba a igual solución: no se aprecia que el tribunal incurriera en el error de calificación que le atribuye el recurrente.
+No se advierte errónea aplicación del "onus probandi" en tanto como indica la Sala a fs. 274 la carga de la prueba de las calidades requeridas en la posesión para que permita la adquisición por prescripción (art. 1.196 del C.C.) recae indudablemente en el actor, lo que indica una correcta aplicación de los arts. 137 y 139 del C.G.P.
+Por otra parte, dentro del marco normativo establecido por la disposición sustan-tiva citada que requiere en el promotor acreditar la posesión continua, no interrumpida, pacífica, pública, no equívoca y en concepto de propietario desarrollada durante un lapso de treinta años, la Sala examina las probanzas que relaciona a fs. 273 a fin de determinar si los elementos incorporados al proceso acreditan las alegaciones del actor, que invocara su calidad de poseedor desde el año 1969, relevando que:
+a de las declaraciones testimoniales obrantes a fs. 103, 105, 106 y 154 surge que ocupara y explotara el predio.
+b En su declaración de parte admite que recibiera el bien de Antonio Barriola en calidad de arrendamiento en el año 1965, habiendo pagado alquileres hasta 1968 y que diez años atrás se le apersonaron jóvenes que dijeron ser dueños y con quienes intentó negociar cuatro o cinco años antes de su declaración (fs. 158 y ss.).
+c al promover la prescripción agregó plano de mensura inscripto el 14 de agosto de 1998 a nombre de Rosa Ordeig de Barriola (fs. 4).
+Probanzas examinadas en su conjunto que determinan que la sala arribe a la convicción de que la prueba testimonial relacionada no resulta suficiente para acreditar el "animus domini" en tanto la alegada referencia a los actos tendientes a la explotación del inmueble son compatibles con otros títulos de ocupación.
+Consignando asimismo que la interversión del ánimo podría ocurrir a partir de su oposición en el proceso de desalojo, donde las dudas sobre la naturaleza del título de ocupación son ciertas, conclusión que entiende no se modifica por el pago de la contribución inmobiliaria desde 1972 (fs. 27 y ss.) o que figurara el servicio de energía eléctrica a su nombre (fs. 26) (fs. 273).
+Se concluye en definitiva que la valoración probatoria ha sido acertada y que de los propios elementos de convicción allegados a la causa, específicamente lo que surge de la declaración de parte, se desprende que el promotor, más allá de haber ingresado al inmueble en el año 1969 y realizar explo-tación del predio, no mudó su calidad posteriormente.
+III En cuanto al agravio relativo a que se violan los arts. 679 C.C. y 46 C.G.P. en virtud de que faltaría legitimación procesal a la demandada por no comparecer todos los propietarios, resulta inadmisible, pues la legitimación procesal de los demandados fue reconocida en dos instancias conformes, por lo que este extremo se encuentra exiliado del control casatorio (art. 268 in fine C.G.P., Sent. No. 37/2003).
+IV Finalmente, en lo que dice relación con la falta de mención de la calidad de arrendatario en la instancia procesal oportuna, se entiende que en modo alguno resulta vulneratoria del art. 257.2 C.G.P. en tanto no sólo resulta un hecho que podría ser desconocido por los herederos del propietario original en atención al tiempo transcurrido, sino que además resultó puesto de manifiesto por el propio actor en su declaración de parte, circunstancia que fue traída a través del referido medio probatorio al proceso, como consecuencia de lo cual integra la litis, no pudiendo ser desconocida, y en la medida que fue incorporada al contradictorio mediante su declaración veda toda posibilidad de que alegue vulneración de la normativa que invoca.
+Por estos fundamentos y lo dispuesto por los arts. 197 y concordantes, 268 y ss. del C.G.P., la Suprema Corte de Justicia
+
+FALLA:
+
+DESESTIMANDO EL RECURSO DE CASACION INTERPUESTO, SIN ESPECIAL CONDENACION.
+OPORTUNAMENTE DEVUELVASE.
