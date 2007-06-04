@@ -1,0 +1,45 @@
+# 220/2007 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2007-06-04
+- Ficha: 14-585/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->PROCESO CONCURSAL->PRIVILEGIOS DE LOS CREDITOS LABORALES Descriptores
+- Resumen: Los co-demandados apelantes carecen de responsabilidad solidaria; por no ser empleadores ni reales ni simulados, ni tampoco subsidiaria. Se declaró la falta de legitimación pasiva y se condeno a créditos salariales, despido 10% daños y perjuicios. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Ministro Redactor
+Dra. Estela Gómez Franco
+
+Montevideo, junio 4 de 2007.
+VISTOS;
+En segunda instancia para sentencia definitiva estos autos "LOPEZ RAMIREZ, Víctor y otros c/ KANYI S.A. y otros." Créditos salariales e indemnización por despido. (F.14-585/2003) venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte demandada contra la sentencia No.34 de fecha 25 de mayo de 2006 dictada por el Sr. Juez Letrado de Primera Instancia del Trabajo de 10º. turno Dr. Nelson Fernández Francesch.
+RESULTANDO:
+I) Por dicho pronunciamiento, a cuya relación de antecedentes se remite la Sala, se hizo lugar a la demanda y condenó a KANYI S.A. a ELBIO PARODI, a AMELIA CAYAFA, a DAVID SYMNER y a GROFEL S.A. a abonar a los actores la diferencia de salarios y sus incidencias, el salario adeudado y sus incidencias, las vacaciones anuales, la suma para el mejor goce y el sueldo anual complementario junto al 10% en concepto de daños y perjuicios y la indemnización por despido, todo, con el reajuste monetario y los intereses.
+Costas a la demandada.
+II) Apelaron los codemandados David Symner y GROFEL S.A. a fs.273-276 y 278-282 respectivamente.
+El primero se agravia, en síntesis, por cuanto se lo condenó en forma solidaria con los demás codemandados por el total y cada uno de los rubros reclamados por los actores siendo que a su respecto sólo reclamaron "...los adeudos por el período en que trabajaron para las obras de su propiedad..." por lo cual la sentencia resulta incongruente ya que jamás sostuvieron que estuviera detrás de una empresa de construcción sino que afirmaron que "es propietario del edificio... y fue quien contrató la obra con nuestro empleador..." y por ello sólo le reclamaron por el período en que estuvieron en esa propiedad y no más porque nunca los contrató, dirigió, pagó, etc.
+Reitera que Parodi, dueño de una empresa fue quien contrató a los actores para trabajar en diferentes obras, entre ellas una propiedad suya; nunca fueron sus empleados o subordinados, e incluso, algunos de los actores nunca trabajaron en la obra de su propiedad y ellos mismos manifiestan que nada les adeuda.
+GROFEL S.A. se agravia insistiendo en su falta de legitimación pasiva para ser condenada en el caso. Dijo que quedó plenamente acreditado que los actores se vincularon laboralmente con PARODI (KANYI S.A.) siendo éste su único empleador y trataron de responsabilizarlo subsidiariamente de acuerdo al art.3 de la ley 10.449 por los presuntos adeudos de él. Agrega que en todo caso serían responsables por los salarios mínimos fijados ya que los propios actores se encargaron de sostener que su único empleador de hecho y de derecho fue PARODI, además de haber quedado claro que se contrató a una empresa constructora para que se encargara de la obra y que ésta no subcontrató a otra que a su vez contratara los trabajadores. Parodi es la persona física que contrató a los actores desde mucho antes del inicio de la obra que le hiciera y fue quien contrató las obras con las codemandadas, y KANYI S.A. fue su pantalla jurídica, por lo cual no existió subordinación ni intermediación de especie alguna.
+III) Evacuado el traslado de la apelación (fs.285-287) se concedió la alzada, recibiéndose los autos en el Tribunal con fecha 14 de diciembre de 2006.
+Pasaron a estudio por su orden y en razón de la abstención concedida al Sr. Ministro Dr. Roberto Molinari se integró el Tribunal resultando sorteado para ello el Sr. Ministro Dr. Pedro Keuroglián con quien se acordó sentencia en legal forma que se dicta en vía de decisión anticipada conforme a la previsión del art.200 del CGP.
+CONSIDERANDO:
+I) La Sala, por opinión coincidente de todos sus integrantes (art.61 de la ley 15.750) procederá a recibir los agravios expuestos por los apelantes revocando en su medida la sentencia dictada en autos.
+II) Los actores, obreros de la construcción, refieren en su demanda que fueron contratados por Elbio Parodi para trabajar en la empresa constructora de su propiedad KANYI S.A. y que fue Parodi quien les comunicó que no había más trabajo. También señalaron que Amelia Cayafa es la esposa de Parodi y quien representa a la empresa KANYI S.A. y que siempre trabajaron en negro.
+Demandaron también a DAVID SYMNER por ser propietario de dos edificios en los que trabajaron haciendo arreglos y a GROFEL S.A. persona jurídica titular de un supermercado en el que hicieron una reforma y que consideran responsables por los adeudos que se generaron durante el período en que trabajaron en dichas obras.
+Al evacuar el traslado de las excepciones opuestas por los dos últimos codemandados expresan los actores que éstos no fueron demandados como parte de la relación sustancial, sino como responsables solidarios de los adeudos laborales que se generaron durante el período en que trabajaron en las respectivas obras que contrataron con fuente en el hecho ilícito de haber contratado trabajo no registrado en violación a las normas de seguridad social y de protección de los derechos del trabajador, con evasión de los aportes y salarios inferiores a los obligatorios.
+Durante el informativo testimonial recibido (Julio López fs.181-183, Omar García fs.183-184 y Alejandro López fs.184-186), quedó de manifiesto que algunos de los actores trabajaron en una u otra obra de las señaladas, otros en todas, que Parodi los "cortó" porque reclamaban que los pusiera en "caja", que el que daba las órdenes era Parodi, quien además contrataba y pagaba el sueldo, que los trasladaba de "laburo", como dice uno de los testigos, que era el "patrón", que en las boletas figuraba la empresa KANYI, que "los dueños iban a ver como andaba la obra", aunque específicamente el declarante no sabe si eran los dueños.
+De las declaraciones de parte (José López fs.197-198, Víctor López fs.199, Juan Carlos Acosta fs.200-201 y Carlos López fs.201-202) queda corroborado y así lo manifiestan, que Parodi los contrató, que el Sr. Symner contrataba a KANYI S.A. o a Parodi, que los aportes no se hacían y eso era motivo de reclamo y terminaron haciendo la denuncia en el BPS, que a Symner nada le reclaman porque les pagaban aparte los aportes en esas obras pero que en el supermercado ya no les pagaron nada, que Parodi les daba las órdenes y el material, que eran empleados de Parodi, y que no saben los arreglos de éste con los dueños de las obras.
+Quedó en evidencia entonces la falta de legitimación pasiva de los codemandados apelantes en tanto carecen de responsabilidad solidaria por no ser empleadores ni reales ni simulados (circunstancia que los actores nunca alegaron) y de responsabilidad subsidiaria por no haber sido subcontratistas o intermediarios (art.3 ley 10.449) amén que tampoco se demandó tal tipo de responsabilidad.
+No incurre en ilicitud que imponga su responsabilidad solidaria el propietario de una obra que contrata con una empresa constructora si ésta no tiene a su personal registrado o paga bajos salarios o incumple normas laborales que no tiene porqué conocer ni controlar.
+No es posible en el caso apoyarse en el principio de la primacía de la realidad como se hace en la recurrida y decir que los actores fueron sucesivamente y en verdad empleados de Symner y GROFEL S.A. porque eso no lo dicen ni ellos mismos, ni dichos codemandados se visualizan como sus empleadores, sino que los reclamantes tenían claro y así lo señalan quién era su real empleador: Parodi y su empresa KANYI S.A.
+No hubo encubrimiento de una relación de trabajo auténtica de los actores con Symner ni con GROFEL S.A. que autorice una responsabilidad solidaria de éstos con Parodi y KANYI S.A. como reclamaron de donde no corresponde hacer lugar a la demanda respecto de dichos codemandados, y tampoco se dió la subcontratación o intermediación que ni se alegó.
+Por lo expuesto y según los arts. 197, 198, 200, 261 y 344 del CGP el Tribunal
+FALLA:
+CONFIMASE LA SENTENCIA RECURRIDA SALVO EN CUANTO CONDENA COMO RESPONSABLES SOLIDARIOS A DAVID SYMNER Y A GROFEL S.A. EN LO QUE SE REVOCA Y EN SU LUGAR DECLARASE LA FALTA DE LEGITIMACION PASIVA DE AMBOS.
+SIN ESPECIAL SANCION PROCESAL Y DEVUELVASE.
