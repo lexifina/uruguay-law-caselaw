@@ -1,0 +1,40 @@
+# 105/2007 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-06-04
+- Ficha: 288-230/2007
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA SALUD PUBLICA DERECHO PROCESAL PENAL->LIBERTAD PROVISIONAL-EXCARCELACIÓN Descriptores
+- Resumen: El encausado recibió de manos de los coencausados una bolsa conteniendo Kgs. 6,882 de lo que resultó ser marihuana. En el lugar se incautó además una balanza de precisión, dinero y dos celulares.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para interlocutoria de segunda instancia, estos autos caratulados: "AA. Violación al art. 31 del Decreto-Ley 14.294 en la redacción dada por la Ley 17.016. I.U.E.: 288-230/2007", venidos a conocimiento del Tribunal, en mérito al recurso subsidiario de apelación, interpuesto por el Sr. Fiscal Departamental Letrado de 1º Turno de Maldonado, Dr. Gustavo Zubía, contra la providencia Nº 382 de 26/2/07, que otorgó la libertad provisional al encausado AA, dictada por la Sra. Jueza Letrada de 1a. Instancia en lo Penal de 4º Turno de Maldonado, Dra. Graciela Eustachio, con intervención de la Sra. Defensora de Oficio, Dra. Verónica Acuña.
+RESULTANDO:
+1º) Por auto Nº 600 de 7/04/06, se dispuso el procesamiento y prisión de AA y otras dos personas, imputados del delito que informa la carátula (fs. 71 a 74 de la actual foliatura del testimonio).
+2º) El 14/02/07, la Defensora pidió por tercera vez la excarcelación de AA, fundada principalmente en la mayor preventiva cumplida (fs. 187, 108 y 121 del testimonio, respectivamente).
+3º) A pesar de la oposición Fiscal, la "a quo" concedió la libertad provisional bajo caución juratoria del encausado, atendiendo a los 10 meses y 20 días de preventiva cumplida (fs. 188 y 189 del testimonio, respectivamente).
+4º) Contra la misma se alzó oportuna y fundadamente el Ministerio Público, con los recursos de reposición y apelación en subsidio. Sostuvo en resumen, que las razones procesales que invoca la decisora no enervan las sustanciales de la alarma social, antecedentes y peligrosidad del agente, por lo que pide la revocación del beneficio de la libertad provisional otorgado (fs. 192 a 193 del testimonio).
+5º) Evacuó el traslado del recurso la defensa, abogando con fundamentos por mantener la recurrida. La "a quo" mantuvo la recurrida, "...por los fundamentos expuestos..." y franqueó la apelación (fs. 198 a 199 y 199 vta. respectivamente, del testimonio).
+Recibidos los autos en esta Sede, previo pasaje a estudio se acordó decisión con la mayoría legal requerida (fs. 205 y ss.).
+CONSIDERANDO:
+I) La Sala con la mayoría legal requerida al efecto, por los fundamentos que se expresarán, revocará la apelada, dejando sin efecto la libertad provisional del Sr. AA dispuesta en primera instancia.
+II) El encausado es una persona que a la fecha del ilícito tenía 43 años y contaba con antecedentes específicos. Fue detenido cuando se desempeñaba como sereno de un Hotel desocupado, en la Parada 25 de la Playa Mansa de Punta del Este y recibió de manos de los coencausados BB y CC, que llegaron al lugar conjuntamente con el Dr. DD (no vinculado al caso), una bolsa conteniendo Kgs. 6,882 de lo que resultó ser marihuana. En el Hotel se incautó además una balanza de precisión, dinero y dos celulares (fs. 3 del testimonio). AA asumió inicialmente toda la responsabilidad por la droga incautada y dio una explicación liberatoria funcional a los demás encausados (fs. 33 y vta. del testimonio).
+III) En dichas circunstancias, más allá de que han pasado trece meses de la providencia que dispuso la prisión preventiva del encausado y que el Sr. Fiscal no anunció pena obstativa, se mantendrá la misma.
+Dijo la Sala con anterior integración en términos trasladables al caso: "...La jurisprudencia es constante con respecto a la consideración de la prisión preventiva, como una medida cautelar que debe cesar cuando ella no es necesaria a los fines del proceso" ( sentencia Nº 1 de 7/1/04).
+En el caso, atendiendo sólo al tiempo de preventiva sufrida, a que la pena mínima del delito imputado es de 20 meses de prisión y a que el Fiscal no anuncia la imposición de pena obstativa, puede concluirse en el sentido que lo hizo la Jueza en primera instancia y otorgar el beneficio.
+No obstante, en el caso, a la altura del trámite que surge del testimonio corriente, debe atenderse a la manera como actuó AA y sus proveedores de droga en oportunidad de la detención; a que admitió inicialmente que la droga la tenía para comercializar; a que no se trataba de una cantidad menor, sino que eran más de 6 kilogramos; a que tenía al efecto una balanza de precisión. Todo ello permite descartar naturalmente que se trate de negocio en menudeo a impulsos individuales del encausado exentos de otros partícipes y otra organización. La actitud de AA, asumiendo toda la responsabilidad en el caso, impide progresar en las averiguaciones del caso y evidentemente complican su situación.
+La causa según el testimonio, aún no ha llegado a la etapa del manifiesto, en gran medida por las distintas incidencias excarcelatorias promovidas en su legítimo derecho por los respectivos defensores. De modo, que mientras no avance la instrucción sumarial, este sujeto no debería ser liberado porque es evidente que su presencia en esta etapa es necesaria para la indagatoria y además, en libertad puede entorpecer la misma.
+Lo dicho, descarta que la libertad provisional deba y pueda fundarse solamente en razones procesales para otorgarla. El cese de la alarma pública o la duración de la preventiva, deben complementarse con otras razones, que como en el caso pueden fundar la denegatoria. Enseña Carrara: "...la prisión preventiva responde a tres necesidades: a una de ?justicia?, porque impide la fuga del culpable, y de este modo asegura la aplicación efectiva de la ley; a otra de ?verdad?, por cuanto impide que el procesado enturbie las investigaciones de la autoridad, destruya los vestigios del delito o intimide a los testigos; y a una necesidad de ?defensa pública?, pues impide que ciertos facinerosos continúen, mientras dure el proceso, en sus ataques al derecho ajeno" (Cf. "Programa...", vol. II, Nº 897, citado por Chichizola, M., "La Excarcelación", ed. La Ley, p. 17).
+En otro orden, nótese que si bien la pena mínima de esta figura es de naturaleza correccional, nada indica que este sujeto, en caso de ser condenado, sea pasible de una sanción de tal naturaleza, por cuanto la pena máxima es de 10 años de penitenciaría.
+En consecuencia, en el caso existen evidentes razones de derecho procesal y sustantivas, para negar la excarcelación. En esta etapa y atendiendo a la imputación efectuada respecto al encausado, la prisión tiene objeto y fundamento legal razonable, como lo pretende el Ministerio Público.
+La Sala ha sostenido reiteradamente que la excarcelación provisional es una facultad del juez reglada a derecho, que tiene naturaleza cautelar y preventiva, en consecuencia su duración debe responder a los fines cautelares del proceso (art. 138 y ss. del C.P.P. en su actual redacción), que en el caso no se agotaron. En esta etapa, de acuerdo a las emergencias que surgen del expediente, las necesidades del mismo requieren todavía la sujeción personal del encausado.
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los artículos 156 y ss. del C.P.P., EL TRIBUNAL,
+RESUELVE:
+REVÓCASE LA RECURRIDA. Y EN SU LUGAR Y MÉRITO, A LA LIBERTAD PROVISIONAL DEL ENCAUSADO AA, NO HA LUGAR POR AHORA Y SIN PERJUICIO.
+OPORTUNAMENTE, DEVUÉLVASE A LA SEDE DE ORIGEN, QUIEN DEBERÁ CORREGIR EN FORMA LA FOLIATURA DEL TESTIMONIO CORRIENTE.
