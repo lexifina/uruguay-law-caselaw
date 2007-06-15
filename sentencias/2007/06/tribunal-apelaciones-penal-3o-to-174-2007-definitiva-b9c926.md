@@ -1,0 +1,16 @@
+# 174/2007 DEFINITIVA - Tribunal Apelaciones Penal 3º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 3º Tº
+- Fecha: 2007-06-15
+- Ficha: 88-334/2005
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Eduardo Nicasio BORGES DUARTE Ministro Tribunal Dra. Bernadette Josefina MINVIELLE SANCHEZ Ministro Tribunal Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Nicasio BORGES DUARTE Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA->CIRCUNSTANCIAS AGRAVANTES ESPECIALES / APLICABILID Descriptores
+- Resumen: Rapiña especialmente agravado
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 174 Montevideo, 15 de junio de 2007. VISTOS: Para sentencia definitiva de segunda instancia ésta causa seguida a AA, por el delito de Rapiña especialmente agravado, ficha 88-334-2005, venida a conocimiento de éste Tribunal de Apelaciones en lo Penal de Tercer Turno, en mérito a la apelación franqueada de oficio contra la sentencia Nº 96 de 13 de septiembre de 2006 (fs. 38 y ss.), dictada por el Sr. Juez Letrado de Primera Instancia en lo Penal de 7mo. turno, Dra. Graciela Gatti, y; RESULTANDO: 1) Se acepta y da por reproducida la relación de actos procesales y de hechos probados que informan el pronunciamiento definitivo de primer grado, por ajustarse a las emergencias del proceso. 2)Por dicho fallo se condenó a AA, como autor penalmente responsable de un delito de Rapiña especialmente agravado, a la pena de cinco años y cuatro meses de penitenciaría, con descuento de la preventiva sufrida y de su cargo los gastos carcelarios. Como atenuante militó la primariedad absoluta. Como agravantes se registraron las específicas de la pluriparticipación y el uso de arma. 3) Franqueada la apelación al amparo de lo preceptuado por el art. 255 inc. 2 del C.P. Penal y, recibidos los autos por ésta Sede, consta que pasaron a estudio por su orden y , citadas las partes se acordó sentencia en legal forma (fs. 48 y ss.). CONSIDERANDO: 1) Se acepta y entiende que, aún sin perjuicio de la ausencia de agravios específicos a considerar por éste Cuerpo de Alzada, igualmente se impone el reexamen de lo actuado por la Sra. Juez "a-quo" en doble sede, de mérito y legalidad, dadas las naturales facultades revisivas de la instancia. Revisión que debe entenderse en favor del encausado y por la cual podrían contemplarse todas aquellas que le puedan ser favorables, pero nunca agravar su situación. 2) Bajo esta premisa, tras el análisis detenido del sub-causa, la Sala ha podido constatar la regularidad del proceso, que los hechos imputados han quedado probados con los elementos de juicio obrante en autos, los que han sido correctamente valorados en la decisión de primer grado. Y, que su calificación jurídica de los mismos es la que correspondía, así como las circunstancias alteratorias de responsabilidad convocadas y la pena, que es legal y acorde a las pautas establecidas por el art. 86 del C. Penal, para la individualización de la sanción. Por los expresados fundamentos, el Tribunal FALLA: Confírmase la sentencia definitiva de primera instancia. Oportunamente, devuélvase al juzgado de origen.
