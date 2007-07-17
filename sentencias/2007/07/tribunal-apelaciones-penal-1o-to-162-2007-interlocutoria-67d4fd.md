@@ -1,0 +1,48 @@
+# 162/2007 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-07-17
+- Ficha: 240-356/2005
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->HOMICIDIO CULPABLE ART. 314 DERECHO PROCESAL PENAL->IMPUTADO->PROCESAMIENTO SIN PRISION->MEDIDAS SUSTITUTIVAS INHABILITACIÓN PARA CONDUCIR VEHÍCULOS Descriptores
+- Resumen: El encausado circulaba en su vehículo por el medio de una calle de balasto que estaba sin iluminación artificial, cuando todos los ocupantes del vehículo sintieron un ruido debajo del mismo que hizo detener la marcha, descendieron y encontraron debajo, el cuerpo sin vida de un hombre de 31 años, que según informe toxicológico, estaba alcoholizado. El imputado tenía la libreta de conducir vencida y debía manejar con lentes, que la instrucción no arroja si tenia o no puestos. El procesado y el vehículo que conducía estaban en infracción de normas reglamentarias.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T O S
+para interlocutoria de segunda instancia en autos "AA. HOMICIDIO CULPOSO" (IUE 240-356/2005), venidos del Jdo. Ltdo. de Primera Instancia de 1er. Turno de Durazno, para conocimiento del recurso de apelación interpuesto por el Defensor de particular confianza, contra la Res. 1519 de 11/9/2006 dictada por la Dra. B. Francia Mendy, con intervención de la Sra. Fiscal Ltda. Dptal. de Durazno de 1er. Turno Dra. Sylvia Mascaró.-
+R E S U L T A N D O
+I) Por la recurrida (fs. 147/149) se dispuso el procesamiento sin prisión y con medida sustitutiva de inhabilitación para conducir vehículos por dos años, por un delito de homicidio culposo (Ley 17726).
+Dicha imputación se hizo bajo el supuesto provisional de que sobre las 23.30 hs. del 4/6/05, en la ciudad de XXX, el indagado circulaba conduciendo el taxímetro mat. ZZZ 000 por la calle YYY al oeste, cuando en determinado momento esuchó un golpe del lado derecho y al bajarse del automóvil, se percató de que debajo había un joven al que intentó socorrer, sin éxito.-
+II) La Defensa se agravia del doble contenido de la resolución (fs. 159/164).
+Expresa en síntesis, que la misma se basa en un informe parcial de P. Técnica, tendiente a favorecer una decisión contraria a su defendido. Porque allí no se da cuenta de algo innegable, como es que las luces del vehículo aún con defectos, prendían o más vulgarmente, "alumbraban".
+Según las propias declaraciones del padre de la víctima, la calle es tan oscura que si no le pasaba a su hijo le iba a pasar a otro.
+El testigo BB (fs. 73) declara que circulaba con su hijo de 15 años cuando vio a la víctima con la bicicleta de tiro y le dije en broma, qué andaba haciendo borracho. El testigo CC testifica que a las 23.30 se cruzaron con esa persona que estaba sentado en la banquina con la cabeza entre las piernas y con la bicicleta encima de él, sentado.
+Existió en consecuencia, culpa grave y exclusiva de la víctima, con los caracteres de imprevisible e inevitable para su defendido, de 70 años, que trabaja habitualmente en un automóvil de taxímetro (perteneciente a su hijo), que salió de su casa donde descansaba, para llevar a unos clientes a su domicilio y que en el lugar del accidente arrolla a ese infortunado muchacho de 31 años, enfermo de alcoholismo (en varias ocasiones había concurrido a la Asociación de Alcohólicos Anónimos de la ciudad), quien a las 23.30 se encontraba caído en una calle oscura, bajo la lluvia, en coma profundo.-
+III) Al evacuar el traslado respectivo (fs. 166/167), el M. Público aboga por la confirmatoria.
+Es cierto que el accidente ocurrió en una noche con lluvia y apagón, en una zona habitualmente mal alumbrada. Pero no lo es menos que el sistema lumínico del taxímetro padecía desperfectos, a saber, las luces de alcance medio del sector derecho no encendían y tampoco las de alcance largo.
+Como surge de la pericia accidentológica, es evidente que el encausado no vio a la víctima, a la que arrolló en lugar de embestir.
+La forma de vida del occiso, su alcoholismo, la conducta que debieron adoptar los testigos que lo vieron antes, no quitan que AA tenía severamente disminuída su capacidad de visualizarlo, debido a circunstancias que lejos de exculparlo, lo obligaban a ser mucho más prudente.-
+IV) Por resolución fundada (fs. 171/172) la a quo desestimó el recurso de reposición y franqueó la alzada.
+Recibidos los autos pasaron a estudio por su orden y al estar desintegrado el Tribunal se dispuso su integración por sorteo, el que fue dejado sin efecto en virtud del juramento como Ministro del Dr. Alberto Reyes Oehninger, con quien se acordó dictado de sentencia .-
+C O N S I D E R A N D O
+I) La Sala, por unanimidad de votos de sus miembros naturales, habrá de confirmar la resolución atacada, salvo en la duración de la medida sustitutiva, donde estima de parcial recibo los agravios articulados como motivo de sucumbencia por la Defensa del encausado.-
+II) El 23.30 del 4/6/05 lloviznaba con fuerza cuando el encausado estaba en su casa por acostarse y recibió un llamado para realizar un viaje dentro de XXX. Salió entonces a llevar un matrimonio, viajando él como acompañante y ella en el asiento trasero.
+Circulaba por el medio de la calle YYY (según fotografías de fs. 28 ss., es angosta), que es de balasto y como dice la Defensa, estaba sin iluminación artificial, cuando todos los ocupantes del vehículo sintieron un ruido debajo del mismo que hizo detener la marcha y cuando todos descendieron, encontraron debajo, el cuerpo sin vida de un hombre de 31 años, que según informe toxicológico, estaba alcoholizado.
+El imputado tenía libreta de conducir vencida (fs. 2/3 y 151) y debía manejar con lentes, que la instrucción no arroja si tenía o no puestos.
+El grado de intoxicación alcohólica implica un "coma profundo, en ocasiones mortal" (fs. 77) y había sido visto sobre la carretera, a 2.20 mts. de la cuneta (fs. 39), en coma etílico profundo y poco antes del lugar quedó tirada una bicicleta también aplastada por el taxímetro.
+Con este panorama, se puede concluir sin esfuerzo, que no es habitual ni razonable, exigir de un automovilista, aún profesional, cuidarse de la presencia de personas en coma alcohólico postradas a lo ancho de una calle, como estaba la víctima, para colmo, en una noche oscura y lluviosa.
+Sin embargo, está probado que el procesado y el vehículo que conducía estaban en infracción de normas reglamentarias destinadas a prevenir riesgos para terceros, vinculadas precisamente con la visibilidad.-
+III) La violación de dichas normas se traduce en culpa, sin que sea menester ingresar al examen de la discutida "culpa contra la legalidad, puesto que se trata de un situación donde "es manifiesto que la transgresión integra el factor causal determinante del evento" (Rev. de DERECHO PENAL N° 11, p. 222, c. 244).
+Esa constatación se encuentra respaldada no solo por la cuestionada intervención de fs. 27 ss., sino por la ampliación de fs. 51 ss., corroborada por la pericia accidentológica, que impide -al menos provisoriamente-, coincidir con la Defensa en punto a la completa irresistibilidad del homicidio enjuiciado: "El vehículo, posee desperfectos en el sistema lumínico, ubicados sobre el sector donde se encuentra el cuerpo, que consisten en el no funcionamiento de dicho sistema, lo que no le permita avistar, tal cual se encuentra previsto reglamentariamente, el obstáculo a su frente." (fs. 137).
+Enseña ROXIN -también citado en el medio impugnativo-, que "...quien pretende emprender algo que probablemente ponga en peligro bienes jurídicos (...) debe omitir la conducta; en caso contrario existe ya en el emprendimiento o asunción de la actividad, una imprudencia." (D. Penal, P. Gral., t. I, p. 1010, cit. en S. 214/02 de la Sala).
+La Sala tiene declarado que para el procesamiento sólo es necesario constatar la ocurrencia de un hecho con apariencia delictiva y de elementos de convicción suficientes para sustentar que el indagado fue el protagonista.
+En el caso, la incidencia de la culpa de la víctima no resulta de tal claridad y magnitud que conduzca a la clausura de la instrucción (de la Sala, S. 147/98, 100/04, entre otras), dado que la falta de previsión se aprecia en concreto: "A mayor grado de previsibilidad del evento, mayor imprudencia: y si el comportamiento ha superado el mínimo de cuidado que exige el orden jurídico, será una imprudencia grave." (Rev. DERECHO PENAL 16, p. 365).
+Cuando el peligro puede ser representado (art. 18 CP), la ausencia de consideración del mismo se sanciona incluso en supuestos de concurso con una conducta culpable antecedente todavía mayor. Así cabe calificar el comportamiento de la víctima, según dan cuenta los testigos, el informe toxicológico y el informe ampliatorio de la autopsia, donde "...se concluye la existencia en el cadáver de lesiones de características vitales, es decir de haberse producido en vida", lo que corrobora que la causa del deceso fue "muerte violenta por arrollamiento." (fs. 187).-
+POR CUYOS FUNDAMENTOS, y lo previsto en arts. 125, 126, 252 y cc. CPP,
+S E R E S U E L V E:
+CONFIRMASE LA RECURRIDA SALVO EN CUANTO A LA INHABILITACION PARA CONDUCCION DE VEHICULOS DE CUALQUIER NATURALEZA, QUE SE REDUCE A UN AÑO. Y DEVUELVASE.-
