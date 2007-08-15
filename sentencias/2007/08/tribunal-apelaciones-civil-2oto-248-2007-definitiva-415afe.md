@@ -1,0 +1,74 @@
+# 248/2007 DEFINITIVA - Tribunal Apelaciones Civil 2ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 2ºTº
+- Fecha: 2007-08-15
+- Ficha: 20-33/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Mariela SASSON BALLETTO Ministro Tribunal Dr. Jorge Omar CHEDIAK GONZALEZ Ministro Tribunal Dr. Tabare SOSA AGUIRRE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge Omar CHEDIAK GONZALEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->NORMAS DE TRANSITO INVASION DE SENDA DISTANCIA INADECUADA ENTRE VEHICULOS DERECHO CIVIL->RESPONSABILIDAD DEL ESTADO->RESPONSABILIDAD POR OMISION DE LA ADMINISTRACION Descriptores
+- Resumen: Por decisión anticipada, se confirma la sentencia recurrida. La responsabilidad en el acaecimiento del accidente recae sobre la actora en forma exclusiva, ya que desde la vereda cayó súbitamente contra el lateral del ómnibus en movimiento; por lo que resultó adecuadamente desestimada la demanda por este hecho. En cuanto a la responsabilidad de la Intendencia por inadecuado mantenimiento de la vereda y de la calzada en el lugar del siniestro, tampoco es de recibo el agravio. No se evidencia un estado de deterioro a la altura de la parada de ómnibus tal, que pueda haber determinado el tropezón y caída al pavimiento a la actora.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 248
+
+Ministro redactor: Dr. Jorge Omar Chediak González
+
+Montevideo, 15 de agosto de 2007.
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados " Mekdjian, Jorgelina con Rainccop y otros. Daños y perjuicios." (Ficha 396-554/2004), venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte actora contra la sentencia No. 49 de fecha 12 de junio de 2006, dictada por el señor Juez Letrado de Primera Instancia en lo Civil de Primer Turno doctor Fernando Cardinal Piegas.
+
+RESULTANDO:
+
+I ) Que por el fallo apelado se desestimó la demanda en todos sus términos; sin especial condenación procesal (fojas 232 a 242).
+La Sala dará por aceptada y reproducida la relación fáctica y de alto procesales contenida en la sentencia , por ajustarse a las resultancias de autos.
+II ) Que contra dicho fallo se alzó el demandado, mediante el recurso de apelación, agraviándose en esencia porque:
+a) no se dio cumplimiento a lo preceptuado en el artículo 293 del CGP, que establece una presunción adversa a la parte que faltare a la audiencia de conciliación;
+b ) se hizo caer la presunción que establece el artículo 1324 del Código Civil, en cuanto a las cosas de que uno se sirve o están a su cuidado;
+c) no se valoraron los hechos negativos contundentes para el demandado, que deben ser calificados en atención a ser conductor profesional;
+d) no corresponde imputarle una presunción adversa por su incomparecencia a la audiencia del día 3 de abril de 2006, cuando perfectamente se podría haber realizado la absolución de posiciones que fue negada;
+e) era la co demandada Intendencia Municipal de Montevideo quien tenía la carga de probar que la caída no fue por los defectos existentes en la calzada, y tales desperfectos surgen probados (fojas 245 a 247).
+III ) Que la parte demandada evacuó el traslado conferido (fojas 252 a 253; fojas 255 a 256) y por auto 3240 /2006 se franqueó la alzada (fojas 260).
+Llegados los autos al Tribunal pasaron a estudio sucesivo de los señores Ministros.
+Oportunamente se acordó en legal forma dictar decisión anticipada al amparo de lo dispuesto en el artículo 200.1 numerales 1o. y 2o. del CGP.
+
+CONSIDERANDO:
+
+I ) Que el Tribunal habrá de confirmar, por unanimidad , la sentencia impugnada.
+En efecto, es cierto que el artículo 295.3 del CGP establece para la audiencia de conciliación previa que "Si el citado no compareciere, se tendrá como presunción simple, en contra de su interés, en el proceso ulterior, lo que se hará constar en la citación."; y que la co demandada Raincoop no compareció a la audiencia de conciliación previa del día 26 de noviembre 2002 (fojas 8).
+Pero también es cierto, que el artículo 343.3 del CGP estipula que "En todo caso, la ausencia a la audiencia complementaria de prueba determinará una presunción desfavorable a la parte inasistente."; y que la actora Jorgelina Mekdjian no compareció a la audiencia complementaria del día 3 de abril de 2006, a la que había sido citada a declarar como parte (fojas 212 a 214).
+En consecuencia, por sus respectivas conductas procesales, tanto la actora como la co demandada Raincoop, generaron presunciones simples contrarias a sus intereses, que al ser opuestas tienden a neutralizarse; por lo que deberá estarse a la probanza producida en autos respecto de los hechos alegados.
+Así, en la especie la actora Jorgelina Mekdjian alegó que el día 11 de octubre de 2001, en circunstancias en que estaba en la parada situada en Almería esquina Yaco, aproximadamente a la hora 14.40 hizo señas al ómnibus de Cutcsa línea 104 con destino Centro, y en tal circunstancia cuando el mismo distaba de la parada unos 20 metros perdió pie cayendo en la calzada, por lo que el vehículo detuvo inmediatamente la marcha, y "es rebasado por el vehículo de Raincoop línea 2, matrícula 41.347 quien conducido por el profesional del volante Daniel Pioli quien rápidamente luego de rebasar el ómnibus de Cutcsa gira hacia la parada a efectos de levantar pasaje sin atender que el omnibús de Cutcsa le estaba siendo señas, y de esta forma pasa por mi costado y con la rueda trasera arrolla mi brazo derecho al altura de antebrazo y brazo... Se trata de un conductor profesional, que rebasa un bus de Cutcsa que se detuvo por una razón de emergencia, haciéndolo en forma negligente, imperita y antirreglamentaria" (fojas 9 y vuelta). Agregó que la responsabilidad de la Intendencia Municipal de Montevideo "surge en consecuencia del mal estado de la calzada en la cual según se expresa en la vía administrativa dio lugar a que la víctima tropezara." (fojas 10).
+La co demandada Intendencia Municipal de Montevideo alegó que " de acuerdo al informe de fojas 2 del expediente administrativo No. 5411-000 613-03, el refugio que está en la acera norte de la calle Almería, es decir para los que circulan en sentido Este-Oeste (es decir hacia el centro como refiere la actora), "... el pavimento de la vereda y bajo el refugio se encuentran en buenas condiciones sin desniveles". Asimismo, en ambas paradas, antes de las mismas, existe acceso vehicular (entrada de garages)"... los cuales se encuentran en buenas condiciones..."." (fojas 31).
+La co demandada Raincoop expresó que la unidad de su propiedad circulaba por la calle Almería en dirección oeste, y al arribar a la parada existente en calle Yaco, se detuvo para el ascenso del pasaje, subiendo una persona, "a posteriori, reinicia la marcha advirtiendo su chofer que un ómnibus de la empresa CUTCSA, que circulaba detrás, le hacía señas con las luces y bocina, para que se detuviere. Operada la detención, conductor y guarda descienden, notando que un grupo de personas se encontraban alrededor de una persona del sexo femenino que se había caído-existencia de un pozo en la vereda-contra la parte de lateral del ómnibus, al intentar correr para tomar el antes indicado bus de CUTCSA, experimentando una lesión en el brazo derecho... La ocurrencia no nos es imputable, ya que el coche de Raincoop se hallaba detenido cuando la actora por su propio accionar deficitario-tropezó con ciertos elementos de un pozo que le hicieron perder la estabilidad-, se golpea contra el lateral medio-trasero del mismo." (fojas 53 a 54).
+En suma, la actora alegó haber tropezado por el mal estado de la vereda (o de la propia calzada) y caído a la calzada, en donde fue atropellada por el ómnibus de Raincoop, que luego de rebasar al ómnibus de CUTCSA, habría girado a la derecha acercándose al cordón para levantar pasaje en la parada; en tanto que la Intendencia Municipal de Montevideo negó el mal estado de la vereda en el lugar, y Raincoop negó haber hecho una maniobra de adelantamiento y cierre a la derecha, al alegar que estaba detenido para levantar pasaje y que el ómnibus de CUTCSA circulaba detrás suyo.
+Y no puede olvidarse que la presunción del artículo 1324 del Código Civil, favorable al peatón embestido, se desvirtúa siempre que este estuviera utilizando la calzada, cuyo uso está reservado a los vehículos ("El uso de las calzada queda, en general, reservado para los vehículos, bajo determinadas condiciones." -Artículo 4o. literal a ) de la Ordenanza General de Tránsito de la Intendencia Municipal de Montevideo-), o ingresara a la misma, en forma inadecuada, al momento del accidente.
+No puede obviarse que la probanza testimonial no apoya las aseveraciones de la actora.
+Así Álvaro Daniel Pioli Podesta (conductor de Raincoop) declaró que " cuando llego en la esquina de Yaco una pasajera me hace señas, sube la pasajera, miro el espejo de la izquierda y arranco y cuando enderezo el coche y miro el espejo de la derecha, veo un bus de CUTCSA que me hace señas con las luces, y como me sigue insistiendo con las señas de luces, le pido al compañero guarda que baje y que vea lo que pasó, el se dirige lugar y esta unos minutos y tal retornar me dice que hay una señora tirada en la calle y me dice que había tenido un roce con el bus nuestro, o que había caído sobre el bus... el ómnibus de CUTCSA venía siempre atrás, yo no rebase a nadie." (fojas 174 a 177); Juan Carlos Vignoli Conde declaró que "el ómnibus 104 estaba parado detrás del de Raincoop. No vi que el ómnibus de Raincoop hiciera maniobra para pasar, adelantar al 104... no ví rebase de ómnibus, ni nada por el estilo." (fojas 177 a 179); Domingo Héctor Gelpi Diego (guarda de Raincoop) dijo que "yo iba sentado en el asiento de guarda, de espaldas a la acera norte. Cuando descendí encontré a la señora sobre la vereda, estaba sangrando en el brazo; yo pedí gasas y algodón y me los trajeron de la farmacia; y llamamos a la asistencia. La señora lo que me dijo fue "me tropecé" pero estaba como medio desmayada, y no dio para hablar más... desde que salió nuestro ómnibus, no rebasamos ningún ómnibus. El ómnibus de CUTCSA 104 siempre vino detrás." (fojas 179 a 182); y Eduardo Víctor Fernández Galván (conductor de CUTCSA) dijo que "el coche de Raincoop va adelante, y hace la parada perfecto; cuando arranca el ómnibus de Raincoop la señora esta sentada en la parada, y cuando ve que yo vengo, la señora se levanta y cae, y el coche de Raincoop ya había arrancado y el coche la pisa en el brazo, cuando ella se paró el coche ya estaba en movimiento. Incluso yo le toque bocina y le aprendí luces. El coche de Raincoop siempre fue adelante, en ningún momento sobrepasó a mi coche. La señora era cliente del 104, de mi línea. La señora no llegó a hacer señas a mi coche; ella estaba sentada y cuando vio el 104, se paró y cayó. La señora se paró y cuando se paró fue que cayó, habrá dado un paso... Calculo que la señora no llegó a salir de lo que vendría a ser el techo de la parada... se que la señora se paró y cayó, ello tropezó y con qué no sé; el coche estaba bien sobre la vereda por eso ella se pega contra el coche en el hombro y cae, si el coche hubiese estado más lejos de la vereda ella hubiera caído debajo del coche, y hubiera sido fatal. Yo ni bien veo que la señora cayó yo hice los cambios de luces y toque bocina; el coche de Raincoop ya había arrancado cuando la señora cayó, y pienso que el chofer ni la vio... la señora era una señora mayor con dificultades para caminar; ella subía al omnibús con mucho esfuerzo; ella tenía dificultades para caminar." (fojas 212 a 214).
+Por ende, el testigo Eduardo Víctor Fernández Galván, sobre el que no recaen circunstancias que afecten su credibilidad e imparcialidad (artículo 157 del CGP), que conducía el ómnibus de CUTCSA en ocasión del accidente y pudo presenciarlo perfectamente ya que su rodado estaba inmediatamente detrás del ómnibus de Raincoop, declaró que este nunca lo rebasó, que estaba estacionado momentáneamente cerca de la vereda para recoger pasaje, que reinició la marcha y en ese momento la actora, que estaba sentada en la parada, se levantó cuando vio el 104 de CUTCSA y cayó pegando contra el lateral izquierdo del ómnibus de Raincoop, cuyo conductor ni siquiera se percató del accidente, hasta que el declarante le efectuó cambio de luces y toque de bocina.
+En consecuencia, la responsabilidad en el acaecimiento del accidente recae sobre la actora en forma exclusiva, ya que desde la vereda cayó súbitamente contra el lateral del ómnibus en movimiento; por lo que resultó adecuadamente desestimada la demanda por este hecho.
+
+II ) Que en lo relativo a la pretendida responsabilidad de la Intendencia Municipal de Montevideo por el inadecuado mantenimiento de la vereda y de la calzada en el lugar del siniestro, el agravio tampoco es de recibo.
+En tal sentido, no cabe duda que puede articularse la responsabilidad del Estado (tanto Gobierno Central como Gobiernos Departamentales) por la omisión en el mantenimiento adecuado de calles, carreteras y puentes (infraestructura de vialidad) (ver sentencias del TAC de Primer Turno, en Anuario de Derecho Civil Uruguayo, tomo XXXIV, caso 662; de la Suprema Corte de Justicia, en ídem, tomo XXXV, caso 761; del TAC de Sexto Turno, tomo XXXIII, caso 625 y tomo XXXVI, caso 743; del TAC de Séptimo Turno, tomo XXXVII, caso 743, entre otras), siempre que exista relación de causalidad adecuada entre el mal estado de los pavimentos y el acaecimiento de un accidente.
+No obstante ello, en el caso concreto no se evidencia un estado de deterioro en la vereda o en la calzada a la altura de la parada de ómnibus de Almería y Yaco (acera norte) tal, que pueda haber determinado o favorecido más allá de toda duda razonable, el tropezón y caída al pavimento de la actora.
+En efecto, tanto del informe de la Intendencia Municipal de Montevideo ("en dicha esquina existen dos paradas de ómnibus,... en la que esta al norte el pavimento de la vereda y bajo refugio se encuentra en buenas condiciones sin desniveles."-fojas 28-), como de las fotografías obrantes en autos (fojas 4 a 6; fojas 44 a 47), emerge que el estado del pavimento y de la vereda a la altura de la parada (lugar del accidente) es razonablemente aceptable, dadas las condiciones promedio de mantenimiento de calles y veredas en la ciudad Montevideo.
+No existe mérito para la imposición de sanciones procesales en el grado.
+
+Por tales fundamentos el Tribunal FALLA:
+
+Confirmase la recurrida; sin especial condenación en la alzada.
+Y devuélvase.
+
+Dra.Mariela Sassón
+Ministro
+
+Dr. Tabaré Sosa Aguirre
+Ministro
+
+Dr. Jorge Chediak González
+Ministro
