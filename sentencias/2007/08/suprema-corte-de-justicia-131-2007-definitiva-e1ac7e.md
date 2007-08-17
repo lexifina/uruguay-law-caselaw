@@ -1,0 +1,48 @@
+# 131/2007 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2007-08-17
+- Ficha: 15-392/2003
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dr. Eduardo Nicasio BORGES DUARTE Ministro Tribunal Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ
+- Redactores: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA ADMINISTRACION PUBLICA->CONCUSION DERECHO PENAL->DELITOS CONTRA LA LIBERTAD->PRIVACIÓN DE LIBERTAD DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->EXTORSION DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->EXTORSION->CONFIGURACION / REQUISITOS->VIOLENCIAS O AMENAZAS DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE CASACION Descriptores
+- Resumen: La Suprema Corte de Justicia, desestima el recurso de casación interpuesto, confirmando el pronunciamiento de segunda instancia en lo que refiere a la calificación del delito, entendiendo que los requisitos que configuran el tipo delictual de la extorsión se presentaron en autos.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, diecisiete de agosto de dos mil siete
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "AA, BB; CC, Y BB - EXTORSION EN CONCURRENCIA FUERA DE LA REITERACION CON UN DELITO DE PRIVACION DE LIBERTAD - CASACION PENAL", Ficha 15-392/2003.
+
+RESULTANDO:
+
+I La sentencia No. 19/2005, fs. 1039/1047, del Juzgado Letrado de Primera Instancia en lo Penal de Decimonoveno Turno falló: "Condenando a AA, BB,CC y BB como autores responsables de un delito de Privación de libertad, en concurrencia fuera de la reiteración con un delito de Extorsión, a las penas de seis(6) años de penitenciaría, cinco(5) años y seis(6) meses de penitenciaría y cinco (5) años de penitenciaría respectivamente, con descuento de las preventivas cumplidas y de sus cargos las obligaciones que impone el art. 105 literal c) del Código Penal...".
+La sentencia de segunda instancia No. 89/2006, fs. 1164/1170, dictada por el Tribunal de Apelaciones en lo Penal de Primer Turno, confirmó el pronunciamiento apelado.
+II La Defensa de los encausados interpuso recurso de casación, fs. 1177/1188; sostuvo, en síntesis, que "...la sentencia ... cometió un doble error: a.- mediante una errónea valoración de la prueba, al realizar la calificación jurídica de los hechos que se dieron por probados... y b.- en su mérito, calificó uno de los hechos como extorsión y no como concusión, como legalmente correspondía, imponiendo una pena exacerbada en atención al reato supuestamente cometido".
+Al fundamentar el recurso expresó, sucintamente, que: "... el error de califica-ción jurídica ha sido indudablemente determinante del fallo, al subsumir el hecho en el tipo de los arts. 281 y 345 del Código Penal... cuando lo ajustado a derecho... era calificarlo dentro del art. 156... Existió en este caso, la especificidad y tipicidad del hecho que desprestigia a la función pública a través del desprestigio del funcionario, que abusó de una condición funcional, la que hizo valer en todo momento para cometer el hecho...".
+Solicitó la casación de la sentencia impugnada "... en cuanto califica los hechos dados por probados en los tipos delictivos de los arts. 281 (Privación de libertad) y 345 (Extorsión) del Código Penal, en concurrencia fuera de la reiteración, en lugar de calificarlos dentro del art. 156 (Concusión) ya sea exclusivamente, o en concurrencia fuera de la reiteración con el tipo delictivo del art. 281 (Privación de libertad) y que, en su mérito, la eventual condena a imponerse no supere en ningún caso, los tres años de penitenciaría".
+III Por R. No. 572/06, fs. 1191, se dio ingreso al recurso interpuesto y se confirió traslado al Sr. Fiscal Letrado Nacional en lo Penal de Primer Turno, quien lo evacuó postulando su rechazo, fs. 1197/1198.
+Se confirió vista a la Sra. Fiscal de Corte (I), R. No. 726/06, fs. 1199, quien entendió, por los fundamentos que expuso, que "corresponde no hacer lugar al recurso de casación impetrado puesto que la sentencia impugnada no causa nulidad", fs. 1201/1204.
+Pasaron los autos a estudio, se citó a las partes para sentencia , R. No. 898/06, fs. 1206, la que se acordó en forma legal.
+Atento a que el Sr. Ministro Dr. Jorge Ruibal Pino suscribió la sentencia recurrida en casación, se procedió a la realización del sorteo correspondiente y la suerte designó para integrar la Corporación al Sr. Ministro Dr. Eduardo Borges, fs. 1225.
+
+CONSIDERANDO:
+
+I La Suprema Corte de Justicia, integrada y por unanimidad, desestimará el recurso de casación interpuesto por entender que los motivos invocados en apoyo de la impugnación no resultan de recibo.
+II La Sala "ad quem" consideró que "se probó plenamente que los encausados promovieron un procedimiento policial en su condición de tales contra la Sra. EE. Cuando finalizó formalmente el mismo por disposición judicial, los policías mantuvieron privada de su libertad a dicha persona, para obtener dinero en su provecho, iniciando un periplo por diversos cajeros automáticos, tratando de sacar dinero mediante tarjetas clonadas cuyos "pin" proporcionó un preso vinculado sentimentalmente con la víctima", fs. 1165 vto. y, atento a lo dado por probado, confirmó la calificación delictual de la apelada en mérito a que "Los encausados privaron de libertad a una persona como medio de lograr de la misma la entrega de una suma de dinero en provecho propio (arts. 56, 281 y 345 del C. Penal). Tal como sostuvo la Sala inicialmente al confirmar el auto de procesamiento (fs. 134 a 136 vta.), la conducta de los encausados supera largamente la Concusión que subsidiariamente pretende en su apelación la Defensa. La ilegítima privación de libertad, con violencia y amenazas y destratos probados, superan largamente los verbos nucleares de la Concusión e ingresan naturalmente en los verbos de los artículos 281 y 345 del C. Penal, citados", fs. 1169 vto.
+Al respecto, en la recurrencia se expresa que la Sala no tomó en consideración que "cuando una conducta, como ocurre en este caso, queda atrapada por dos o más preceptos legales que la regulan... estamos frente a un concurso aparente de Leyes (y)... el problema se resuelve en aplicación del principio de especialidad", por lo que a los encausados, que son funcionarios públicos, policías, frente al hecho dado por probado, corresponde imputarles Concusión y no Extorsión, fs. 1183/1187.
+III No se comparte la argumentación desarrollada por la Defensa, dado que en el subexámine la "ad quem" ha adecuado la plataforma fáctica en el tipo penal previsto en el art. 345 C. Penal (Extorsión).
+Los hechos dados por probados por el Tribunal tornan procedente revalidar, en el caso, consideraciones vertidas por esta Corporación en Sentencia No. 330/02 en cuanto "... en el concepto de concusión está implícita la idea del temor infundido mediante el poder público, porque el funcionario compele a otro con el poder que emerge de su autoridad de tal. Si se amenazara con un temor de corte privado se estaría cometiendo un delito de extorsión y no una concusión"; reiterando tal concepto, en dicho pronunciamiento la Corte sostiene que "... no debe olvidarse que el tipo penal del art. 156 del Código sanciona dos tipos de concusión: la violenta y la fraudulenta. La primera también llamada explícita cuyo verbo nuclear es compeler, es decir, constreñir, forzar la voluntad... pero siempre que ello suponga un miedo a la autoridad y se resuma en una coacción moral, porque de ser física el tipo derivaría a la extorsión o inclusive la rapiña... el funcionario concusador en la violenta... no amenaza, pero hace que se le tema, por miedo a la autoridad que supone su cargo público".
+En el mismo sentido, M. Langón ("Código Penal y Leyes penales complementarias...", T. II, Vol. I, p. 94), al comentar el art. 156 C.P., sostiene: "Se concreta la figura (Concusión) por medio de una acción abusiva de la calidad funcional en sí, o del cargo desempeñado, en la medida en que haya compelimiento o inducción a dar o prometer un pago o provecho indebido... El medio abusivo no debe sin embargo haber llegado a configurar "violencias o amenazas", en cuyo caso la figura, que se estructura sobre la base de la violencia privada (art. 288 C.P.) debería emigrar a la más grave de extorsión (art. 345 C.P.). La víctima, objeto material personal de la conducta criminal, obviamente no quiere espontáneamente ni prometer ni dar, sino que es llevada a ello por la presión que ejerce sobre ella el funcionario, que abusa de su cargo exigiendo lo indebido, en su provecho".
+Por ello, en la impugnación no existe razón jurídica valedera para casar la sentencia de segunda instancia -los encausados no sólo infundieron temor a la víctima por la mera circunstancia de ser funcionarios policiales sino que fueron mucho más allá: la privaron de libertad mediante la coacción física para concretar la comisión del delito-.
+Por estos fundamentos, la Suprema Corte de Justicia, integrada y por unanimidad,
+
+FALLA:
+
+DESESTIMASE EL RECURSO INTERPUESTO, DECLARANDOSE DE OFICIO LAS COSTAS.
+Y, OPORTUNAMENTE, DEVUELVASE.
