@@ -1,0 +1,82 @@
+# 307/2007 DEFINITIVA - Tribunal Apelaciones Penal 3º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 3º Tº
+- Fecha: 2007-08-22
+- Ficha: 287-49/2004
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Bernadette Josefina MINVIELLE SANCHEZ Ministro Trib.Apela. Dr. Jose Francisco BONAVOTA CACCIANTE Ministro Trib.Apela. Dr. Eduardo Nicasio BORGES DUARTE Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Eduardo Nicasio BORGES DUARTE Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACIÓN->APELACION DEFINITIVA->EXPRESION AGRAVIOS DERECHO PENAL->CIRCUNSTANCIAS QUE EXIMEN DE PENA->CAUSAS DE JUSTIFICACION->LEGITIMA DEFENSA DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->ATENUANTES->PROVOCACION DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->AGRAVANTES->INFLUENCIA DE ESTUPEFACIENTES DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->HOMICIDIO->PENA DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->ATENUANTES->BUENA CONDUCTA DERECHO PENAL->CIRCUNSTANCIAS QUE ALTERAN EL GRADO DE LA PENA->ALTERATORIAS GENERICAS->ATENUANTES->MINORANTES POR ANALOGÍA->CONFESIÓN ANALÓGICA DERECHO PENAL Descriptores
+- Resumen: Por sentencia de primera instancia se condenó al encausado como autor penalmente responsable de un delito de homicidio a la pena de seis (6) años y seis (6) meses de penitenciaría, con descuento de la preventiva efectivamente sufrida y de su cargo las prestaciones legales de rigor. Contra la mencionada decisión la Defensa interpuso en tiempo y forma el recurso de apelación y expresó agravios, manifestando en síntesis que la recurrida le agravia en virtud de que no se han acogido los argumentos de la Defensa, salvo algunas atenuantes. Se agravia porque no se consideró legítima la conducta de su defendido, merced a la causa de justificación postulada. Se agravia en cuanto no se computa la legítima defensa como atenuante. Finalmente alude a circunstancias personales del defendido, a aspectos de política criminal y concluye peticionando en forma subsidiaria un abatimiento en la pena a recaer. Conferido traslado al Ministerio Público del recurso de la Defensa, éste lo evacuó contestando la motivación de los agravios y abogando por el mantenimiento de la sentencia de primera instancia impugnada. Se confirma la sentencia definitiva de primera instancia apelada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 307
+
+Montevideo, 22 de agosto de 2.007.-
+
+VISTOS :
+
+Para sentencia definitiva de segunda instancia ésta causa seguida a AA, por la imputación del delito de Homicidio, ficha 287-49/2.004, venidos a conocimiento de éste Tribunal de Apelaciones en lo Penal de Tercer Turno, en mérito al recurso de apelación interpuesto oportunamente por la Defensa de particular confianza del encausado contra la sentencia No. 116, de 26 de julio de 2.005 (fs. 118 y ss.), dictada por la Sra. Juez Letrado de Primera Instancia en lo Penal de Maldonado de 2do. turno, Dra. Lina Fernández Lembo, y;
+
+RESULTANDO :
+
+1)-Que se acepta y da por reproducida la reseña de actos procesales y demás aspectos formales contenidos en la decisión de primer grado, por ajustarse a las emergencias del proceso.-
+
+2)-Que, por el referido fallo se condenó a AA, como autor penalmente responsable de un delito de Homicidio a la pena de seis años y seis meses de penitenciaría, con descuento de la preventiva efectivamente sufrida y, de su cargo las prestaciones legales de rigor.-(art. 105 lit. e) del C. Penal).-
+
+Mitigan con carácter genérico la responsabilidad del encausado, su buena conducta anterior al ilícito (art. 46 Nral. 7) y la confesión, como circunstancia analógica (art. 46 Inc. 13 del C. Penal).-
+
+Atenúa asimismo la conducta del agente como circunstancia análoga la provocación (art. 46 Nro. 11 y 13 del C. Penal).-
+
+Se registró la agravante genérica prevista en el art. 47 No. 17 del C. Penal, por haber actuado el agente bajo la influencia de sustancias estupefacientes y psicotrópicas.-
+
+3)-Contra la mencionada decisión, la Defensa de particular confianza a cargo del Dr. Germán Aller Maisonnave, interpuso en tiempo y forma el recurso de apelación -fs. 142- y expresó agravios a fs. 167 y ss., manifestando en síntesis que:
+
+La recurrida le agravia en virtud de que, básicamente el Oficio no ha acogido los argumentos de la Defensa, exceptuando la primariedad absoluta, la buena conducta predelictual, la provocación y alguna otra atenuante análoga.-
+
+En lo primordial, la Defensa se agravia porque no se consideró legítima la conducta de su defendido, merced a la causa de justificación postulada y ampliamente fundamentada en los escritos precedentes de la Defensa.- Dice que no existió un desafío aceptado y que los hechos demuestran que su defendido en todo momento, actuó en procura de salvaguardar su vida y por ello se vio constreñido a hacer frente a su agresor como similar arma y en forma progresiva, utilizando la fuerza hasta que en la disputa desgraciadamente se vio forzado a herir mortalmente a su atacador, quién también utilizó un cuchillo y profirió a Domínguez Butler una herida en su abdomen, estando ambos en igualdad de condiciones.-
+
+A su turno expresa que no puede exigírsele a su defendido que huyera, se abstuviera del enfrentamiento, lo cual por otra parte, no podría materialmente hacer en la medida que cuando baja la escalera ya estaba BB, armado y atacándolo, por tanto entiende la Defensa que no se halla presente el elemento subjetivo del tipo penal requerido por el art. 310 del C. Penal, por el contrario, el desenlace fatal es consecuencia de su actitud defensiva ante un ataque ilegítimo e injustificado, lo cual elimina la antijuridicidad y con ello enerva el delito.-
+
+Asimismo se agravia en cuanto no se computa la legítima defensa como atenuante.- La sentencia considera que existió un desafío y por tanto excluye la legítima defensa en sus formas completa e incompleta, empero la Defensa entiende que en todo caso debe ser una atenuante y tener su incidencia en el monto punitorio a aplicar.-
+
+También resiste la convocatoria de la agravante introducida por la ley 16.707, digo por el art. 47 inc. 17 del C. Penal, que considera contradictorio y rechazable además de ser como dice el Prof. Cairoli ilegal e inconstitucional.-
+
+Finalmente alude a circunstancias personales del defendido, a aspectos de política criminal y concluye peticionando en forma subsidiaria un abatimiento en la pena a recaer.-
+
+4)-Conferido traslado al Ministerio Público del recurso de la Defensa, éste lo evacuó a fs. 225 y ss., contestando la motivación de los agravios y abogando en definitiva por el mantenimiento de la sentencia de primera instancia impugnada.-
+
+5)-Por decreto No. 2147 de fs. 226 vto., la Señora Juez “a-quo” franqueó la alzada y, una vez los autos en ésta sede, consta que pasaron a estudio de los Sres. Ministros por su orden y, citadas las partes, se acordó sentencia en legal forma.-(fs. 228 y ss.).-
+
+CONSIDERANDO :
+
+1)-Que, la Sala por unanimidad de criterios de sus integrantes, procederá a desestimar los agravios de la Defensa y, consecuentemente, confirmará la excelente sentencia de primera instancia recurrida.-
+
+2)-En efecto, la erudición del distinguido Defensor, su profundo análisis conceptual del caso, citas y demás, no logran desvirtuar la solidez de los argumentos expuestos -con el tecnicismo que le es habitual- por la Sra. Juez “a-quo”.-
+
+Sin perjuicio de abordar a posteriori otros aspectos o puntos de agravio de la Defensa, resulta obvio encarar en forma prioritaria el agravio -excluyente- de la Defensa, constituido por la postulada legítima defensa, enervante del delito a través de la exclusión de la antijuridicidad.-
+
+Corrientemente la defensa significa una reacción ante una agresión, una acción de repeler un ataque, inconcebible sin la previa acción de ataque, lo cual se establece muy claramente en los textos que legislan sobre el punto.-
+
+Expresa Calandrelli, que “defender” viene del latín “de-fendere”, defender, preservar, librar de; compuesto del prefijo “de-”, con el significado de apartamiento, alejamiento, separación, etc., y “fend-ere” (antiguo), que se deriva de la raíz “fend-” correspondiente a la primitiva “dhand-d”, amplificada de “dhan-”, pegar, golpear” M. Clandrei, Diccionario filológico-comparado de la lengua castellana, Bs. As. 1907, t. 6 pág. 1757); el binomio “acción-reacción” tiene su sentido si ésta referida la defensa al ataque; el acto denominado “defensa” es una realidad objetiva-independiente de todo conceptuación, que sólo puede ser “descrita” por el derecho, al margen de las consecuencias jurídicas que se le quiera asignar, porque como dice Raúl José Silvano, “cuando el “hecho” de la defensa es reglado por el derecho, éste “refleja” conceptualmente ese Facttum, respetando su naturaleza, su estructura “lógico-objetiva” -una estructura del ser es lógico-objetiva o “lógico-material” en tanto entre ella y un plano valorativo (en nuestro caso el jurídico) exista una necesaria dependencia o vinculación” Luego citando a Armin Kaufmann (citado por Córdoba Roda en “Una nueva concepción del delito. La doctrina finalista” Barcelona 1963 pág. 42) dice que: La esencia la estructura “ontológica” o “lógico-objetivo” de la “defensa”, previa a la valoración jurídica, no puede ser mutada: el “ser” no puede perder algo de lo que le pertenece, la estructura ontológica tiene un carácter vincula torio para el legislador” de allí que, el orden jurídico no puede alterar la realidad de las estructuras “lógico-objetivas”, el orden jurídico no puede alterar la naturaleza de las cosas.-(Raúl José Silvano Fontana “Legítima defensa y lesión de terceros” Depalma 1970 pág. 48 y ss.).-
+
+Lo dicho hasta aquí tiene por objeto resaltar la necesidad de incluir en la conceptuación de “defensa legítima” junto a los aspectos objetivos descriptos -de cuyo en general- por las diversas legislaciones, los elementos o exigencias subjetivas de las justificantes, en mérito a que el derecho no puede altera la realidad o en otras palabras “es dependiente el orden jurídico, frente a las estructuras “lógico-objetivas” de la realidad objeto de sus regulaciones”, de tal modo que, las exigencias subjetivas de las justificantes, tienen que, necesariamente ser consideradas en forma primaria frente a las exigencias de orden objetivo, en la medida que cuando no se perciban no habrá entonces, justificación de la conducta: pese a que, como dice C. Creus, hoy se presenta acallado el debate, ha discutido intensamente la doctrina el tema de las exigencias subjetivas en las situaciones de justificación. En tanto que algunos pretenden que, para que ésta funcionase, es suficiente la situación “objetiva” cualquiera que fuese el “ánimo” del sujeto, otros requieren que a dicha objetividad, se sumara el conocimiento de ella acompañado de la correlativa voluntad del autor de actuar justificadamente.-
+
+Y, señalando la predominante posición actual de la tesis subjetivista, señala en cuanto al “contenido“ de la subjetividad del agente de la repulsa que “dicho aspecto subjetivo se conforma con el conocimiento de las circunstancias objetivas y la finalidad de actuar de acuerdo con el sentido de preservación de los bienes jurídicos que se trata de defender o salvar, sin que sea imprescindible saber y querer actuar de acuerdo con el derecho (Zaffaroni) aunque esto puede ser exacto en la legítima defensa y estado de necesidad, es más complejo admitirlo en otras situaciones“ (Creus, Carlos Derecho Penal Parte General, Astrea Bs. As. 1992 pág. 331 y ss.).-
+
+Sentado entonces la existencia de exigencias o elementos subjetivos en las justificantes, que, a falta de una formulación más explicita nuestra doctrina y jurisprudencia han visto desprenderse de lo enunciado en el No. 1 del art. 26 del Cód. Penal que dice “El que obra en defensa…”, resulta evidente el acierto de la sentencia de primera instancia recurrida que precisamente, alude a la falta de esa subjetividad defensista como obstáculo a la recepción de la causa de justificación pretendida y también a la circunstancia atenuante edictada en el art. 46 No. 1 del C. Penal, que, en tanto, refiere a la legítima defensa, requiere también para la convocatoria de la minorante, el mentado ánimo o elemento subjetivo de la justificación.-
+
+Es claro que -ingresando al aspecto fáctico- cuando la víctima se estaba preparando para irse del Chalet, que el encausado se comunica con CC (mujer de BB) refiriéndole lo sucedido y poniendo sobre las espalda de ésta todo el peso de la lealtad propia de la amistad, es en esas circunstancias que toma el teléfono la víctima e insulta al encausado y, por su virtud, éste baja, para darle una trompada como lo confiesa en dos oportunidades en éste expediente, tomando de pasada y antes del evento, una cuchilla como defensa. Es allí donde se produce la agresión física con el resultado ya conocido (fs. 16-17 y 31 - 33 vta.) véase que a fs. 16 vta. Dice “…fue ahí que me llamó de “pelotudo”, corté el teléfono de arriba y dije “a quién decís pelotudo vos” y le encajé un trompazo…” a fs. 32 vta. dice más claramente que “…yo bajé en realidad a pegarle, cuando lo veo que estaba con un cuchillo en la mano, yo ya había descendido, en la mesa ratona que de casualidad estaba mi puñal, lo tomé más que nada para amenazar , nunca pensé que me fuera a pegar un puntazo …” entonces resulta palmario que no hubo ánimo de defensa en la conducta del imputado, porque no otra cosa puede extraerse de lo confesado, en otras palabras, si bajó a pegarle, tomó de pasada un puñal porque lo vio a su vez a su oponente con un cuchillo, si pensó -esto es capital- que el antagonista jamás le pegaría un puntazo, si en definitiva es él quién “arremete” -valga la expresión- cuando el otro sólo tenía el cuchillo pero no agredía con el mismo, es por demás evidente que, como lo dice la impugnada, el imputado presa de una rabia momentánea, de la ofensa que le profiere BB, de la desazón causada por sentirse abandonado por sus allegados, etc, toma la iniciativa en la agresión, ya sea como una forma de desafío aceptado en forma tácita -al verlo armado de la misma forma- o por el propio convencimiento -así lo dice- que el otro no le inferiría un puntazo y el caso quedaría en la trompada que iba a propinarle, lo cierto es que, nítidamente no actuó en la forma subjetiva que requiere el tipo permisivo que pretende la defensa.-
+
+En conclusión con los hechos tenidos por probados en la causa, descartada la legítima defensa por falta del elemento subjetivo de la justificante, es claro que el imputado actuó en la emergencia con conciencia y voluntad como se desprende de los informes médicos obrantes, de donde se extrae claramente que su nivel mental es normal, que actuó con conciencia y capacidad de discernimiento, concluyendo que el paciente no presenta trastornos de la memoria, recuerda lo sucedido y aparecen elementos de personalidad previas …egocentrismo, seducción y manipulación, todo ello luego de analizar la incidencia del consumo de estupefacientes.-
+
+En referencia a los restantes puntos que se mencionan: no existen agravios en cuanto a la convocatoria de la provocación (análoga), ni en referencia a las demás atenuantes convocadas, si se postula la improcedencia de la agravante del art. 47 No. 17 del C. Penal: sin perjuicio que -ex-lege ferenda- se consideren acertados los planteamientos del Sr. Defensor, lo cierto es que como sostiene la Sra. Juez “a-quo”, pese a la notoria imposición de soluciones opuestas en asuntos similares o de similar naturaleza, “no cabe otra alternativa al Juzgador que la de aplicar la ley vigente”, por tanto se mantendrá también en éste aspecto la sentencia de autos.-
+
+En cuanto a la pena, la Sala considera que, con los elementos manejados, circunstancias obrantes, y pautas edictadas por el art. 86 y concordantes del Código Penal, la impuesta en la instancia anterior, no admite abatimiento de especie alguno.-
+
+Por los expresados fundamentos, el Tribunal FALLA : Confírmase la sentencia definitiva de primera instancia apelada.-
+
+Oportunamente, devuélvase al Juzgado de origen.-
