@@ -1,0 +1,70 @@
+# 225/2007 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2007-08-22
+- Ficha: 206-60/2007
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->CONCURSO DELITOS Y DELINCUENTES->CONCURSO DE DELITOS->REITERACIÓN REAL DERECHO PENAL->CONCURSO DELITOS Y DELINCUENTES->CONCURSO DE DELITOS->CONCURSO FUERA DE LA REITERACION DERECHO PENAL->DELITOS CONTRA LA FE PUBLICA->FALSIFICACION O ALTERACION DE CERTIFICADOS DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE Faena clandestina DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->HURTO (ARTS. 340 A 342 DEL C.P.) DERECHO PROCESAL PENAL->PRINCIPIOS PROCESALES->DEBIDO PROCESO Declaracion sin defensor DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE NULIDAD DERECHO PROCESAL PENAL->MEDIOS DE PRUEBA->DECLARACION DEL INDAGADO->PREVIA->SIN DEFENSA->NULIDAD Descriptores
+- Resumen: AL DISPONER EL PROCESAMIENTO Y PRISIÓN DELE ENCAUSADO, LA DEFENSA SE ALZO INTERPONIENDO R4ECURSOS CORRESPONDIENTES, YA QUE SE INCURRIÓ EN NULIDAD
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T A:
+Para sentencia interlocutoria de segunda instancia estos autos caratulados "AA" Delito continuado de certificación falsa por particular en concurrencia fuera de la reiteración con un delito continuado de faena clandestina en reiteración real con un delito de hurto especialmente agravado". IUE-206-60/2007.
+R E S U L T A N D O:
+1) Por auto Nro 220 de fecha 12 de marzo de 2007, el señor Juez Letrado de Primera Instancia de Cerro Largo de 1er. Turno, dispuso el procesamiento y prisión del encausado por los delitos indicados en la carátula.
+2) Contra dicha providencia se alzó la Defensa interponiendo los recursos de reposición, apelación en subsidio y nulidad, expresando en lo sustancial:
+En relación a los aspectos procesales indica que se incurrió en nulidad porque: a) se inició el proceso con una detención ilegal e inconstitucional ya que no medió flagrancia, ni orden del juez competente llenando las formalidades requeridas; b) se trató de pesquisas secretas seguidas por la autoridad policial, c) se mantuvo la detención por parte del juez arbitrariamente, d) en la primera declaración indagatoria no gozó de las garantías del art. 113 del CPP puesto que no estuvo presente su defensor y e) se obtuvo una autorización para una inspección mientras estaba detenido e incomunicado.
+La consecuencia de dichas irregularidad formales invalidó el procedimiento de acuerdo a lo establecido por el art. 101 del CPP.
+En cuanto al fondo del asunto entiende que no hay adecuación típica en el delito de certificación falsa por un particular, que no existió delito de hurto ni siquiera tentado y que no se reunió prueba de la faena clandestina imputada.
+3) Conferido traslado al Ministerio Público abogó por el mantenimiento de la decisión expresando en síntesis:
+Sobre la orden de detención el juez puede ordenarla verbalmente según establece el art. 119 inciso segundo y el acta de conocimiento es la constancia escrita de que la misma existió.
+En cuanto a la ausencia del defensor en la primera audiencia, el juez intimó la designación y lo que aconteció fue que el mismo no fue localizado, pero además posteriormente designó otro letrado que efectivamente compareció asistiéndolo.
+Las actuaciones se iniciaron a raíz de una denuncia del señor BB, la que fe asentada en el libro de la autoridad administrativa.
+En suma, no operó nulidad en las actuaciones realizadas.
+Sobre el fondo de la cuestión dijo:
+El delito de certificación falsa por un particular se refiere a la estipulación del Decreto ley Nro. 14.165 que estableció que el registro de falsificaciones ideológicas en caso como el presente ingresa en el tipo previsto por el art. 241 inciso del C. Penal.
+En cuanto al hurto, la Defensa se basa en un concepto civilista pero tratándose de un semoviente sustraído en la ciudad es un hurto por lo que no rigen los artículos del C. Rural.
+Por último, la faena clandestina está acreditada por el volumen y por el lugar donde se procedía a realizarla que es precisamente una carnicería.
+4) Por resolución Nro. 415 de fecha 18 de abril de 2007, el juez de primer grado mantuvo la recurrida y franqueó la alzada.
+5) Se recibió la causa en este Tribunal, se citó para sentencia , fue estudiada por los integrantes del mismo y se acordó en la forma ordenada por la ley el siguiente fallo.
+C O N S I D E R A N DO:
+Se confirmará la sentencia interlocutoria Nro.220 de fecha 12 de marzo de 2005, con las precisiones que se dirán, por los siguientes fundamentos.
+1) RECURSO DE NULIDAD
+En lo que hace a las irregularidades procesales que se describen por la Defensa cuya consecuencia sería que conllevan la nulidad a la decisión atacada, no le asiste razón al recurrente.
+En efecto no se afectaron las garantías del justiciable por lo que se dirá:
+Dijo COUTURE "...Sería incurrir en solemnidad excesiva y en un formalismo vacío, sancionar con nulidad todos los apartamientos del texto legal, aun aquellos que no provocan ningún perjuicio ..." (Fundamentos de Derecho Procesal. Pág. 390).
+El artículo 101 del C.P.P. indica las hipótesis de nulidad basando la Defensa su argumentación en el numeral 3ro. de dicho texto legal, que reza: "... La infracción de las normas que rigen la intervención y sujeción del imputado, si disminuye las garantías de éste..."
+Veamos que ha dicho la doctrina sobre dicho aspecto:"...Las nulidades procesales en materia procesal penal tienen carácter de las llamadas por la doctrina nulidades relativas, sin perjuicio de algunos supuestos de nulidad absoluta y que la solución invalidante debe reservarse para el caso de que el procesamiento se haya decretado en abierta violación de las garantías mencionadas, pues en tal caso se produciría una infracción a normas que rigen la intervención del imputado, disminuyendo las garantías que a éste incumben (art. 101 numeral 3ro. del C.P.P.), Para este tipo de situaciones de desvalidamiento jurídico o simplemente de indefensión, con la significación que este desguarnecimiento reviste en materia procesal penal, deben reservarse las soluciones radicales invalidantes de la realidad normativa. Cf. Gauna C.C.P.P. pág. 187 - 189; Colombo C.C.P.P. pág. 290 y R.U.D.P. 2/84, Nro. 26 pág.114. 150 y 151..."(Bermúdez. R:U.D.P. 2/86, pág. 173 a 176).
+No hay elementos de juicio tenidos en cuenta en estas actuaciones, ni en la resolución atacada, con las características que se describen.
+Así, lo que dispuso el señor Juez "a quo" no es otra cosa que lo autorizado por el inciso segundo del artículo 119 del CPP, por tanto, la falta de orden escrita no tiene la repercusión que se le asigna.
+Las denominadas pesquisas secretas no son tales, sino actuaciones administrativas frente a una denuncia concreta de hurto de un vacuno formulada por el señor AA, cuya constancia surge del libro policial con el número 82/07 y quien declaró en autos a fojas 50.
+En lo que sí le asiste razón a la Defensa, es que la primera declaración tomada al indagado es nula, puesto que se prestó sin la presencia de asistencia letrada.
+Ha dicho antes de ahora la Sala, haciendo suya la opinión del señor Ministro Dr. William Corujo Guardia: "....El Tribunal con su actual integración (y también con la anterior) ha sostenido en múltiples pronunciamientos la nulidad absoluta (art. 101 nal. 3 CPP) de las actas donde el imputado "acepta" declarar sin abogado.
+Para demostrar la sinrazón de quienes sostienen lo contrario y que el art. 126 C.P.P. no sufrió modificación alguna (y vaya si la sufrió ya que quedó prácticamente absorbido y ampliado geométricamente en sus garantías por el art. 113 C.P.P.); dice el texto: "En ningún caso podrá decretarse el procesamiento sin previo interrogatorio del indagado o sin que conste formalmente su negativa a declarar. Dicho interrogatorio se practicará en presencia de su defensor si el indagado lo solicitase..."
+Esta norma está derogada. Pero aún cuando estaba vigente la más prestigiosa jurisprudencia de los Tribunales anulaba sistemáticamente los procesamientos dictados sin que el abogado defensor estuviese presente, aun insisto, cuando el texto antiguo permitía que el imputado optara por ello, ejerciera su derecho a declarar sin abogado y ser procesado sin abogado: y era verticalmente lógico porque el art. 101 nal. 3 disponía la nulidad absoluta cuando se disminuían las garantías del justiciable y como enseñara el Porf. Vescovi no son convalidables los vicios que afectan la constitución de la relación procesal y el debido proceso (en idéntico sentido Tommasino en El Juicio Penal citando sentencia números 65, 82, 164 de 1981 del TAP 1ºTurno).
+¿Como puede ser válida y disponible ahora que es imperativo que, antes de recibirle la primera declaración, se le intimará o designará en su caso un defensor para que lo patrocine ? ¿Qué significa patrocinar? Pues de acuerdo con el Diccionario de la Real Academia Española significa protección favorecer ¿ Y qué protección va a tener el justiciable si el sistema judicial interpreta la norma -clara- que sigue siendo disponible ? Le resulta indiferente que esté o que no esté con el argumento no compatible que es una garantía para el Abogado ¿ Para el abogado? Es para el justiciable que es parte en el proceso ("...los indagados tendrán acceso al expediente..." hasta tal extremo se le ampara en sus derechos) y ya no existe más la opción de declarar sin abogado.
+Lo que la Constitución protege son los derechos individuales del ciudadano no la voluntad o posibilidad de ir del curial - que puede incurrir en responsabilidad si no lo hace - y si no concurre se le intima defensor y se cierra el acta postergando hasta el plazo constitucional (o el dudoso de 72 horas del art. 126 CPP que excede lo que manda la Carta), de acuerdo con lo edictado en los artículos 8, 10 a 17, 23, 26, 28, 72 y 332, en cuyo caso deberá concurrir un abogado de lo contrario el enjuiciamiento es nulo insanablemente.
+No puede aceptarse, que se aplique aquello de "se acata pero no se cumple", avalar ese espíritu indómito de gatopardo cuando lo que está en juego son los derechos individuales.
+Se ha sostenido que todo se agota, se salva la norma y la responsabilidad dejando constancia que se le intima defensor y en caso que no lo haga se le designará el de Oficio; pues a mi juicio ello comete el enorme error de no interpretar sistemáticamente el ordenamiento jurídico integro, pues el imperativo designará es antes de la primera declaración, para que lo patrocine, esto es para que libre y privadamente se comunique con él , de lo contrario se vacían de contenido los derechos de los ciudadanos ya que el derecho procesal penal está para proteger las garantías de ellos y no para cumplir ritos inconducentes.
+Si el Defensor no concurre pues no se le puede recibir declaración sobre el fondo: tan débil es el argumento que con ese criterio si no concurre a la audiencia previa al procesamiento (que no tienen porque ser dos puede ser en la primera), entonces será la excusa para enjuiciarlo sin debida defensa y allí la catástrofe queda de manifiesto...".
+En definitiva la declaración recibida el día 11 de marzo de 2007 a AA (fojas 2) es nula, pero de conformidad con lo establecido por el articulo 102 del CPP, no afecta a los actos anteriores y posteriores, por tanto, habiendo sido patrocinado luego el encausado por abogado el procedimiento es válido, ya que al día siguiente fue asistido por el Dr. YY quien nada dijo al respecto (fojas 69).
+Más aun, al parecer el encausado fue "juramentado", situación que no procede atanto a lo dispuesto en la Cosntitución Nacional, sobre lo cual nada se dijo, por lo tanto, cualquier defecto formal se convalidó.
+En resumen, no existe nulidad sin perjuicio, y como se viene diciendo, lo trascendente en estas actuaciones es que no se aprecia la violación de las garantías de defensa del justiciable, lo cual lleva ínsito que la decisión adoptada es válida.
+2) RECURSO DE APELACIÓN
+En lo que hace relación al fondo del asunto, sólo cabe decir que la recurrencia no puede prosperar de ninguna manera.
+Como bien dice el señor Ministro Dr. Alfredo Gómez Tedeschi: "...En cuanto al hurto y la faena clandestina no advierto el fundamento de la discusión, ya que se trata de casos de flagrancia impropia...".
+En efecto, AA se encontraba en posesión del animal sustraído y mal puede pensarse que alguien abandone un ternero en un camino, como para cargarlo en un vehículo y llevárselo como lo hizo AA.
+Igual situación se da con la enorme cantidad de lanares carneados, cuyos restos obran a simple vista y denuncian su faena, la cual naturalmente no puede corresponderse con el consumo propio del encausado.
+En lo que hace a los certificados guias el Decreto Ley Nro. 14.165 le otorgó relevancia criminal a dicho certificado, por tanto, quien lo suscribe falsamente viola el artículo 241 inciso 2do. del Código Penal, puesto que aquella disposición legal le asigna la calidad requerida por éste último.
+En fin, la Sala estima que los elementos de convicción habilitan a iniciar el proceso penal, ya que hay un hecho con apariencia delictiva y un individuo, por ahora, vinculado al mismo, con lo que se cumplen los requisitos impuestos por el artículo 125 del CPP.
+Por los fundamentos expuestos el Tribunal R E S U E L V E:
+DESESTÍMASE EL RECURSO DE NULIDAD INTERPUESTO.
+CONFÍRMASE LA SENTENCIA INTERLOCUTORIA NRO. 220 DE FECHA 12 DE MARZO DE 2007.
+Declárase la nulidad de la declaración recibida a AA con fecha 11 de marzo de 2007 que luce a fojas 2 y vuelta.
+Téngase presente lo anotado sobre la juramentación a los indagados.
+Oportunamente devuélvase al Juzgado de origen.
