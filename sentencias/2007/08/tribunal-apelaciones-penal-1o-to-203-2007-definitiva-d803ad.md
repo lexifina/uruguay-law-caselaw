@@ -1,0 +1,35 @@
+# 203/2007 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-08-23
+- Ficha: 178-156/2001
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DE LAS PENAS->PENAS->UNIFICACION DE PENAS Descriptores
+- Resumen: Unificación de penas. Apelación Automática.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T O S
+para definitiva de segunda instancia, este cúmulo de Unificación de Penas, en autos: "AA. UN DELITO DE RECEPTACION" (IUE 178-156/2001), venidos del Jdo. Ltdo. de Primera Instancia de Ciudad de la Costa de 3er. T. a conocimiento de la apelación franqueada de oficio contra la Sentencia Nº 81 de 1º/8/06, dictada por la Dra. Mariana Mota con intervención del Sr. Fiscal Ltdo. Dptal. de 1er T. Dr. Gilberto Rodríguez y del Sr. Defensor de Oficio Dr. Alvaro Collistro.
+R E S U L T A N D O
+I) La impugnada (fs. 132 ss.), cuya correcta relación de antecedentes de su grado cabe tener por reproducida, condenó a AA a la pena única de tres (3) años y cinco (5) meses de penitenciaría "...con descuento de la preventiva cumplida y siendo de su cargo las prestaciones legales de rigor."
+II) Las partes consintieron tácitamente el fallo, los autos vinieron en apelación automática y recibidos en el Tribunal, pasaron a estudio, acordándose sentencia en legal forma (fs. 145 ss.).-
+C O N S I D E R A N D O
+I) No existen agravios concretos que analizar pero en atención al efecto devolutivo consagrado en favor del encausado (por la gravedad de la pena recaída), la Sala se encuentra legalmente habilitada para revisar los aspectos formales y materiales del proceso unificatorio (arts. 255 inc. segundo y 54 CP).
+II) El cúmulo se integra con las causas relacionadas en la acusación (fs. 129/30) como en la sentencia de primera instancia (Resultandos 1 a 6).
+El trámite se sustanció con normalidad, habiéndose otorgado las debidas garantías a las partes y en particular, al encausado. Los autos y las penas parciales correspondientes resultan de la planilla de antecedentes actualizada al momento de la unificación (fs. 48 ss.).
+III) La formación del cúmulo responde a la configuración de un concurso real.
+De acuerdo con el mecanismo de pena única y progresiva previsto en el art. 54 CP, debe estarse a la recaída en la causa por el delito mayor, aumentándola en proporción al número y gravedad de los demás delitos.
+Ello no significa que dicho aumento pueda exceder la mitad de la misma pena, salvo que se hubieren ejecutado en el término de cinco años a partir del primero, en cuyo caso la norma permite que dicho incremento llegue hasta las dos terceras partes.
+La a quo evaluó cada una de las conductas en examen y en el caso, cualquiera sea la pauta interpretativa que se siga, la Sala comparte la pena impuesta.
+La individualización del delito mayor o más grave, es un punto que registra posiciones divergentes: hay quienes sostienen que para debe estarse a la pena más severa impuesta en las condenas parciales resultantes de las causas acumuladas; mientras que para otros, ha de privilegiarse la naturaleza de los delitos imputados. IV) Pero estos autos no ameritan divergencia alguna, desde que cualquiera sea la posición que se adopte, el delito mayor es el de la causa que condenó al encausado como autor de un delito de hurto especialmente agravado en reiteración real con un delito de autoevasión (IUE 177-145/2003).
+Ese delito fue el que mereció la sanción más elevada (2 años y 5 meses de penitenciaría (v. 134 num. 4) y no cabe duda que ontológicamente se trata de la figura más grave desde el punto de vista abstracto. De modo que la causa por el delito mayor coincide con el más severamente castigado, vale decir, la base del cómputo sería la misma en cualquier opción.
+Así las cosas, la pena única individualizada por la primera instancia de conformidad con lo solicitado por el M. Público (desechando el abatimiento que pidió la Defensa, fs. 131), se reputa legal y adecuada en función de las características de los delitos imputados, así como de la personalidad y peligrosidad del agente (arts. 54 y 86 CP).
+Por cuyos fundamentos, el TRIBUNAL
+F A L L A
+CONFIRMASE LA SENTENCIA EN APELACION AUTOMATICA (UNIFICACION DE PENAS) RESPECTO DE AA.
+OPORTUNAMENTE DEVUELVASE A LA SEDE DE ORIGEN.
