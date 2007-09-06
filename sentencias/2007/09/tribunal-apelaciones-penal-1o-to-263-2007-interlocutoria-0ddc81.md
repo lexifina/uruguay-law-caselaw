@@ -1,0 +1,43 @@
+# 263/2007 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-09-06
+- Ficha: 303-366/2006
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->LESIONES PERSONALES (ART. 316 DEL C.P.) DERECHO PROCESAL PENAL->PROCESAMIENTO->ELEMENTOS DE CONVICCIÓN SUFICIENTES DERECHO PROCESAL PENAL->PRUEBA->VALORACION Descriptores
+- Resumen: Se confirmó el procesamiento atento a la jurisprudencia constante de la Sala, de la que resulta que la prueba agregada hasta ahora, valorada individual y conjuntamente a la luz de las reglas de la sana crítica, conforma los elementos de convicción suficientes que permiten vincular al imputado al proceso bajo la calificación formulada, sujeto a lo que pueda resultar de la prueba que se agregue después (art. 125, 132 y 174 del C.P.P.).
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para interlocutoria de segunda instancia, estos autos caratulados: "AA. Un delito de Lesiones Personales. I.U.E.: 303-366/2006", venidos a conocimiento del Tribunal, en mérito al recurso subsidiario de apelación interpuesto por el Sr. Defensor Privado, Dr. XX, contra el auto de procesamiento Nº 4798 de 15/12/06, dictado por la Sra. Jueza Letrada de 1a. Instancia en lo Penal de 4º Turno de Paysandú, Dra. María Mainard, con intervención de la Sra. Fiscal Letrada Departamental de Paysandú de 1º Turno, Silvia Blanc.
+RESULTANDO:
+1º) Por la impugnada se dispuso el procesamiento sin prisión de AA, imputado de un delito de Lesiones Personales (fs. 22 a 25).
+2º) La Defensa interpuso los recursos de reposición, apelación y nulidad en subsidio. Se agravió porque a su juicio no surgen elementos de convicción suficientes que permitan el procesamiento dispuesto. Además, invocó la nulidad del mismo, derivada de la ausencia de la Jueza en los interrogatorios en violación del principio de inmediación y porque se rechazó la prueba que ofreció en presumario sin expresión de motivos. Pidió la revocación por dichas razones del procesamiento dispuesto (fs. 31 a 35 vta.).
+3º) La Sra. Fiscal abogó fundadamente por la confirmación de la apelada (fs. 39 a 43).
+4º) La "a quo" mantuvo también fundadamente la impugnada y franqueó la apelación (fs. 44 a 49). En esta Sede, citadas las partes, pasaron los autos a estudio y se acordó sentencia en forma legal (fs. 53 y ss.).
+CONSIDERANDO:
+I) La Sala con el voto conforme de sus miembros naturales, confirmará la resolución atacada, en el entendido que cumple con los requisitos legales para sustentarla y no se relevan las causas denunciadas para anularla.
+Para el Tribunal los elementos de juicio relevados por los Magistrados actuantes en primera instancia, son hábiles legalmente y conforman los de convicción suficientes que habilitan el procesamiento dispuesto por el delito de Lesiones Personales imputado inicialmente, con el carácter provisorio inherente al mismo (art. 125, 132, 174 y 97 y ss. del C.P.P.).
+II) Nulidad. En el caso no se violaron los principios de especificidad, trascendencia y finalidad que informan las nulidades ni el de inmediación, según se pretende (art. 97 y ss. del C.P.P.).
+Ello no ocurrió cuando se pone de manifiesto en forma extemporánea la incomparecencia de la "a quo" en un audiencia. Si dicha omisión lo agraviaba, debió la Defensa que estaba en la audiencia, denunciarla oportunamente a efectos de su oportuna subsanación, carga con la que no cumplió (art. 104 del C.P.P.). La audiencia fue el día 6/12/06 y la nulidad se invocó el 2/2/07, vencido largamente el término del art. 268 y 252 del C.P.P. Por lo demás, en el punto es importante destacar lo que surge de la propia impugnación, en cuanto a que el indagado no vio afectadas mínimamente sus garantías, ya que declaró en presencia de su Defensor desde el primer momento y el Defensor estuvo en las declaraciones preliminares (fs. 10 a 13).
+Tampoco hubo nulidad, cuando se rechazó el diligenciamiento de prueba ofrecida por la Defensa en etapa presumarial. La decisión judicial no violó ninguna de las garantías del debido proceso en perjuicio del justiciable, por más que debió fundarse su improcedencia en la oportunidad porque con la que había era suficiente para decidir, como se dijo al franquear el recurso (art. 267, 268 y 97 a 104 del C.P.P.).
+En consecuencia y por lo expuesto, no son de recibo las nulidades denunciadas, que se rechazarán en el grado.
+III) En orden a lo formal, también debe anotarse que se omitió consignar en la parte dispositiva de la apelada que el procesamiento era sin prisión, más allá de su consideración en la parte expositiva.
+Si -como en el caso- el procesamiento es en dicha modalidad, deberá ordenarse que se extiendan las cauciones correspondientes, que solo son procedentes por mandato judicial que no puede reputarse implícito (art. 138 y ss. del C.P.P.; ver en igual sentido Chichizola, M., "La excarcelación", ed. La Ley, p. 56, 103 y ss.).
+En su mérito en este estado, corresponde ampliar el auto de procesamiento en tal sentido.
+IV) En cuanto al mérito de la apelada, resulta que los hechos atribuidos inicialmente al encausado, surgen de la prueba relacionada, sin perjuicio de anotarse algunas falencias en la instrucción que, en lo posible, deberán complementarse en etapas sucesivas conforme a la finalidad del proceso (por ejemplo, interrogatorio a los demás policías que intervinieron o vieron el hecho; careos; motivos por los que el encausado concurrió al Banco "para arreglar su situación" cuando se encontró con la víctima y todos aquellos que siendo admisibles, conducentes y necesarios, soliciten las partes).
+No obstante, a efectos revisivos del auto de procesamiento, con lo actuado se corroborarán las conclusiones de la primera instancia.
+Surgen precisos elementos de convicción que permiten sostener en esta etapa, que el encausado, abordó a la víctima en la cola de una caja del Banco República de Paysandú y luego de identificarlo como el comerciante con el que había trabajado un pariente suyo, le increpó, reclamó y amenazó por una deuda que tendría con el mismo y que éste debió reclamar en vía judicial. Cuando la víctima lo invitó para salir a la calle y aclararle la situación privadamente, el encausado lo hizo. Pero antes de abandonar el local del Banco, le pegó de atrás a la víctima, tirándola al piso y luego encima, golpeándola hasta que lograron separarlo.
+En tales circunstancias, provocó las lesiones que da cuenta el certificado forense de fs. 4 ("Erosión y hematomas frontal y párpado inferior D"), por las que la víctima formuló la instancia correspondiente (fs. 5 vta.).
+V) La valoración individual y conjunta de todos los elementos de prueba que obran en autos (art. 174 del C.P.P.), permiten llegar a la suficiente convicción inicial a efectos de vincular al Sr. AA con las lesiones del Sr. BB, sin perjuicio de lo que resulte y pueda concluirse en actuaciones procesales posteriores (art. 125 y 132 del C.P.P.).
+Las manifestaciones de la Defensa en nada cambian las conclusiones que determinaron el procesamiento de autos. Podrá concluirse luego que medió o no provocación de la víctima o que las lesiones son vinculables con una operación de cataratas a la que un mes antes se habría sometido la víctima. Pero es ilevantable a esta altura, que quien abordó a la víctima en el Banco, le pegó, lo tiró al suelo y le siguió pegando, sin que se haya probado que recibió golpe alguno, fue AA.
+En fin; ratificando lo actuado en primera instancia y la jurisprudencia constante de la Sala, resulta que la prueba agregada hasta ahora, valorada individual y conjuntamente a la luz de las reglas de la sana crítica, conforman los elementos de convicción suficientes que permiten vincular al imputado al proceso bajo la calificación formulada, sujeto a lo que pueda resultar de la prueba que se agregue después (art. 125, 132 y 174 del C.P.P.).
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los artículos 316, 322 y 60 del C.P. y 252 del C.P.P., EL TRIBUNAL,
+RESUELVE:
+CONFIRMAR LA RECURRIDA, MANTENIENDO EL ENJUICIAMIENTO SIN PRISIÓN Y BAJO CAUCIÓN JURATORIA DEL SR. AA, TENIENDO POR BIEN EXTENDIDA LA CAUCIÓN QUE LUCE A FS. 26, CONFORME A LA EXPRESADO EN CONSIDERANDO Nº III.
+OPORTUNAMENTE, DEVUÉLVASE.
