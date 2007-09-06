@@ -1,0 +1,43 @@
+# 251/2007 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-09-06
+- Ficha: 103-133/2007
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dra. Amelia Milka NUÑEZ --- Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->HOMICIDIO CULPABLE ART. 314 DERECHO PROCESAL PENAL->LIBERTAD PROVISIONAL-EXCARCELACIÓN Descriptores
+- Resumen: Incidente excarcelatorio.- En el sub causa se relevaron razones de derecho procesal y sustancial que fundaron la excarcelación provisional.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para interlocutoria de segunda instancia, estos autos caratulados: "AA. Homicidio Culpable. I.U.E.: 103-133/2007", venidos a conocimiento del Tribunal, en mérito al recurso subsidiario de apelación, interpuesto por la Sra. Fiscal Nacional Letrada subrogante de 4º Turno, Dra. Mónica Ferrero, contra la providencia Nº 1001 de 25/7/07, que decretó la libertad provisional del encausado bajo caución juratoria, dictada por el Sr. Juez Letrado de 1a. Instancia en lo Penal de 12º Turno, Dr. Nelson dos Santos, con intervención de la Sra. Defensora Privada, Dra. Paola Hochman.
+RESULTANDO:
+1º) Por auto Nº 834 de 7/6/07, se dispuso el procesamiento y prisión de Mederos, imputado del delito que informa la carátula (fs. 72 a 80).
+2º) El 16/7/07, la Defensa pidió la excarcelación del encausado bajo caución juratoria o medidas alternativas, fundada principalmente en la edad, personalidad y forma de vida del mismo, su actitud en el proceso, consecuencias aflictivas que le acarrea la situación, inexistencia de alarma social, naturaleza de la eventual pena, política criminal y tiempo de reclusión cumplido (fs. 85 a 86 vta.).
+3º) En contra de la opinión del Ministerio Público, la impugnada concedió el beneficio (fs. 87 vta. y 88 a 89, respectivamente).
+4º) Se alzó el Ministerio Público en fundada intervención, con los recursos de reposición y apelación en subsidio. Refirió a la naturaleza del delito imputado, la insuficiencia de la preventiva cumplida y a que la conducta del encausado, "es pasible en una primera consideración y analizados los extremos obrantes en autos, de una pena obstativa". Pidió que se mantuviera la prisión preventiva (fs. 90 a 92 vta.).
+5º) La Defensa, "a efectos de no perjudicar a mi representando" y en pos de actuar un derecho garantista, adhirió solo al recurso de reposición del Ministerio Público. Invocando el interés de su defendido, dijo que si se sustanciara la apelación retardaría mucho su libertad provisional y pidió la reposición de la libertad dispuesta (fs. 94 a 95 vta. y 97 y vta., respectivamente).
+6º) El "a quo" mantuvo la recurrida y franqueó el recurso con dudas respecto a la adhesión recursiva de la Defensa y de su legitimación para disponer del derecho sustantivo del encausado (fs. 98 y vta.).
+Recibida la causa corriente en esta Sede, citadas las partes y previo pasaje a estudio se acordó decisión legalmente (fs. 101 y ss.).
+CONSIDERANDO:
+I) La Sala con la mayoría legal requerida al efecto, confirmará la providencia que concedió la excarcelación provisional del encausado.
+II) El encausado de 38 años de edad, sin antecedentes judiciales, el día de los hechos conducía administrativamente habilitado, un camión. Fue imputado como autor de un delito de homicidio culposo, porque tratando de cruzar la Ruta Nacional Nº 5 en rotonda especialmente señalizada con cartel de Pare, embistió y mató a la joven conductora de un automóvil que circulaba por dicha Ruta (fs. 19 a 57).
+III) Los agravios debe analizarse inicialmente, desde el punto de vista formal, por cuanto la Defensa adhirió al recurso de reposición que conjuntamente con el de apelación interpuso el Ministerio Público.
+Con dicho acto, la Defensa pretendió que se revocara la libertad provisonal concedida, fundado en razones más que de política criminal, de economía procesal para iniciar un nuevo trámite excarcelatorio.
+La original adhesión parcial de la Defensa al recurso de reposición, es improponible aún invocando altruista razones en favor del imputado. Ello por tres fundamentos, dos de los cuales menciona el "a quo":
+a) Por un lado la adhesión a la revocación no tiene previsión legal; la ley prevé la adhesión al recurso de apelación subsidiario del de revocación; pero no para éste sólo, por lo que por vía adhesiva no corresponde habilitar ilegalmente un término recursivo precluído (art. 250 y 253 inc. 6 del C.P.P.).
+b) Por otro lado; porque estrictamente la Defensa no tiene agravios. Su pretensión excarcelatoria fue contemplada por el requerido y resistida por la contraparte (art. 98 del C.P.P.). Ello nunca puede agraviar al encarcelado que obtuvo la libertad provisional, aún especulando con razones de oportunidad como las que invoca la Defensa en el caso, dado la oposición del Ministerio Público.
+c) Finalmente, la actitud procesal de la Defensa en ejercicio de sus atribuciones formales, paradójicamente contraría la defensa material y el concreto interés de su defendido, invocando el mismo por lo que no puede ser de recibo (art. 79 del C.P.P.).
+IV) En las circunstancias de autos, atendiendo a que la preventiva cumplida a la fecha de esta decisión alcanza los tres meses; a la etapa procesal que se transita; a que no se advierte que la prueba que reste diligenciar pueda verse obstaculizada con la libertad provisional del encausado y no surgiendo que pueda sustraerse al proceso, corresponde disponer la excarcelación del mismo. A lo anterior debe agregarse que la distinguida representante del Ministerio Público, si bien no descarta que en el caso pueda recaer pena obstativa, tampoco es categórica al respecto.
+Dijo la Sala con anterior integración en términos trasladables al caso: "...La jurisprudencia es constante con respecto a la consideración de la prisión preventiva, como una medida cautelar que debe cesar cuando ella no es necesaria a los fines del proceso" ( sentencia Nº 1 de 7/1/04).
+En el caso, atendiendo a la preventiva sufrida; a que la pena mínima del delito imputado es de 6 meses de prisión y la máxima 8 años de penitenciaría (art. 314 C.P.) y a que no se anuncia la imposición de pena obstativa, aún en caso que fue muy grave con la consecuencia de poner fin a la vida de una joven persona, coincidiendo con el "a quo" transcurridos tres meses del hecho, procede otorgar el beneficio.
+Sin dudas que la libertad provisional no debe ni puede fundarse solamente en razones procesales para otorgarla. El cese de la alarma pública o la duración de la preventiva, deben complementarse con otras razones, que en el caso no permiten fundar la denegatoria. Enseña Carrara: "...la prisión preventiva responde a tres necesidades: a una de ?justicia?, porque impide la fuga del culpable, y de este modo asegura la aplicación efectiva de la ley; a otra de ?verdad?, por cuanto impide que el procesado enturbie las investigaciones de la autoridad, destruya los vestigios del delito o intimide a los testigos; y a una necesidad de ?defensa pública?, pues impide que ciertos facinerosos continúen, mientras dure el proceso, en sus ataques al derecho ajeno" (Cf. "Programa...", vol. II, Nº 897, citado por Chichizola, M., "La Excarcelación", ed. La Ley, p. 17).
+En el caso sin afectarse dichas "necesidades" y atendiendo a la preventiva cumplida, se relevan razones de derecho procesal y sustanciales, que fundan la excarcelación provisional. Atendiendo a la imputación inicial, procede la excarcelación provisional concedida, porque la prisión no tiene objeto y fundamento legal razonable.
+La Sala ha sostenido reiteradamente que la excarcelación provisional es una facultad del juez reglada a derecho, que tiene naturaleza cautelar y preventiva, en consecuencia su duración debe responder a los fines cautelares del proceso (art. 138 y ss. del C.P.P. en su actual redacción). En el caso, por más que reste el diligenciamiento de prueba, dicha finalidad se cumplió en gran medida y nada indica que la libertad del encausado pueda entorpecer lo pendiente. En esta etapa, de acuerdo a las emergencias que surgen del expediente, las necesidades del mismo no requieren la sujeción personal del encausado.
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los artículos 156 y ss. del C.P.P., EL TRIBUNAL,
+RESUELVE:
+CONFÍRMASE LA RECURRIDA, RESPECTO AL ENCAUSADO AA Y OPORTUNAMENTE, DEVUÉLVASE A LA SEDE DE ORIGEN.
