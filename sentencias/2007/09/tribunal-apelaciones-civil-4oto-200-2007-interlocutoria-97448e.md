@@ -1,0 +1,37 @@
+# 200/2007 INTERLOCUTORIA - Tribunal Apelaciones Civil 4ºTº - PROCESO INCIDENTAL
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2007-09-12
+- Ficha: 381-444/2006
+- Procedimiento: PROCESO INCIDENTAL
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE EJECUCION->VIA DE APREMIO->REMATE->SEÑA->SITUACION DEL ACREEDOR MEJOR POSTOR DERECHO PROCESAL->PROCESO DE EJECUCION->VIA DE APREMIO->MEDIOS DE IMPUGNACION->RECURSO DE APELACION->PROCEDENCIA DERECHO PROCESAL->PROCESO CAUTELAR->MEDIDAS CAUTELARES ESPECIFICAS->EMBARGO Descriptores
+- Resumen: El agraviado- en su momento mejor postor- consignó la seña y al no completar el saldo, se declaró la nulidad del remate y se le impuso el pago de los gastos más daños y perjuicios. A pedido de la parte ejecutante se dispuso el embargo de la suma depositada para cautelar los daños y perjuicios ocasionados, promoviéndose con posterioridad la caducidad de la cautela, con fundamento en el transcurso de 30 días sin la promoción del juicio correspondiente. En 1er. grado se desestimaron la caducidad de las medidas cautelares y la restitución de la suma. El Tribunal levanta el embargo cautelar trabado, declarando carente de objeto la caducidad y confirma por otros fundamentos la denegatoria de la restitución. La seña integrada tiene una naturaleza jurídica a medio camino entre las arras confirmatorias (anticipo de precio con función punitiva y de garantía) y de desistimiento (efectivizar responsabilidad del mejor postor que desiste). El embargo cautelar es innecesario y como acto procesal de cautela debe ser levantado. Respecto a la restitución pretendida se excepciona de la apropiación las sumas que excedan los gastos y daños generados, lo que deberá ser tenido en cuenta en su oportunidad.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 200
+Montevideo, doce de setiembre de dos mil siete.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "LICIO VERA SUSANA C/ MEYER MARIA ADELINA Y WILLIAMS DAVID GORDON - PROCESO INCIDENTAL" -- Ficha Nº 381-444/2006.
+Vistos: el recurso de apelación interpuesto por la actora incidental contra la Sentencia Interlocutoria Nº 5135 de 28 de setiembre de 2006 por la que el titular del Juzgado Letrado de Primera Instancia de 2º Turno de Mercedes - Dr. Héctor Iriarte - desestimó la caducidad de las medidas cautelares dispuestas y la restitución de la suma consignada por el mejor postor (fs. 25 - 27) y Considerando que:
+I) La providencia citada es susceptible de ser impugnada con apelación habida cuenta de suscitarse en incidencia propuesta por quien fuera mejor postor y hacer relación con la liberación de las sumas consignadas en calidad de seña, lo que en criterio del Tribunal escapa a las normas que en sede de ejecución limitan la apelabilidad de las interlocutorias a elenco determinado (de la sede, Sent. 169 y 361/05, 17 y 147/06).
+II) El agraviado - en su momento mejor postor - consignó el porcentaje correspondiente a la seña y al no completar el saldo dentro del plazo otorgado por la sede a -quo se declaró la nulidad del remate y se le impuso el pago de los gastos más daños y perjuicios (Sent. Int. 7170 de 5 de noviembre de 2004 en fs. 47 - 48 de testimonio acordonado). En providencia 2885 de 3 de agosto de 2005 se dispuso, a pedido de la ejecutante, el embargo de la suma depositada en autos para cautelar los daños y perjuicios ocasionados (fs. 53 a vto., 55 y 74 del testimonio citado) promoviéndose con posterioridad la caducidad de la cautela con fundamento en el transcurso de treinta días sin la promoción del juicio correspondiente (fs. 1 - 2).
+III) No es necesario analizar si la "venta forzada" es o no un contrato de compraventa y si pertenece o no al campo del derecho público o del derecho privado (Gamarra, "Tratado ...", T. III, Vol 1, 3ª reimpresión, págs. 134 y ss.) para concluir que la aceptación de la mejor postura impone a quien la formula ciertas obligaciones - las de integrar el saldo de precio y oportunamente escriturar - y le confiere una facultad - desistir del negocio - (arts. 919, 923 y conc. C.P.C., 388.1, 389, 390, 392.3 y conc. C.G.P.).
+En tal sentido, puede sostenerse que la seña integrada tiene una naturaleza jurídica a medio camino entre las arras confirmatorias y de desistimiento: 1) opera como anticipo de precio con función punitiva y de garantía (confirmatorias) con la consecuencia de que las pierde el deudor incumplidor y son confiscadas en beneficio del expediente para ser imputadas a los gastos del remate (costas y costos) y a los daños y perjuicios de cargo del mejor postor incumplidor que, de principio, se consolidarían en la disminución de precio del segundo remate (secuencia en disfavor del ejecutante y del ejecutado) e intereses acrecidos (en disfavor del ejecutado); en tanto el instituto es ajeno a la liquidación anticipada del perjuicio la suma confiscada puede ser mayor o menor a las correspondientes a los rubros mencionados. 2) opera para efectivizar la responsabilidad del mejor postor que desiste (expresa o tácitamente) por lo que la contraprestación que compensa el derecho de desistir libremente (arras de desistimiento) debe ser imputada al soporte de los rubros referidos por imperativo legal (arts. ya citados; Gamarra, op. y tomo cit., págs. 141 - 142; T. XVIII, ed. 1980, págs. 166 - 172, 174 y ss.).
+Cuando, como viene de señalarse, la seña afectada puede ser mayor o menor a la suma debida por los rubros de soporte por el mejor postor desistente corresponde arribar a etapa de liquidación del crédito (art. 388.2 C.G.P.) para determinar la totalidad de gastos (costas y costos) generados y la totalidad de perjuicios objetivados (disminución de precio, intereses acrecidos) pero en todo caso, corresponde concluir que la restitución al mejor postor no es posible porque la apropiación en ambas vertientes (arras confirmatorias o de desistimiento) es definitiva y si la suma de la seña fuera menor a la necesaria para el soporte de los rubros mencionados los distintos legitimados deberían promover necesariamente los procesos independientes para la satisfacción de los créditos que pretendieren.
+En el caso, la resolución de primera instancia que resultó consentida por los otros actores procesales excepcionó de la apropiación las sumas que excedan los gastos y daños generados (Considerando II) in fine en fs. 27), lo que deberá ser tenido en cuenta en su oportunidad.
+Con lo dicho, se debe concluir que el embargo cautelar dispuesto es innecesario y como acto procesal de cautela debe ser levantado, la declaratoria de caducidad carece de objeto y la restitución pretendida no puede ser amparada hasta el límite señalado en párrafo anterior.
+IV) Las costas y costos son de precepto, (art. 392.3 C.G.P.).
+El Tribunal RESUELVE:
+Levántase el embargo cautelar trabado, declárase carente de objeto la caducidad de la medida cautelar, confírmase por otros fundamentos la denegatoria de la restitución.
+Costas y costos de cargo de la recurrente.
+Y devuélvase.
