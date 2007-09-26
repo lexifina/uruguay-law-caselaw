@@ -1,0 +1,38 @@
+# 289/2007 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2007-09-26
+- Ficha: 354-525/2005
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->HOMICIDIO ESPECIALMENTE AGRAVADO, ART. 311 DEL C.P->TENTATIVA Descriptores
+- Resumen: El encausado vivió en concubinato durante cuatro años con la víctima, a quien echó de la casa a comienzos de noviembre de 2005. Su concubina le manifestó su intención de regresar a su país y provisoriamente se albergó en la casa de una amiga, a donde el encausado concurrió varias veces para solicitar reanudar la vida en común. Como su ex pareja persistía en su propósito de marcharse a Perú, el encausado tomó la determinación de matarla y después quitarse la vida. Es así que el 6/11/05, próximo a las 22 hs., se dirigió con un revólver en la cintura a donde vívia su ex concubina, llamó a la puerta y fue atendido por la dueña de casa quien le franqueó el acceso a la finca donde estaba su ex pareja a cuyo lado se sentó y le preguntó si había recibido la documentación para viajar. Ella le respondió que no y que por esa razón todavía estaba ahí; él le pidió que saliera un momento a la vereda para hablar, lo que ella aceptó, y ante una nueva negativa de su parte para volver a vivir juntos, el encausado extrajo de su cintura el revólver con el cual le dispara dos veces. La víctima intentó alejarse corriendo hacia la finca, volvió a dispararle y otra vez en el interior de la misma, la arrastró de abajo de un mueble, le disparó nuevamente y luego trató de quitarse la vida pero como se quedó sin proyectiles, optó por volver a la pensión (su domicilio) para cargar el arma y en el camino fue detenido. Pese a las heridas causadas por dos impactos de un total de ocho disparos efectuados, la víctima sobrevivió y evolucionó favorablemente.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T O S
+para sentencia definitiva de segunda instancia en autos "AA. UN DELITO DE HOMICIDIO ESPECIALMENTE AGRAVADO EN GRADO DE TENTATIVA" (IUE 354-525/2005), venidos a conocimiento en apelación de oficio contra la Sentencia Nº 143 del 17 de octubre de 2006, dictada por el Sr. Juez Ldo. de Primera Instancia de Salto de 2º T., con intervención de la Fiscal Ldo. Dptal. de 1er. T. Dra. María Auxiliadora Cosse.
+R E S U L T A N D O
+I) La recurrida (fs. 71 ss.), cuya correcta relación de antecedentes ha de tenerse por reproducida, condenó a AA como autor penalmente responsable de un delito de homicidio especialmente agravado en grado de tentativa, a la pena de 6 años de penitenciaría, con descuento de la preventiva sufrida y de su cargo los gastos de reclusión previstos en el art. 105 lit. e) del CP.
+II) Las partes consintieron tácitamente el fallo, que abatió en dos años la pretensión punitiva del M. Público (fs. 66/67 vto.) cuyo traslado no fue evacuado por la Defensa; atendida igualmente la entidad del guarismo impuesto, se franqueó la alzada en régimen de apelación automática.
+Recibidos los autos en este Tribunal, se citó a las partes y luego de su pasaje a estudio, sus actuales integrantes naturales acordaron el dictado de la sentencia en legal forma (fs. 79 ss.).
+C O N S I D E R A N D O
+I) No existen agravios concretos que analizar, pero la Sala debe pronunciarse sobre todos los aspectos implicados en la decisión a que arribara la primera instancia, porque así es dable inferir del art. 254, inc. 2º CPP, que tiende a dotar de las máximas garantías al imputado.
+En lo formal, se trata de una causa sencilla, tramitada con encomiable agilidad y debidas garantías; en lo sustancial, se comparten las conclusiones de la primera instancia, salvo en lo que se dirá.
+II) Con la prueba de cargo individualizada en la recurrida, se acreditó con la certeza legalmente requerida para condenar por la autoría del siguiente hecho relacionado en la demanda acusatoria y en la sentencia .
+El encausado (oriental, 71) vivió en concubinato durante cuatro años con BB (peruana, 51), a quien echó de la casa a comienzos de noviembre de 2005. Su concubina le manifestó su intención de regresar a su país y provisoriamente se albergó en la casa de CC, a donde AA concurrió varias veces para solicitar a BB reanudar la vida en común.
+Como su ex pareja persistía en su propósito de marcharse a Perú, el encausado tomó la determinación de matarla y después quitarse la vida. Es así que el 6/11/05, próximo a las 22 hs., se dirigió a lo de CC con un revólver 22 en la cintura, llamó a la puerta y fue atendido por la dueña de casa quien le franqueó el acceso a la finca donde estaba su ex pareja a cuyo lado se sentó y le preguntó si había recibido la documentación para viajar. Ella le respondió que no y que por esa razón todavía estaba ahí, AA le pidió que saliera un momento a la vereda para hablar, lo que ella aceptó, y ante una nueva negativa de su parte para volver a vivir juntos, el encausado extrajo de su cintura el revólver con el cual le dispara dos veces.
+BB intentó alejarse corriendo hacia la finca, AA volvió a dispararle y otra vez en el interior de la misma, la arrastró de abajo de un mueble, le disparó nuevamente y luego trató de quitarse la vida pero como se quedó sin proyectiles, optó por volver a la pensión (su domicilio) para cargar el arma y en el camino fue detenido.
+Pese a las heridas causadas por dos impactos de un total de ocho disparos efectuados, la víctima sobrevivió y evolucionó favorablemente (fs. 46).
+III) El encausado responde como autor de un delito de homicidio en grado de tentativa especialmente agravado por la premeditación (art. 310 y 311 num. 2º CP) y genéricamente por la alevosía (art. 47 num. 1º eiusdem), la nocturnidad (art. 47 cit. Num. 12), y el uso de arma de fuego (art. 141 de la Ley 17.296).
+La Sala no comparte el despeje de la alevosía realizado por el a quo, quien concluye que las declaraciones de la víctima demuestran que sabía del riesgo que corría su vida; su prevención no podía llegar a tal extremo, cuando las amenazas anteriores fueron en ámbito diverso al del lugar donde había conseguido alojarse o refugiarse.
+La buena conducta anterior que fue computada, no cuenta con aval probatorio, pero sí corresponde la atenuante analógica de la primariedad absoluta (art. 46 num. 13).
+De todas maneras, estas consideraciones nunca podrían llevar a un incremento de la pena individualizada por la primera instancia, cuyo abatimiento no fue impugnado por el Ministerio Público (ppo. de congruencia y prohibición de reformatio in peius), estando la misma dentro de los márgenes legales para la determinación judicial de la sanción, que es función discrecional -no arbitrariedad-, entre mínimos y máximos reglados (arts. 53, 86 CP) (de la Sala, S. 339/94, Rev. Derecho Penal Nº 16, p. 758, c. 318).
+Por cuyos fundamentos y lo previsto en arts. 50, 85 y cc. CP, 251 ss. CPP;
+EL TRIBUNAL
+F A L L A
+CONFIRMASE LA RECURRIDA EN RELACION AL ENCAUSADO AA, SALVO EN CUANTO RELEVO LA BUENA CONDUCTA ANTERIOR EN CUYO LUGAR SE RELEVA LA PRIMARIEDAD ABSOLUTA COMO ATENUANTE ANALOGICA; Y EN CUANTO NO COMPUTO LA NOCTURNIDAD NI LA ALEVOSIA, LAS QUE SE RELEVAN EN EL GRADO.
+OPORTUNAMENTE DEVUELVASE A LA SEDE DE ORIGEN.
