@@ -1,0 +1,62 @@
+# 180/2007 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2007-10-08
+- Ficha: 2-2949/2004
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dr. Jorge RUIBAL PINO Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ
+- Redactores: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA->CONCEPTO DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->PROCESO LABORAL DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->ERROR EN LA VALORACION DE LA PRUEBA->CONSECUENCIAS DEL ERROR EN LA VALORACION DE LA PRU->CAUSAL DE CASACION (ART. 277.3 DEL C.G.P.) (VEASE RECURSO DE CASACION) NO PROCEDE. DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE CASACION DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA->PRUEBA->CARGA DERECHO LABORAL->PROCESO LABORAL->PODER DISCIPLINARIO DEL EMPLEADOR->SANCION->PROCEDENCIA DE SU REVISION POR LA JUSTICIA LABORAL Descriptores
+- Resumen: La Corporación estima que en autos no se pudo probar que la actora se apropió de determinada suma de dinero (lo que había sido sustento para la configuración de la notoria mala conducta), sino que existió un movimiento mal hecho no surgiendo ni el doble regisro, ni sobrante no declarado. Al no darse tal circunstancia configurativa de la notoria mala conducta, lo que a su vez implicaría el no pago de indemnización por despido, y el aguinaldo, los agravios de la empresa no son de recibo. Por otra parte los salarios devengados durante la suspensión de la empleada deben pagarse, salvo que hubiera, que no es el caso, norma expresa que así lo disponga.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, ocho de octubre de dos mil siete
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "PAIS VEIGA, IRENE CLOTILDE C/ C.U.T.C.S.A. - RECLAMOS SALARIALES; I.P.D.; DAÑOS Y PERJUICIOS - CASACION", Ficha 2-2949/2004.
+
+RESULTANDO QUE:
+
+I)Por Sentencia No. 407, de fecha 11 de octubre de 2006, el Tribunal de Apelaciones del Trabajo de Tercer Turno, por mayoría, falló: "Confírmase la sentencia recurrida salvo en cuanto condenó a la demandada a pagar indemnización por despido abusivo en lo que se revoca y en su lugar se desestima el rubro. Sin especial sanción procesal ..." (fs. 537/535).
+La sentencia parcialmente confirmada -No. 52/05 del Juzgado Letrado de Primera Instancia del Trabajo de Séptimo Turno- había fallado: "Haciendo lugar a la demanda parcialmente sin especiales condenas en el grado. En su mérito se condena a la demandada al pago de: a) salarios impagos por suspensión preventiva; b) licencia-vacacional monto $4.093,06 + $4.093,96 por cada concepto; c) aguinaldo; d) I.P.D. común; I.P.D. abusivo. Reliquídese oportunamente los rubros objeto de condena en tanto no corresponden las incidencias de aquellos rubros excluidos, art. 378.1 del C.G.P. Desestímase en lo demás. En concepto de daños y perjuicios preceptivos se impone el 10% sobre los rubros objeto de condena que revisten naturaleza salarial; asimismo se imponen los recargos legales, índice Decreto-Ley No. 14.500 aplicable desde la fecha de exigibilidad de los créditos más el 6 % en concepto de intereses, aplicable desde la fecha de presentación de la demanda, calculados en forma lineal y no acumulables..." (fs. 438/456).
+II La parte demandada interpone contra la sentencia de segunda instancia el recurso de casación, fundándolo en infracción a los artículos 117, 139, 140, 170.2 del Código General del Proceso; art. 10 inc. 2o. de la Constitución; arts. 1.247 y 1.250 del Código Civil; art. 4o. de la Ley No. 10.489; y art. 3o. de la Ley No. 12.840.
+Expresando agravios, manifiesta en síntesis que:
+1 De la prueba documental agregada (fs. 137 y 44) surge que el sueldo básico vigente al egreso era $26.471,86 (arts. 139 y 170.2 C.G.P.).
+2 La suspensión preventiva estuvo justificada y no se devengó el salario pretendido (arts. 1.247 y 1.250 C.C.). No hay norma legal que obligue al empleador a abonar el salario del tra-bajador que, por su actuación, determinó que la empresa debiera suspenderlo preventivamente, con el fin de averiguar si existió falta disciplinaria. No existió, tampoco, doble sanción por una única falta pues la conducta de la actora justificó la suspensión preventiva y el posterior despido por notoria mala conducta.
+La impugnada confunde a la suspensión con una sanción disciplinaria cuando en realidad es una medida cautelar tendiente a evitar que la presencia del trabajador pueda facilitar la destrucción o alteración de pruebas; una vez comprobada la falta disciplinaria, el despido por notoria mala conducta es la única sanción que corresponde.
+Por el carácter sinalagmático del contrato de trabajo no puede haberse generado obligación remuneratoria sin una contraprestación equivalente, que no se realizó debido a la conducta ilícita de quien la debía.
+3 La trabajadora fue despedida por notoria mala conducta por lo que no se devengaron ni el sueldo anual complementario ni el derecho a la indemnización por despido (arts. 117, 140, 170.2 C.G.P.; arts. 4 Ley No. 10.489 y 3 Ley No. 12.840).
+La sentencia impugna-da no advirtió -pese a que se dijo al contestar la demanda- que la salida de caja bajo el rubro "Cta. Cte. Olegario Alvarez" por $10.330 no tenía ningún respaldo documental.
+De la investigación realizada por C.U.T.C.S.A. resultó que la Sra. Pais no pudo dar explicación sobre el sobrante de $10.330 que tuvo el 27 de enero de 2003 y que no declaró. Tampoco pudo dar explicación sobre el registro en la planilla de caja de ese día en un segundo egreso por $10.330 a la cuenta corriente del propietario Alvarez, que ya había estado considerado dentro de la suma total del rubro "Cta. Cte. Propietarios diciembre" por $65.870.
+La prueba demuestra que si la Sra. País hubiese actuado correctamente su caja hubiese cerrado con un saldo de $92.548,21. La actora, con conciencia y voluntad, realizó un retiro de la caja en la que estaba trabajando, que trató de encubrir mediante un asiento en la planilla de caja de una inexistente salida, que naturalmente no tenía respaldo documental.
+Hubo apropiación in-debida de dinero de la empresa, lo que constituye una falta de tal entidad que hace imposible la continuidad del vínculo laboral, justificándose el despido por notoria mala conducta con la consiguiente pérdida del aguinaldo (fs. 528/541).
+III Al evacuar el traslado del recurso, la parte actora solicita su desestimación (fs. 545/556).
+
+CONSIDERANDO QUE:
+
+I La Suprema Corte de Justicia, por unanimidad de sus integrantes naturales, considera de rechazo el recurso interpuesto.
+II Los agravios relativos al salario base de egreso son inadmisibles según la preceptiva del art. 268 C.G.P., pues refieren a un aspecto del fallo de primera instancia objeto de confirmatoria íntegra y sin discordias en segundo grado, de acuerdo con reiterada jurisprudencia de la Corporación (cf. entre otras, Sent. No. 37/2003).
+III La recurrente deduce agra-vio vinculado a errónea valoración de la prueba, en cuanto la Sala no tuvo por acreditado que existió apropiación indebida por parte de la actora de una suma de dinero de la empresa, hecho que ésta invocó en autos como configurativo de notoria mala conducta y, por tan-to, eximente del pago de los rubros indemnización por despido y aguinaldo.
+El agravio es de rechazo para la unanimidad de los miembros de la Corporación, que sustentan, sin embargo, distintos fundamentos.
+A juicio de los Dres. Bossio, Rodríguez Caorsi y el redactor, dicho agravio es manifiestamente infundado pues no se invoca concreto su-puesto de absurdo, arbitrariedad o error inequívoco en la apreciación que implique vulneración a las reglas de la sana crítica (arts. 140 y 141 C.G.P.), por lo que no corresponde el reexamen en el grado de la plataforma fáctica relevada.
+A lo que puede añadirse que la omisión no explicada de la accionada en realizar la denuncia penal por un hecho que califica como indudablemente delictivo ("apropiación indebida") y que consideró de tal gravedad como para justificar por sí solo la ruptura de la relación de trabajo, opera franca-mente en su contra, de acuerdo con las reglas de experiencia de lo que normalmente acaece (art. 141 C.G.P.), lo que sumado a las contradicciones de sus dependientes al dar cuenta de los hechos invocados, a que refieren ambas sentencias de mérito, impide de plano considerar irracionales las conclusiones de la Sala sobre el punto.
+No se configura, pues, la infracción de derecho a las normas de valoración alegada, pues la apreciación del "ad-quem" no ingresa en la denominada "teoría del absurdo", reiteradamente acogida por la Corte en diversas integraciones, en cuanto implica la necesidad de una única apreciación posible, compatible con las reglas de la lógica y la experiencia, exactamente opuesta a la realizada en la sentencia recurrida (Cf. Morales Molina, Hernando, Técnica de casación civil, pág. 157; De La Rúa, El recurso?, pág. 366; Véscovi, La Casación Civil, pág. 78, y, entre otras, Sent. No. 199/04).
+IV En opinión de los Dres. Van Rompaey y Ruibal -quienes sostienen que para con-formar causal de casación la infracción a las reglas legales de valoración no requiere de una gravedad tal que merezca el calificativo de "absurdo notorio o error garrafal"- tampoco se configura violación de las reglas de la sana crítica como "standard jurídico" (Cf. Van Rompaey, "Casación y las reglas de la sana crítica" en Rev. Tribuna del Abogado, No. 137, pág. 6 y discordia a la Sent. No. 411/03).
+En autos no hay elementos probatorios que indiquen una apropiación de dinero por parte de la actora, ya que por más que la empresa asegure que el dinero debía estar en caja, nadie pudo afirmar que esa suma que aparentemente se anotó dos veces como salida de caja, una en el total de los $65.870 y otra individual en una cuenta corriente, se la apropió la actora.
+Resulta asimismo de la prueba testimonial relevada por la Sala a fs. 530, que los intervinientes en la investigación de los hechos declaran que no hubo faltante de dinero sino "diferencia de papeles" y que "existió un movimiento mal hecho", no surgiendo ni el doble registro ni que existió sobrante no declarado.
+V Lo expuesto conlleva el rechazo del agravio relativo a que no se debió condenar al pago de aguinaldo ni de indemnización por despido, dado que la ausencia de prueba de los hechos justificativos de la notoria mala conducta invocados supone que el empleador deba hacer frente legalmente a tales rubros.
+VI También es de rechazo el agravio relativo a que no se debió condenar al pago del salario devengado durante la suspensión preventiva.
+Opina la Corte que si bien el empleador está habilitado para suspender preventivamente al trabajador cuando su permanencia en el lugar de trabajo pudiera ser inconveniente para la investigación de hechos con apariencia de falta disciplinaria, el principio es que, salvo existencia de norma expresa que disponga lo contrario, debe seguir pagando el salario en tanto el trabajador continúa a la orden de la empresa (Cf. Castello, Alejandro, en R.D.L., T. XLIV, No. 202, págs. 331 y ss.).
+En el caso, es indudable que se deben los salarios devengados durante la suspensión, puesto que -de acuerdo con lo resuelto por los tribunales de mérito y confirmado por la Corte- no hay prueba que se haya cometido el hecho que la empresa alega como configurativo de notoria mala conducta y que dio lugar a la suspensión preventiva de la Sra. Pais.
+VII Las costas son de oficio y la conducta procesal de las partes no da mérito a especiales condenas en costos (arts. 688 C.C. y 292 C.G.P.).
+Por estos fundamentos, y lo dispuesto por los artículos 268 y ss., 279, 197 y concordantes del Código General del Proceso y demás normas citadas, la Suprema Corte de Justicia
+
+FALLA:
+
+DESESTIMASE EL RECURSO INTER-PUESTO, SIN ESPECIAL CONDENACION.
+COSTAS DE OFICIO.
+Y OPORTUNAMENTE, DEVUELVASE.
