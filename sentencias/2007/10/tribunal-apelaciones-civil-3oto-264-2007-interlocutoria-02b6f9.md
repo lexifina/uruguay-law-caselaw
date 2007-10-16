@@ -1,0 +1,56 @@
+# 264/2007 INTERLOCUTORIA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL EXTRAORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2007-10-16
+- Ficha: 223-599/2004
+- Procedimiento: PROCESO CIVIL EXTRAORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->ACTO PROCESAL->VOLUNTAD DEL ACTO PROCESAL DERECHO PROCESAL->PRINCIPIOS PROCESALES DERECHO PROCESAL->RESOLUCION JUDICIAL->DECISION ANTICIPADA->CAUSAL DE DECISION ANTICIPADA->CUESTIONES SIMPLES O REITERADAS DERECHO PROCESAL->RESOLUCION JUDICIAL->MOTIVACION DE LA RESOLUCION JUDICIAL->AUSENCIA DE MOTIVACION->CONSECUENCIAS DERECHO PROCESAL->RESOLUCION JUDICIAL->CONTENIDO DE LA RESOLUCION JUDICIAL->INTERPRETACION DE LA RESOLUCION JUDICIAL->TRIBUNAL COMPETENTE Omision de proveer a lo solicitado. DERECHO PROCESAL->TERCEROS->INTERVENCION NECESARIA DE TERCEROS->FRAUDE O COLUSION->OPORTUNIDAD Descriptores
+- Resumen: El Tribunal acoge el recurso de apelación interpuesto por la demandada, en su mérito, revocará, en esa medida, la sentencia apelada. En autos se ejercitó una acción, de contenido claramente patrimonial, por la actora, actuando por sí y, simultáneamente, por su menor hija. La actora y la demanda en escrito por el que, afirmando haberse "arribado a un acuerdo transaccional entre las partes", solicitaron conjuntamente "la clausura de estas actuaciones y el posterior archivo del expediente". Con base en los antecedentes lógicos, entonces, se pronuncia la apelada. Y de ello, la real ausencia de fundamento de la misma, en cuanto en su Considerando 1º -expresión de sus motivos determinantes- consigna "que la proveyente comparte plenamente la exigencia del Ministerio Público", "exigencia" que, por lo dicho, la Sala no advierte se haya concretado en lo actuado en obrados, ni se avizora en qué consistiría. Ha de tenerse por trascendente, en tanto lo hecho en autos ha importado omisión de proveer a lo pedido en escrito de 20 de junio de 2006. Porque en primer lugar, lo actuado y lo resuelto, para nada contempla el petitorio de la actora, sujeto al que se impone tener por mayor y capaz en razón de lo hecho in folios, y con aptitud y vocación, entonces, para solicitar, a su respecto, "la clausura de estas actuaciones", pretensión que no aparece contemplada siquiera -al cabo de tantos meses- en decisiones que sólo toman en cuenta, aparentemente, supuestas situaciones de la restante integrante de la actora. En esto, se advierte que el Juzgado prescinde de considerar principios elementales que regulan la actuación jurisdiccional, como es la correlación necesaria entre la actuación jurisdiccional civil y la existencia de un interés de un sujeto que la reclame y justifique. Pero es que además, en segundo lugar, nada útil se ha dispuesto en relación a la hija menor de la actora. Lo hecho hasta ahora en autos y lo que se dispone por la recurrida, no implica sino la paralización de los mismos, sin que siquiera con la eventual justificación de no afectar intereses de la menor, se priva a la accionada de su derecho a ser liberada de esa su situación de demandada mediante el pronto dictado de una decisión ajustada a derecho. Todo ello, revela que en autos sólo se ha ordenado, con prescindencia de la normativa convocable y lesión de derechos, una indefinida inercia que no legitima lo dispuesto por la recurrida. Debe el Tribunal de alzada, entonces, subsanar también esa omisión.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº264/07i.-
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+MINISTRO REDACTOR: DR. JULIO CÉSAR CHALAR
+MINISTROS FIRMANTES: DR. CHALAR, DRA. ALONSO, DR. CARDINAL.
+Montevideo, 16 de octubre, 2007.
+
+VISTOS:
+Para sentencia en segunda instancia, en decisión anticipada, estos autos caratulados "Bottazzi, Lidia y otra c/ Puntas del Oeste S.A. - promueve demanda de impugnación de resoluciones asamblearias", IUE 223-599/2004, venidos a conocimiento del Tribunal, el 26 de abril de 2007, en razón del recurso de apelación interpuesto por Roberto Daniel Ferragut, en representación de Puntas del Oeste S.A., contra la de primera instancia nº 6556, de 5 de diciembre de 2006, del Juzgado Letrado de Primera Instancia de Colonia de 2º Turno.
+
+RESULTANDO:
+El objeto de decisión en la presente instancia está determinado por la pretensión revisiva actuada en escrito de apelación de fs. 117 y ss. por el que Roberto Daniel Ferragut, en representación de Puntas del Oeste S.A., solicitara "se revoque la citada providencia y en su mérito se disponga la clausura y archivo de este expediente".
+
+CONSIDERANDO:
+I) El Tribunal acogerá en la medida de que se dirá el recurso de apelación interpuesto y, en su mérito, revocará, en esa medida, la sentencia apelada.
+Y lo hará en decisión anticipada por tratarse de cuestiones simples y que no justifican la continuación del proceso en audiencia (art. 200.1 Código General del Proceso).
+II) Para la adecuada consideración de las razones expuestas por la recurrente en vía de expresión de agravios, se impone comenzar por reseñar las actuaciones cumplidas in folios que conforman los antecedentes lógicos en que se apoyara la decisión en recurso.
+Al respecto, entonces, se comenzará por relevar que en autos se ejercitó una acción, de contenido claramente patrimonial, por Lidia Bottazzi, actuando por sí y, simultáneamente, por su menor hija Eugenia Judith Gelblung.
+Así las cosas y hallándose el proceso en etapa previa a la audiencia preliminar, comparecieron la actora y la demanda en escrito por el que, afirmando haberse "arribado a un acuerdo transaccional entre las partes", solicitaron conjuntamente "la clausura de estas actuaciones y el posterior archivo del expediente".
+A dicho petitorio se proveyó por el Juzgado que "no obstante tratarse de una transacción extrajudicial, involucrándose derechos de una menor de edad, previamente [pasaran] en vista al Ministerio Público".
+Cumplido lo precedente, la Sra. Representante del Ministerio Público solicitó que "previo a expedirse... se agregue certificado de resultancias de autos de la sucesión del Sr. Víctor Gelblung", sin indicar a qué efecto, por quién habría de cumplirse tal agregación, ni tampoco precisar cuáles serían tales autos ni ante cuál Sede tramitarían.
+No obstante lo anterior, el Juzgado dispuso dar "vista a las partes", que sólo evacuó la demandada expresando que "no está en condiciones de acompañar el certificado de resultancias de autos de la sucesión" que interesara al patrimonio de la contraria.
+De ello se corrió nueva vista al Ministerio Público el que se expidió postulando algo distinto a su anterior petitorio, en tanto ahora dijo que "corresponde acreditar en autos que la cesión de las acciones propiedad de la menor... se ha hecho de acuerdo a lo previsto en el art. 2150 inc. 3º del Código Civil".
+Y de esto, el Juzgado dispuso y cumplió con notificar "a las partes la observación del Ministerio Público", omitiendo todavía proveer a lo solicitado por ellas según lo reseñado al comienzo.
+Nuevamente, sólo la demandada compareció, insistiendo en que, por las razones que extensamente expuso, "se proceda finalmente a disponer el archivo del expediente".
+Y luego de ello, la única actuación relevante que se agregó, antes del dictado de la recurrida, fue el dictamen de fs. 112 de la Sra. Representante del Ministerio Público, en el que arrancó expresando que "la Fiscalía tiene muy presente el objeto del litigio y de la transacción extrajudicial efectuada" pero que remató proponiendo que "por tanto, ... reitera vista nº 1762 de fs. 135".
+Obviamente, resultaría ocioso abundar en que tal vista no existe en autos, con la consecuencia lógica de que a esta altura, no es posible saber qué propone la Sra. Fiscal, ni a qué tienden sus intervenciones.
+Es con base en tales antecedentes lógicos, entonces, que se pronuncia la apelada.
+Y de ello, la real ausencia de fundamento de la misma, en cuanto en su Considerando 1º -expresión de sus motivos determinantes- consigna "que la proveyente comparte plenamente la exigencia del Ministerio Público", "exigencia" que, por lo dicho, la Sala no advierte se haya concretado en lo actuado en obrados, ni se avizora en qué consistiría.
+Lo anterior ha de tenerse por trascendente, en tanto lo hecho en autos ha importado omisión de proveer a lo pedido en escrito de 20 de junio de 2006.
+Porque en primer lugar, lo actuado y lo resuelto, para nada contempla el petitorio de Lidia Bottazzi, sujeto al que se impone tener por mayor y capaz en razón de lo hecho in folios, y con aptitud y vocación, entonces, para solicitar, a su respecto, "la clausura de estas actuaciones", pretensión que no aparece contemplada siquiera -al cabo de tantos meses- en decisiones que sólo toman en cuenta, aparentemente, supuestas situaciones de la restante integrante de la actora.
+En esto, se advierte que el Juzgado prescinde de considerar principios elementales que regulan la actuación jurisdiccional, como es la correlación necesaria entre la actuación jurisdiccional civil y la existencia de un interés de un sujeto que la reclame y justifique.
+III) Pero es que además, en segundo lugar, nada útil se ha dispuesto en relación a la menor Eugenia Gelblung.
+Lo hecho hasta ahora en autos y lo que se dispone por la recurrida, no implica sino la paralización de los mismos, sin que siquiera con la eventual justificación de no afectar intereses de la menor, se priva a la accionada de su derecho a ser liberada de esa su situación de demandada mediante el pronto dictado de una decisión ajustada a derecho.
+Luego de casi un año de que se le diera conocimiento de la causa, quien debe ejercitar en ellos el rol de protector oficial de menores incapaces, nada concreto ni útil promovió en interés de la de autos, ya fuera en relación a su calidad de heredera (vista de fs. 93), o a la transacción mencionada al solicitarse la clausura (vista de fs. 101), ni siquiera ante la manifestación de su representante legal en el sentido de que ya no la representaría en este proceso ni, todavía, ante la denuncia circunstanciada de la contraria en el mismo sentido de la que incluso cabría inferir en la existencia de un conflicto de intereses entre la menor y su representante legal.
+Todo ello, sumado a lo expresado en Considerando precedente, revela que en autos sólo se ha ordenado, con prescindencia de la normativa convocable y lesión de derechos, una indefinida inercia que no legitima lo dispuesto por la recurrida.
+Debe el Tribunal de alzada, entonces, subsanar también esa omisión.
+
+Por tales fundamentos, el Tribunal
+RESUELVE:
+Revocando la sentencia apelada, y en su lugar y en su mérito, disponiendo la clausura de este proceso y oportuno archivo de las actuaciones respecto de Lidia Bottazzi, y disponiendo que el Juzgado proceda de conformidad con lo edictado en art. 54 Código General del Proceso dentro de los límites de las actuaciones que se promuevan por sujeto legitimado.
+Sin especial condenación en las costas y los costos del grado.
