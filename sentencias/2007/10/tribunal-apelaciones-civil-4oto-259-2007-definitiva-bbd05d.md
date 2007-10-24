@@ -1,0 +1,33 @@
+# 259/2007 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2007-10-24
+- Ficha: 2-35736/2005
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO COMERCIAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO COMERCIAL->SOCIEDAD IRREGULAR, DE HECHO Y ATIPICA->SOCIEDAD COMERCIAL DE HECHO Prueba / Medios de prueba admitidos. DERECHO COMERCIAL->SOCIEDAD IRREGULAR, DE HECHO Y ATIPICA->DISOLUCION DE LA SOCIEDAD IRREGULAR, DE HECHO Y ATIPICA y liquidacion. DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->SISTEMAS DE VALORACION DE LA PRUEBA DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->CONFESION->EFICACIA DE LA CONFESION DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA TESTIMONIAL->VALORACION DE LA PRUEBA TESTIMONIAL DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA TESTIMONIAL->VALORACION DE LA PRUEBA TESTIMONIAL->TESTIGO NECESARIO Descriptores
+- Resumen: Se confirma sentencia que declaró la existencia de una sociedad de hecho y dispuso su disolución y oportuna liquidación, rechazando la condena al pago de daños y perjuicios y daño moral. Los agravios de la accionada, dirigidos a cuestionar la valoración de los aportes probatorios no son de recibo. La demanda de disolución y liquidación de sociedad de hecho y daños y perjuicios sostuvo la existencia de la misma por partes iguales, por participación y ganancias, desde octubre/1996 a abril/2005 en que se le impide la entrada al taller de costura y afines. La existencia de la sociedad puede acreditarse por cualquier medio de prueba admitido legalmente y ello fue admitido por la recurrente, bien que relativizando la afirmación con la explicación de la finalidad de inscripción en DGI y BPS para permitirle acceder a beneficios de seguridad social constituyéndose en socio aparente, extremo cuya carga probatoria le correspondía y de la cual no se liberó. Existen en autos abundantes testimonios ofrecidos, que pueden calificarse de necesarios, que muestran coherencia sobre permanencia de la actora en el local y actividad conjunta. La constancia del contador obrante en autos refieree a "retiros" efectuados por la actora, lo que admite la demandada en su declaración de parte.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 259
+Montevideo, veinticuatro de octubre de dos mil siete.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Jorge T.Larrieux
+Ministros Firmantes: Dr.Juan P.Tobía Fernández
+Dr.Eduardo J.Turell
+
+AUTOS: "FONTANA BARBOZA ELIZABETH C/ FONTANA BARBOZA ZAHIRA DALILA - DISOLUCION Y LIQUIDACION DE SOCIEDAD DE HECHO, DAÑOS Y PERJUICIOS" -- Ficha Nº 2-35.736/2005. I) El objeto de la instancia está limitado por los agravios contenidos en el recurso de apelación interpuesto por la accionada contra la Sentencia definitiva Nº 16 de 9 de marzo de 2007 por la cual la titular del Juzgado Letrado de Primera Instancia en lo Civil de 10º Turno, Dra. Lilián Morales, amparando parcialmente la demanda, declaró la existencia de una sociedad de hecho y dispuso su disolución y oportuna liquidación, rechazando la condena al pago de daños y perjuicios y daño moral (fs.120-136).
+Le agravia la valoración probatoria parcializada basada en declaraciones testimoniales fragmentadas y en una supuesta confesión de la existencia de la sociedad cuando se aportó al BPS por la actora pero esta no trabajaba ni era realmente socia y la citación a conciliación respondió a un intento de destruir la apariencia haciendo desaparecer formalmente lo que en los hechos nunca había existido, y solicita la revocatoria (fs. 137-140v.).
+Sustanciado, el traslado es evacuado abogando por la confirmatoria (fs. 144 y v.), franqueándose ante el Tribunal que, asumida competencia y previo estudio, acordó decisión en vía anticipada 8fs. 145, 148 y ss.; art. 200.1 CGP).
+II) Los agravios de la accionada, dirigidos a cuestionar la valoración de los aportes probatorios no son de recibo, compartiéndose el efectuado por la Sra. Jueza "a quo" en tanto se ajusta a los criterios legales de común aplicación (art. 137, 139, 140 CGP).
+La demanda ampliada de disolución y liquidación de sociedad de hecho y daños y perjuicios (fs. 26-28 y 30-30v.) sostuvo la existencia de la misma por partes iguales, por participación y ganancias, desde Octubre/1996 a Abril/2005 en que se le impide la entrada al taller de costura y afines.
+Conforme a lo dispuesto en el art. 41 de la Ley Nº 16.060: "la existencia de la sociedad podrá acreditarse por cualquier medio de prueba admitido legalmente" (de la Sala Sent. Nº 58/95, 264/03 y citadas en las mismas) y ello es admitido por la recurrente al expresar: "es cierto, tal cual surge de la documentación agregada por la actora, que en el año 1996 se constituyó una sociedad de hecho ..." (fs. 14-15v., 55-58) bien que relativizando la afirmación con la explicación de la finalidad de inscripción en D.G.I. y B.P.S. (fs. 5-8) para permitirle acceder a beneficios de seguridad social constituyéndose en socio aparente (art. 53 LSC) extremo cuya carga probatoria le correspondía y de la cual no se liberó.
+No sólo porque intenta un proceso conciliatorio previo contra la actora "por no proceder a la liquidación de la sociedad de hecho que la citante hubo con la citada" (fs. 3) sino porque los abundantes testimonios ofrecidos, que pueden calificarse de necesarios por su vinculación laboral y familiar, muestran coherencia sobre permanencia de la actora en el local y actividad conjunta.
+La constancia del Contador Ferster refiere a "retiros" efectuados por la actora (fs. 21 y testimonio de fs. 79-81) lo que admite la demanda en su declaración de parte (fs. 109-110) y sobre actividad en la empresa se infiere de testimonios que sabía coser a máquina, descosía, hacía dobladillos, además de mandados y limpieza del local (fs. 82-83, 84-86, 87-89, 92-93, 104, 105-106, 107-108), y otros testimonios refieren a la presencia en el local (fs. 94-96, 102-103) que carecería de explicación si no fuera por algún tipo de colaboración social y resultan insuficientes para llegar a otra conclusión.
+III) No existe mérito para sanciones procesales especiales en el grado (art. 261 CGP, 688 C.C.).
+Por tales fundamentos, el Tribunal FALLA: Confírmase la Sentencia apelada, sin especiales sanciones procesales en el grado. Devuélvase.
