@@ -1,0 +1,39 @@
+# 271/2007 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2007-11-07
+- Ficha: 37-213/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO ADMINISTRATIVO
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->ACCIONES DE CUMPLIMIENTO->PRESTACIONES DE DAR->COBRO DE HABERES->PASIVIDADES->COMPENSACION POR EQUIPO Descriptores
+- Resumen: Se revoca la sentencia de 1er. grado que amparó la demanda condenando al Estado al pago de diferencias mensuales por rubro equipo y a incrementar el haber de retiro del actor con la compensación que le correspondía en actividad. Se estima que ningún derecho puede entenderse adquirido por el promotor cuando a la fecha de su pase a retiro el rubro de marras no era computable para determinar el haber básico jubilatorio y cuando, particularmente, la naturaleza salarial para la compensación por equipo y consecuente sujeción a montepío adquiere configuración ya operada la dereogación del art.112 del D.L 14.106 que permitía la inclusión de retribuciones supervinientes para beneficio del personal retirado según las que fuera a percibir el personal militar en actividad.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 271
+Montevideo, siete de noviembre de dos mil siete.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "MANCEBO ORELLANO NOEL C/ MINISTERIO DE DEFENSA NACIONAL - COBRO DE PESOS" -- Ficha Nº 37-213/2003.
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por la parte demandada contra la Sentencia Nº 27 de 13 de abril de 2007 por la que la Sra. Juez Letrado Suplente - Dra. María Cristina Cabrera - encargada del Juzgado Letrado de Primera Instancia en lo Civil de 17º Turno amparó la demanda condenando al Estado al pago de diferencias mensuales por rubro equipo y a incrementar el haber de retiro del actor con la compensación que le correspondía en actividad sin imposición de sanciones procesales (fs. 169 - 179).
+II) Sostuvo que la sentencia le agravia porque el actor se retiró el 19 de mayo de 1977. El rubro equipo que percibió mientras estuvo en actividad no tributó montepío. Diecisiete años después, el art. 28 de la ley 16.462 le otorgó el carácter salarial sin efecto retroactivo; por eso no le fue computado ni liquidado en su haber de retiro.
+Los derechos jubilatorios se rigen por la ley vigente al cese y al 19 de mayo de 1977 el haber de retiro se conformaba exclusivamente con las partidas que abonaban montepío.
+Señaló que la sentencia es contradictoria con la caducidad de créditos declarada en el curso de los procedimientos y solicitó la revocación de la impugnada y en su mérito el rechazo de la demanda (fs. 183 - 185).
+III) La contraria evacuó el traslado abogando por la confirmatoria (fs. 188 - 198) y franqueado el recurso se remitieron los autos a conocimiento de la sala (fs. 199 y ss.). Asumida competencia, previo pasaje a estudio, se acordó el dictado de decisión anticipada (fs. 203 - 204).
+IV) Estimando que los agravios son de recibo habrá de revocarse la sentencia impugnada.
+El Tribunal tiene jurisprudencia firme al respecto y ha sostenido "con anterior integración, lo que ratifica en la actualidad y en conceptos perfectamente trasladables subespecie, tiene admitido que la previsión de art. 28 de la ley Nº 16.462 permite distinguir entre funcionarios activos y retirados pues al sujetar la compensación por equipo a montepío a partir del 1/1/1994 está indicando que se aplica al sujeto que aporta a los servicios de previsión social para su posterior jubilación, con la consecuencia, de que no puede admitirse que en función de lo dispuesto por art. 112 del D.L. 14.106 el beneficio ampare a quienes hayan ingresado a la situación de retiro con anterioridad a su vigencia, es decir, cuando la compensación creada posteriormente por ley no integraba sus haberes de actividad (de la Sede Sent. Nº 101/95, etc.)".
+En el caso se compulsa, que el accionante pasó a situación de retiro obligatorio con fecha 19 de mayo de 1977 (fs. 34, 50) "cuando la compensación por equipo (art. 49 de la ley Nº 13.737) no tenía determinada naturaleza salarial y no estaba sujeta a montepío por lo que no se computaba para determinar el haber básico de retiro ex-arts. 200, 201 y conc. D.L. 14.157, declarándose tal naturaleza y la consecuente tributación al partir del 1/1/1994 (art. 28 de la ley Nº 16.462) cuando se encontraba derogado el art. 112 del D.L. 14.106 (a partir del 1/12/1992 según ley Nº 16.620 interpretativa de la ley Nº 16.333) que establecía que el haber de retiro y pensionario del personal de las fuerzas armadas debía incluir las retribuciones de cualquier naturaleza que por cualquier concepto y en carácter general percibiera el personal en actividad".
+"Por lo tanto se estima, que ningún derecho puede entenderse adquirido por el promotor ... cuando a la fecha de su pase a retiro el rubro de marras no era computable para determinar el haber básico jubilatorio y cuando, particularmente, la naturaleza salarial para la compensación por equipo y consecuente sujeción a montepío, lo que permitiría su integración a los efectos jubilatorios conforme arts. 200, 201 y conc. D.L. 14.157, adquiere configuración ya operada la derogación del art. 112 del D.L. 14.106 que permitía la inclusión de retribuciones supervinientes para beneficio del personal retirado según las que fuera a percibir el personal militar en actividad".
+"Precisamente, ... cuando los contenidos de la ley Nº 16.220 no pueden entenderse modificando el régimen jubilatorio vigente a la fecha de extinción del vínculo funcional, y resulta inaplicable para la definición sustancial de la controversia el Dec. 211 del 11/5/1993 por su ineficacia como regla de derecho en tanto el derecho jubilatorio se sujeta al principio de reserva legal, sin perjuicio de anotar, que las soluciones de la administración determinadas a través de las ordenanzas incorporadas no refieren puntualmente al caso en análisis y con virtualidad de definición del debate ..." (32/04, reiterada en Sent. 245 y 261/04; 283/05, 143/06).
+V) La conducta observada por las partes no da mérito a la imposición de sanciones procesales (arts. 688 C.C., 56 y 261 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P. en decisión anticipada el Tribunal FALLA:
+Revócase la sentencia impugnada, en su mérito desestímase la demanda.
+Sin imposición de sanciones procesales.
+Y devuélvase.
