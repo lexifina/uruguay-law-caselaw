@@ -1,0 +1,76 @@
+# 304/2007 DEFINITIVA - Tribunal Apelaciones Civil 2ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 2ºTº
+- Fecha: 2007-11-07
+- Ficha: 38-418/2005
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Mariela SASSON BALLETTO Ministro Tribunal Dr. Tabare SOSA AGUIRRE Ministro Tribunal Dr. Jorge Omar CHEDIAK GONZALEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jorge Omar CHEDIAK GONZALEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL->DAÑOS Y PERJUICIOS EN LA RESPONSABILIDAD CONTRACTUAL DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA DOCUMENTAL->FALSEDAD DEL DOCUMENTO->FALSEDAD MATERIAL->TACHA DE FALSEDAD Descriptores
+- Resumen: Por decisión anticipada, se confirma la sentencia recurrida. En la especie el testigo ingeniero agrónomo fue extensamente repreguntado por ambas partes e incluso se efectuó un careo con la testigo, no habiéndose relevado en oportunidad de la declaración motivo de sospecha alguno. En consecuencia no corresponde la tacha de falsedad. En el proceso cautelar se autorizó el retiro de la totalidad del material procesado existente en el frigorífico y sólo fue retirado según propias alegaciones algo más de la mitad. No se acreditó que el material orgánico no retirado por decisión de la parte actora, hubiera quedado parcial o completamente inservible a la fecha de concreción de la medida cautelar, lo que sella el destino de la reclamación de daños y perjuicios por incumplimiento contractual.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 304
+
+Ministro redactor: Dr. Jorge Omar Chediak González
+
+Montevideo, 7 de noviembre de 2007.
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados " Tratado SA con Lorsinal SA. Daños y perjuicios." (Ficha 38-418/2005), venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte actora contra la sentencia núm. 85 de fecha 4 de diciembre de 2006, dictada por el señor Juez Letrado de Primera Instancia en lo Civil de Décimo Octavo Turno Dr. Alberto Reyes Oehninger
+
+RESULTANDO:
+
+I) Que por el fallo apelado se desestimaron la demanda y la reconvención, con costas y costos por su orden (fojas 214 a 229).
+La Sala dará por aceptada y reproducida la relación fáctica y de actos procesales contenida en la sentencia , por ajustarse las resultancias de autos.
+II) Que contra dicho fallo se alzó la parte actora, mediante el recurso de apelación, agraviándose en esencia porque:
+a) la sentencia es clara al establecer que no corresponde el pretendido 20% del resultante de las ventas a favor de Lorsinal SA, y en relación a la prohibición de ingreso al frigorífico a partir del 29/05/2004, es claro que ello fue como consecuencia de un hecho totalmente ajeno el contrato, como represalia por no haberle prestado en forma gratuita una máquina retro caterpillar a Lorsinal SA;
+b) se incumplió el contrato por parte de Lorsinal SA, mediante una conducta que el propio sentenciante califica de ilícita, y por ello se generaron daños y perjuicios a Tratado SA;
+c) los daños y perjuicios se reclaman sobre los costos de procesamiento del material, los gastos ocasionados y el lucro cesante por no poder disponer del material procesado que quedó en Lorsinal SA; y la parte demandada no controvirtió ningún en momento, la necesidad de retiro del material, la pérdida del mismo, ni la lixiviación y sus efectos;
+d) fundamenta el recurso de apelación oportunamente interpuesto con efecto diferido contra del decreto 2204/2006 de fecha 28/07/2006, en que en la declaración testimonial y el careo a que fue sometido el testigo Fernando Ardao, faltó a la verdad continuamente con la única finalidad de perjudicar a su ex empleador, y ante este hecho nuevo para acreditar la falsedad del testimonio se presentó el escrito de tacha de falsedad inmediatamente después de la declaración (fojas 265 a 271).
+III) Que se evacuó el traslado conferido (fojas 275; fojas 276 a 278 ) y por auto 1101 /2007 se franqueó la alzada (fojas 279).
+Llegados los autos al Tribunal pasaron a estudio sucesivo de los señores Ministros.
+Oportunamente se acordó en legal forma dictar decisión anticipada al amparo de lo dispuesto en el artículo 200.1 numerales 1o. y 2o. del CGP.
+
+CONSIDERANDO:
+
+I) Que el Tribunal habrá de confirmar, por unanimidad, la sentencia impugnada.
+En efecto, la sentencia interlocutoria 2204 de fecha 28 de julio de 2006, que por no existir secuencia procesal que habilite la demostración de la mendacidad el testimonio del testigo Fernando Ardao, ni poder admitirse la incorporación de nuevas pruebas, ordenó desglosar y devolver a la parte actora el escrito de fojas 170 y subsiguientes, con recaudos adjuntos de fojas 138 en adelante (fojas 180 a 181), es correcta.
+No es admisible una "tacha de falsedad" a los dichos de un testigo que declaró en audiencia.
+Lo que el CGP admite en el artículo 158 es la prueba de las tachas por cualquier medio en la etapa de producción de pruebas ("Las circunstancias que afectan la credibilidad e imparcialidad de testigos, serán acreditadas por las partes por cualquier medio idóneo en la etapa de producción de la prueba y serán apreciadas por el Tribunal en la sentencia ."). Pero el recurrente en su escrito (fojas 263 a 264 vuelto) no pretende prueba de hechos que confirmen motivos de sospecha de la declaración (parentesco, dependencia, sentimientos o interés en relación a las partes, antecedentes personales u otras causa similares, conforme al artículo 157 del CGP), sino que simplemente realiza una valoración crítica del testimonio, en sustancia un alegato, lo que obviamente no está permitido en la etapa de producción de la prueba.
+Y fue con la ley No. 13.355 que se consagró en principio de inmediación en materia de prueba testimonial, con el sistema de repreguntas que permitió una mayor indagación del testigo y la supresión del incidente de tachas (conforme Tarigo "Cinco estudios sobre la prueba testimonial" páginas 75 y siguientes).
+El artículo 36 de la LAJ modificó el inciso segundo del artículo 389 del CPC, que decía que las partes podrían presenciar la declaración y pedir después de terminada esta, las rectificaciones que consideraran necesarias para conservar la fidelidad y exactitud de lo declarado por el testigo.
+Actualmente, la declaración de los testigos se realiza en audiencia presidida por el Tribunal, estableciéndose en el artículo 161 numerales 1 que "El Tribunal interrogará al testigo... si existe en relación con él algún motivo de sospecha...". Como lo releva Marabotto "Se ubica al testigo en el proceso, se le identifica y se averigua en torno a la vinculación que pueda tener con las partes. Si es un testigo que aparece o no, como "sospechoso". Pues cualquier circunstancia que pueda afectar su "credibilidad o imparcialidad", constituye un motivo de recelo, de tacha-, se dice ahora (Código de Procedimiento Civil, artículo 404 y ss.)-o de sospecha, en la terminología del nuevo ordenamiento." (Jorge Marabotto Lugaro, en Curso sobre el Código General del Proceso del Instituto uruguayo de Derecho Procesal, tomo I, pág. 158).
+A su vez, el artículo 161 numeral 3 establece que "Terminado el interrogatorio por el Tribunal, las partes podrán interrogar libremente al testigo por intermedio de sus abogados bajo la dirección del Tribunal..."), siendo la parte que presentó el testigo la que debe repreguntar en primer término, y luego la contraria, pues al decir de Marabotto "en lo fundamental, es un mecanismo de contralor y debe ser la contraria, a quien se le de esa última oportunidad." (Ídem, pág. 158).
+En la especie, el testigo ingeniero agrónomo Fernando Ardao, presentado por la propia parte actora al evacuar el traslado de la reconvención (fojas 58 vuelto), fue extensamente repreguntado por ambas partes (fojas 113 a 120), e incluso se efectuó un careo con la testigo Marta Raquel Clavero Sosa (fojas 128 a 133), no habiéndose relevado en oportunidad de la declaración motivo de sospecha alguno (con la salvedad de ser demandante de la parte actora por créditos laborales, lo que explicitó inicialmente el propio testigo).
+II) Que, el atinente al fondo del asunto, es cierto que no se acreditó la existencia de daños y perjuicios indemnizables, por lo que se desestimaran los agravios al respecto.
+En tal sentido, es dable relevar que con fecha 24 de diciembre 2004, por resolución 5110 se hizo lugar a la medida cautelar (auto satisfactiva) solicitada por Tratado SA, y se le autorizó el retiro del material procesado (siete camellones) que se encuentra en Frigorífico Lorsinal SA (Camino Melilla 10.270) (fojas 47 del agregado ficha 2-32.375/2004).
+Así, en la aclaración de la demanda de fecha 7 de junio de 2005, se estableció el monto de los daños y perjuicios reclamados en la suma de $U 1.082.372 correspondientes al costo de procesamiento de las 556 toneladas de material no retirado, por no haberse procesado, y/o perdido por lixiviación, falta de manejo y o compactación ($253.501), gastos notariales, de alquiler de camiones y máquinas y de remoción de material residual contaminante ($31.532) y lucro cesante configurado por el precio de venta del material procesado perdido ($797.339) (fojas 35 a 36).
+En consecuencia, en el proceso cautelar se autorizó el retiro de la totalidad del material procesado (materia prima para la producción de abonos orgánicos biodegradada) existente en la planta de Frigorífico Lorsinal SA (7 camellones, pilas o parvas, con un peso estimado de 1200 toneladas, pero la parte actora solamente efectivizó el retiro de 644 toneladas, alegando que no retiró las 556 toneladas restantes por haberse perdido ese material por lixiviación (escurrimiento de líquido, como ocurre con posterioridad a las lluvias), y reclamando daños y perjuicios por la pérdida de esas 556 toneladas.
+Lorsinal SA cuestionó estos últimos extremos, señalando que "a) la parte actora alega que los 7 camellones hacían un total de 1200 toneladas, pero no ofrece prueba alguna del pesaje de los mismos, por lo tanto al partirse de una alegación sin respaldo probatorio todos las demás cálculos se vuelven ilusorios o meras suposiciones sin sustento real. b) Tampoco ofrece prueba acerca de la cantidad de material que según su entender perdió valor nutritivo y no sirve a los fines de producción. A pesar de que en ocasión de realizarse la medida cautelar una funcionaria de Tratado SA tomó muestras de algunos materiales a fin de determinar el buen estado de calidad de los mismos, y sin perjuicio de la ilegalidad y falta de garantías que ofreció dicha actuación, no han presentado prueba de en este sentido, careciendo la ofrecida de valor probatorio." (fojas 46 y vuelto).
+Por ende, resultaba indispensable para que pudiera prosperar la presente reclamación, que la parte actora que tenía la carga de la prueba al respecto ("Corresponde probar, a quien pretende algo, los hechos constitutivos de su pretensión..."-artículo 139.1 del CGP-) acreditara adecuadamente la pérdida total de las alegadas 556 toneladas de material procesado (residuos orgánicos de la industria frigorífica sometidos a biodegradación) que no retirara, pese a estar autorizada para ello, en ocasión del cumplimiento de la medida cautelar, a la fecha de la misma.
+Y esa prueba no se ha producido en autos, lo que conlleva el desamparo de la pretensión.
+Así, el ingeniero agrónomo Hernán Pablo Regules Siles, propuesto por la parte actora, declaró que "Un camellón puede ser una pila de tierra o de bosta fresca. Si llueve el agua se escurre de los bordes. De éstos se lleva algún nutriente. Dependiendo del tiempo en que éste el camellón afecta o no, debería estar cinco años o más para afectar... Si a un camellón no se lo remueve en la primera vuelta,..., igual se termina haciendo, es cuestión de tiempo... La diferencia entre material sin procesar y procesado es que el primero no es removido. El material sin remover tiene mucho nitrógeno. Es mejor cuanto más llueva, así no se concentra el nitrógeno. En conclusión el agua le hace bien cuando llueve: el nitrógeno excedente puede salir por medio de lluvia o aireándolo. Son dos vías para eliminar el nitrógeno... El producto de los camellones de Lorsinal en la etapa de terminación, a mí me gustaba mucho." (fojas 109 a 112".
+Y en forma concordante el ingeniero agrónomo Fernando Ardao, también propuesto por la parte actora, expresó que "cuando conseguimos retirar los desechos que habían en Lorsinal, el tiempo había hecho su trabajo, transformaron un deshecho en algo muy útil... Cuando lo sacaron ya estaba pronto, a los pocos días lo empezamos a vender... en el caso del contenido ruminal se caracteriza por tener alto contenido de cloruro de sodio. La sal no es buena para las plantas;... La lluvia puede influir en el lavado del producto, de hecho creo que en este caso fue beneficiosa... apareció el producto de Lorsinal; este producto salvo el negocio porque era buen producto. Lo llevó para la chacra y lo vendimos. Ese producto de Lorsinal tenía una relación carbono-hidrógeno de 16 .9, e internacionalmente es buena cuando las relación es en el entorno de 12-15... El producto que salvo el negocio estoy 100% seguro que era el que se retiro de Lorsinal por la acción judicial ya que antes teníamos un producto cuyos valores no daban... No se retiró la totalidad del material tratado, quedó una puntita y no se el motivo por el cual no la retiró." (fojas 113 a 120); y en el careo con la testigo María Clavero agregó que "en primer lugar el material porque no se de vuelta no se puede echar a perder. Para saber si un material está pronto precisa del análisis y no la apreciación visual. Si el material estaba echado a perder eso precisó años." (fojas 133).
+En conclusión, la parte actora fue autorizada en la medida cautelar al retiro de la totalidad del material orgánico procesado (7 camellones), y sólo retiró según propias alegaciones algo más de la mitad, reclamando daños y perjuicios por una alegada pérdida del producto por ausencia de tratamiento y efecto de la lluvias; pero los dos testigos técnicos por ella misma propuestos declararon que la parte del material retirada era de buena calidad y fue comercializado enseguida con éxito, y que para que las condiciones climáticas hubieran tornado inservible el resto del material (no retirado) se hubiera requerido el transcurso de varios años.
+Por ende, como se dijo, no se acreditó que el material orgánico no retirado por decisión de la parte actora, hubiera quedado parcial o completamente inservible a la fecha de concreción de la medida cautelar (abril-mayo de 2005), lo que sella el destino de la presente reclamación de daños y perjuicios por incumplimiento contractual.
+No existe mérito para la imposición de sanciones procesales en el grado.
+
+Por tales fundamentos el Tribunal FALLA:
+
+Confirmase la sentencia interlocutoria 2204/2006.
+Confirmase la sentencia definitiva recurrida; sin especial condenación en la alzada.
+Y devuélvase.
+
+Dra.Mariela Sassón
+Ministro
+
+Dr. Tabaré Sosa Aguirre
+Ministro
+
+Dr. Jorge Chediak González
+Ministro
