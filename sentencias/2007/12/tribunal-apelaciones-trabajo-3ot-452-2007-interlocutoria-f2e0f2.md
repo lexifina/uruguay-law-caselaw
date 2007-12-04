@@ -1,0 +1,16 @@
+# 452/2007 INTERLOCUTORIA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL EXTRAORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2007-12-04
+- Ficha: 70-2/2006
+- Procedimiento: PROCESO CIVIL EXTRAORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO CAUTELAR->MEDIDAS CAUTELARES ESPECIFICAS->EMBARGO Descriptores
+- Resumen: Se desestimó cancelación de embargo. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia Nº452 Montevideo, 4 de Diciembre de 2007 MINISTRO REDACTOR: Dr. Elías M. Piatniza Altman VISTOS: para sentencia interlocutoria de segunda instancia los autos caratulados "Acosta, Hugo Marcelo c/ Vanni S.A. Medida Cautelar" (F.Nº70/2/06) venidos en cono cimiento de este Tribunal en mérito al recurso de apela ción interpuesto contra el Decr. Nº 697 de 3 de mayo de 2007 dictado por la Sra. Juez Letrado de Primera Instan cia de Trabajo de 1er Turno, Dra. Rita Patrón, y, RESULTANDO: 1.-Por el referido pronunciamiento se dispu so desestimar la cancelación del embargo impetrado en au tos; cometer al Sr. Alguacil la diligencia de inventariar los bienes existentes en la planta de la empresa deman dada con noticia del depositario designado en autos. 2.-Contra dicho pronunciamiento se alza la parte cautelante agraviándose en cuanto no se dispuso con dena causídica y se ordena efectuar inventario con la fi nalidad de constatar el cumplimiento de las obligaciones y prohibiciones que expresamente el decreto 165/06 impone a los ocupantes en su art. 4 literales c y d. 3.-Conferido traslado de la recurrencia se evacua en los términos obrantes a fs. 509-510. 4.-Se otorgó la alzada y venidos los autos en conocimiento de esta Sede se dispuso su pasaje a estu- dio acordándose ulteriormente dictar decisión anticipada (arts. 200 y 344.2 CGP.), y, CONSIDERANDO: Sin realizar un ingreso valorativo en torno la juridicidad vinculatoria del Decr. Nº 165/06 de 30/5/ 06, entiende la Sala que el pedimento movilizado al cese de la cautela y facción de inventario se encuentra rela cionado con las consecuencias que se denuncian existentes en el desarrollo del proceso de conocimiento en expedien te F. Nº 2/56025/05. Siendo de conocimiento del Cuerpo, por ha ber emitido sentencia de segunda instancia en los autos caratulados "Acosta, Hugo Marcelo y otros c/ Vanni S.A. Reclamos Salariales e Indemnización Por Despido" (F. Nº 2/56025/05), cuál ha sido el desenlace en la referida cau sa y que en la actual situación de evolución del proceso principal importa el impulso que parte interesada movili ce, se revocará lo decidido. No media mérito para particular condena pro cesal en el grado. Es por lo expuesto y atento a los arts. 197, 198, 254 y 257 CGP., que el Tribunal, RE// //SUELVE: Revócase la providencia recurrida y en su lugar, estése al impulso procesal pertinente, sin condena procesal y devuélvase. Dr. Elías M. Piatniza Altman. Dra. Estela Gómez Franco. Ministro. Ministro. Esc. Rodolfo Benzano López Secretario Letrado.
