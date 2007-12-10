@@ -1,0 +1,50 @@
+# 251/2007 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2007-12-10
+- Ficha: 25-139/2003
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Sara Auristela BOSSIO REIG Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dr. Jorge RUIBAL PINO Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ
+- Redactores: Nombre Cargo Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL->ELEMENTOS->NEXO CAUSAL->EXIMENTES->CARACTERES DE LOS EXIMENTES DE RESPONSABILIDAD->HECHO DE LA VICTIMA DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->NORMAS DE TRANSITO->CHOQUE DE ATRAS DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->NORMAS DE TRANSITO->GIROS->A LA IZQUIERDA DERECHO CIVIL->ACCIDENTES DE TRANSITO->NEXO CAUSAL DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA PERICIAL->PERICIA ACCIDENTOLOGICA Descriptores
+- Resumen: SE DESESTIMARON LOS AGRAVIOS PLANTEADOS POR LA PARTE ACTORA, YA QUE SURGE DE AUTOS QUE EL ACCIDENTE QUE MOTIVO ESTE EXPEDIENTE NO FUE UN CHOQUE DE ATRAS, Y QUE A ELLA CORRESPONDIA PROBAR LA CULPA DE LA DEMANDADA. LA CONDUCTA QUE MERECE REPROCHE EN ESTE CASO ES EL DE LA ACTORA, QUIEN CONDUCIA UNA MOTO, E INICIO UN GIRO A LA IZQUIERDA EN FORMA PELIGROSA.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, diez de diciembre de dos mil siete
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "EIZAGA, SUSANA Y OTRO C/ IMPERIAL, ALBERTO - DAÑOS Y PERJUICIOS - CASACION", FICHA 25-139/2003.
+
+RESULTANDO:
+
+1 La sentencia definitiva de segunda instancia No. 267 de fecha 4 de octubre de 2006 dictada por el T.A.C. de Cuarto Turno confirmó la sentencia apelada en cuanto desestimó el excepciona-miento previo sobre legitimación activa de la I.A.M.C. y la revocó en lo referente a la atribución de responsabilidad en el insuceso y consecuentes condenas. En su mérito desestimó la demanda, amparando la reconvención, condenando a la actora Susana Eizaga o Elizaga a abonar a la demandante reconviniente la suma de $8.935 con más reajustes (Dec.Ley No. 14.500, desde el hecho, daños e intereses legales del 6% anual desde la interposición de la demanda hasta el efectivo pago, sin especiales condenaciones (fs. 668-682).
+La sentencia definitiva de primera instancia No. 85 de fecha 25 de octubre de 2005 (fs. 580 y ss.) dictada por el Juzgado Letrado de Primera Instancia en lo Civil de Decimosegundo Turno había acogido parcialmente la demanda y en su mérito, condenó al demandado a abonar a la co-actora Susana Eizaga la suma de $16.000 por concepto de gastos reajustados desde el ilícito y $459.032 por lucro cesante, y por daño extrapatrimonial la suma de $224.410 reajustada desde el pronunciamiento (fs. 580-617).
+2 A fs. 687 interpuso recurso de casación la parte actora, luego de señalar los requisitos de procedibilidad del recurso (art. 268 y ss. del C.G.P.), fundó el mismo en la infracción y errónea aplicación de los arts. 1.319 y 1.324 del C.C. y 12.9, 13.1 y 16.2 del Reglamento Nacional de Circulación Vial y 140, 141 y 278 del C.G.P. En síntesis, fundando sus agravios expresó:
+- Se infringió el art. 248 del C.G.P. en cuanto en la demanda se estableció que el embestimiento de las actoras por el demandado se trataba de un típico choque de atrás. De la carpeta de Policía Técnica se extrae que la alta velocidad de la camioneta fue un factor determinante en la producción del acciden-te embistiendo desde atrás a la moto. El demandado no se agravió en apelación de que el choque fuera de atrás, lo que constituye un extremo consentido, fuera de la facultad revisiva del Tribunal.
+- Se aplicaron erróneamente los arts. 1.319 y 1.324 del C. Civil así como los arts. 12.9, 13.1 y 16.2 del Reglamento Nacional de Circulación Vial, pues surge acreditado el nexo causal entre el comportamiento culpable del demandado en la producción del accidente y el daño, lo que es quaestio iuris. La presunción en contra del zaguero no fue destruida, pues quedó probado que no guardaba la debida distancia de seguridad de acuerdo a la velocidad a la que circulaba, lo que también provocó que perdiera el dominio del rodado, y pese a percibir a las actoras a 130 metros con anterioridad al embestimiento, siguió circulando. La colisión se produjo cuando las actoras ya estaban realizando el giro. El límite de velocidad en la zona es de 110 kms. por hora, aunque se daban otras circunstancias que obligaban a transitar por debajo del mismo.
+- Se valoró erróneamente la prueba infringiendo los arts. 140 y 141 del C.G.P. Reconoció el cambio de senda, pero el mismo se realizaba con bastante anterioridad al embestimiento. La prueba testimonial resultó sospechosa, con declaraciones imprecisas y subjetivas, lo que fue tenido en cuenta por la a quo. El Tribunal realizó una apreciación de la misma descartando la pericial, única idónea para establecer las circunstancias de un accidente.
+3 Evacuó el traslado la parte demandada solicitando el rechazo del recurso (fs. 710).
+
+CONSIDERANDO:
+
+1 La Suprema Corte de Justicia, por unanimidad, desestimará el recurso de casación interpuesto por entender que los agravios ejercitados en su sustento no logran conmover la conclusión desestimatoria de la pretensión reparatoria a que arribara la sala de mérito.
+2 La referencia a la infracción al art. 248 del C.G.P. alegada por la recurrencia en función de la cual entienden que el Tribunal, excediendo su capacidad revisiva, concluyó que el choque no fue de atrás, no resulta de recibo.
+Es de destacar que la par-te demandada en todas las oportunidades que tuvo desde la contestación de la demanda, controvirtió que la colisión haya sido un "choque de atrás", como también al apelar se agravió expresamente de ello, señalando que la misma se debió exclusivamente a la culpa de la actora. Por tanto, es posible concluir sin duda alguna, que el Tribunal estaba habilitado a considerar, dentro del objeto de la instancia revisiva, de qué forma sucedió el embestimiento (cf. Sents. Nos. 119/00, 271/02, 151/07, entre otras).
+3 En punto a la errónea aplicación de los artículos 1.319, 1.324 del Código Civil y los arts. 12.9 y 13.1 y 16.2 del Reglamento de Circulación Vial, a criterio de la Corporación tampoco asiste razón a la recurrencia.
+La Sala tuvo por acreditado que el embestimiento en "... la Ruta 1 km 38 (vieja) entre la moto conducida por la co-actora Eizaga y el automotor piloteado por el accionado se produjo cuando la primera, que circulaba por carril derecho de la referida vía de tránsito en dirección este a oeste delante de la camioneta a cuyo volante se encontraba el tercero Ardusso, en forma imprevista, sin advertencias previas (señalero, etc.) y con inadecuada apreciación de la distancia y velocidad de aproximación de otros rodados en punto a intentar maniobra segura, inició cambio de dirección con giro a la izquierda con intención de abordar el pasaje existente en la zona hacia Ruta 1 (nueva), oportunidad en que resultó embestida por el vehículo del demandado que circulando por carril izquierdo intentaba rebase de la camioneta ubicada a su derecha en la oportunidad" (fs. 676).
+Así también, la impugnada señaló que las propias actoras en sus declaraciones presumariales, al explicar cómo sucedieron los hechos, indicaron que el "accidente sucedió cuando ya estábamos entrando al retorno, que es el ingreso a otra ruta... nos embistió de costado...".
+Resulta claro que la irrupción súbita del vehículo que giró a la izquierda interponiéndose en la línea de desplazamiento del vehículo zaguero, le impidió a éste ensayar con éxito maniobra de evitación alguna en mérito a la imprevisibilidad de la ilícita maniobra de giro, por lo que fue correcta la aplicación del art. 16.2 del Reglamento de Circulación Vial que efectuó el Tribunal.
+Descartado entonces el embestimiento del zaguero, la pretendida presunción de culpabilidad que a su respecto debía regir según reclama la actora no es de aplicación en el subexámine, por lo que sobre ella pesaba la carga de probar la culpa de la demandada -fundamento mismo de la responsabilidad por el hecho de las cosas- de acuerdo a los principios generales, lo que a la postre no logró.
+Asimismo, el valor convictivo que el Tribunal asignó a la pericia (fs. 679) realizada resulta lógico, racional y conforme al contexto de las probanzas allegadas a la causa, en aplicación de las reglas legales de la sana crítica (art. 140 del C.G.P.).
+La Corte, por unanimidad, comparte la decisión de la Sala en punto a descartar la hipótesis del choque de atrás, resultando de recibo la conclusión sobre la conducta reprobable de la conductora de la moto al haber iniciado la maniobra de giro a la izquierda en forma por demás peligrosa, erigiéndose en definitiva como causa adecuada y determinante del evento dañoso.
+El hecho de la víctima que se incluye en el elenco de las causales de eximentes de responsabilidad implica la intervención de la misma para producir el daño. Como se ha expresado en Sentencia No. 234/05: "La conducta de ésta debe estar en relación cau-sal con el daño y debe ser culposa, en el sentido que señala Gamarra (T.D.C.U., T. XIX, pág. 339), es decir, subordinada, instrumentada respecto de la relación de causalidad, de tal manera que lo importante es que la víctima con su actuar haya provocado ya sea total o parcialmente el hecho acaecido".
+Por los fundamentos expuestos, la Suprema Corte de Justicia, por unanimidad,
+
+FALLA:
+
+DESESTIMASE EL RECURSO DE CASACION, SIN ESPECIAL CONDENACION.
+OPORTUNAMENTE DEVUELVASE
