@@ -1,0 +1,73 @@
+# 402/2007 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2007-12-13
+- Ficha: 105-161/2006
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA->CIRCUNSTANCIAS AGRAVANTES ESPECIALES / APLICABILID->INTERVENCION DE DOS O MAS PERSONAS, O UNA SIMULAND Descriptores
+- Resumen: el día 12 de agosto de 2006, en horas de la mañana, el encausado en compañía de otro individuo no identificado ni habido, ingresaron a la carnicería y mediante amenazas con un arma de fuego sustrajeron el dinero de la recaudación, como asimismo el que portaban los clientes que allí se encontraban. Una vez que concretaron sus propósitos encerraron a todos en la cámara del comercio y se dieron a la fuga.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T O S:
+Para sentencia definitiva de segunda instancia estos autos caratulados "AA. Rapi?a especialmente agravada. IUE-105-161/2006, llegados a conocimiento del Tribunal de Apelaciones en lo Penal de 2do. Turno, en raz?n de la apelaci?n franqueada de oficio contra la sentencia Nro. 105 de fecha 16 de julio de 2007 dictada por el se?or Juez Letrado de Primera Instancia en lo Penal de 13er. Turno.
+R E S U L T A N D O:
+1) Se aceptan y tienen por reproducidas tanto la descripci?n de los actos procesales, como la relaci?n de hechos invocados en la sentencia de primer grado, por ajustarse a las emergencias de autos.
+2) El fallo objeto de reexamen en esta instancia conden? a AA como autor penalmente responsable de un delito rapi?a especialmente agravada, imponi?ndole la condena de ocho a?os de penitenciar?a con descuento de la preventiva cumplida y de su cargo los gastos carcelarios.
+Se comput? como alteratorias de la responsabilidad las agravantes espec?ficas del uso de armas y la pluriparticipaci?n, m?s la gen?rica de la reincidencia.
+No se relevaron mitigantes.
+3) La decisi?n referenciada fue consentida por las partes, pero de conformidad con lo establecido por el inciso final del art?culo 255 del C?digo de Procedimiento Penal, habiendo reca?do en el juicio una condena superior a los tres a?os de penitenciar?a, correctamente, el se?or Juez "a quo" franque? la apelaci?n autom?tica, elevando los autos a esta Sala.
+4) Se recibi? la causa en este Tribunal, se cit? para sentencia , fue estudiada por los integrantes del Colegiado y se acord? en la forma ordenada por la ley el siguiente fallo.
+C O N S I D E R A N DO:
+La Sala confirmar?, parcialmente, la sentencia de primer grado por los siguientes fundamentos.
+I) APELACION DE OFICIO
+Como se dijo en los resultandos no existen agravios espec?ficos para considerar por el cuerpo de alzada, pero el legislador impuso un doble examen, tanto sobre el m?rito como en cuanto a la legalidad, en aquellas causas donde recaigan condenas de gran importancia aflictiva para el sujeto pasivo, las cuales fij? en el l?mite dado por la pena de penitenciar?a superior a tres a?os.
+La revisi?n ordenada legalmente es entonces una forma de garantizar los derechos de los justiciables, irrenunciables por otra parte, precisamente por la magnitud de las condenas en juego y en definitiva con la finalidad de permitir a la Administraci?n de Justicia aquilatar debidamente todo aquello que pueda resultar beneficioso para el reo, con la l?gica consecuencia del l?mite infranqueable del principio "non reformatio in pejus".
+Con su natural poder de s?ntesis resumi? el punto el Dr. Armando Tommasino"...La segunda instancia penal tiene caracter?sticas propias, que revelan claramente que adem?s del significado com?n de todo juzgamiento de segundo grado, consecuente a la facultad de impugnaci?n que pueden ejercitar, o no, las partes de todo juicio, en este caso entran en juego otros valores que exceden la autonom?a del imputado, cuyo inequ?voco car?cter protector, convierte al conocimiento del Tribunal, en este supuesto espec?fico, en un instrumento procesal de aut?ntica garant?a." Principios, Derechos y Garant?as en el Proceso. P?g. 62).
+II) CALIFICACI?N DELICTUAL
+El estudio de los elementos de juicio incorporados a la causa llevan al Tribunal a compartir las conclusiones del Ministerio P?blico vertidas en su demanda acusaci?n, lo impone revocar la calificaci?n delictual a la cual arrib? el se?or Juez "a quo".
+As?, el d?a 12 de agosto de 2006, en horas de la ma?ana, el encausado en compa??a de otro individuo no identificado ni habido, ingresaron a la carnicer?a sita en la calle YYY y mediante amenazas con un arma de fuego sustrajeron el dinero de la recaudaci?n, como asimismo el que portaban los clientes que all? se encontraban.
+Una vez que concretaron sus prop?sitos encerraron a todos en la c?mara del comercio y se dieron a la fuga.
+Las v?ctimas, al decir del empleado de lugar BB "...nos encerraron. Como la tranca de la c?mara est? medio rota pudimos abrir enseguida y llamamos a la polic?a..." (fojas 14 vta.).
+Pues bien, el Colegiado sostiene que en ning?n lado la ley estableci? un criterio temporal, diverso del propio de la figura de la Privaci?n de Libertad para la consumaci?n del reato que nos ocupa, esto es el delito complejo de la Rapi?a con privaci?n de libertad - Copamiento.
+En el tipo privaci?n de libertad la acci?n consiste en privar a otro de su libertad personal, en el sentido restringido de la libertad de locomoci?n, de permanecer en un determinado sitio o en su defecto de trasladarse a otro, siendo variados los medios para obtener tal fin.
+Si bien la Rapi?a es un delito contra la propiedad que lleva ?nsito un ataque a la libertad individual, en cuanto a la seguridad de la posesi?n de las cosas, ello no absorbe el concepto jur?dico de la libertad de locomoci?n, situaci?n que antes de la creaci?n de la figura compleja tampoco acontec?a y, pac?ficamente, se aceptaba la concurrencia de estas figuras delictivas dependiendo de los hechos acontecidos y no del criterio temporal que se propone.
+Dicha postura no se compadece con las figuras jur?dicas analizadas.
+En la Rapi?a, no se encuentra presente el tiempo que demande la ejecuci?n del maleficio para su consumaci?n y en la Privaci?n de libertad tampoco.
+Las referencias temporales que aparecen en el delito de Privaci?n de libertad son dos, la primera en el inciso segundo del art?culo 281 cuando disminuye la pena a los casos de liberaci?n antes de los tres d?as, y la segunda como agravante espec?fica, para las situaciones que superen el cautiverio los diez d?as, art?culo 282 numeral cuarto.
+Al punto resulta de inter?s reiterar lo dicho por la Sala en la sentencia Nro. 419 de fecha 1 de diciembre de 2004, a saber:
+"... No obstante conviene preguntarse ? Qu? es el bien jur?dico ? Los derechos subjetivos tienen que ser contemplados con un sentido de sistema dentro del Derecho Penal: un sistema coercitivo que no lo hiciera, perfilar?a cualquier tipo de arbitrariedad.
+El bien jur?dico, entonces, caracteriza al inter?s social y gen?rico, el valor o la funci?n que se encuentra en las relaciones individuales o colectivas y que el derecho busca proteger. Es aqu?l que permite un funcionamiento social arm?nico en tanto intereses de la vida, de la colectividad, del particular como garant?a de coexistencia social.-
+?Cu?les son los bienes jur?dicos tutelados en el delito de copamiento?
+"...Se trata de un delito pluriofensivo en tanto ataca la propiedad y la libertad personal..."
+"Es indiferente el tiempo que dure la privaci?n de libertad, como lo es la cantidad de energ?a que utilice la v?ctima para vencer la privaci?n.... debe atenderse a la finalidad y si el instrumento delictivo tiene volumen subjetivo y objetivo como para afectar la autodeterminaci?n del sujeto pasivo, cercenando su libertad de movimiento (la libertad ps?quica gobierna la f?sica y si aqu?lla est? limitada y ello determina que trunque la f?sica, se ingresa en la vulneraci?n del bien jur?dico).
+La energ?a f?sica que permite la libertad de movimientos est? condicionada por la libertad ps?quica, subjetiva y objetiva. Si a un ciudadano se lo obliga a ingresar a una habitaci?n y se le dice que si sale ser? fusilado por quien o quienes est?n utilizando violencia y aqu?l permanece en el lugar por temor, ello limita la libre autodeterminaci?n comprensiva de la libertad de movimientos y se materializar? el tipo previsto en el art. 344 bis C.P.
+La intimidaci?n seria "objetiva y subjetivamente de la libertad ps?quica es uno de los andamios por los que es posible elevarse hasta el cercenamiento de la libertad ambulatoria: quiero pero no puedo producto de aqu?lla intimidaci?n que encuentra su g?nesis en el verbo del sujeto activo que desata el temor fundado que paraliza".
+En suma, la cuesti?n es de hecho y no de derecho, si se dan los elementos constitutivos de la privaci?n de libertad, se complejiza el reato de Rapi?a en ejecuci?n y habr? Copamiento.
+En el caso que nos ocupa se observa claramente que unos individuos munidos de un arma de fuego, resuelven, adem?s de sustraer mediante amenazas el dinero de sus v?ctimas, encerrarlas en la c?mara frigor?fica result?ndole indiferente a los agentes si desde su interior la podr?n abrir o no, si la traba de la puerta (obviamente exterior), funcionaba o estaba fallando, si lo lograr?n salir a exterior r?pido o les llevar?a mucho tiempo, etc.
+Pues bien, para nada est? impl?cita en la conducta t?pica de la Rapi?a dicha secuencia violenta, sino que derechamente encarta la actividad material del delito de Privaci?n de libertad, el cual con la creaci?n del delito complejo de Copamiento comprende las dos situaciones.
+En s?ntesis, el problema planteado en nuestro derecho positivo es la gravedad de la sanci?n que el legislador estableci? para el delito de Copamiento, puesto que de lo contrario y sin hesitaci?n, la mayor?a de los casos que se discuten jur?dicamente carecer?an de inter?s.
+Por lo dicho, concluye la Sala, que la conducta de Rodr?guez encart? el delito complejo de Copamiento imputado por el Ministerio P?blico en su demanda acusaci?n.
+III) CIRCUNSTANCIAS ALTERATORIAS DE LA RESPONSABILIDAD.
+En lo que hace a las alteratorias el Tribunal tampoco comparte gran parte de lo resuelto en primer grado, como obvia consecuencia claro est?, de la modificaci?n de la calificaci?n delictual.
+El relato muestra claramente que el encausado actu? munido de un arma de fuego, por lo cual corresponde computar la agravante prevista en el art?culo 141 inciso 2do. de la ley Nro. 17.296 (cometer el delito mediante el uso de un arma de fuego).
+Esta agravante gen?rica castiga el s?lo hecho de cometer el delito mediante el uso de un arma de fuego, sin hacer referencia a otros aspectos, como ser abuso de fuerza en cualquiera de sus ?rdenes, por tanto corresponde tambi?n el c?mputo de esta ?ltima en autos.
+Como se adelant?, se relevar? el abuso de la superioridad de las armas (art. 47 numeral 6 del C. Penal).
+En lo que hace al an?lisis del relevo conjunto del abuso de la superioridad de las armas y del uso de un arma de fuego, se dir? que ello procede puesto que la primera tiene que ver con un aspecto subjetivo del agente, mientras que la prevista en el art?culo 141 de la ley 17.296 apunta a un aspecto puramente objetivo que se estableci? con el fin de elevar el monto de la pena frente a su constataci?n.
+Visto el criterio que el legislador sigui? para configurar las agravantes gen?ricas de la alevos?a o del abuso de fuerza, no se observa que exista incompatibilidad alguna entre ellas y la regulada el art. 141 in fine de la ley 17.296 (utilizar arma de fuego).
+En efecto, el abusar de la superioridad que brinda un arma (cualquiera ella fuera) o el acto alevoso, hace relaci?n a la posici?n subjetiva del agente frente al paciente, ahora, la agravante prevista en el art. 141 no se refiere a ese tipo de circunstancias, sino lisa y llanamente a la situaci?n objetiva de utilizar de un arma de fuego, hecho que se pretende castigar independientemente de cualquier otro aspecto.
+El motivo de su creaci?n fue buscar desalentar la proliferaci?n del armamentismo en la sociedad. As? lo demuestra la generalidad con que fue redactada y la amplia gama de delitos que son incorporados para el c?mputo de la agravante y la fuerte incidencia en el monto de la pena.
+Como colof?n cabe decir que nada relaciona esta circunstancia con el abuso de la superioridad de las armas.
+Por otro lado, en lo que tiene relaci?n con las agravantes espec?ficas computadas en primer grado al calificar los hechos como rapi?a, procede revocarlas por los fundamentos expuestos.
+IV) INDIVIDUALIZACION DE LA PENA.
+La modificaci?n de la calificaci?n delictual y el relevo de la agravante prevista por el art?culo 141 inciso final de la ley 17.296 determina que el m?nimo previsto para el delito se aumente en un tercio, con lo cual queda delimitado en los 10 a?os y 8 meses de penitenciar?a, situaci?n que hace que la pena impuesta en primer grado resulte ilegal.
+Sin perjuicio de ello y en m?rito al principio "non reformatio in pejus" que regula la actuaci?n de la alzada, la sanci?n individualizada no puede ser modificar? a pesar de lo indicado, motivo por el cual permanecer? tal como fue fijada.
+En el resto, constatada la legalidad y correcci?n del procedimiento nada procede abundar.
+Por los fundamentos expuestos y de conformidad con lo establecido por los arts. 47, 60, 85, 86, 104 a 106 y 344 bis del C?digo Penal y arts.1, 2, 172, 173, 174, 186, 217 y sig., 245, 246, 249, 321 y 350 del C?digo del Proceso Penal, el Tribunal
+F A L L A:
+Conf?rmase la sentencia de primera instancia salvo: A) en cuanto a la calificaci?n delictual, en cuya parte se revoca, y en su lugar se condena a AA como autor penalmente responsable de un delito de Rapi?a con privaci?n de libertad-Copamiento, B) en cuanto no comput?, como correspond?a, la agravante prevista en el art?culo 141 inciso 2do. de la ley Nro. 17.296, en cuya parte se revoca y as? se dispone, C) en cuanto no comput?, como proced?a, la agravante gen?rica del abuso de la superioridad de las armas, en cuya parte se revoca y as? se dispone y D) en cuanto comput? las agravantes especificas del delito de Rapi?a previstas en los numerales 2 y 4 del art?culo 341 del C. Penal, las que se revocan.
+Oportunamente devu?lvase al Juzgado de origen.
