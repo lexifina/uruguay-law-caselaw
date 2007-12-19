@@ -1,0 +1,72 @@
+# 409/2007 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2007-12-19
+- Ficha: 327-251/2005
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA CON PRIVACION DE LIBERTAD - COPAMIENTO Descriptores
+- Resumen: En ningún lado la ley estableció un criterio temporal diverso del propio de la figura de privación de libertad para la consumación de este reato, esto es el delito complejo de la rapiña con privación de libertad copamiento.Los encausado ingresaron a una finca particular, redujeron a su morador , pero antes se presentaron como policías, diciendo que la que fue la víctima escondía a un sospechoso, así que entraron en la casa
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+V I S T O S:
+Para sentencia definitiva de segunda instancia estos autos caratulados "AA; BB y CC. Violaci?n de domicilio en concurrencia fuera de la reiteraci?n con un delito de Rapi?a con privaci?n de libertad. Copamiento." IUE-327-251/2005, llegados a conocimiento del Tribunal de Apelaciones en lo Penal de 2do. Turno, en raz?n de la apelaci?n franqueada de oficio en relaci?n a AA y BB y del recurso interpuesto por la Defensa de CC contra la sentencia Nro. 80 de fecha 3 de octubre de 2006 dictada por el se?or Juez Letrado de Primera Instancia de Rivera de 1er. Turno.
+R E S U L T A N D O:
+1) Se aceptan y tienen por reproducidas tanto la descripci?n de los actos procesales, como la relaci?n de hechos invocados en la sentencia de primer grado, por ajustarse a las emergencias de autos.
+2) El fallo objeto de reexamen en esta instancia conden? a AA como coautor penalmente responsable de un delito de Violaci?n de domicilio en concurrencia fuera de la reiteraci?n con un delito de Rapi?a con privaci?n de libertad-Copamiento, imponi?ndole la condena de once a?os de penitenciar?a con descuento de la preventiva cumplida y de su cargo los gastos carcelarios.
+Asimismo, se conden? a CC como autor penalmente responsable de Violaci?n de domicilio en concurrencia fuera de la reiteraci?n con un delito de Rapi?a con privaci?n de libertad-Copamiento, imponi?ndole la condena de once a?os y seis meses de penitenciar?a con descuento de la preventiva cumplida y de su cargo los gastos carcelarios.
+Por ?ltimo, se conden? a BB como autor penalmente responsable de Violaci?n de domicilio en concurrencia fuera de la reiteraci?n con un delito de Rapi?a con privaci?n de libertad-Copamiento, imponi?ndole una condena de once a?os y seis meses de penitenciar?a con descuento de la preventiva cumplida y de su cargo los gastos carcelarios.
+Se comput? como alteratorias de la responsabilidad las agravantes de las facilidades de orden natural y la pluriparticipaci?n (art. 59 del C. Penal) para los tres encausados, m?s la reincidencia para AA y CC.
+En cuanto a las mitigantes se relev? la confesi?n para CC y AA y la primariedad para BB.
+3) La decisi?n referenciada fue consentida por las Defensas de AA y BB, mientras que la de CC interpuso recurso de apelaci?n, pero de conformidad con lo establecido por el inciso final del art?culo 255 del C?digo de Procedimiento Penal habiendo reca?do en el juicio una condena superior a los tres a?os de penitenciar?a, correctamente en ambas situaciones se franque? la apelaci?n, en dos casos de oficio, elevando los autos a esta Sala.
+4) La Defensa de CC, como se dijo, interpuso en tiempo y forma, contra la citada decisi?n recurso de apelaci?n, para luego en oportunidad h?bil expresar los siguientes agravios que entiende le causa la misma:
+No comparte la calificaci?n delictual, ya que estima que la violencia adicional contra la libertad personal del damnificado, en el delito de Copamiento, debe representar una significativa diferencia con la ?nsita del delito de Rapi?a, como asimismo que en todo caso tal delito comprende la violaci?n de domicilio.
+En segundo lugar entiende que no existi? dolo directo sino ultraintenci?n.
+Por ?ltimo, estima que no se consider? la ebriedad que cursaba CC, lo que no le permiti? conocer el car?cter il?cito de sus actos.
+Subsidiariamente estima que la pena debi? ser el m?nimo legal.
+5) Conferido traslado de los agravios al Ministerio P?blico, el mismo lo evacu? solicitando la confirmaci?n de la recurrida por estimar que no le asiste raz?n a la Defensa, ya que tanto los hechos probados como la tipificaci?n y la pena impuesta son las que legalmente proceden.
+6) Se recibi? la causa en este Tribunal, se cit? para sentencia , fue estudiada por los integrantes del mismo y se acord? en la forma ordenada por la ley el siguiente fallo.
+C O N S I D E R A N DO:
+La Sala confirmar? la sentencia de primer grado por los siguientes fundamentos
+I) APELACION DE OFICIO
+Como se dijo en los resultandos no existen agravios espec?ficos para considerar por el cuerpo de alzada, pero el legislador impuso un doble examen, tanto sobre el m?rito como en cuanto a la legalidad, en aquellas causas donde recaigan condenas de gran importancia aflictiva para el sujeto pasivo, las cuales fij? en el l?mite dado por la pena de penitenciar?a superior a tres a?os.
+La revisi?n ordenada legalmente es entonces una forma de garantizar los derechos de los justiciables, irrenunciables por otra parte, precisamente por la magnitud de las condenas en juego y en definitiva con la finalidad de permitir a la Administraci?n de Justicia aquilatar debidamente todo aquello que pueda resultar beneficioso para el reo, con la l?gica consecuencia del l?mite infranqueable del principio "non reformatio in pejus".
+Con su natural poder de s?ntesis resumi? el punto el Dr. Armando Tommasino"...La segunda instancia penal tiene caracter?sticas propias, que revelan claramente que adem?s del significado com?n de todo juzgamiento de segundo grado, consecuente a la facultad de impugnaci?n que pueden ejercitar, o no, las partes de todo juicio, en este caso entran en juego otros valores que exceden la autonom?a del imputado, cuyo inequ?voco car?cter protector, convierte al conocimiento del Tribunal, en este supuesto espec?fico, en un instrumento procesal de aut?ntica garant?a." Principios, Derechos y Garant?as en el Proceso. P?g. 62).
+II) AGRAVIOS DE LA DEFENSA DE SALDIVIA y CALIFICACI?N DELICTUAL
+En cuanto a los agravios espec?ficos se dir? que no son de recibo.
+El Colegiado observa que en ning?n lado la ley estableci? un criterio temporal, diverso del propio de la figura de la Privaci?n de Libertad para la consumaci?n del reato que nos ocupa, esto es el delito complejo de la Rapi?a con privaci?n de libertad - Copamiento.
+En el tipo Privaci?n de libertad la acci?n consiste en privar a otro de su libertad personal, en el sentido restringido de la libertad de locomoci?n, de permanecer en un determinado sitio o en su defecto de trasladarse a otro, siendo variados los medios para obtener tal fin.
+Si bien la Rapi?a es un delito contra la propiedad que lleva ?nsito un ataque a la libertad individual, en cuanto a la seguridad de la posesi?n de las cosas, ello no absorbe el concepto jur?dico de la libertad de locomoci?n, situaci?n que antes de la creaci?n de la figura compleja tampoco acontec?a y, pac?ficamente, se aceptaba la concurrencia de estas figuras delictivas dependiendo de los hechos acontecidos y no del criterio temporal o de intensidad que ahora propone la Defensa.
+Dicha postura no se compadece con las figuras jur?dicas analizadas.
+En la Rapi?a, no se encuentra presente el tiempo que demande la ejecuci?n del maleficio para su consumaci?n y en la Privaci?n de libertad tampoco.
+Las referencias temporales que aparecen en el delito de Privaci?n de libertad son dos, la primera en el inciso segundo del art?culo 281 cuando disminuye la pena a los casos de liberaci?n antes de los tres d?as, y la segunda como agravante espec?fica, para las situaciones que superen el cautiverio los diez d?as, art?culo 282 numeral cuarto.
+Igual comentario merece la referencia de la Defensa a la casu?stica de lugar y modo que llevar?a a una suerte de mayor peligrosidad del agente para la tipificaci?n, y ello por la sencilla raz?n que ni el delito de Rapi?a ni el de Privaci?n de libertad los contemplan, y si tampoco lo hace el de Copamiento (delito complejo), s?lo cabe concluir que el planteo no tiene sustento en la ley.
+Esta ?ltima apreciaci?n claro est?, para la redacci?n actual del art?culo 344 bis que suprimi? el lugar de comisi?n, con lo cual por una parte ampli? el radio de acci?n para la consumaci?n y, por otra, excluy? una de las tres figuras delictivas que anteriormente integraban el delito complejo, a saber la Violaci?n de domicilio.
+As?, en relaci?n al maleficio de Rapi?a con privaci?n de libertad, se desprende de la sola lectura del relato de hechos, que los agentes ingresaron a una finca destinada a habitaci?n, por tanto, se consum? un delito medio que concurren fuera de la reiteraci?n con el Copamiento, siendo el mismo la Violaci?n de domicilio.
+Al punto resulta de inter?s reiterar lo dicho por la Sala en la sentencia Nro. 419 de fecha 1 de diciembre de 2004, a saber:
+"... No obstante conviene preguntarse ? Qu? es el bien jur?dico ? Los derechos subjetivos tienen que ser contemplados con un sentido de sistema dentro del Derecho Penal: un sistema coercitivo que no o hiciera, perfilar?a cualquier tipo de arbitrariedad.
+El bien jur?dico, entonces, caracteriza al inter?s social y gen?rico, el valor o la funci?n que se encuentra en las relaciones individuales o colectivas y que el derecho busca proteger.- Es aqu?l que permite un funcionamiento social arm?nico en tanto intereses de la vida, de la colectividad, del particular como garant?a de coexistencia social.-
+?Cu?les son los bienes jur?dicos tutelados en el delito de copamiento?
+Se trata de un delito pluriofensivo en tanto ataca la propiedad y la libertad personal..."
+"Es indiferente el tiempo que dure la privaci?n de libertad, como lo es la cantidad de energ?a que utilice la v?ctima para vencer la privaci?n.... debe atenderse a la finalidad y si el instrumento delictivo tiene volumen subjetivo y objetivo como para afectar la autodeterminaci?n del sujeto pasivo, cercenando su libertad de movimiento (la libertad ps?quica gobierna la f?sica y si aqu?lla est? limitada y ello determina que trunque la f?sica, a mi juicio, se ingresa en la vulneraci?n del bien jur?dico).
+La energ?a f?sica que permite la libertad de movimientos est? condicionada por la libertad ps?quica, subjetiva y objetiva.- Si a un ciudadano se lo obliga a ingresar a una habitaci?n y se le dice que si sale ser? fusilado por quien o quienes est?n utilizando violencia y aqu?l permanece en el lugar por temor, a mi juicio limita la libre autodeterminaci?n comprensiva de la libertad de movimientos, se materializar? el tipo previsto en el art. 344 bis C.P.
+La intimidaci?n ser?a "objetiva y subjetivamente de la libertad ps?quica es uno de los andamios por los que es posible elevarse hasta el cercenamiento de la libertad ambulatoria: quiero pero no puedo producto de aqu?lla intimidaci?n que encuentra su g?nesis en el verbo del sujeto activo que desata el temor fundado que paraliza".
+En suma, la cuesti?n es de hecho y no de derecho, si se dan los elementos constitutivos de la Privaci?n de libertad, se complejiza el reato de Rapi?a en ejecuci?n y habr? Copamiento.
+En el caso que nos ocupa se observa claramente que tres individuos resolvieron atar de pies y manos a la v?ctima y luego de sustraerle efectos lo abandonaron en esa situaci?n en su propio domicilio.
+Pues bien, para nada est? impl?cita en la conducta t?pica de la Rapi?a dicha secuencia violenta, sino que derechamente encarta la actividad material del delito de Privaci?n de libertad, el cual con la creaci?n del delito complejo de Copamiento comprende las dos situaciones.
+En s?ntesis, el problema planteado en nuestro derecho positivo es la gravedad de la sanci?n que el legislador estableci? para el delito de Copamiento, puesto que de lo contrario y sin hesitaci?n, la mayor?a de los casos que se discuten jur?dicamente carecer?an de inter?s.
+Por lo dicho, concluye la Sala, que la conducta de los procesados encart? el delito complejo imputado en primera instancia por el se?or Juez en concurrencia fuera de la reiteraci?n con el delito de violaci?on de domicilio.
+En lo que tiene relaci?n con la ultraintenci?n alegada por la Defensa, es evidente que estos delitos no se encuentran entre la gama prevista por la ley para su eventual aplicaci?n, por lo cual s?lo cabe descartar el agravio.
+III) CIRCUNSTANCIAS ALTERATORIAS DE LA RESPONSABILIDAD
+Estima el Tribunal que el se?or Juez Letrado de Primera Instancia efectu? un correcto relevamiento de las alteratorias que inciden en la condena, por lo cual s?lo procede confirmar lo resuelto, ya que la ebriedad se?alada por la Defensa, seg?n se desprende de autos, fue motivada en el hecho de tomar coraje para cometer el delito.
+IV) INDIVIDUALIZACION DE LA PENA
+En cuanto a las sanciones impuestas, de conformidad con lo establecido por el art?culo 86 del C?digo Penal, el Juez de la causa determinar? la pena teniendo en cuenta la mayor o menor peligrosidad del agente, sus antecedentes personales, la calidad y el n?mero (con especial ?nfasis en la calidad), de las circunstancias atenuantes y agravantes que concurran en el o los hechos incriminados.
+En el contexto precedente, los hechos de esta causa, alteratorias y personalidad de los part?cipes, se entiende que las requeridas por el Ministerio P?blico e individualizadas por el se?or Juez de primera Instancia son legales y adecuadas, ya que el m?nimo punitivo son 10 a?os y 8 meses por la incidencia de la agravante prevista en el art. 59 del C. Penal.
+Por los fundamentos expuestos y de conformidad con lo establecido por los arts. 18, 45, 46, 47, 48, 56, 59, 60, 61, 62, 69, 85, 86, 104 a 106, 294 y 344 bis del C?digo Penal y arts.1, 2, 172, 173, 174, 186, 217 y sig., 245, 246, 249, 321 y 350 del C?digo del Proceso Penal, el Tribunal.
+F A L L A:
+CONF?RMASE LA SENTENCIA DE PRIMERA INSTANCIA.
+Oportunamente devu?lvase al Juzgado de origen.
