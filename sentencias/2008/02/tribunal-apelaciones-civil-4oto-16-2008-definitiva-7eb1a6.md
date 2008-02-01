@@ -1,0 +1,49 @@
+# 16/2008 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2008-02-01
+- Ficha: 30-448/2001
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->ACCION DE REIVINDICACION Excepcion de prescripcion / Oportunidad. DERECHO PROCESAL->CONTESTACION->CONTENIDO DE LA CONTESTACION->EXCEPCIONES PREVIAS->EXCEPCION PREVIA DE PRESCRIPCION->OPORTUNIDAD DE INTERPOSICION DE LA EXCEPCION PREVI Descriptores
+- Resumen: Se revoca la sentencia de 1er. grado que condenó a la restitución de los bienes reivindicados con costas y costos. La titularidad del actor o su mejor derecho y la posesión por la demandada sobre los bienes reivindicados no resultaron delineados en la prueba por lo que corresponde el rechazo de la pretensión. En autos la demandada no evacuó en tiempo el traslado de la demanda y en etapa de alegatos propuso en carácter de excepción la prescripción adquisitiva. El Tribunal si bien admite la oposición de excepción de prescripción fuera del acto de contestación de la demanda, este criterio no es de aplicación en hipótesis de reivindicación porque la prescripción adquisitiva es de naturaleza sustancial y comprende cuestiones de fondo que debieron ser invocadas en etapa de proposición.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 16
+Montevideo, uno de febrero de dos mil ocho.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "AA C/ BB - ACCION REIVINDICATORIA" -- Ficha Nº 30-448/2001.
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por la parte demandada contra la Sentencia Nº 29 de 11 de junio de 2007 por la que el titular del Juzgado Letrado de Primera Instancia en lo Civil de 6º Turno - Dr. Jorge Catenaccio - le condenó a la restitución de los bienes reivindicados con costas y costos (fs. 146 - 160).
+II) Sostuvo que la sentencia le agravia en cuanto rechazó la defensa de prescripción adquisitiva, ampara la pretensión reivindicatoria y condena en costas costos.
+Afirmó que, en lo formal, es admisible oponer la excepción de prescripción en etapa de alegatos según fundamentos normativos, de doctrina y jurisprudencia que invoca; y en lo sustancial, debió ampararse la excepción pues elactor definió su calidad de poseedora de los bienes muebles desde el año 1997 - fueron comprados durante la vigencia del matrimonio y repartidos amigablemente al disolverse - y esa posesión revistió los caracteres necesarios para configurar la prescripción opuesta a título de defensa subsidiaria.
+Agregó que el actor no acreditó ser el propietario de los bienes que reivindica, no incorporó facturas y los testigos solo refieren haber visto los bienes, en algún momento, en casa del actor, y haber oído de su boca que los había prestado a la demandada. No obstante, reconoció haber sido depositaria de libros de propiedad del actor y que, habiendo solicitado su retiro sin éxito, dispuso de ellos. Y por último que su conducta no merece la nota de malicia temeraria.
+Solicitó la revocatoria de la sentencia impugnada (fs. 161 - 169).
+III) La contraria evacuó el traslado abogando por la confirmatoria (fs. 172 - 175 vto.) y franqueado el recurso se remitieron los autos a conocimiento de la sede (fs. 177 y ss.), asumida competencia, previo pasaje a estudio, se acordó el dictado de decisión anticipada (fs. 181 - 182).
+IV)En la demanda (fs. 61 - 62) precedida de solicitud de diligencias preparatorias (fs. 5 - 6, 7 a vto. 19 - 20) se propuso que: a) actora y demandada estuvieron unidos en matrimonio durante los años 1971 - 1976 y años después del divorcio, entre 1983 - 1984, la actora adquirió la pintura "Conjura para la muerte del Duque de Guisa" y entre 1989 - 1992, dos mesas de apoyo francesas, dos alfombras de lana y una biblioteca de aproximadamente 700 volúmenes; b) con motivo de mudar de domicilio, a sugerencia de la ex - cónyuge, trasladó esos bienes al domicilio de ella en forma provisoria y con finalidad de conservación en el mes de mayo de 1997 pero, posteriormente, al solicitar la devolución se negó a restituirlos (fs. 46 - 53).
+La demandada no evacuó en tiempo el traslado que le había sido notificado el día 8 de octubre de 2003 (fs. 55 - 59) y en la audiencia preliminar se fijó el objeto del proceso y de la prueba disponiéndose el diligenciamiento de la propuesta por el actor (fs. 61 - 62).
+En etapa de alegatos la demandada propuso en carácter de excepción la prescripción adquisitiva (fs. 130 - 131) que se sustanció (fs. 133, 134 - 136).
+V)Debe admitirse, que la acción reivindicatoria no se pierde sino a consecuencia de haber adquirido otra persona la propiedad de la cosa, de manera que el propietario conserva siempre su acción reivindicatoria con tal que el poseedor no haya adquirido el dominio (Guillot, De la posesión y de la reivindicación, p. 269 y nota al pie; Lagarmilla, De las acciones en materia civil, 2da. ed., 1930, p. 242-243; L.J.U., c. 12.953; de la Sede Sents. Nos. 115/96; 48/97; 228/01, etc.).
+Y por consecuencia, que en procesos como los del tipo es posible introducir como oposición en contenidos "incidenter-tantum", sin posibilidad de eficacia "erga omnes", con exclusiva finalidad de parálisis del accionamiento reivindicatorio, la excepción de prescripción adquisitiva que podrá eventualmente ser amparada (no requiriéndose de puntual declaración en la parte dispositiva bastando que ella surja de los fundamentos del fallo) de comprobarse por el excepcionante la reproducción de los extremos legalmente requeridos que permitan entender perfeccionado el modo de adquirir en relación (de la Sede Sents. Nos. 78/99; 29, 64, 176, 228/01, 195/04, etc.).
+VI) En términos generales, el Tribunal admite la oposición de la excepción de prescripción fuera del acto de contestación de la demanda, ya se sostenga que las previsiones de arts. 1191 C.C. y 1015 C. de Com. por ser normas sustanciales no resultaron modificadas por la entrada en vigencia de la ley Nº 15.982 (arts. 133, 544.2), o, en cambio, que por tratarse de normas procesales fueron derogadas por el C.G.P. pero recobraron vigencia supervinientes con el dictado de la ley Nº 16.603 del 10/10/1994 (Véscovi y colaboradores, op. cit., T. 3, p. 386 y ss.; Tarigo, en R.U.D.P., 1/1995, p. 96 y ss.; op. cit., 3/1999, c. 111, etc.).
+Pero este criterio no es de aplicación en hipótesis de reivindicación porque la prescripción adquisitiva es de naturaleza sustancial y comprende cuestiones de fondo (A.D.C.U., T. XXXII, c. 33; T. XXXV, c. 23) que debieron ser invocadas en etapa de proposición.
+VII)Para el progreso de la pretensión el actor debía acreditar la propiedad de los bienes que reivindica o el mejor derecho, que ha sido desposeído de ellos, que la demandada es la actual poseedora y pretende retenerlos (art. 376 C.C., A.D.C.U. T. XXXVI, c. 35 y otras ahí citadas).
+Y en valoración del material probatorio incorporado conforme a reglas de sana crítica debe concluirse que las afirmaciones del actor no encuentran respaldo.
+Porque CC declara que el cuadro estaba en la estancia en el año 1977 y luego fue trasladado a la casa de la calle Almirante Harwood (fs. 71 - 72), el actor admitió en declaración de parte que la pintura fue adquirida en esa época, junto con otra pieza, y que integró el amoblamiento de la estancia (fs. 114 - 115) por lo que no fue comprada con posterioridad al divorcio como se postuló en la demanda.
+DD solo señala que los bienes estaban en la casa y agrega como causa del desplazamiento que habían sido prestados a la demandada y retirados por ésta en su ausencia (fs. 73 - 77) y EE coincide en el préstamo de los bienes pretendidos (fs. 81 - 86), lo que resulta insuficiente para acreditar la titularidad y la razón de su traslado a domicilio de la demandada.
+Obsérvese que después de disuelto el matrimonio los cónyuges mantuvieron intercambio de bienes, algunos de alto valor, según surge de las declaraciones de ambas partes (FF en fs. 114 y ss., GG en fs. 116 in fine y ss.), lo que da respaldo a la declaración de la ex - cónyuge sobre permanencia de la pintura en la tenencia del actor hasta su retiro y regalo de las otras piezas (mesas a la demandada, alfombra al hijo).
+Es cierto que ésta incurrió en contradicciones acerca de la disponibilidad de bienes pretendidos por el actor, entre ellos los libros de los que habría dispuesto parcialmente despues de solicitarle el retiro (fs. 36 in fine, 119 - 120). Sin embargo no resultan indicadores de inconducta sustancial o procesal cuando también se advierten contradicciones en los planteos de la parte actora en un marco de desavenencias personales más profundas.
+En resumen, la titularidad del actor o su mejor derecho y la posesión de la demandada sobre los bienes reivindicados no resultaron delineadas en la prueba por lo que correspondía el rechazo de la pretensión.
+VIII)La decisión que se alcanza impone considerar que la conducta de la demandada no fue maliciosa por lo que no correspondía la imposición de costas y costos y que los gastos causídicos del grado deben asumirse por su orden (arts. 688 C.C., 56 y 261 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P., en decisión anticipada, el Tribunal FALLA:
+Revócase la sentencia impugnada, en su lugar desestímase la demanda, sin imposición de sanciones procesales.
+Costas y costos del grado por su orden
+Y devuélvase.
