@@ -1,0 +1,74 @@
+# 18/2008 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO MONITORIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-02-06
+- Ficha: 223-994/2004
+- Procedimiento: PROCESO MONITORIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dra. Maria Victoria COUTO VILAR Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Discordes Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->INTERESES DERECHO PROCESAL->PROCESO EXPROPIATORIO->SENTENCIA DEL PROCESO EXPROPIATORIO->CONTENIDO DE LA SENTENCIA Tasacion Judicial y Precio del Bien Expropiado // Unidades Reajustables. DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->SISTEMAS DE VALORACION DE LA PRUEBA->SANA CRITICA DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA PERICIAL->APRECIACION DEL DICTAMEN DERECHO PROCESAL->SANCIONES PROCESALES->COSTAS->HONORARIOS DE PERITOS DERECHO PROCESAL->SANCIONES PROCESALES->COSTAS->PROCEDENCIA DE SANCION EN COSTAS No. DERECHO PROCESAL->SANCIONES PROCESALES->COSTOS->PROCEDENCIA DE SANCION EN COSTOS No. DERECHO PROCESAL->SEGUNDA INSTANCIA->DISCORDIA Parcial. DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACION->RECURSO DE APELACION DE SENTENCIA DEFINITIVA->ADHESION AL RECURSO DE APELACION->ADHESION AL RECURSO DE APELACION POR LA CONTRAPART Descriptores
+- Resumen: La Sala, confirma parcialmente la Sentencia recurrida, revocándola parcialmente sin especiales condenaciones. No puede prosperar la crítica de la apelante principal en cuanto debió estimarse el monto indemnizatorio conforme con las tasaciones por ella agregadas con la demanda. Ello por cuanto existe tasación judicial. Conforme con la sana crítica nada impide considerarla ajustada a las bases allí establecidas, por lo que la valoración de la a-quo resulta correcta, no logrando la crítica recién formulada al apelar por la expropiante, enervar las conclusiones del único perito judicial actuante. En lo que refiere al agravio sobre el monto formulado por el demandado -expropiado-, no solo no existe prueba de ello, sino que en la propia apelación adhesiva solo se hace referencia a su pretendida existencia, sin un mínimo análisis sobre el punto, limitándose a argumentar en base a prueba testimonial diligenciada y que resulta insuficiente tal medio probatorio. Sin embargo, sí es de recibo, en opinión de la Sala, la crítica formulada por la actora sobre la unidad de valor en que se ha fijado la cuantía. Ello pues, la expresión de la suma debe realizarse en Unidades Reajustables en forma necesaria. Respecto de la condena a los intereses legales que meramente se expresa como agravio, los impone en forma expresa, relevando de mayores comentarios. En segundo lugar, la Sala integrada y en mayoría entiende que la norma aplicable y en punto a las costas referidas a los gastos de la pericia ha de recaer sobre la accionante. Por último, y en lo que refiere a la condena en costos y demás costas a la contraria, el mismo no puede prosperar en opinión de todos los miembros del Tribunal, ya que no se demostró malicia temeraria ni ligereza culpable. El Ministro Discorde lo es sóolo en cuanto a la condena a la actora en el pago de los honorarios del Sr Perito, por entender que, los honorarios se deben por mitades; o bien siguiendo a Sayagués Laso "...regularse conforme a las disposiciones del art.688 C.Civil", siendo que en el caso no se releva malicia temeraria ni ligereza culpable.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro. 18/08.-
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministro Redactor: Dr. Fernando Cardinal.
+Ministros firmantes: Dr. J.C. Chalar; Dra. M. Alonso; Dra. Mª Victoria Couto; Dr. F. Cardinal.
+
+Montevideo, 6 de febrero de 2008.-
+
+VISTOS:
+
+Para Sentencia definitiva de segunda instancia, estos autos caratulados "Ministerio de Transporte y Obras Públicas c/ Priori Purtscher, Roberto. Expropiación y Toma Urgente de Posesión", i.u.e. 223-994/2004, venidos a conocimiento de la Sala en virtud del recurso de Apelación interpuesto por la actora así como de la adhesión formulada por la demandada, contra la Sentencia Nº 77 de fecha 30 de junio de 2006, dictada por la Sra. Juez Letrado de Primera Instancia de Colonia de 2º Turno, Dra. Graciela Pereyra Sander.-
+
+RESULTANDO:
+
+I.- Que por la referida Sentencia , se fijó en U$S7.266 el monto total indemnizatorio, que el Ministerio de Transporte y Obras Públicas deberá abonar al Sr Roberto Priori Purtscher, por concepto de indemnización de los 1.211 m2 expropiados del padrón Nº10.128, con más el interés legal desde el efectivo pago, siendo de cargo del expropiante el honorario del Sr Tasador Héctor Luis Acevedo, y debiendo descontarse la cantidad depositada en el BHU (fs.103).
+
+II.- Contra dicho dispositivo deduce recurso de Apelación la parte actora, formulando agravios en los términos explicitados en escrito obrante a fs.144 y ss., expresando en lo medular que: a.- el monto de la indemnización debía fijarse en lo ofrecido por si parte, esto es en 15,54 UR según las dos tasaciones que presentó con la demanda; b.- el monto debió fijarse en U.R y no en dólares; c.- no corresponde se le condene al pago de los honorarios del Sr Tasador. Por ello solicita se revoque la recurrida en la medida de los agravios.
+
+III.- Sustanciada la impugnación, se evacua el traslado conferido por la actora, en escrito obrante a fs.295 y ss., adhiriendo a la apelación de la contraria, sosteniendo en lo sustancial que: a.- el monto indemnizatorio debió ser mayor al fijado; b.- correspondía la condena en costas y costos de su contraria. Por ello solicita se confirme la recurrida salvo en lo que fuera motivo de agravio.-
+
+IV.- Corrido traslado de la adhesión, es contestada por la actora en escrito obrante a fs.170 y ss., abogando por la desestimatoria de los agravios formulados por la adherente.
+
+V.- Franqueada la alzada, se asume competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes y existiendo discordia parcial, se procedió a integrar el Tribunal a los efectos de completar el estudio, siendo sorteada para ello la Sra Ministro Dra Mª Victoria Couto; y verificada la integración con la misma, se acordó el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+
+I.- Que la Sala, por el número de voluntades requerido por la ley (Art.61 inc.1 LOT), y previa integración a los efectos de sortear la discordia parcial de uno de los miembros naturales, habrá de confirmar parcialmente la Sentencia recurrida, revocándola parcialmente en los términos y por los fundamentos que seguidamente se expresan.-
+
+II.- Corresponde en primer término analizar el agravio formulado por ambas partes, referido al monto de la indemnización fijada por la a-quo, así como el tipo de actualización de la suma correspondiente que fuera cuestionado por la parte actora.
+En tal sentido no puede prosperar la crítica de la apelante principal en cuanto debió estimarse el monto indemnizatorio conforme con las tasaciones por ella agregadas con la demanda. Ello por cuanto existe tasación judicial en cumplimiento de lo dispuesto por la ley 3958 (arts.25 y ss) que no fuera oportunamente cuestionada por la hoy impugnante -fs.112 y ss-, y que fuera realizada conforme con los parámetros del art.29. Y siendo de aplicación el art.184 CGP, conforme con la sana crítica nada impide considerarla ajustada a las bases allí establecidas, por lo que la valoración de la a-quo resulta correcta, no logrando la crítica recién formulada al apelar por la expropiante, enervar las conclusiones del único perito judicial actuante.
+Esta Sala ha sostenido en forma constante además, la necesidad de una impugnación al dictamen pericial -tasación en el caso- en forma oportuna; y en el alegato nada se dice sobre un eventual error de la pericia, sino que por el contrario se remite a ella como fundamento de la pretensión. Por ende la misma ha de valorarse positivamente, estándose a su conclusión, propia de la técnica requerida en el art.177 CGP.
+En lo que refiere al agravio sobre el monto formulado por el demandado -expropiado-, del libelo recursivo y a fs.132vto, se desprende que se limita a la consideración de la pérdida de la chance consistente en un "proyecto turístico frustrado". Pero no solo no existe prueba de ello, sino que en la propia apelación adhesiva solo se hace referencia a su pretendida existencia, sin un mínimo análisis sobre el punto, limitándose a argumentar en base a prueba testimonial diligenciada -fs.73 y ss-.
+Ahora bien, resulta insuficiente tal medio probatorio a los efectos de tener por cierto el "proyecto", ya que la naturaleza del mismo y conforme con el principio de razonabilidad, hace que la prueba idónea supere la testimonial, requiriendo al menos principio de prueba por escrito, u otros medios que la avalen.
+En suma, la valoración hecha por el perito designado por el Oficio habrá de tenerse por la única idónea, y a ella se estará, confirmando la sentencia en tal aspecto.
+Sin embargo, sí es de recibo, en opinión de la Sala con su integración natural, la crítica formulada por la actora sobre la unidad de valor en que se ha fijado la cuantía. Ello pues según lo dispuesto por el art.114 de la Ley 15.167 y por el Decreto 610/79, la expresión de la suma debe realizarse en Unidades Reajustables en forma necesaria. Por tanto, se habrá de revocar la recurrida en ese aspecto, si bien manteniendo el valor de tasación pero expresándolo en su equivalente en dicha unidad, al momento de la realización de la pericia, según la voluntad coincidente de los tres miembros naturales de esta Sala.
+Y respecto de la condena a los intereses legales que meramente se expresa como agravio en el literal B de fs.45vto, más allá de la inexistencia de fundamentación alguna sobre el punto por parte de la actora recurrente, es de aplicación el art.42 de la Ley 3958 -en la redacción dada por el art.3 del D.Ley 10.247-, que los impone en forma expresa, relevando de mayores comentarios.
+
+III.- En segundo lugar se ingresará al análisis del agravio consistente en la condena a la actora al pago del total de los honorarios del Sr Perito Tasador, punto sobre el cual existiera discordia parcial y por ende fuera motivo de integración.
+La Sala integrada y en mayoría legalmente requerida entiende correcta la solución a la que arribara la a-quo, por lo que confirmará la impugnada en tal punto, reconociendo la aparente ambigüedad emergente del art.39 de la Ley 3958.
+En efecto, la misma en su primer inciso dispone que "las costas y honorarios particulares..." (refiriéndose obviamente a lo que atañe a los honorarios de los peritos) serán de cargo de la Administración cuando la indemnización fijada sea superior a la por ella ofrecida. En aparente contradicción, el inciso segundo dispone que si la indemnización es inferior a la demanda de los interesados, las costas -en el sentido apuntado- serán de cargo por mitades.
+Ahora bien, una atenta lectura del precepto permite diferenciar dos situaciones en el mismo, permitiendo zanjar la aparente contradicción. Y esas situaciones serían consecuencia de la consideración de quién es el sujeto activo de la relación; de tal manera la previsión del primer inciso respondería al caso en que la actora fuera la expropiante, y la del segundo inciso cuando aquella situación jurídico-procesal estuviera actualizada por la expropiada. Tal intelección se desprende de la propia expresión legal utilizada en el segundo inciso, al referir a "la demanda" -obviamente del expropiado- como acto-presupuesto para la condena, cuando lo pretendido en ella es superior a lo establecido en la sentencia .
+Hecha tal precisión, y en el caso de autos, ha de verse que la expropiada no fue la actora en este proceso, sino que el mismo se inició mediante formulación de la pretensión por parte de la expropiante (fs.54); y la pretensión de aquélla de un mejor precio indemnizatorio ni siquiera fue tramitada en vía reconvencional. De allí entonces que la norma aplicable y en punto a las costas referidas a los gastos de la pericia sea la contenida en el primer inciso del pluricitado art.39; y siendo que el precio judicialmente fijado es mayor que el ofrecido, la condena al pago de los honorarios del perito ha de recaer sobre la accionante.
+Por tanto se confirmará la sentencia en tal aspecto.
+
+IV.- Por último, y en lo que refiere al motivo de sucumbencia formulado por el demandado adherente sobre la ausencia de condena en costos y demás costas a la contraria, el mismo no puede prosperar en opinión de todos los miembros del Tribunal.
+Así, ha de verse que no se demostró malicia temeraria ni ligereza culpable que ameritara condena al actor, desde que no se hizo lugar al monto total pretendido por el demandado, sino a uno menor. Tal hecho de por sí ya es bastante para concluir que la condena en costas y costos no corresponde, debiendo confirmarse la impugnada en tal sentido. Claro está que sin perjuicio de lo decidido por mayoría por este Tribunal integrado y que fuera expresado en el Considerando anterior.
+
+V.- La conducta procesal de las partes, así como la solución parcialmente revocatoria a la que se arriba en la presente, no amerita especial condenación en el grado (art.688 C.Civil y art.261 C.G.P.).-
+
+Por los fundamentos expuestos y normas legales citadas, el Tribunal
+
+FALLA:
+
+Confirmando la sentencia recurrida, salvo en cuanto fija el monto indemnizatorio en la suma de U$S7.266 (siete mil doscientos sesenta y seis dólares americanos), el que deberá ser convertido en su equivalente en Unidades Reajustables, calculadas al momento de la práctica del dictamen pericial que la estima.
+Desestimando los demás agravios del apelante y del adherente.
+Sin especial condenación procesal en el grado.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen, con copia para la Sra Juez a-quo.-
+
+DISCORDE DR. CHALAR: solo en cuanto a la condena a la actora en el pago de los honorarios del Sr Perito, por entender que, o bien se da el supuesto establecido en el inciso segundo del art.39 de la Ley Nº3958, y dado que la indemnización es inferior a lo pretendido por los interesados, los honorarios se deben por mitades; o bien siguiendo a Sayagués Laso (Tratado de D.Administrativo, T.II p.392), quien al referirse al art.39 citado expresa que "...esa disposición es inaplicable, porque sus dos incisos son contradictorios y se anulan recíprocamente" por lo que el caso debe "...regularse conforme a las disposiciones del art.688 C.Civil", siendo que en el caso no se releva malicia temeraria ni ligereza culpable.
