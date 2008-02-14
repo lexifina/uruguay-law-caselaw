@@ -1,0 +1,41 @@
+# 47/2008 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2008-02-14
+- Ficha: 90-9/2006
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PERSONALIDAD FISICA Y MORAL DEL ->HOMICIDIO Descriptores
+- Resumen: El encasado luego de haber bebido en forma abundante y comido con la víctima y su ex concubina, se quedó dormido en el comedor, mientras que su ex concubina se fue a dormir a la cama grande, cuando el encausado despertó y vio que estaba solo fue a buscar a su concubina y amigo y vio a su concibuna tapada durmiendo en la cama y a su amigo despierto a su lado, supuso que la pareja había mantenido relaciones sexuales, por lo que discutió con el dueño de casa y sin solución de continuidad, salió del dormitorio, tomó una repisa de la sala y golpeó a la víctima en la cabeza. Luego lo siguió golpeando con otros objetos, hasta que finalmente, tomó un cuchillo u otra arma impropia semejante y le infirió una puñalada
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para definitiva de segunda instancia, estos autos caratulados: "AA. Un delito de Homicidio. I.U.E.: 90-09/2006", venidos a conocimiento del Tribunal, en apelación franqueada de oficio respecto a la sentencia Nº 186 de 29/03/07, dictada por el Sr. Juez Letrado de 1a. Instancia en lo Penal de 2º Turno, Dr. Gustavo Mirabal, con intervención del Sr. Fiscal Letrado Nacional de 14º Turno, Dr. Rafael Ubiría y la Sra. Defensora Pública, Dra. María Montes.
+RESULTANDO:
+1º) Aceptando y dando por reproducida la relación de antecedentes procesales de la apelada, pues se ajusta a las resultancias del proceso.
+Por la misma se condenó AA como autor responsable de un delito de Homicidio, a la pena de 4 años de penitenciaría, con descuento de la preventiva sufrida y de su cargo las prestaciones previstas por literal "e" del art. 105 del C.P. (fs. 103 a 109 vta.).
+2º) Las partes consintieron tácitamente el fallo y en aplicación del art. 255 inc. 2º del C.P.P., se elevaron los autos en apelación automática. En esta Sede, citadas las partes, pasaron los autos a estudio y se acordó decisión en legal forma (fs. 112 y ss., respectivamente).
+CONSIDERANDO:
+I) No existen agravios a considerar respecto a la sentencia de primera instancia. No obstante en mérito al efecto revisivo pleno de la alzada en materia penal, la Sala está habilitada para ingresar al conocimiento de los aspectos formales y materiales del proceso (art. 255 inc. 2º del C.P.P.).
+II) Formalmente, la causa se tramitó en forma correcta y en término por demás razonable, dando todas las garantías a las partes, en particular a la Defensa del encausado.
+III) Sustancialmente, también se coincide con las conclusiones de la muy buena sentencia en estudio, salvo en cuanto no relevó la atenuante de la provocación (art. 46 Nº 11 del C.P.), que se computará en el grado.
+a- Calificación Delictual:
+La conducta del encausado, según se probó plenamente con los medios que refiere la apelada, se ajusta a la figura del Homicidio a titulo de dolo directo (art. 310, 60 y 18 del C.P.).
+En efecto; en la tarde del día 31/12/05 el encausado de 53 años de edad, se fue a la casa de su amigo BB, de 60 años de edad, para compartir el fin de año con el mismo y otras personas. No bien llegó iniciaron con los que estaban la ingesta alcohólica. Posteriormente llegó a la casa CC, su concubina, que también se sumo a la reunión, bebiendo junto con todos. En determinado momento se suscitó un incidente entre el dueño de casa y otra de las personas que estaba, que determinó que ésta se fuera del lugar. A medianoche, sólo quedaban en la casa el dueño, el imputado y su concubina. Allí se produjo otro incidente entre los hombres porque BB calificó de "puta" a la mujer de AA, pero no pasó a mayores. Finalmente, luego de comer y beber en abundancia, el imputado se quedó dormido en la mesa de la cocina, mientras la Sra. DD se fue a dormir en una de las camas grandes de la casa que era la que usaba la víctima. Cuando AA despertó no había nadie en la mesa que estaba, por lo que fue al dormitorio de BB y se encontró a su concubina durmiendo vestida y tapada con las sábanas y a su amigo, acostado también en la cama, de bermuda y despierto. AA, supuso que la pareja había mantenido relaciones sexuales, por lo que discutió con el dueño de casa y sin solución de continuidad, salió del dormitorio, tomó una repisa de la sala y golpeó a la víctima en la cabeza. Luego lo siguió golpeando con otros objetos, hasta que finalmente, tomó un cuchillo u otra arma impropia semejante y le infirió una puñalada en la región para esternal izquierda, que determinó la caída al piso de BB.
+El encausado se fue del lugar, sin despertar a DD que a pesar de la trifulca, como insuperablemente dice el "a quo": "(...continuaba, imperturbable, en la paz de su sueño alcohólico)" (fs. 105 vta.).
+En la madrugada, luego de deambular por distintos lugares, el encausado volvió al lugar del hecho, constató el fallecimiento de su amigo, despertó a su concubina a quien mandó para su casa y se presentó en la Seccional Policial, confesando el hecho.
+b- Alteratorias:
+En primera instancia se relevaron correctamente, por ser las que efectivamente concurren al caso, la agravante genérica del abuso de la superioridad de las armas y las atenuantes de la presentación a la autoridad, la primariedad y la embriaguez voluntaria (art. 47 N 6 y 46 Nº 9, 13 y 4 del C.P.).
+No obstante en criterio de la Sala, se omitió computar también la atenuante de la provocación (art. 47 Nº 11 del C.P.). Es claro que cuando el encausado despertó sólo en la cocina y encontró a su mujer y a su amigo acostados en la misma cama, no entró en detalles ni escuchó explicaciones, sino que reaccionó bajo el impulso del cólera, cegado por la idea que su mujer y el amigo lo habían traicionado; convencido que mientras él dormía bajo los efluvios del alcohol, aquellos habían consumado el acto sexual. Las circunstancias frente a las que se encontró y los acontecimientos de la noche anterior, eran indicios más que probables y justificados de su reacción.
+Dice el Dr. Camaño Rosa, respecto a la emoción provocada por una gran desventura: "...La segunda hipótesis (emoción), tiene un fundamento exclusivamente subjetivo (perturbación psíquica por sí misma). No requiere un hecho injusto provocante. Basta con que la emoción derive de una desventura. Pero la desventura debe ser grande y la emoción, intensa. Constituye una sub hipótesis de dolor (moral, causado por la desventura), considerado el dolor por sí mismo" (Camaño, A., "Los estados emotivos o pasionales y la atenuante de la Provocación", L.J.U., t. XXVII, sec. Doctrina, p. 159 y ss. En igual sentido, ver de la Sala, R.D.P. Nº 16, c. 71, 73 y 74, p. 625 a 627).
+En el caso, surgen los extremos que fundan la aplicación de la atenuante, no sólo de las declaraciones del imputado, sino de los demás elementos plenamente probados que permiten sostener que el encausado sorprendido, dolido y afectado moralmente por la gran desventura de encontrar a su amigo y a su mujer compartiendo la misma cama mientras él dormía sentado en otra habitación, reaccionó violenta e incontrolablemente contra quien entendió que era un traidor.
+c- Individualización de la Pena:
+La condena impuesta en primera instancia es legal y con el cómputo de la provocación en el grado que también es de gran calidad, deviene más adecuada al caso, atendiendo a la calificación delictual, demás circunstancias relevadas y en particular a la personalidad y peligrosidad del agente (art. 86 y 50 del C.P.).
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los artículos 310 y 86 del C.P. y 255 del C.P.P., EL TRIBUNAL,
+FALLA:
+CONFIRMANDO LA SENTENCIA EN APELACIÓN AUTOMÁTICA RESPECTO AL ENCAUSADO AA, SALVO EN CUANTO NO RELEVÓ LA ATENUANTE DE LA PROVOCACIÓN QUE SE COMPUTA EN EL GRADO.
+OPORTUNAMENTE DEVUÉLVASE AL JUZGADO DE ORIGEN.
