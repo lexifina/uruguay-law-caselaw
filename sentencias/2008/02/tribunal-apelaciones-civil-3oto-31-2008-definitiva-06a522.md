@@ -1,0 +1,67 @@
+# 31/2008 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO MONITORIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-02-26
+- Ficha: 431-773/2005
+- Procedimiento: PROCESO MONITORIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->ARRENDAMIENTOS->ARRENDAMIENTOS RURALES->PROCESOS ESPECIALES->REGIMEN DE MEJORAS DERECHO PROCESAL->ARRENDAMIENTOS->ARRENDAMIENTOS RURALES->PROCESOS ESPECIALES->REGIMEN DE MEJORAS->PROCEDIMIENTO PARA DETERMINAR MEJORAS->DERECHO DE RETENCION DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->CARGA DE LA PRUEBA EN LA RESPONSABILIDAD CONTRACTUAL DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA DERECHO PROCESAL->PROCESO MONITORIO->PROCEDIMIENTO->OPOSICION DE EXCEPCIONES DERECHO PROCESAL->PROCESO MONITORIO->PROCEDIMIENTO->AUDIENCIA Fijacion del objeto. DERECHO PROCESAL->ARRENDAMIENTOS->ARRENDAMIENTOS RURALES->DESALOJO RURAL Vencimiento de plazo. Descriptores
+- Resumen: La Sala, en decisión anticipada, confirma la Sentencia recurrida, sin especiales condenaciones. En primer término, resulta de franco rechazo introducir en esta instancia una pretensión relativa a la simulación. En segundo lugar, respecto de las mejoras realizadas, estima la Sala que conforme a lo pactado en el contrato, que se debe apreciar en relación al destino convenido, quedan en beneficio de la propiedad. Estando pues a lo convenido en el único contrato que vinculó al demandado con su suegro primero y con su cuñado posteriormente, existe un claro argumento para descartar la pretensión de cobro de mejoras realizadas y del consecuente derecho de retención que se alega. El contrato es de fecha 24.8.1988. El demandado no ha aportado probanza bastante que permita concluir que alguna de las mejoras objeto de su reclamo son posteriores al año 1998. La prueba testimonial producida no resulta suficiente. En consecuencia, si las mejoras aludidas se realizaron en el año 1996, antes del contrato que nos ocupa, y se pactó expresamente en Cláusula Séptima que: "Cualquier mejora hecha en el campo por el arrendatario quedará a beneficio de la propiedad sin que el arrendador tenga que abonar cantidad alguna", parece claro la pretensión de cobro y el derecho de retención invocado por el demandado, no corresponde sea amparado.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro. 31/08.-
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministra Redactora: Dra.Mary Alonso Flumini
+Ministros firmantes: Dr.J.Chalar; Dr.Fernando Cardinal; Dra.Mary Alonso.
+
+Montevideo, 26 de Febrero de 2008.
+
+VISTOS:
+Para Sentencia definitiva de segunda instancia, estos autos caratulados "Aldeta Sánchez, Eduardo Daniel c/ Perera Mac Gillycuddy, Daniel Eduardo.- Desalojo por vencimiento de plazo" Ficha: 431-773/2005, venidos a conocimiento de la Sala en virtud del recurso de Apelación interpuesto por la parte demandada contra la Sentencia Nº 49 de fecha 28.5.07, dictada por la Sra.Juez Letrado de Primera Instancia de 3º Turno de Mercedes, Dra. Pura Book Silva.
+
+RESULTANDO:
+I.- Que la Sentencia impugnada, cuya correcta relación de hechos se tiene por reproducida, mantuvo firme la providencia monitoria inicial Nro. 6112/2005 del 6.10.05, desestimando el excepcionamiento interpuesto, que invocara el derecho de retención; sin especial condenación.-
+II.- Contra dicha Sentencia deduce recurso de Apelación la parte demandada, formulando agravios en los términos explicitados en escrito obrante de fs.100 y ss., impetrando la revocatoria de apelada y en su mérito, se condene al accionante a abonar al compareciente arrendatario la suma de U$S 90.000.- más las costas y costos del juicio, estableciendo el derecho de retención a favor del demandado respecto de los inmuebles arrendados, hasta tanto no sea satisfecho el importe referido por concepto de mejoras, conforme a lo dispuesto por el art.31 del D-Ley 14.384.-
+III.- Sustanciada la impugnación, evacua el traslado conferido la parte actora a fs.122 y ss., abogando por la confirmatoria de la atacada, con costas y costos si la conducta procesal de la demandada así lo ameritare.-
+IV.- Franqueada la alzada, se asume competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes y completado el estudio, se acuerda el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+I.- Que la Sala, por el número de voluntades requerido por la ley (Art.61 inc.1 LOT), habrá de confirmar la Sentencia recurrida, por los fundamentos que seguidamente se expresan.-
+II.- En el caso que se analiza, el actor, en su calidad de propietario de los inmuebles empadronados con los números 6.328, 6.327, 3.112, 6.929 y 3.143 sitos en la 13ª Sección Judicial de Soriano, promovió de Desalojo por vencimiento de plazo contra el arrendatario, Sr.Daniel Eduardo Perera Mac Gillycuddy, expresando en lo medular que, con fecha 24 de Agosto de 1998, se celebró un contrato de Arrendamiento rural entre el Sr.Juan Carlos Aldeta Carvajal (arrendador) y el demandado (arrendatario), con plazo de 7 años.- Vencido el plazo pactado, conviene a su interés se decrete el desalojo por la causal invocada.-
+Decretada la providencia monitoria inicial de Desalojo con plazo de 1 año, citado de excepciones el demandado, manifiesta que luego de sucesivos contratos de arrendamiento, se celebró el contrato que da mérito a esta litis, entre su suegro y él.- Fallecido el arrendador, heredó el establecimiento rural la esposa del compareciente (arrendatario), con la cual se encuentra separado de hecho y existe separación judicial de bienes.- Su esposa, Sra.Gladys Elvira Aldeta Sánchez, vendió simuladamente a su hermano (actor), con fecha 22 de Setiembre de 2004 los inmuebles objeto del presente juicio, con el objetivo de cercenarle el legítimo derecho de reclamar las mejoras realizadas en la Estancia Santa Valentina, que individualiza en Capítulo IV.-
+Alega que no existe cláusula contractual que exonere al arrendador o al propietario, de realizar las mejoras comunes a toda explotación (art.26 Ley 14.384), ni disposición que lo exonere de solventar las cargas necesarias para la normal explotación del predio según su destino. Asimismo afirma que se pactó un destino adicional al establecimiento, que fue el turístico, para lo que se construyó un casco nuevo.
+Todas las mejoras -por las cuales invoca un derecho de retención- fueron abonadas con dinero proveniente de préstamos del B.R.O.U. Sucursal Cardona, concedidos en varias partidas y abonados por el compareciente.-
+Impetró que, en definitiva se condene a la contraria al pago de las mejoras, por un valor de U$S 90.000.- más costas y costos.-
+III.- Agravia al demandado que la Sentencia de primer grado hubiere desestimado la pretensión de pago de mejoras y su consiguiente derecho de retención respecto de los padrones arrendados, expresando en lo medular:
+A.- Que no ha existido una adecuada valoración del material probatorio, sino una valoración parcial.-
+Estima que existe prueba indiciaria de la venta simulada de los padrones objeto del contrato de arrendamiento, cuyo fin fue -por vía oblicua- desalojar al apelante, lo que de otro modo no se hubiera podido por falta de legitimación, en virtud de que la propietaria es la esposa del arrendatario. No fue valorado tal hecho por la sentenciante.-
+B.- No fue controvertido por la contraria que existieran contratos de arrendamiento anteriores, aunque los mismos no reunían las formalidades exigidas, lo que beneficia al recurrente (art.4 y 10 Ley 14.384).-
+Tampoco cuestionó el actor las mejoras efectuadas, ni las fechas de las mismas, ni el monto.-
+C.- La Cláusula Séptima refiere a cualquier mejora realizada en el campo, a las mejoras de cultivo o especiales previstas por el art.33 del D-Ley 14.384; que no son las reclamadas en autos.- Se reclama por las mejoras comunes y las útiles, las cuales las debe el arrendador conforme al art.31 de la citada ley, y mientras las mismas no sean pagadas a su valor actual, el arrendatario tiene derecho de retención sobre los padrones arrendados.-
+D.- En cuanto a las mejoras realizadas "con destino explotación de estancia turística", manifiesta que no varió el destino, sino que agregó otra actividad con el consentimiento tácito del arrendador y del propietario, las que otorgaron un valor adicional al inmueble, por lo que deberán serle abonadas según lo establecido por el art.31 del D-Ley 14.384.-
+IV.- No son de recibo los agravios formulados.-
+En primer término, resulta de franco rechazo introducir en esta instancia una pretensión relativa a la simulación, por vulnerar lo dispuesto por el art.257.2 C.G.P.- No se planteó excepción en tal sentido.-
+En efecto.- En el libelo inicial impugnativo de la providencia liminar de desalojo, únicamente se hace mención a una probable simulación, no formulando petitorio alguno, sino por el contrario, lo único que se reclama es el pago de mejoras.-
+Lo dicho es plasmado en Audiencia Preliminar, en tanto se acota el objeto de la litis a la procedencia del reclamo por concepto de mejoras realizadas y del pretendido derecho de retención hasta su pago.-
+En tal sentido se explicitó en dicha audiencia por la Sede, bajo el rótulo de "Lo controvertido" (fs.34 in fine).- Tal fijación definitiva del objeto excluye toda posibilidad de pronunciamiento sobre el punto en esta instancia.-
+En segundo lugar, respecto de las mejoras realizadas, estima la Sala que conforme a lo pactado en el contrato, que se debe apreciar en relación al destino convenido, quedan en beneficio de la propiedad.-
+Se descarta -como lo relevara correctamente la decisora de primer grado-la existencia de contratos anteriores al celebrado con fecha 24 de Agosto de 1998 (obrante a fs.1), atento al claro tenor de lo expresado por el propio accionado en su declaración de parte a fs.73: "Hubo un solo contrato de arrendamiento. Mi suegro me ofreció venir a Soriano por lo cual yo hacía usufructo sin contrato y sin nada. Me ayudó económicamente junto con un tío de mi señora, fueron los que me dieron una mano indistintamente...".-
+Estando pues a lo convenido en el único contrato que vinculó al demandado con su suegro primero y con su cuñado posteriormente, existe un claro argumento para descartar la pretensión de cobro de mejoras realizadas y del consecuente derecho de retención que se alega.-
+Las mejoras y ampliaciones se realizaron en el establecimiento "Santa Valentina" en el año 1996, según informe de la Arquitecta Nélida Giradles (fs.63-64), esto es, antes del contrato que se ventila en obrados.-
+El contrato es de fecha 24.8.1998.-
+Las obras consistieron conforme al informe de la Arquitecta Giradles referido, en: "tres habitaciones, dos con baños en suite, completos y pallier de distribución volcadas hacia patio interior, una habitación en segundo nivel sobre las anteriores con acceso desde el exterior, habitaciones para el personal con baño, habitaciones con destino ropería, reacondicionamiento de las habitaciones preexistentes, refacción total del baño preexistente al mismo nivel de los anteriores", así como en: "obras complementarias tales como: refacciones en otros lugares de la finca que lo ameritaban: tanque elevado de agua con depósito inferior, ampliación de cocinas, habitaciones con baño para el personal, cámaras sépticas, etc., incluyendo el tendido de cables de 12 kilómetros para instalar la luz eléctrica. Asimismo indica la Sra. Arquitecta informante que, las obras se realizaron con materiales de primera calidad "incluyendo calefacción por super gas y baños con mesadas de mármol", puntualizando que "se planificaba el funcionamiento de una estancia turística".-
+Confrontado tal informe con las mejoras alegadas por el demandado en Capítulo IV de la contestación (fs.16 y vto.), las comprende, habida cuenta que el demandado no ha aportado probanza bastante que permita concluir que alguna de las mejoras objeto de su reclamo son posteriores al año 1998.- La prueba testimonial producida no resulta suficiente.-
+En consecuencia, si las mejoras aludidas se realizaron en el año 1996, antes del contrato que nos ocupa, y se pactó expresamente en Cláusula Séptima que: "Cualquier mejora hecha en el campo por el arrendatario quedará a beneficio de la propiedad sin que el arrendador tenga que abonar cantidad alguna", parece claro la pretensión de cobro y el derecho de retención invocado por el demandado, no corresponde sea amparado.-
+En suma, de acuerdo a la probanza producida -analizada en su conjunto y conforme a las reglas de la sana crítica- cabe concluir que, el demandado sobre el que pesaba la carga probatoria respecto a su reclamo, que constituye libelo inicial impugnativo del decreto monitorio de Desalojo, no ha cumplido con la misma en forma suficiente, lo que impone desestimar su pretensión.-
+V.- La conducta procesal de las partes, no amerita especial condenación en el grado (art.688 C.Civil y art.261 C.G.P.).-
+Por los fundamentos expuestos, el Tribunal
+
+FALLA:
+Confirmando la Sentencia impugnada.
+Sin especial condenación procesal en el grado.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen.-
