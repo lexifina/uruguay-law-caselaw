@@ -1,0 +1,20 @@
+# 58/2008 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2008-03-26
+- Ficha: 102-180/2006
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. William CORUJO GUARDIA Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->RAPIÑA->CIRCUNSTANCIAS AGRAVANTES ESPECIALES / APLICABILID->ARMAS O NARCOTICOS Descriptores
+- Resumen: Con el mismo modo rapiñó a dos conductores cobradores de ómnibus, amenazando con cuchillo, a uno de ellos y a un pasajero para que el conductor entregara dinero,llevándose en ambos casos la recaudación y huyendo
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 58/2008
+
+Montevideo, 26 de marzo de 2009.-
+
+VISTA: Para sentencia definitiva de segunda instancia esta causa "AA.- Dos delitos de rapiña en reiteración real" Ficha 102-180/2006, venida a conocimiento del Colegiado en mérito al recurso de apelación automática contra la sentencia Nº 113 del 19 de octubre de 2.007 dictada por la Señora Jueza Letrada en lo Penal de 6º turno, Dra. Fanny Canessa.- RESULTANDO: 1.- Por la referida decisión se condenó a AA como autor responsable de dos delitos de rapiña en régimen de reiteración real, a la pena de seis (6) años y seis (6) meses de penitenciaría, con descuento de la preventiva cumplida y de su cargo los gastos carcelarios generados.- 2.- No habiéndose expresado agravios específicos se elevó la causa en apelación por imperio legal.- 3.- Recibidos los autos por la Sala, se citó a las partes para sentencia la que, previo pasaje a estudio, se acordó su dictado en legal forma.- CONSIDERANDO: 1.- Se aceptan y dan por reproducidos los hechos y actos procesales de primer grado por ajustarse a las resultancias de autos.- 2.- Desde el punto de vista formal se han observado las garantías legales y constitucionales del debido proceso.- 3.- En cuanto al aspecto sustancial se ha reunido la plena prueba habilitante de la condena.- Con respecto al hecho ilícito cometido el día 12 de noviembre de 2.006, próximo a la hora 15.10, el conductor-cobrador BB conducía el colectivo número 505 con destino a "Camino del Andaluz", perteneciente a la empresa YY trasladando, aproximadamente, 15 personas.- Al arribar a la calle Aljaba y la Rotonda se le acercó un pasajero, AA que lo amenazó con un cuchillo, exigiéndole la entrega del dinero, apoderándose de $1.069 o $1.070; tras el ilícito descendió, huyendo por Belloni.- 4.- El 16 de noviembre próximo a las 15.30 hs. CC, conductor-chofer, conducía el coche número 505 con destino a "Camino del Andaluz", con aproximadamente 15 personas a bordo.- Al arribar a Aljaba y Camino Repetto- en un tedioso modus operandi- se le acercó a un pasajero, AA, a quien le colocó un arma blanca a la altura de las costillas, exigiéndole la entrega del dinero, a lo que el obrero del volante le dijo que lo sustrajera de unas cajitas, totalizando la suma de $1.327, huyendo del lugar posteriormente. - Las víctimas reconocieron, sin lugar a dudas al imputado.- En cuanto a la agregación de la historia clínica, del hospital de Piedras Blancas, surge una información del lugar que el imputado no fue atendido allí por salud mental.- La prueba plena, habilitante de la condena, no deja espacio para la duda.- 5.- Se comparten las alteratorias computadas, así como la cantidad de pena impuesta por lo que sólo resta ratificarla.- 6.- Por los fundamentos expuestos y de conformidad con lo edictado en los artículos 1, 3, 18, 46 nales 5 y 134, 50, 53, 60 nal.1º, 66 a 69, 85, 86, 105, 106, 341 nal.2, 344 del Código Penal, artículo 245 y concordantes del Código del Proceso Penal, el Tribunal, FALLA: Confírmase la sentencia de primera instancia.- Y, oportunamente, devuélvase al Juzgado de origen.
