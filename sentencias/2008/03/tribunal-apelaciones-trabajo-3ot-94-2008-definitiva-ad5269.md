@@ -1,0 +1,50 @@
+# 94/2008 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2008-03-27
+- Ficha: 2-19839/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO DIRECTO DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->HORAS EXTRA->PAGO HORAS EXTRAS IMPLICA PAGO INCIDENCIAS EN OTRO DERECHO PROCESAL->PROCESO EJECUTIVO CAMBIARIO->OPOSICION DE EXCEPCIONES->EXCEPCIONES->FALTA DE LEGITIMACION->LEGITIMACION PASIVA Descriptores
+- Resumen: Se demanda a una sociedad anónima,la falta de legitimación pasiva de los ex socios de la S.R.L. evidente. En cuanto a las horas extras surge probado medio hora de Lunes a Viernes en el caso hay notoria mala conducta. Se condeno en créditos laborales, horas extras, liquidándose vía Art.378 CGP y se desestimó el despido. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia No 94 MINISTRO REDACTOR: Dr. Roberto Hugo Molinari Montevideo, 27 de marzo de 2008.-
+Vistos:
+para sentencia definitiva de segunda instancia - dictada como decisión anticipada- estos autos caratulados "POLANSKY, Alfredo c/ DEL PLATA S.A. y otros, créditos salariales, I.D.P.", (Ficha No. 2-19839/2006) venidos a conocimiento de este Tribunal en virtud del recurso de apelación interpuesto contra la sentencia No. 9 de 9 de marzo de 2007 dictada por la Sra. Juez Letrado de Primera Instancia de Trabajo de 4to. Turno, Dra. Nanci Corrales García.
+Resultando:
+I ) que por la referida sentencia - a cuya relación de antecedentes procesales cabe remitirse por ser exactos - se hizo lugar a la excepción de falta de legitimación pasiva opuesta por Juan, Ruben y Miguel Terzian y se condenó a DEL PLATA SOCIEDAD ANONIMA a pagar licencia, salario vacacional correspondiente al año 2004, horas extras a razón de media hora extra diaria de lunes a viernes por el período reclamado y que surge efectivamente trabajado en las tarjetas horarias, e incidencias en rubros salariales. Se liquidará de acuerdo a lo previsto en el art. 378 CGP. En lo que refiere al salario vacacional deberá descontarse lo que por aportes legales hubiera correspondido. La liquidación se actualizará por el Dec.-Ley No. 14.500 e intereses legales a la fecha de pago efectivo. Por concepto de daños y perjuicios preceptivos se estiman en un 10% de los rubros salariales. Se desestiman los restantes reclamos haciendo lugar a la excepción de notoria mala conducta opuesta en autos. Costas a la demandada. (fs. 154-167).
+II) que contra este pronunciamiento apela la parte actora agraviándose, en síntesis, por entender que por inadecuada valoración de la prueba de autos se arribó a desajustada decisión en torno a las horas extras al recibirse la argumentación - no probada - de la contraparte de la redistribución de las horas del día sábado en el resto de la semana. Señala contradicciones entre las planillas de trabjo y las tarjetas de registro horario y la inexistencia de convenio registrado.
+También se agravia por haberse hecho lugar a la eximente de notoria mala conducta, entendiendo que el suceso ocurrió en forma accidental y no fue producto de una broma.
+Por último se agravia por haberse amparado la excepción de falta de legitimación pasiva de las personas físicas demandadas en tanto de la documentación surge que la mayor parte de la relación laboral se dio con Del Plata SRL.
+Pide que se revoque la sentencia en los términos expresados (fs. 178-183v.).
+III) que adhiriéndose a la apelación la parte demandada protesta por entender que habiendo una sentencia interlocutoria que limita los reclamos al período comprendido entre el 17/5/004 y la fecha de cese del actor (12/10/2005) no podía hacerse lugar a la condena al pago de la media hora extra "por el período reclamado", debiendo acotarse a lo consignado en la mencionada sentencia interlocutoria.
+Pide que se reciba la adhesión a la apelación reformándose la sentencia en los términos expresados (fs. 188-188v.).
+IV) que, evacuado el traslado del recurso interpuesto (fs. 186-188), no así el de la adhesión (fs. 189-190), la Sra. Juez "a quo" franquea la alzada concediéndolos (fs. 191) y venidos a conocimiento de este Tribunal el 22 de octubre de 2007 (fs. 194), previo su pase en estudio, se acordó, dictar esta sentencia en forma de decisión anticipada (art. 200 C.G.P.).
+Considerando:
+I) que esta Sala, por unanimidad de sus miembros naturales procederá a revocar parcialmente la sentencia en tanto amparará el agravio de la parte demandada adherente revisando la sentencia en este sentido y desestimará los agravios del actor apelante respaldando el pronunciamiento cuestionado.
+II) que en cuanto a la legitimación sustancial de los codemandados Juan, Ruben y Miguel Terzian, cuya desestimación fue amparada en la sentencia , cabe señalar que los mismos fueron demandados en su calidad de socios de una sociedad de responsabilidad limitada - al amparo de lo dispuesto por el art. 12 del Dec.-Ley No. 14.188 - que fue transformada en sociedad anónima. Empero, se demanda a la sociedad anónima y no a una sociedad de responsabilidad limitada, por lo que la falta de legitimación sustancial pasiva de los ex socios resulta evidente.
+En cuanto a las horas extras, el actor pugna por revisar el fallo que sólo le otorgó media hora extra por día de lunes a viernes entendiendo que no existió una redistribución de las horas del sábado en los otros días de la semana.
+Empero las tarjetas de registro horario no le dan la razón ni tampoco las declaraciones testimoniales (Rosas, fs. 82; Orona, fs. 94) compartiéndose el análisis y valoración probatoria que hace la jurisdicente a quo al respecto.
+No surge probado, más allá de la media hora extra que le asignó la sentencia que el actor prolongara su jornada de trabajo más allá de lo que registran las tarjetas.
+En cuanto a la notoria mal conducta.
+El Tribunal entiende con la Decisora a quo que el comportamiento del actor en el hecho fue - por lo menos - irresponsable, aún cuando se tratare de un "accidente" como pretende el apelante, porque, si es que era un jerarca que cuidaba a su personal no hay una explicación lógica y racional del porqué resultó su compañero Reyes lesionado con el contenido de una probeta que manipulaba el actor.
+De la declaración de Reyes a fs. 80 surge que el hecho tuvo sin duda su consecuencia dañosa en dicho testigo y de la declaración de Cardoso surge que el actor quiso hacer una broma (fs. 90) lo que con un peligroso elemento quimico como el manipulado (acido fórmico) hace por demás irresponsable la conducta del trabajador que desempeñaba un cargo de jerarquía en la empresa.
+Es de tenerse presentar como señala PLA RODRIGUEZ que "el trabajador debe cumplir sus tareas con una diligencia normal. Alonso Olea la sitúa en un punto intermedio y equidistante entre la mera holganza y la extenuación física. De la Cueva sostiene que la tarea debe prestarse con la intensidad, cuidado y esmero apropiados. Para medirlos generalmente se recurre a la costumbre entendiendo por tal lo que es habitual o normal dentro de la profesión y de la zona.
+Como dice Durand el trabajador está obligado a actuar como un buen padre del fámilia o sea, con una capacidad Profesional y una conciencia medias" (cf., Curso t. 2 vol. 1, edic- Idea 1991, p. 146).
+En un relevante aporte a nuestra disciplina, MANGARELLI estudia la incidencia que el concepto del "Buen Padre de Familia" tiene en el Derecho del Trabajo (véase, RDL., No 204, pág. 717-728), señalando que el criterio del buen padre de familia es una noción que pertenece a la teoría general del derecho y resulta - en principio - aplicable en el Derecho del Trabajo dado que no contraviene los principios o institutos propios de esta rama del derecho (Pág. 727-728) y puntualizando que el alejamiento del modelo del buen padre de familia por parte del trabajador no necesariamente configura notoria mala conducta que exima del pago de la indemnización por despido (pág. 728).
+Si bien esto último puede ser cierto, no menos cierto es como lo rescata la mentada autora, que depende de la naturaleza del trabajo que se presta y en tal sentido, recuerda decisiones donde se ha entendido configurada la notoria mala conducta por no actuarse con la diligencia del buen padre de familia en la propia actividad asignada (pág. 726-727, aunque cita erróneamente a este Tribunal en lo casos a que alude).
+En consecuencia, es dable respaldar el pronunciamiento que ampara la eximente.
+En definitiva se rechazan todos los agravios del apelante.
+III) que, le asiste razón al recurrente en adhesión.
+Se dictó en autos una resolución (No. 2272/2006 (fs. 64) en la que se determinó que los créditos del actor se acotaban al período comprendido entre el 17 de mayo de 2004 y su cese (12 de octubre de 2005, fs. 7-7v.) por lo que la condena al pago de horas extras no corresponde sea "por el período reclamado" como lo consiga el fallo del pronunciamiento sino acotado al período comprendido en la referida resolución.
+En este aspecto se reformará el fallo de primera instancia,
+No media mérito para condena procesal.
+Es por lo expuesto y atento a lo dispuesto por los arts. 56, 197, 198, 200, 254, 261 y 344 CGP., que el Tribunal,
+FALLA:
+Revócase parcialmente la sentencia recurrida en cuanto condena al pago de media hora extra diaria de lunes a viernes "por el período reclamado", y en su lugar, determínase que esta condena comprende al período entre el 17 de mayo de 2004 y el 12 de octubre de 2005; y confírmase en lo demás.
+Sin especial condena procesal. Y devuélvase.
