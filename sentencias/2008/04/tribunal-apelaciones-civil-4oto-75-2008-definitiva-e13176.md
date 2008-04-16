@@ -1,0 +1,43 @@
+# 75/2008 DEFINITIVA - Tribunal Apelaciones Civil 4ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2008-04-16
+- Ficha: 227-50/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Tribunal Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL->ELEMENTOS->NEXO CAUSAL->CARACTERES DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL->ELEMENTOS->NEXO CAUSAL->CAUSALIDAD ADECUADA No. DERECHO CIVIL->ACCIDENTES DE TRANSITO->NEXO CAUSAL->ELEMENTOS Descriptores
+- Resumen: Se agravia uno de los codemandados condenado a reparar daños y perjuicios por habérsele atribuido participación causal en el accidente. El Tribunal ampara los agravios. Debe concluirse en que ambos demandados competían en la ruta circulando a velocidad excesiva en reiterados adelantamientos de vehículos, en estado alcohólico. Si bien es claramente reprochable la conducta del recurrente en la oportunidad no es posible el dictado de sentencia en su contra, porque esa actividad constituye la ocasión en que se verifica el accidente que tiene causa en el adelantamiento indebido del otro demandado en un repecho, la invasión de la senda de circulación contraria y el embestimiento frontal con el vehículo que conducía la víctima.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 75
+Montevideo, dieciséis de abril de dos mil ocho.
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr.Eduardo J.Turell
+Ministros Firmantes: Dr.Jorge T.Larrieux
+Dr.Juan P.Tobía Fernández
+
+AUTOS: "BRIGHENTI MARIA LIDIA Y OTRO C/ SILVA DARIO MARCELO Y OTRO - DAÑOS Y PERJUICIOS" -- Ficha Nº 227-50/2006.
+I) El objeto de la instancia está determinado por el contenido del recurso de apelación interpuesto por un codemandado contra la Sentencia Nº 38 de 31 de julio de 2007 por la que el titular del Juzgado Letrado de Primera Instancia de 2º Turno de Carmelo - Dr. Carlos Aguirre - le atribuyó participación causal y le condenó a reparar daños y perjuicios (fs. 126 - 138).
+II) Sostuvo que la sentencia le agravia porque al momento de producirse el accidente circulaba sobre la senda derecha, no surge acreditado el exceso de velocidad en esa oportunidad ni en las maniobras de adelantamiento frente al Hospital Local y con anterioridad al lugar del accidente, tampoco que condujera inhabilitado por ingesta de alcohol.
+Sin perjuicio de que circulara observando la normativa vigente, es indispensable la existencia de un nexo causal entre su accionar y el daño causado que en el caso no se configura, agregando que en todo caso la responsabilidad que se le atribuye es excesiva.
+Solicitó se revoque la sentencia (fs. 139 - 142 vto.).
+III) La contraria evacuó el traslado abogando por la confirmatoria (fs. 145 - 148) y franqueado el recurso se remitieron los autos a conocimiento de la sede (fs. 151 y ss.). Asumida competencia, previo pasaje a estudio, se acordó el dictado de decisión anticipada (fs. 157 - 158).
+IV) En lo formal debe señalarse que pasaron en naturaleza de cosa juzgada parcial (art. 215 C.G.P.) la atribución de participación causal del 70% a D. Silva, los rubros por los que se condena y la operativa de anexos legales, quedando limitado el contenido de la instancia a determinar la participación causal de F. Silva y, en su caso, el grado.
+V) En valoración unitaria y racional del material probatorio incorporado (art. 140 C.G.P.) debe concluirse en que ambos demandados competían en la ruta circulando a velocidad excesiva en reiterados adelantamientos de vehículos, según surge de testimonios de terceros que observaron su paso y de jóvenes que viajaban en los vehículos con descripción del juego e indicación de que habían observado el indicador de velocidad (E. Aguirre en fs. 50 - 52 de autos y fs. 13 a vto. del acordonado IUE 234 - 77/ 2004; A. Ghigiliermino Ruiz en fs. 52 - 55 y 18 - 19 del acordonado; G. Charlone en fs. 55 - 56 y 33 - 34, 154 - 155 de acordonado; A. Mezzano en fs. 56 - 57 de éstos y 186 a vto. ac.; W. Gallo en fs. 58- 60 y 12 a vto. de acordonado; W. Arce en fs. 60 - 61 y 15 de acordonado; M. Ferrando en fs. 63 - 64, 20 a vto. ac.; Boné en fs. 111 - 112, y 182 a vto. acordonado; M. Gaona y G. Zunino en fs. 16 y 17 del acordonado,informes de Policía Técnica en fs. 35 - 54 y 161 - 166).
+Testimonios de E. Aguirre, W. Gallo, W. Arce ya mencionados informan sobre consumo de alcohol, lo que el recurrente admite (fs. 21 - 22 acordonado) y según parte policial se negó a practicarse una extracción de sangre para someter a análisis (fs. 1 acordonado) lo que hace presumible la conducción en estado alcohólico y se confirma en la sucesión de hechos que se concretan en el accidente en análisis.
+Si bien es claramente reprochable la conducta del recurrente en la oportunidad no es posible el dictado de sentencia de condena en su contra, porque esa actividad constituye la ocasión en que se verifica el accidente que tiene causa en el adelantamiento indebido de D. Silva en un repecho, la invasión de la senda de circulación contraria y el embestimiento frontal con el vehículo que conducía la víctima.
+Como ha señalado la Corte "Desde luego, podría decirse que toda condición o todo factor que ha intervenido en la producción del evento es su causa. Con lo cual, entonces, la serie causal sería ilimitada, no habría criterio para excluir alguna de ellas por más alejada que esté en el tiempo, por cuanto a cada causa preceden otras causas, hasta lo infinito, y más allá de cada efecto se suceden siempre otros efectos ulteriores".-
+"Para hacer ese descarte, se tiene que partir de un criterio de probabilidad o de regularidad. Así para Von Kries, "... un acontecimiento no puede ser considerado como la causa de un daño por el solo hecho de que se haya comprobado que, sin ese acontecimiento, el perjuicio no se habría producido. Entre todos los acontecimientos que concurren a la realización de un daño, que son condiciones de él, todos no son "su causa" desde el punto de vista de la responsabilidad: no todos le obligan a su autor a reparación. Sólo pueden ser considerados como causas de un perjuicio los acontecimientos que deberían producirlo normalmente: se precisa que la relación entre acontecimiento y el daño que resulte de él sea "adecuada", y no simplemente "fortuita". En otros términos,el que haya cometido una culpa debe reparar todo el perjuicio que era propio que produjera según el curso natural de las cosas y que ha producido efectivamente..." (teoría referida por Henri y León Mazeaud-André Tunc, Tratado teórico y práctico de la responsabilidad civil, T. II, vol. II, p. 18)".-
+"Será causa aquella condición que produce "adecuadamente" un determinado efecto. Aquélla que un hombre normal, razonable, el prototipo del "buen padre de familia", ha considerado como consecuencia natural de un cierto comportamiento. Esto es, la causa "eficiente", en el sentido de ser "el principio productivo del efecto, o la que hace o por quien se hace alguna cosa" (Diccionario de la Lengua Española, voz causa eficiente, p. 285) y que se puede prever como resultado común o propio de una acción".-
+"Dice el Dr. Peirano Facio que "de este modo, la determinación del fenómeno causal desde el punto de vista del derecho penal (o civil) no es sino resultado de un proceso de generalización que da relevancia a una de las "condictios" del caso concreto. Así, aún reconociendo la exactitud filosófica del principio de la equivalencia de las condiciones, la tesis de la causalidad adecuada llega a desentrañar, desde el punto de vista jurídico, una causa por la vía de la generalización y de la apreciación de la situación in abstracto" (Responsabilidad extracontractual, 1954, p. 418-419)" (Sents. Nos. 553/94; 323/97, 146/02, etc.; A.D.C.U., T. XXXI c. 806,T. XXXIII, c. 654).
+En consecuencia, según se anunciara, corresponde revocar la sentencia impugnada y en su lugar absolver a F. Silva.
+VI) La solución alcanzada en la instancia impone que las costas y costos del grado se asuman en el orden causado (art. 688 C.C., 56 y 261 C.G.P.).
+Por los fundamentos expuestos, lo dispuesto en normas citadas y art. 200 C.G.P., en decisión anticipada el Tribunal FALLA:
+Revócase la sentencia impugnada, en su mérito, desestímase la pretensión contra el recurrente.
+Sin sanciones procesales en el grado.
+Y devuélvase.
