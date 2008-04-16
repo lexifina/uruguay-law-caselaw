@@ -1,0 +1,38 @@
+# 110/2008 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2008-04-16
+- Ficha: 90-235/2007
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. William CORUJO GUARDIA Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE REPOSICIÓN Descriptores
+- Resumen: se dispuso el enjuiciamiento y prisión del encausado, por lo que la defensa interpuso los recursos correspondientes
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTA:
+Para sentencia interlocutoria de segunda instancia esta causa. "AA.- BB.- Rapiña" Ficha 90-235/2007, venida a conocimiento del Colegiado en mérito a los recursos de reposición y apelación, en subsidio, interpuestos por el Señor Defensor, Dr. CC contra la resolución número 1714 del 28 de setiembre de 2007 dictada por el Señor Juez Letrado en lo Penal de 2º turno, Dr. Pedro Salazar Delgado, con intervención de la Señora Fiscal Letrado Nacional en lo Penal subrogante de 11º turno, Dra. Cristina González.-
+RESULTANDO:
+1.- Por la referida decisión se dispuso el enjuiciamiento y prisión de AA y BB por la imputación de la presenta autoría de un delito de rapiña.
+2.- En tiempo y forma recurrió la Defensa aduciendo, en síntesis, los siguientes agravios: a) los datos aportados por los denunciantes no coinciden con los de la testigo CC quien dice que con su patrón estaba era delgado y no muy alto siendo imposible que se trate de los encausados que sobrepasan, con creces, 1.80 mts; b) lo vió de perfil y no pudo ver su cara porque estaba con capucha; el que estaba con ella y con su patrona tenía ojos claros y nariz afinada y hablaba mucho pronunciando la letra z, como que le faltaran los dientes, que tenía la cara semi-tapada, viéndosele los ojos, la nariz y parte de la boca; esas diferencias se deben a que CC no concurrió a la seccional policial, ni a denunciar ni a reconocer lo que la sitúa como dueña del relato más puro; c) el reconocimiento en sede policial no invalida el realizado en sede judicial, si la jurisprudencia lo entiende como viciado, sin ninguna validez jurídica; d) no hay constancia que la Sra. DD haya dado una precisa descripción en forma previa a esa diligencia sino 15 días después del hecho y extremadamente detallista del ilícito; e) existe una probable animosidad de los denunciantes ya que no hacía mucho les habían hurtado todo; f) existen más contradicciones entre la Sra. DD y la Sra CC ya que aquélla vio las caras de las personas que la rapiñaban pues, según ella uno se lo bajó y el otro usó gorro de lana en la ocasión mientras que CC afirmó que ambos estaban con pasamontañas, ¿no es raro o anormal en el acontecimiento de los hechos que sólo uno haya usado pasamontañas y el otro no? ¿Por qué sólo uno quería escapar a un futuro y eventual reconocimiento?; g) ausencia clara de piezas dentales en BB y AA: sí de ello se pretende dar por probado que los enjuiciados hablan pronunciando la palabra "z" se está ante un error; h) la empleada CC no los reconoció; i) solicita que se revoque la providencia impugnada, decretaremos la libertad de los encausados, continuándose con la indagatoria a efectos de establecer los hechos denunciados si así se entendiere pertinente.-
+3.- Corrido traslado al Ministerio Público expresó en síntesis: a) se han reunido los requisitos exigidos por el artículo 125 del Código del Proceso Penal; b) BB fue reconocido por las tres víctimas en tanto AA DD, reconocido por la damnificada calificada que pudo apreciar sus rostros totalmente descubierto, c) las víctimas aportaron una descripción acabada de los agresores, lo que reafirma la veracidad de los reconocimientos posteriormente realizados; d) solicita que se mantenga la decisión atacada.-
+4.- Por fundada resolución el Señor Juez de primera instancia no hizo lugar al recurso de reposición, franqueando la alzada.-
+5.- Recibidos los autos por la Sala se citó a las partes para sentencia la que, previa citación de las partes, se acordó en legal forma. -
+CONSIDERANDO:
+1.- Se confirmará la interlocutoria recurrida, sin perjuicio de ulterioridades.-
+Tal como se expresa en la amplia y fundada decisión atacada, el día 11 de setiembre de 2007, la Cra. DD procedía a ingresar al portón del jardín de su domicilio, siendo abordada por dos desconocidos, quienes le apuntaron con un arma de fuego, al tiempo que quien resultó ser, a la postre, BB impedía que el portón se cerrara.-
+Obligaron a la damnificada a desplazarse caminando hasta el garage, donde se encontraba su pareja el abogado EE quien fue amenazado con arma de fuego por BB, haciéndolos ingresar al interior de la vivienda, donde se encontraba la empleada doméstica CC (fs. 36), persona de edad que padece trastornos de presión, lo que determinó un verdadero impacto emocional para ella.-
+DD (fs. 15) relató que uno de los imputados "se me acerca y me apunta con un arma en la cara mientras que con un brazo me impedía cerrar el portón", el otro se bajó un poco el psamontañas un poco"; la golpearon y pretendieron obligarla a agacharse "como yo no me agachaba y TODO EL TIEMPO LO ESTABA MIRANDO (destacado nuestro a efectos de evidenciar la notable credibilidad que alcanza este reconocimiento ya que, desde el comienzo, pudo observarlos) me golpeó en la cabeza y caro el arma delante mío..." (fs. 16).-
+En la casa permanecieron por espacio de 15 a 20 minutos (fs. 23) mas que suficiente como para tener una clara identificación de los imputados que fueron reconocidos sin duda alguna por DD.-
+Por su parte EE relató idéntica peripecia, quien declaró que "al que me apuntaba a mi era de tes morochita, de ojos marrones, estatura de aproximadamente 1.75 mts, usaba gorro de lana..." (fs.22) reconociendo, como quien le apuntara con el arma y estuviera todo el tiempo con él a BB, siendo que AA fue detenido junto a éste mientras se encontraban en la zona de carrasco, bebiendo alcohol y fumando "porros".-
+En cuanto a los reconocimientos efectuado en sede administrativa esta Sala ha expresado, con anterioridad ( sentencia 217 del 31 de julio de 2006 y 99 del 3 de mayo de 2007) que son absolutamente legales: el artículo 2 inciso 2 de la ley 13963, en su carácter de auxiliar de la justicia le corresponde investigar los hechos, reunir pruebas y entregar a los delincuentes a los jueces".-
+Este extremo no puede ser confundido con la eficacia que, de esa actuación administrativa, se realice luego en el proceso.-
+Naturalmente que las garantías para conferirle credibilidad estarán sujetas a este último (arts. 113 y 230 C.P.P.) con intervención de las partes y dirección del Magistrado judicial.-
+Y las efectuadas en sede judicial, con plenas garantías, no dejan espacio para la duda por lo que, reunidos los elementos de convicción suficientes, sólo resta ratificar lo actuado.- En cuando a la animosidad se trataría de un hecho siniestro, excepcional que debería ser demostrado y, por el contrario, el Sr. EE no reconoció sino a uno de los imputados que, con el criterio el recurrente, debió hacerlo contra los dos, asegurando su "vendetta", extremos que el Tribunal rechaza enfáticamente.-
+2.- Por los fundamentos expuestos el Tribunal,
+RESUELVE:
+Confírmase la interlocutoria recurrida.-
+Y, oportunamente, devuélvase al Juzgado de origen.-
