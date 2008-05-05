@@ -1,0 +1,112 @@
+# 83/2008 DEFINITIVA - Tribunal Apelaciones Civil 7ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 7ºTº
+- Fecha: 2008-05-05
+- Ficha: 2-65596/2004
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO BANCARIO DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Graciela Teresita BELLO ASTRALDI Ministro Tribunal Dra. Maria Victoria COUTO VILAR Ministro Tribunal Dra. Maria Cristina LOPEZ UBEDA Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Graciela Teresita BELLO ASTRALDI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO COMERCIAL->CONTRATO DE DEPOSITO DERECHO PROCESAL->PARTES->LEGITIMACION DERECHO PROCESAL->PROCESO ORDINARIO Descriptores
+- Resumen: La recurida desestimó la demanda sin especiales sanciones procesales. Se agravia el actor, por incorrecta valoración de los hechos, de la prueba, y de la normativa específica aplicable. Invoca la aplicación del art. 24 Constitución, régimen de responsabilidad del Estado que no resulta "desactivado" por el art. 42 del Decreto-Ley 15.322. Se trata de inversor en TCB (titular de un certificado de depósito) que compareció ante el BCU a efectos de su inclusión en los beneficios del art. 31 de la ley 17.613. Aduce responsabilidad de los órganos del Estado y reclama indemnización por el total de su depósito. En lo procesal, re resuelve la falta de legitimación pasiva de uno de los co-demandados. En lo sustancial, se imputa al Estado omisión en el contralor del sistema financiero, por falta de servicio. La Sal confirma y mantiene su postura en cuanto al tema.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Nº 83/08
+TRIBUNAL DE APELACIONES EN LO CIVIL DE SEPTIMO TURNO
+MINISTRO REDACTOR: Dra. Graciela Bello
+MINISTROS FIRMANTES: Dras. Ma. Victoria Couto; Ma. Cristina López Ubeda; Graciela Bello
+
+Montevideo, 5 de mayo de 2008
+
+VISTOS:
+Para definitiva de segunda instancia estos autos caratulados "MASCHAUER OSLAR, MARIA TERESA c/ BANCO CENTRAL DEL URUGUAY y OTROS - HECHO, ACTO Y OMISION" IUE: 2-65596/2004, venidos a conocimiento de la Sede en virtud del recurso de apelación interpuesto por la actora contra la sentencia Nº 3 de 23/2/2007, dictada por la Sra. Juez Letrado de Primera Instancia en lo Contencioso de Segundo Turno, Dra. Estela Jubette.
+
+RESULTANDO:
+I
+
+La recurrida (fs. 1456/1482), a cuya correcta relación de antecedentes remite la Sala, desestimó la demanda, sin especiales condenaciones procesales.
+
+II
+
+Contra ella se agravió la Sra. Maschauer e impetró la revocatoria y el amparo de su pretensión, según amplias argumentaciones a las que debe estarse en beneficio de la brevedad (fs. 1484/1486 vto.).
+En lo medular, aduce una incorrecta valoración de los hechos esgrimidos en el acto de proposición y de la prueba aportada, así como de la normativa específica aplicable, insistiendo en la invocación del art. 24 de la Constitución, régimen de responsabilidad del Estado que, a su juicio, no resulta desactivado por las disposiciones del art. 42 del Decreto Ley Nº 15.322.
+Agrega que más allá de la referencia a competencia del BCU respecto al funcionamiento del sistema financiero nacional, ninguna se formula sobre la vigilancia y fiscalización del cumplimiento de normas reguladoras de la actividad bancaria y de las competencias del SIIF, citando los arts. 55 del Decreto Ley mencionado y 39 de la ley Nº 16.696, destacando que la demanda no se sustenta en las medidas adoptadas sino en las que se omitieron, detallando las que a su juicio no se tomaron en tiempo y forma e inclusive que las efectivamente tomadas eran permisivas o tardías, pero siempre ineficaces.
+
+III
+
+El traslado de rigor fue evacuado por el MEF (fs. 1491/1498 vto.) y por el BCU (fs. 1500/1507), en ambos casos abogando por la confirmatoria de la impugnada, también con extensos desarrollos que carece de sentido transcribir.
+Franqueada la alzada, elevados los autos y cumplido el estudio correspondiente, se acordó dictar decisión anticipada (fs. 1508, 1512, 1513, 1518 y ss.; arts. 344, 200.1 numeral 2) del Código General del Proceso).
+
+CONSIDERANDO:
+I
+
+Se confirmará la sentencia apelada, cuyos fundamentos se comparten y son coincidentes con criterio asentado de la Sala conforme a pronunciamientos previos en hipótesis similares (sentencias Nº 164, 235, 253/07, entre otras) y de acuerdo a las razones siguientes.
+
+II
+
+Se trata de inversora en el Trade & Comerce Bank (en adelante TCB), que compareció ante el Banco Central del Uruguay (en adelante BCU) a los efectos de ser incluida en los beneficios del art. 31 de la ley Nº 17.613, durante cuya tramitación surge su vinculación con TCB por lo menos desde octubre de 2001, habiéndose demostrado que es titular de un certificado de depósito emitido el 23/10/2001, con plazo de 93 días y una tasa del 5.5000 % según recaudo original aportado en cumplimiento de la intimación efectuada (fs. 463), donde consta que lo fue "según vuestras instrucciones".
+
+Alega desconocer que sus fondos fueron enviados fuera del país y demanda al BCU y al Ministerio de Economía y Finanzas (en adelante MEF), aparentemente pretendiendo una condena solidaria a estar al tenor del petitorio 4, en tanto impetra se les imponga a ambos el pago de la totalidad de la inversión hecha por la actora (fs. 72),
+Básicamente alega la responsabilidad directa de los entes autónomos y en general todo órgano del Estado por los perjuicios ocasionados a terceros en la ejecución de los servicios públicos, con sustento en el art. 24 de la Constitución, en el caso, derivada de la conducción de la economía del país a cargo del Poder Ejecutivo, dentro del cual el MEF es el encargado de la formulación y ejecución de la política económica y "el llamado "grupo económico" se integra" (sic) con el BCU y dicho Ministerio (fs. 30. 31).
+
+III
+
+En tal marco y tal como se trabó la litis, cabe señalar en primer lugar que la resolución de la defensa de ausencia de legitimación activa opuesta por el MEF se difirió a la sentencia definitiva (fs. 77, audiencia preliminar a fs. 460 in fine), por lo cual se debió definir esa cuestión inicialmente, lo que no se realizó en la impugnada, pero tampoco se dedujeron recursos de aclaración o ampliación por parte de la ahora apelante.
+En la expresión de agravios se hace especial hincapié en lo actuado por el BCU, limitando el relativo al MEF a dos frases, señalando que la A-quo "también desconoce?" (fs. 1485 vto.), es decir, sin imputarle expresa omisión de pronunciarse sobre el punto.
+Sin perjuicio, estando involucrado un presupuesto material para el dictado de sentencia válida y eficaz, cuya falta es relevable aún de oficio, no se advierte inconveniente en ingresar al examen de la cuestión en el grado.
+
+En ese sentido, debe verse que el rechazo de la demanda implicó el análisis de la normativa aplicable y la conducta desplegada por el BCU, lo que conlleva también a eximir al MEF pues eso es lo que debe interpretarse del fallo y sus argumentos aunque no se lo afirmara en forma expresa, por lo cual debe entenderse admitida la excepción en examen.
+Y le asiste razón pues conforme resulta del art. 196 de la Constitución y de la Carta Orgánica del BCU (Ley Nº 16.696) este último está dotado legalmente de autonomía técnica, administrativa y financiera, con el cometido exclusivo del control y superintendencia de las instituciones de intermediación financiera, resultando vedado al MEF revisar o controlar lo atinente a la actividad de tales instituciones, por devenir ajeno a su competencia, como en esencia sostiene este último al contestar los agravios, en términos compartibles y cuya reiteración sería ociosa (numeral 11 a fs. 1495 vto./1497).
+A esos efectos, no puede soslayarse que - si bien es cierto que el MEF dirige la política económica del país - es por lo menos equívoca la referencia a que ambos demandados conforman "el llamado grupo económico", porque la actividad desplegada por ambos organismos no encarta en lo que jurídicamente se entiende en ese concepto; en todo caso, la referencia debería o debe ser a un "equipo económico", como se expresa al contestar la defensa (fs. 454 vto.).
+Con independencia de esa mera precisión, lo relevante es que se pretende responsabilizar al MEF por haber participado en la toma de decisiones, como las otorgadas al Banco de Montevideo S.A. (en adelante BM), invocando a modo de ejemplo las manifestaciones publicas del entonces Ministro de Economía, admitiendo el conocimiento de la situación con una periódica remisión de las Actas de Directorio, y la adopción de decisiones por parte del BCU con pleno conocimiento de dicho Ministro.
+Todo eso constituye hecho notorio, derivado de la crisis financiera y bancaria suscitada en la país en la época relevante, pero no es suficiente para enervar las conclusiones precedentes, sobre todo cuando la prueba aportada sobre el punto se limita a una publicación en el semanario Búsqueda y la referencia a decisión anterior de la misma A-quo, donde se alude a la admisión de la posibilidad de demandar a ambas instituciones en supuestos de omisión de cumplimiento de sus cometidos, pero a renglón seguido se precisa que la pretensión se desestimó.
+Sin perjuicio de agregar que en esencia se trata de una postura jurisprudencial, que debe tomarse en ese único sentido y además se modificó como emerge de la sentencia ahora en examen.
+
+IV
+
+Desde el punto sustancial,el análisis debe realizarse a partir de que la accionante no es una simple depositante ante el BM, sino inversora directa en TCB, que participaba de productos financieros que el BM tenía constituidos en Islas Caymán.
+Se trata entonces, de inversión en institución privada extranjera que no era ilegítima y funcionó en forma satisfactoria durante tiempo considerable conforme a lo dispuesto en el art. 45 literal b del Decreto Ley 15.322 y art. 6 del Decreto 614/92, imputándose al Estado omisión en las funciones de contralor del sistema financiero, en esencia falta de servicio de acuerdo al art. 24 de la Constitución.
+
+En concreto, respecto a la responsabilidad del BCU, tal como se anunciara se desestimarán los agravios según postura firme de la Sala en sentencias mencionadas, que coincide básicamente con los argumentos de la impugnada y los sostenidos al contestarlos, que prácticamente agotan el tema.
+En términos trasladables, allí se expresó y ahora se ratifica que no puede soslayarse la libre selección de la actora al colocar sus fondos en institución no sujeta al control y supervisión del BCU, por razón incluso de competencia territorial, bajo su único y exclusivo riesgo, lo que aleja la posibilidad de que en tal contratación privada se pretenda un amparo por parte del Estado que la ley no consagra, sobre todo cuando no se invoca ni se prueba incapacidad o coerción de especie alguna.
+El régimen de contralor de las instituciones de intermediación financiera rige para las operaciones radicadas en el país y aún para ellas, el mismo no fue establecido en beneficio de los usuarios considerados en forma particular, sino en protección del interés general, sin suponer en modo alguno un seguro que cubra los riesgos de los depositantes en sus relaciones con las entidades privadas locales con las que se vinculen y menos, con las radicadas y sometidas a distinta jurisdicción.
+
+Entonces, corresponde absolver al BCU cuando se trate de reclamantes que - buscando una rentabilidad mayor - colocaron sus fondos en el exterior, a través de la banca off shore, con la finalidad expresa o tácita de evadir un supuesto "corralito" uruguayo, en tanto, quien invierte en valores emitidos por una empresa financiera extranjera, sabe o debe saber, que el uso de esos fondos no va a estar controlado ni regulado por las restricciones propias de la normativa legal nacional, sino que quedarán sujetos a la legislación del país receptor, en el caso, Islas Cayman (de la Sala, sentencia 164/07).
+Sobre todo si se advierte que el Banco de Montevideo lícitamente estaba facultado - como todas las instituciones de plaza - para ofrecer colocaciones en valores emitidos por empresas extranjeras, en la especie TCB, por cuenta y orden de sus clientes, actuando como intermediario o comisionista según se acordare.
+Pero además, que el TCB es una institución constituida bajo las leyes de Islas Cayman, financiera off shore que operaba en nuestro país a través de una oficina de representación (TCB Mandatos S.A.), registrada en el BCU desde el 10/9/1993 y hasta el 4/7/2002, cuya actividad autorizada es la que emerge del art. 450 de la Recopilación de Normas de Regulación y Control del Sistema Financiero, debiendo concretarse la operación a través de un Banco de plaza.
+Y de mayor relevancia, cuando en puridad no se controvierte y se prueba en forma documental que la relación contractual de la actora data por lo menos de octubre de 2001, así como que acudió al procedimiento previsto en el art. 31 de la ley 17.613, que habilita al Banco Central a reconocer como acreedores del Banco de Montevideo a quienes vieran transferidos sus fondos sin mediar consentimiento, creando para ello una Comisión Especial Asesora, que le fue denegada precisamente por no haber acreditado ese requisito de admisibilidad.
+
+V
+
+Tampoco puede obviarse que la responsabilidad imputada al Banco Central del Uruguay se sustenta en su calidad de entidad reguladora del sistema financiero, sosteniendo que tuvo conocimiento de los hechos que condujeron en definitiva a la liquidación del Banco, omitiendo controles o no adoptando medidas adecuadas en tiempo y forma, habiendo de esa forma permitido los desvíos que determinaron un grave perjuicio a los ahorristas.
+Por tanto, se le atribuye omisión de sus cometidos de contralor del sistema financiero, con invocación al art. 24 de la Constitución como fundamento de derecho, lo cual en puridad se traduce en la necesidad de dilucidar si se configuró una falta de servicio por incumplimiento de la función y si existió nexo causal entre dicha omisión y el daño alegado por la actora, de modo de poder efectivizar la responsabilidad de la entidad demandada en la forma pretendida.
+Al respecto, el Tribunal tiene postura firme sobre el criterio de atribución subjetiva emanada del art. 24 de la Constitución, admitida entre otros por Sayagués en Tratado de Derecho Administrativo, Tomo I, pg. 660; Martins, La Responsabilidad de la Administración y los Funcionarios en la Constitución Uruguaya, R.D.P.P. Tomo XXX pg. 267; Deus, L.J.U. Tomo 94 pg. 31, a todo lo que corresponde remitir en beneficio de la brevedad.
+Sin perjuicio de precisar que - aún cuando se optara por el criterio objetivo - en todo caso, existe coincidencia en la inexistencia de responsabilidad del Estado si no se verifica relación de causalidad entre el daño invocado y la actuación de la Administración (Sayagués, op. cit. pg. 661; S. C. de J. en L.J.U. Nº 14.191; Gamarra, Tratado de Derecho Civil Uruguayo, Tomo XIX pg. 309 y ss.; de la Sala, sentencia Nº 78/95 y antes citadas, entre otras).
+
+Por otra parte, también ha considerado la función de supervisión y control del sistema financiero como típicamente bancocentralista que, por su naturaleza, es ejercida por un rango de alta especialización técnica y en forma discrecional (art. 3 de la ley 16.696, Orgánica de la institución), y por tanto - sin que suponga ausencia de límites jurídicos para la actuación - eso implica que la oportunidad y conveniencia de la misma deben ser apreciados por el órgano competente (Sayagués, op. cit. pg. 405).
+De modo que, en la medida que no se viole una regla de derecho y se respeten los límites jurídicos de las potestades discrecionales (entre ellos la legalidad y proporcionalidad), el mérito de las medidas adoptadas por el Banco Central debe ser evaluado por éste y no corresponde trasladarlo a la órbita jurisdiccional.
+
+Asimismo, se ha pronunciado en forma reciente respecto a los mismos hechos y similares alegaciones, que en la oportunidad ratifica (entre otras sentencia 164/2007), concluyendo que no se advierte en lo actuado en la época relevante por la autoridad bancocentralista ninguno de los supuestos de responsabilidad invocados en la demanda, sin haberse demostrado la pretensa omisión en la tarea de contralor a su cargo, imputación que debe analizarse en el marco de las específicas normas que regulan su actividad y la concreta operativa de autos, donde las colocaciones en el TCB no requerían autorización del BCU, no estando las instituciones extranjeras sujetas a esa supervisión.
+El BCU fue adoptando una serie de medidas a lo largo de la crisis del Banco de Montevideo con los elementos de que disponía en ese entonces y según su apreciación técnica, donde el tema el tema medular se suscita cuando, ante las dificultades presentadas por las instituciones en cuestión, el Banco de Montevideo les concedió créditos, asistencia que - con independencia de si estaba prohibida o no - justifica la intervención del Banco Central cuando aquélla sale de las "cuentas de orden" o "memorización" del balance del Banco de Montevideo y pasa a figurar en el "activo".
+
+En ese sentido, luego de la supervisión intensiva de dicha institución dispuesta por Resolución P/16/2002, dictó la D/1102 del 7/3/2002, que ordena la adopción de medidas inmediatas para proceder a la recomposición de la situación patrimonial de aquélla en un plazo de noventa días, y no incrementar el crédito concedido a determinadas empresas vinculadas; el 25/4/2002, la D/199/2002, que requirió un aporte de capital de U$S 45.000.000 antes del 15/2/2202, a fin de cancelar totalmente determinados créditos y parcialmente el relativo a TCB, la constitución de garantías reales, hipotecarias y prendarias, en cantidad suficiente para permitir respaldar la deuda mantenida por TCB, reiterando la prohibición de incrementar por ninguna vía los créditos concedidos; designó Veedor en fecha nueve de junio, con facultades de veto, en principio sobre determinadas operaciones, facultad que luego se extendió a toda aquella igual o superior a los U$S 50.000.
+Hasta llegar finalmente a resolver el 21/6/02 - frente al incumplimiento del Banco de Montevideo de las disposiciones regulatorias e instrucciones concretamente impartidas, que condujeron a una situación financiera comprometida, con incidencia directa en su liquidez - la intervención con sustitución de las autoridades estatutarias, medida que encuadra en el marco de decisiones tendientes al mantenimiento de la solidez, solvencia y funcionamiento adecuado del sistema financiero nacional, pero y a diferencia de lo aquí alegado por la apelante, asimismo en específica referencia al Banco involucrado, debiendo tenerse presente además que cualquier medida sobre tan delicado tópico proyecta efectos sobre la plaza financiera y la economía toda, por lo cual y en cuanto a la oportunidad en que se concretaron, mal puede admitirse la omisión o el retardo alegados.
+
+En suma, cuando entendió que la situación exponía a BM a riesgo desmesurado, con afectación del patrimonio del Grupo, inmediatamente el aquí demandado observó el crédito por resultar inconveniente desde el punto de vista de las prácticas bancarias, y ordenó cumplir las normas de clasificación de créditos y constitución de previsiones conforme a la reglamentación vigente, a pesar de la inexistencia de tope de riesgo crediticio normativamente fijado respecto a créditos o colocaciones de entidades de intermediación financiera..
+Es decir, el Banco Central adoptó decisiones a medida que se precipitaban los acontecimientos, acompasándolos, sin poder soslayarse a la hora de valorar su actuación, que las mismas debieron tomarse en momentos de grave situación de la economía nacional y por ende, cualquier medida a disponer debe serlo en forma cuidadosa, contemplando la crisis de liquidez o insolvencia que acontecimientos como los sucedidos en la época relevante aparejan a todo el sistema financiero nacional.
+El propio legislador corrobora ese criterio, al prever determinados instrumentos de asistencia financiera o planes de adecuación patrimonial (arts. 36, 37 de la ley 16.696, 16 del Decreto Ley 15.332), sin llegar inicialmente a soluciones extremas, precisamente por el interés general en juego.
+De tal modo que, ciertamente, las decisiones deben tomarse no sólo considerando la institución directamente involucrada, sino también el sistema en su conjunto, que - constituye hecho notorio - atravesaba una crisis absolutamente excepcional.
+Por todo ello, la actividad desplegada por el BCU en la especie no aparece como omisiva o tardía, configurando falta de servicio como en esencia pretende la apelante, sino por el contrario, ajustada a la particular y excepcional gravedad de la situación que atravesaba el ámbito financiero nacional y también el internacional, con clara incidencia en el primero.
+
+En resumen, mal puede la actora argumentar desconocimiento de que su depósito estaba en el TCB, pues eso constituyó el punto de partida de su pretensión y el desvío de fondos del BM a esa institución, en definitiva le benefició.
+En efecto, los productos de TCB fueron ofrecidos en plaza durante varios años, otorgando importante rentabilidad y beneficios; el negocio de la participación en certificados de depósitos es común dentro de la actividad bancaria y además, cuando se generó un riesgo excepcional, lo fue básicamente por la crisis bancaria instalada en la región, motivando la asistencia prestada por BM al TCB para que estuviera en condiciones de seguir honrando los créditos de clientes de esta última.
+Por tanto, quienes invirtieron en TCB fueron beneficiados en menoscabo del BM y no a la inversa, pues fue el BM que resultó claramente perjudicado por la asistencia crediticia que los entonces administradores decidieron conferir a otras empresas a las cuales derivaron importantes fondos que integraban su patrimonio, lo que aumentó su riesgo de exposición, siendo observado por ello por el BCU, por lo que en el caso concreto, carece de respaldo jurídico y fáctico la responsabilidad reclamada
+VI
+
+De acuerdo a las pautas de los arts. 261, 56 del Código General del Proceso y 688 del Código Civil, versando primordialmente los agravios sobre valoración probatoria en tema realmente complejo, no se impondrán sanciones en gastos causídicos de la instancia.
+
+Por tales fundamentos y disposiciones citadas, el Tribunal FALLA:
+Confírmase la sentencia apelada, sin especiales condenaciones procesales en el grado.
+Oportunamente, devuélvase.
