@@ -1,0 +1,68 @@
+# 120/2008 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-06-02
+- Ficha: 2-65321/2004
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD PROFESIONAL DEL ARQUITECTO Y/O CONSTRUCTOR->RESPONSABILIDAD DECENAL DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->VALORACION DE LA PRUEBA EN LA RESPONSABILIDAD PROFESIONAL DERECHO PROCESAL->CONTESTACION->CONTENIDO DE LA CONTESTACION->EXCEPCIONES PREVIAS->EXCEPCION PREVIA DE CADUCIDAD->PROCEDENCIA DE LA EXCEPCIÓN PREVIA DE CADUCIDAD DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA Descriptores
+- Resumen: La Sala confirma la Sentencia recurrida sin especiales condenaciones. En el caso que se analiza, los actores deducen acción por Daños y perjuicios con base en responsabilidad decenal, contra el Arquitecto, reclamando daño material y moral. Manifiestan que, el 24.1.1995 adquirieron por Compraventa, el inmueble contando al momento de la enajenación con certificado único de B.P.S. necesario para el negocio traslativo de dominio, no obstante no haberse finalizado la obra.- Por entonces, la misma tenía un 40% de avance, no existiendo al momento de instaurarse la demanda el final de obra ante el B.P.S.- La vivienda estaba siendo construida por el Sr. J.G. en base al proyecto constructivo realizado y suscrito por el demandado. El Arquitecto opuso la caducidad de la responsabilidad decenal, alegando que al momento en que se produjo el desprendimiento parcial en cielorraso de un dormitorio (noviembre de 2003 según los dichos de la actora), el plazo de 10 años de la responsabilidad había vencido en exceso, puesto que la entrega de la obra (ejecutada por J.G. y su hermano) fue en octubre de 1988. La lectura completa de la cláusula sexta del contrato de compraventa no modifica el hecho trascendente de la recepción. Verificada pues la entrega definitiva en la fecha indicada por el demandado, corresponde desestimar el recurso de apelación, habida cuenta que el Arquitecto actuó como proyectista y director de obra, finalizando su labor en octubre de 1988.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro.120/08.-
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministra Redactora: Dra.Mary Alonso Flumini
+Ministros firmantes: Dr.J.Chalar; Dr.Fernando Cardinal; Dra.Mary Alonso.
+Montevideo, 2 de Junio de 2008.
+
+VISTOS:
+Para Sentencia definitiva de segunda instancia, estos autos caratulados "Cooper, Tulio y Otros c/ Urrutia, Fernando - Daños y perjuicios", Ficha: 2-65321/2004, venidos a conocimiento de la Sala en virtud del recurso de Apelación interpuesto por la parte actora contra la Sentencia Nº 36 de fecha 26 de julio de 2007, dictada por la Sra.Juez Letrado de Primera Instancia en lo Civil de 20º Turno, Dra. Ana Bello.
+
+RESULTANDO:
+I.- Que la Sentencia impugnada, cuya correcta relación de hechos se tiene por reproducida, desestimó la excepción de Falta de legitimación activa, amparando la excepción de Caducidad y, en su mérito, declaró que caducó la oportunidad de reclamar Daños y perjuicios por responsabilidad decenal; sin especial condenación.-
+II.- Contra dicha Sentencia deduce recurso de Apelación la parte actora, formulando agravios en los términos explicitados en escrito obrante de fs.484 y ss., impetrando la revocatoria de la recurrida y en su lugar, se ampare la demanda.
+III.- Sustanciada la impugnación, evacua el traslado conferido la parte demandada a fs.505 y ss., abogando por la confirmatoria de la atacada, con costas y costos; y para el caso de ingresar al análisis de fondo, se disponga el rechazo de la pretensión instaurada por la parte actora en todos sus términos.-
+IV.- Franqueada la alzada, se asume competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes y completado el estudio, se acuerda el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+I.- Que la Sala, por el número de voluntades requerido por la ley (Art.61 inc.1 LOT), habrá de confirmar la Sentencia recurrida, por los fundamentos que seguidamente se expresan.-
+II.- En el caso que se analiza, los actores -Sr. Tulio Cooper, Sra. Ana Etcheverry, por sí y en representación de sus hijos menores Federico, Francisco y María Fernanda - deducen acción por Daños y perjuicios con base en responsabilidad decenal, contra el Arquitecto Fernando Urrutia, reclamando daño material y moral.-
+Manifiestan que, el 24.1.1995 adquirieron por Compraventa al Sr.Julio César González, el inmueble Padrón Nº 1244 de San José de Carrasco, Departamento de Canelones, contando al momento de la enajenación con certificado único de B.P.S. necesario para el negocio traslativo de dominio, no obstante no haberse finalizado la obra.- Por entonces, la misma tenía un 40% de avance, no existiendo al momento de instaurarse la demanda el final de obra ante el B.P.S.- La vivienda estaba siendo construida por el Sr. Julio González en base al proyecto constructivo realizado y suscrito por el demandado.-
+Afirma que el plazo decenal no ha comenzado a correr en virtud de que, la obra fue enajenada sin el final de obra correspondiente.- Relata que el 15.11.2003, se produjo un derrumbe parcial de cielorraso en uno de los dormitorios de la vivienda.- El mismo amenaza reiteración de derrumbe.- Asevera que ello obedece al apartamiento en la construcción realizada, tanto del proyecto constructivo agregado al permiso de construcción aprobado, como a defectos constructivos de ejecución de obra, que revisten la condición de vicios ocultos, y hacen nacer la responsabilidad prevista en el art.1844 del Código Civil.-
+Consta en obrados que, el accionado contestó a fs.104 y ss.- Interpuso las excepciones de Falta de legitimación activa y Caducidad, ésta última en virtud de haber entregado la obra en octubre de 1988, siendo aceptada sin reserva por el comitente (Julio González).-
+III.- Manifestó la parte actora que, causa agravio la Sentencia atacada por cuanto hace lugar a la caducidad.-
+Manifiesta que el dispositivo fue dictado en franca violación de las resultancias probatorias, estimando que no surge probada la recepción de la obra por el comitente, ni cuáles fueron las condiciones y el avance que se pactaron para la entrega de la obra, ni tampoco el pago del saldo de honorarios profesionales; todas circunstancias liberatorias de responsabilidad para el demandado si fueren acreditadas en forma (fs.485 y 486).-
+Cuestiona la veracidad del testimonio de Julio González, quien declara que la entrega se realizó en octubre de 1988, única prueba de la entrega. Afirma que el Comitente, constructor y vendedor de la vivienda eran la misma persona (Julio González), que él mismo realizó la obra bajo la dirección del demandado (fs.486 Nral.9 a 489 literal d).-
+No comparte el criterio de la atacada en cuanto a que, la recepción de la obra por González extinga la responsabilidad de quien la construyó, pues alega que fue el propio González, bajo la dirección del Arquitecto Urrutia.-
+Invoca que la vivienda no estaba terminada en el año 1998, estimando que la recepción "tiene que tener lugar a la terminación completa de la obra"; destacando que tampoco la vivienda fue habitada por González entonces, sino utilizada como depósito. Señala asimismo que la construcción se realizó en dos etapas.
+Reproduce en parte lo relacionado en la demanda y en alegatos, exponiendo las razones por la que se debe hacer lugar a la demanda.-
+IV.- La Sala estima que los agravios formulados no son de recibo.-
+Como se refirió "ut supra", la pretensión se ha fundado en lo dispuesto por el art.1844 del Código Civil (fs.76).-
+El Arquitecto Urrutia -único accionado por la presunta responsabilidad derivada de defectos en la construcción de la finca de autos- opuso la caducidad de la responsabilidad decenal, alegando que al momento en que se produjo el desprendimiento parcial en cielorraso de un dormitorio (noviembre de 2003 según los dichos de la actora), el plazo de 10 años de la responsabilidad emergente del art.1844 C.Civil había vencido en exceso, puesto que la entrega de la obra (ejecutada por Julio González y su hermano) fue en octubre de 1988 (fs.104 y vto.).-
+La impugnante no comparte el criterio de la Sentencia respecto a la recepción de la obra, estimando que no puede considerarse probado que la misma se hubiere verificado en octubre de 1988.-
+Como expresa Sánchez Fontans (Cf. "El Contrato de Construcción" Tomo I, pág.299 y ss.): "La recepción no es una acto solemne; lo que verdaderamente importa es la manifestación de voluntad de aceptar la obra. Rigen al respecto los principios generales sobre las diversas formas de emisión del consentimiento".
+Señala el autor citado, como hecho que hace presumir la recepción tácita de la obra, que el comitente la reciba materialmente y pase a ocuparla, comportando dicha actitud la aceptación de los trabajos, a menos que se hubiere formulado reserva expresa.-
+"En principio, la recepción tiene lugar a la terminación completa de la obra...", no obstante puntualiza "Es evidente que si las partes convinieron que la obra se ejecutara y recibiera parcialmente debe estarse a lo estipulado; del mismo modo, si durante la ejecución de la obra se efectuara de común acuerdo una recepción parcial"
+De acuerdo a lo manifestado por el testigo Julio González a fs.284 y ss., él fue el comitente de la obra; la misma se construyó por su hermano Hugo González con su ayuda; existió por su parte recepción de la obra sin reserva, aún cuando faltaba el revestimiento de pisos e impermeabilización de losa (techo), en el mes de octubre de 1988, pasando a ocupar la finca con su esposa desde entonces y abonando los honorarios del Arquitecto.- No emerge de obrados que "simplemente se utilizó como galpón para guardar maquinas y herramientas de carpintero" -como pretende la recurrente- ni menos aún que exista reconocimiento de ello por el testigo aludido. Véase que a fs.285 refiere que comenzó a vivir en la casa y que "La usaba además porque tenía un tallercito de carpintería".-
+Dicho testimonio singular del comitente, que su vez fue uno de los constructores, no lo convierte en sospechoso, ni descalifica sus dichos. Tampoco existen contradicciones que disminuyan la credibilidad del testimonio. Por otra parte, de haberse entendido por la parte actora que el Sr.Julio González "coadyuvó en la producción de los vicios" (fs.490-491), debió accionarse contra él.-
+Tampoco el certificado del B.P.S. (obrante a fs.23-24) permite enervar la entrega efectiva en la fecha indicada por el demandado y corroborada por el comitente, Sr.Julio González.- Porque el hecho de que la obra no se hubiere finalizado, no impide la entrega definitiva y su aceptación, si medió convención de las partes en punto a la ejecución parcial, tal como viene de analizarse.-
+Por otra parte, refiere la recurrente a otra probanza que estima le resulta favorable y no fue analizada por la a-quo, aludiendo a la Cláusula Sexta de la escritura de compraventa: "Declaran los vendedores que con posterioridad al quince de agosto de mil novecientos noventa y cuatro no se han realizado obras en el inmueble..."; concluyendo que ello evidencia que a) "se realizaron obras en esa finca hasta la fecha que en la escritura se menciona" y b) "... mientras se hicieron obras en la construcción proyectada por el Arquitecto Urrutia, su dirección de obra y su responsabilidad permanecen vigentes".-
+La lectura completa de dicha cláusula incluye "declarando los compradores que conocen y aceptan la situación en que se encuentra el mismo", lo que permite inferir que refiere a la compra de "terreno, edificio y demás mejoras" (cláusula Primera), puntualmente a la existencia de las últimas sin regularización.-
+Pero lo importante es que, lo declarado en Cláusula Sexta no modifica el hecho trascendente de la recepción.-
+Verificada pues la entrega definitiva en la fecha indicada por el demandado, corresponde desestimar el recurso de apelación, habida cuenta que el Arquitecto Urrutia actuó como proyectista y director de obra, finalizando su labor en octubre de 1988.-
+El derecho a ejercer la acción de responsabilidad decenal constituye un derecho accesorio al edificio y en consecuencia, se trasmite a los sucesivos adquirentes. Es una aplicación del principio según el cual los derechos accesorios a un bien se transfieren al adquirente (art.1292 C.Civil).-
+No obstante, si bien se admite que la acción por responsabilidad decenal puede trasmitirse al adquirente ulterior, resulta claro que éste no tiene más derechos que su causante ni la responsabilidad se modifica por la transmisión.-
+La acción pertenece al comitente, y dados los términos de la demanda, ese sujeto fue González, por lo que su recepción determinó el comienzo del plazo de 10 años, no restituyéndose ninguno por la enajenación ulterior.-
+V.- La conducta procesal de las partes, no amerita especial condenación en el grado (art.688 C.Civil y art.261 C.G.P.).-
+Por los fundamentos expuestos y normas legales citadas, el Tribunal
+
+FALLA:
+Confírmase la Sentencia impugnada, desestimándose el recurso de apelación.-
+Sin especial condenación procesal en el grado.-
+Honorarios Fictos: $ 10.000.- a efectos de la vicésima a reponer.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen.-
