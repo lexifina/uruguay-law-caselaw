@@ -1,0 +1,45 @@
+# 187/2008 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2008-06-03
+- Ficha: 380-45/2005
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Amelia Milka NUÑEZ --- Ministro Tribunal Dr. Angel Manuel CAL SHABAN Ministro Tribunal Dr. Alberto Domingo REYES OEHNINGER Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Angel Manuel CAL SHABAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA ADMINISTRACION PUBLICA->FRAUDE Delito Continuado Descriptores
+- Resumen: La conducta desarrollada por los encausados según se probó plenamente con los medios que refiere la apelada, se ajusta a la figura del delito continuado de Fraude. Los encausados ponían en práctica la maniobra engañosa con las boletas de crédito de la dirección de vialidad y sin su concurso el delito no se hubiera podido ejecutar. Las maniobras se expendieron en el tiempo por un período de casi un año y en los últimos meses se perpetraban a diario
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+Para sentencia definitiva de segunda instancia, estos autos caratulados: "AA. BB. CC. DD. Un delito continuado de Fraude. I.U.E.: 380-45/2005", venidos a conocimiento del Tribunal, en mérito al recurso de apelación interpuesto por el Sr. Defensor Público, Dr. Julio Guastavino, contra la sentencia Nº 23 de 5/3/07, dictada por la Sra. Jueza Letrada de 1a. Instancia de Mercedes de 1º Turno, Dra. María Roybal, con intervención de la Sra. Fiscal Letrada Departamental de 1º Turno, Dra. Marisa Alza.
+RESULTANDO:
+1º) Aceptando y dando por reproducida la relación de antecedentes procesales de la apelada, pues se ajusta a las resultancias del proceso.
+Por la misma se condenó a todos los encausados como coautores de un delito continuado de Fraude: "...a la pena de 23 meses de prisión, inhabilitación especial por 3 años y multa de 100 UR con descuento de las medidas sustitutivas cumplidas y siendo de su cargo las obligaciones legales previstas en el lit. e) del art. 105 del C.P." (fs. 249 a 250 vta.).
+2º) Se alzó la Defensa, agraviada por el "monto de la pena" impuesta, ya que debió darse mayor incidencia a la confesión y personalidad de sus defendidos y en consecuencia, rebajarse al mínimo la pena de prisión y excluir la de inhabilitación. Y, además, porque no se concedió la "suspensión condicional de la ejecución de la pena", la que a su juicio procede porque la inhabilitación no obsta a la concesión del beneficio y porque no se justificó por la apelada, la negativa del beneficio en el marco del art. 126 del C.P. Con apoyo en doctrina y jurisprudencia, pide que se condene a sus defendidos a las penas mínimas de multa y de prisión y se le conceda el beneficio de la suspensión condicional de la pena (fs. 263 a 265).
+3º) El Ministerio Público, fundado en los art. 160, 64, 66, 84 y 86 del C.P. y 8 de la Ley 16.060, aboga por la confirmación de la apelada en todos sus términos (fs. 268 a 269 vta.).
+4º) Se franqueó el recurso. En esta Sede, citadas las partes, pasaron los autos a estudio y se dictó sentencia en legal forma (fs. 270 y ss., respectivamente).
+CONSIDERANDO:
+I) No obstante la existencia de agravios concretos, la Sala no está exenta de ingresar al conocimiento de los aspectos formales y materiales del proceso (art. 255 inc. 2º del C.P.P.).
+II) Formalmente, la causa se sustanció normalmente y en término razonable. En dicho marco, se otorgaron todas las garantías del debido proceso a las partes, en particular a la Defensa de los encausados.
+No obstante debe observarse, que no se cumplió con la Acordada Nº 252/65, que determina quienes son los profesionales que participaron en las audiencias.
+III) Sustancialmente, se coincide con las conclusiones de la apelada, por lo que se confirmará.
+a- Calificación Delictual. La conducta desarrollada por los encausados según se probó plenamente con los medios que refiere la apelada, se ajusta a la figura del delito continuado de Fraude, por lo que más allá de la inexistencia de agravios al respecto, corresponde su confirmación (art. 160, 61 Nº 3 y 58 del C.P.).
+b- Alteratorias. La "a quo" convocó correctamente, por ser las que efectivamente concurren al caso, las atenuantes de la buena conducta anterior comprensiva de la primariedad y analógicamente la confesión (art. 46 Nº 7 y 13 del C.P., respectivamente).
+c- Individualización de la Pena. No son de recibo los fundados agravios del Sr. Defensor al respecto, por lo que se confirmará la pena impuesta a los encausados. La misma, atendiendo a la calificación delictual, circunstancias de hecho y respectivas personalidades y peligrosidad de los agentes, es legal y adecuada al caso (art. 246 del C.P.P. y 160, 86 y 50 del C.P.).
+La pena de 23 meses de prisión con la que se reprocha sus conductas como coautores de un delito continuado de fraude, no admite abatimiento alguno. Los encausados ponían en práctica la maniobra engañosa con las boletas de crédito de la Dirección de Vialidad y sin su concurso, el delito no se hubiera podido ejecutar.
+La Ley 17.060, introdujo una fuerte severización de las penas en las figuras ya existentes en el Título IV del C.P., que trata de los Delitos contra la Administración Pública y creó tipos penales nuevos. En el mensaje del Poder Ejecutivo se indicó como uno de los propósitos principales de la ley, el de fortalecer la legislación penal en materia de delitos contra la Administración Pública y, el fortalecimiento pretendido, era a través de las penas. Como señala la Dra. M. Malet, en el área penal la reforma tuvo mayor alcance, puesto que llegó a normas como los art. 68 y 84 relativos a la pena en general del Libro I del Código (Cf. "La corrupción en la Administración Pública", ed. C. Alvarez, p. 45).
+Destaca la penalista en la obra citada, que: "El incremento no es solo cuantitativo y en una única clase de pena. Se produce también la acumulación de penas de naturaleza distinta...". Alude a vía de ejemplo a la Concusión, el Cohecho, el Fraude y la Conjunción del interés público y privado, en las que se suman las penas privativas de libertad e inhabilitación especial y multa.
+De modo que la pena de 23 meses de prisión y las 100 U.R. de multa impuestas en el caso que se juzga, hasta pueden resultar benévolas como retribución al quehacer delictivo de esos sujetos, cuyas maniobras se extendieron en el tiempo por un período de casi un año, y en los últimos meses -tal lo que confiesa Zalazar y resulta del cúmulo de boletas agregadas-, dichas maniobras se perpetraron a diario.
+Consecuentemente, tampoco procede el pedido de exclusión de la pena de inhabilitación por tres años. Asiste razón a los Magistrados que actuaron en grado anterior, en cuanto a que se trata de una pena principal acumulativa a la pena de prisión (art. 66 del C.P. y 8 de la Ley 16.060), por lo que no es de recibo la pretensión de la Defensa.
+d- Suspensión Condicional de la Ejecución de la Pena. También se rechazará el agravio sobre este punto.
+El beneficio no es aplicable a los encausados por vía preceptiva del art. 11 de la Ley 17.726. La preceptividad refiere a la imposición de penas de prisión, de modo que no es aplicable la norma cuando se imponen penas principales acumulativas de otra naturaleza, como en el caso. En ésto coincide la Defensa, que no reclama el beneficio por dicha vía.
+Pero tampoco es aplicable en la especie por vía del art. 126 del C.P., en tanto su numeral 1º, no abarca la pena de inhabilitación, al establecer que requiere que "se trate de penas de prisión o multa"; agregando además, que la pena de multa a la que se aplica la suspensión condicional es la que por defecto de cumplimiento deba transformarse en pena de prisión, que obviamente, no es el caso.
+Además, y finalmente, concluye la Sala, que en el caso de los encausados, no existen elementos que permitan pronosticar que los mismos, no habrán de cometer nuevos delitos en el futuro. Véase como indicio de personalidad de todos ellos, que habiendo sido beneficiados con la aplicación del instituto que reclaman antes de la comisión del delito que nos ocupa (fs. 227 a 234 y 239), igualmente recayeron en actividades delictivas.
+En consecuencia, valorando en el caso las pautas legales del art. 126 del C.P., no corresponde conceder el beneficio de la suspensión condicional de la ejecución de la pena, ya que la conducta de los encausados, no permite pronosticar que no volverán a recaer en el delito (art. 126 del C.P., Acordada 7632 de 27/11/98, 248 del C.P.P.; cf. Díaz Romeu, M., "Suspensión Condicional de la Pena", "Curso sobre el C.P.P.", p. 435; R. D. P., t. 15, c. 381 a 384, p. 603 a 605).
+Por los fundamentos expuestos, lo dispuesto en las normas citadas y en los artículos 160 y 86 del C.P. y 255 del C.P.P., EL TRIBUNAL,
+FALLA:
+CONFIRMANDO LA SENTENCIA APELADA RESPECTO A AA; BB, CC Y DD.
+OPORTUNAMENTE DEVUÉLVASE AL JUZGADO DE ORIGEN.
