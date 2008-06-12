@@ -1,0 +1,20 @@
+# 193/2008 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2008-06-12
+- Ficha: 169-91/2008
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PROCESAL PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. William CORUJO GUARDIA Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE QUEJA POR DENEGACIÓN DE APELACIÓN Descriptores
+- Resumen: Al no hacerse lugar a los recursos de reposición y apelación la defensa interpuso recurso de queja
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia No. 193/2008
+
+Montevideo, 12 de junio de 2008
+
+VISTA: Para resolución el recurso de queja por denegación de apelación interpuesto por el Señor Defensor de AA contra la resolución número 451 del 16 de noviembre de 2007 dictada por el Señor Juez Letrado de Primera Instancia de Las Piedras de Primer Turno.- RESULTANDO: 1.- Por la referida decisión no se hizo lugar a los recursos de reposición y apelación, en subsidio, contra la interlcutoria número 271 del 9 de agosto de 2007 (fs.12 a vto) del acordonado.- 2.- En tiempo y forma el Señor Defensor interpuso el recurso de queja aduciendo en síntesis: a) el punto de la legitimación fue abordado por el Señor Representante del Ministerio Público quien se inclinó por dejarlo de lado con la finalidad de brindar las máximas garantías a quien está siendo denunciado ; b) la Sede no considera la opinión del Señor Representante del Ministerio Público acerca de dos aspectos gravitantes: lo discutible de la cuestión de fondo y, otro, la voluntad expresa de otorgarle las mayores garantías al denunciado; c) en cuanto a su legitimidad, compareció en dos oportunidades y nada se manifestó al respecto; d) solicita que se acoja el presente recurso de queja ordenando el franqueo de la alzada.- 3.- A fs. 17 del expediente formado a estos efectos el Señor Juez produjo el informe donde en síntesis, expresa: a) no corresponde la alzada ya que el impugnante no es parte en el proceso, situación que no se configura en este caso; b) eleva el informe.- 4.- Recibidos los autos por el Tribunal se procedieron a formular observaciones formales (fs.18) las que, una vez subsanadas, se citó a las partes para resolución la que, previo pasaje a estudio, se acordó su dictado en legal forma. - CONSIDERANDO: 1.- Por unanimidad de los integrantes naturales el Colegiado admite los recursos de reposición y apelación, en subsidio, y en vía incidental, contra una interlocutoria en el presumario penal -excluyendo, por tanto, el efecto suspensivo-; trátase de una cuestión de previo y especial pronunciamiento, donde se discute si ha caducado o no el Derecho de la Administración a abrir las compuertas del fondo de la litis.- Verdadera condición de procedibilidad sin la cual no puede ejercerse válidamente la acción penal y contemplada dentro de la estructura del artículo 24 del Código del Proceso Penal, más allá de si se tata de una instancia o no.- La resolución 271 es una interlocutoria que nace como consecuencia de la denuncia de la Dirección General Impositiva contra AA, entre otros.- 2.- Es verdad que no existe una designación formal del Dr. XX como Defensor de AA no obstante es evidente que aquél se atribuye tal calidad y éste firma el escrito, ratificando la calidad invocada: es denunciado, tiene legitimación para recurrir en el presumario, se dictó una interlocutoria, por ende recurrible sin efecto suspensivo, transitando la vía incidental por lo que corresponde amparar el recurso de queja incoado. - 3.- Por los fundamentos expuestos el Tribunal RESUELVE: Hacer lugar al recurso de queja por denegación de apelación, debiendo sustanciarse los recursos impetrados.- Y, devuélvase al juzgado de origen.-
