@@ -1,0 +1,132 @@
+# 162/2008 DEFINITIVA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2008-06-27
+- Ficha: 175-2191/2003
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge RUIBAL PINO MINISTRO S.C. de J. Dr. Leslie Alberto VAN ROMPAEY SERVILLO MINISTRO S.C. de J. Dr. Daniel Iberico GUTIERREZ PROTO MINISTRO S.C. de J. Dr. Hipolito Nelson RODRIGUEZ CAORSI MINISTRO S.C. de J. Dr. Jorge Tomas LARRIEUX RODRIGUEZ MINISTRO S.C. de J. Dra. Martha Beatriz CHAO FERNANDEZ Secretario Letrado
+- Redactores: Nombre Cargo Dr. Jorge Tomas LARRIEUX RODRIGUEZ MINISTRO S.C. de J. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->ERROR EN LA VALORACION DE LA PRUEBA->CONSECUENCIAS DEL ERROR EN LA VALORACION DE LA PRU->CAUSAL DE CASACION (ART. 277.3 DEL C.G.P.) (VEASE RECURSO DE CASACION)->ABSURDO EVIDENTE DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->PRUEBA Descriptores
+- Resumen: La Suprema Corte de Justicia, por unanimidad de sus integrantes naturales, acoge el recurso de casación interpuesto y anula la decisión hostilizada amparando la demanda. En el accidente de tránsito que dio lugar a la presente causa, corresponde proceder a casar la decisión hostilizada y confirmar la sentencia de primera instancia, en cuanto atribuye al demandado el 70% de responsabilidad en el siniestro, en tanto en su recurso de apelación la demandada no cuestionó, concretamente, los porcentajes de incidencia causal atribuidos y la regla contenida en el art. 268 C.G.P. impide a esta Corporación imponer una condena más favorable a la actora que la establecida en el fallo de primera instancia. Le asiste razón a la recurrente cuando señaló que el Tribunal infringió las reglas legales de la sana crítica (arts. 140 y 141 C.G.P.) al no haber realizado una adecuada valoración de la prueba.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintisiete de junio de dos mil ocho
+
+VISTOS:
+
+Para sentencia estos autos caratulados: “BARBOZA ALMEIDA, BRUNO LEONARDO Y OTROS C/ SUCESORES DE BORIS ENRIQUE GONZÁLEZ DE LEÓN - DAÑOS Y PERJUICIOS - CASACIÓN”, Ficha 175-2191/2003.
+
+RESULTANDO:
+
+I) Por Sentencia Nº 25/2006 del Juzgado Letrado de Primera Instancia de Pando de Tercer Turno se falló: “Haciendo lugar a la excepción de falta de legitimación pasiva de los codemandados Waldemar y Rosarito González De León y en consecuencia, no haciendo lugar a la demanda en su contra y acogiendo parcialmente las pretensiones deducidas y, en su mérito: condenando a la demandada, sucesora de Boris Enrique González De León, Sra. Nélida De León, al pago del 70% de las sumas referidas en los Considerandos V) y VI) y a los sucesores de Jorge Barboza Araújo, al pago a los reconvinientes del 30% de las sumas referidas en los Considerandos V y VI) con reajustes e intereses de acuerdo al D.L. Nº 14.500, sin especial condenación” (fs. 327/338).
+
+Dicha decisión fue revo-cada por el Tribunal de Apelaciones en lo Civil de Segundo Turno, mediante Sentencia Nº 94/2007 (fs. 394/401), que desestimó, en su totalidad, la demanda y la reconvención, sin efectuar especial condenación procesal.
+
+II) Contra dicha sentencia se alzó la parte actora, interponiendo recurso de casación a fs. 405/417 vta., por considerar que vulnera lo dispuesto en los arts. 1.319 y 1.324 del Código Civil, así como lo establecido en los arts. 139, 140 y 141 del C.G.P.
+
+En síntesis, sostiene que la decisión de la Sala peca de incongruencia intrínseca, en tanto el silogismo judicial no concuerda en sus premisas mayor y menor con la conclusión, fundamen-talmente, en consideración a la prueba, limitándose a consignar en el fallo una serie de afirmaciones genéricas, sin respaldo analítico alguno, ni remisión concreta al material probatorio que, supuestamente, seleccionó y/o relevó.
+
+Consideran que en la fun-damentación de la sentencia se constatan evidentes confusiones, contradicciones e incoherencias en el desarrollo del razonamiento, por lo que se arriba a conclusiones que configuran un grosero error de valoración y de subsunción de los hechos dados por probados, en tanto son incompatibles con el material probatorio diligenciado, con las máximas de experiencia y con el curso normal de los acontecimientos, en clara violación a las pautas de valoración establecidas en los arts. 140 y 141 del C.G.P.
+
+El Tribunal desechó las declaraciones vertidas por el testigo presencial, Sr. Martínez, por considerarlas contradictorias, siendo que, tanto en sede penal como policial sus dichos coincidieron con el resto de la prueba diligenciada, incurriendo en error el ad quem al considerar las declaraciones del testigo en el parte policial, cuando no tienen el mismo rango y sólo hacen prueba en cuanto a la fecha y al hecho de haberse otorgado.
+
+La Sala se fundó en los indicios del parte de Policía Técnica, sin atender a la falsedad ideológica de dicho documento, tal como fuera acreditado extensamente en autos y que surge de la mera apreciación de la declaración de los policías intervinientes en el evento, habiéndosele otorgado mayor relevancia a la declaración del oficial a cargo del relevamiento, que fue el único que ratificó el contenido del parte del que fuera autor y exclusivo firmante, en tanto los otros oficiales que estuvieron en el lugar señalaron, claramente, como punto de colisión el que fuera señalado por el único testigo presencial y que no es el establecido en el parte de la Policía Técnica.
+
+La conclusión del Tribunal resulta ilegítima y completamente absurda, en la medida que dijo “...en ausencia de apoyatura técnica ... debe concluirse que no hay prueba concluyente de culpa de parte de ninguno de los partícipes, al no existir prueba suficiente sobre la ubicación concreta del choque en la calzada y la consiguiente invasión de la senda contraria no se ve configurada”, ignorando la declaración del testigo, restando importancia al cúmulo de contra-dicciones que surgen entre el parte y las demás pruebas, tratándose de un informe impreciso e insuficiente, donde es llamativo lo poco que ilustran las escasas fotografías tomadas en un choque de enorme magnitud en el que fallecieron cuatro personas.
+
+En definitiva, solicitan se anule el fallo impugnado por ser contrario a las normas de derecho consignadas y se haga lugar a la demanda en todos sus términos, desestimándose la reconvención.
+
+III) A fs. 420/425 vta. la parte demandada evacuó el traslado del recurso, abogando por su rechazo con imposición de costas y costos al recurrente.
+
+IV) Por Resolución Nº 219/2007 (fs. 426), el ad quem concedió el recurso de casación y dispuso la elevación de los autos para ante esta Corporación, donde fueron recibidos el 3 de agosto de 2007 (fs. 430).
+
+V) Previo pasaje a estudio, se acordó el dictado de sentencia en legal forma.
+
+RESULTANDO:
+
+I) La Suprema Corte de Justicia, por unanimidad de sus integrantes naturales, acogerá el recurso de casación interpuesto y en su mérito, anulará la decisión hostilizada amparando la demanda en los términos establecidos en el fallo de primera instancia.
+
+II) La impugnante adujo que el Tribunal actuante aplicó en forma errónea los arts. 1.319 y 1.324 del Código Civil en la subsunción de los hechos y su calificación jurídica, arribando a una conclusión desacertada, al establecer que no existió prueba concluyente de culpa de alguno de los partícipes, y que al no haber quedado demostrado fehacientemente el lugar concreto del choque en la calzada, no se pudo acreditar debidamente la consiguiente culpa por invasión de la senda contraria.
+
+Al respecto, no obstante involucra la recurrente la base misma del sustento jurídico de la responsabilidad extracontractual, se entiende que la determinación del denominado nexo causal vale decir, la calificación de si la situación fáctica relevada por los órganos de mérito tiene con el resultado dañoso la relación requerible para ser considerada jurídicamente como causa del daño en cuestión, es ciertamente “quaestio iuris”.
+
+Como ha sostenido esta Corporación, citando a Gamarra: “Para que exista responsabilidad civil se requiere un hecho ilícito del hombre que cause daño a otro. No hay, pues, responsabilidad sin nexo causal; éste es un puente entre el evento dañoso y su autor. La causa ha de estar ligada al efecto por una relación de necesidad, o sea, que debe determinar el efecto, y por ello se habla en doctrina de “conditio sine qua non” para explicar que sin la causa el efecto nunca habría podido producirse”. Señalando también que: “... la relación de causalidad es un puente entre el evento dañoso y su autor, este ligamen tiene la particularidad de que el primero es efecto o consecuencia del hecho del segundo, y éste es causa de aquél. Ahora bien, para que pueda hablarse de causa, la misma ha de estar ligada al efecto por una relación de necesidad, o sea, que debe determinar el efecto...” (Jorge Gamarra, Tratado de Derecho Civil Uruguayo, T. 19, págs. 311-312).
+
+“En efecto, si bien el establecimiento de la situación fáctica que se aduce como causa, origen o elemento productor del daño invocado por el accionante es una cuestión de hecho (ajena en principio al ámbito casatorio) es, en cambio ‘quaestio iuris’ la determinación del nexo causal, esto es, la calificación de si esa situación fáctica tiene con el resultado dañoso la relación requerible para ser considerada jurídicamente como causa del daño en cuestión. Y ello, porque para determinar jurídicamente la configuración del nexo causal no basta establecer la efectiva ocurrencia de determinados hechos sino que éstos deben examinarse conforme con las pautas legales correspondientes al daño que es consecuencia directa e inmediata del hecho y omisión imputable al demandado...”.
+
+De manera que la impugna-ción ensayada por el recurrente, con relación a la aplicación que hace la Sala del art. 1.324 del Código Civil, es “quaestio iuris”, pasible de ser revisada en casación (Sents. Nos. 323/97, 216/05).
+
+En el subexamine le asiste razón a la recurrente cuando señaló que el Tribunal infringió las reglas legales de la sana crítica (arts. 140 y 141 C.G.P.) al no haber realizado una adecuada valoración de la prueba.
+
+Efectivamente, se compar-ten las consideraciones formuladas por la Sra. Juez a quo, cuando expresó que: “... se tendrá por probado que el impacto entre los vehículos se produjo sobre la senda de circulación NS, a pocos centímetros del centro de la calzada, o sea que: el que invadió la senda contraria fue el automóvil Ford Verona” (fs. 327-338).
+
+En efecto, en cuanto a dicho punto y partiendo de la plataforma fáctica allegada a la causa, que no fue objeto de controversia, se tiene por probado que el día 21 de julio de 2001, en horas de la madrugada el testigo Martínez se desplazaba conduciendo una camioneta Toyota por Ruta 8, km. 40 de S a N a una velocidad de 115 a 120 km/h, cuando al entrar en una curva leve a la derecha y en repecho, fue rebasado por el Ford Verona que conducía a alta velocidad Boris González, maniobra que realizó invadiendo la senda contraria y aparejando que en forma inmediata a su adelantamiento, a una distancia que entraba dentro del alcance de las luces de la Toyota, impactara de frente con el WGol conducido por Barboza, que se desplazaba por la senda contraria, produciéndose el choque fatal que ocasionó el fallecimiento de, en total, cinco personas.
+
+Tales conclusiones, rela-tivas a la culpa del conductor del vehículo Ford Verona, por no ir en la senda que reglamentariamente le correspondía y rebasar al automóvil en una curva, como la incidencia de su conducta en la causación del accidente están adecuadamente fundadas en la prueba testimonial y documental, especialmente en las fotografías del acordonado de fs. 26 a 29 en donde se advierte, por los desperfectos en el lado izquierdo de ambos rodados, que el impacto fue de frente del lado de los conductores, resultando de las reglas de la experiencia y lo que normalmente ocurre como parámetro normativo, que a pesar del intento de González de evitar la fuerte colisión y retomar su carril girando hacia su derecha, su imprudencia y la alta velocidad a la que circulaba, provocó el accidente, deslizándose luego del impacto varios metros, hasta terminar en la banquina.
+
+Cabe al respecto recordar en cuanto a la aplicación del art. 609 del Digesto Municipal y art. 118 lit. b del Reglamento Nacional de Circulación Vial y más allá de que trate la hipótesis de adelantamiento de un vehículo en movimiento, lo cierto es que el conductor del Ford se abrió a su izquierda para rebasar la camioneta que conducía Martínez y, en tal maniobra, invadió la senda contraria, por tanto la imprudencia e impericia que se configuró en la maniobra de adelantamiento protagonizada por el demandado fluye sin hesitaciones como condición de causa exclusiva, adecuada y eficiente en la producción del siniestro.
+
+Y tal como lo señala Zavala de González: “... quien coloca una causa adecuada del daño responde a pesar de que aquélla se haya conectado con otros factores causales ajenos, si éstos eran igualmente adecuados y no anormales y extraordinarios..." (Resarcimiento de daños, vol. 4, Ed. Hammurabi, pág. 257) (cf. Sent. Nº 389/03).
+
+Expresando en el mismo sentido el Profesor Gamarra que: “... hay dos causas que concurren a producir un daño único; el ofensor, en la proporción del daño que fue consecuencia de su acto, responde como todo ofensor, esto es, queda obligado a repararlo; en cambio, en la parte que no lo causó su responsabilidad no nace, puesto que no es el autor de ese daño..." ("Tratado de Derecho Civil Uruguayo", T. 19, año 1991, pág. 335).
+
+Con relación a la maniobra de adelantamiento y al comportamiento debido por el conductor que la efectúa, ha dicho el autor que viene de citarse: “... se trata de una maniobra anormal, ya que necesariamente debe hacerse por la izquierda derogando la regla básica según la cual ‘los vehículos deben circular por la mitad derecha’... y peligrosa por las perturbaciones y riesgos del vehículo que es adelantado, el que circula en dirección opuesta, e incluso de los zagueros". Y más adelante agrega: "Para adelantar está permitido rebasar el eje medio de la calzada, cuando se trata de una vía de doble circulación, dentro de muy estrictas condiciones. En este caso, no sólo el vehículo que adelanta se desplaza hacia su izquierda, sino que además invade la mano contraria, por lo cual la doble irregularidad permitida queda sometida a severísimas exigencias: 1º) el lado izquierdo debe tener clara visibilidad; 2º) estar libre de tránsito; 3º) distancia que permita completar la maniobra sin molestia, ni riesgo para peatones y demás vehículos. Un adelantamiento de este tipo se hace a puro riesgo del que emprende la maniobra y la colisión con el que circula en dirección opuesta revela desatención, imprudencia o erróneo cálculo de la distancia. En cambio, nada puede reprocharse al que transita regularmente por su propia mano y viene en dirección opuesta" (Tratado..., T. 22, 1990, págs. 83 y 85).
+
+De lo que se concluye que fue la grave imprudencia y negligencia demostrada por el conductor del vehículo Ford Verona, el único que tuvo indudablemente incidencia causal en el accidente, al rebasar a una camioneta que por sus dimensiones ocupaba casi totalmente su senda de circulación, con un doble obstáculo para la visión, en curva y en repecho, encontrándose entonces súbitamente al invadir la senda contraria de frente con el WGol, resultando inútil cualquier maniobra para evitar la colisión.
+
+En suma, se tendrá por probado que el impacto entre los vehículos se produjo sobre la senda de circulación NS, a pocos centímetros del centro de la calzada a consecuencia del rebasamiento e invasión de la senda contraria que hizo el automóvil Ford Verona que conducía Boris González.
+
+En cuanto a la responsa-bilidad en el accidente, los agravios de la recurrente refieren a las conclusiones de la juez a quo relativas a la culpa del vehículo WGol, a quien atribuyó una incidencia del 30% en el suceso afirmando que circulaba a centímetros al centro de la calzada cuando debió hacerlo próximo al borde derecho de la misma; aun de tenerse por probado que así fuera, esto no tuvo incidencia causal en el evento dañoso que no habría ocurrido de haber actuado González con la debida negligencia, considerándolo responsable exclusivo, en tanto el daño sufrido por los ocupantes del otro vehículo está causalmente ligado de modo adecuado o eficiente a su comportamiento, como acontecimiento productor del evento acaecido según un criterio de regularidad o probabilidad; el accidente fatal en definitiva, es el resultado propio de la acción insensata del demandado.
+
+III) La recurrente se agravió asimismo respecto de la valoración de la prueba que realizó el Tribunal, y especialmente se fundó en la falsedad ideológica que le atribuyó a la pericia realizada, al surgir del material probatorio aportado que el contenido del informe de Policía Técnica fue valorado con reservas en ambas instancias, descartándose la opinión vertida respecto a las circunstancias y lugar donde se produjo el impacto, así como la declaración de Capitán Diego (fs. 202), autor del dictamen técnico, quien fue el único que persistió en sostener, sobre la base de presunciones, que el accidente se produjo por la senda en que circulaba el Ford Verona, en contradicción con las declaraciones de los policías Comisario Asnares (fs. 183), Sgto. Ferreira (fs. 212) y Laporte (fs. 215), que entendieron que el accidente se produjo en el carril del WGol.
+
+Al respecto cabe comenzar señalando que la prueba pericial está sujeta a la valoración del órgano de mérito, habiendo establecido el art. 184 del C.G.P. que si el oficio se aparta de los hechos establecidos en sus conclusiones debe explicitarse el motivo de su actitud, pero legalmente ninguno de tales elementos informativos lo obliga al Juez a la hora de juzgar, formando parte de su ámbito discrecional el efectuar el balance de toda la información a mano, de acuerdo con las reglas de la sana crítica y la racionalidad (Sent. Nº 46/04).
+
+En el caso a estudio, el Tribunal fundamentó que se apartó de las conclusiones del peritaje, desechándolo, al igual que hizo con la prueba testimonial, sosteniendo que: “... en ausencia de apoyatura técnica, en cuanto a los fundamentos del propio informe y en cuanto a una útil prueba pericial que analizará el evento, debe concluirse que no hay prueba concluyente de culpa...”.
+
+Resulta lógico que se apartara de las conclusiones del dictamen pericial, ante todas las deficiencias e imprecisiones que poseía que la parte actora denunció por falsedad ideológica en la audiencia de fs. 128, que también la juez a quo reconoció las reservas que el mismo le merecían, descartando inclusive la opinión vertida respecto a las circunstancias y lugar donde se produjo el impacto (fs. 330) por lo cual se justifica la valoración que el Tribunal realizó (fs. 398).
+
+La eficacia convictiva de la prueba pericial resultó débil y deficiente, careciendo de los datos básicos y habituales que los peritos indican en la representación gráfica que se debe hacer según versiones de los protagonistas e indicios recogidos en el lugar, si los hubiere. En este caso no se hace ninguna alusión a tal circunstancia, y básicamente los únicos elementos indiciarios relevados en el croquis están sobre la senda de circulación del Ford Verona, sin precisar si había huellas de frenada, derrame de aceite u otros restos del accidente tales como vidrios, rastros de pintura, partes de los vehículos, tierra, etc., que en las pericias bien hechas son detallados con toda precisión, señalándose además una zona de impacto poco creíble e incompatible a los desperfectos que lucen en los lados izquierdos de ambos coches.
+
+La prueba pericial resultó deficiente en sus conclusiones por carecer de los elementos objetivos relevados y además por resultar desmerecida por la prueba testimonial aportada en apoyo de la pretensión de la actora, esto es, a la declaración del testigo presencial Cap. Martínez, cuya eficacia persuasiva en la narración de los hechos no se ve desmerecida, en virtud de la apreciación que el Tribunal hace sobre las diferencias que resultan de las versiones del parte policial con el agregado penal de fs. 18.
+
+En suma, la argumentación desarrollada por la recurrente se reduce a analizar la incidencia de los hechos basados en la pericia y lo aportado por el único testigo, Martínez (a pesar que esa noche viajaba con su esposa y a quien no se le tomó declaración como correspondía por ser también testigo presencial) que acreditaría el lugar donde se produjo la colisión, lo cual resultaba suficiente para establecer la incidencia de la participación causal.
+
+Prueba testimonial que fue desechada por el Tribunal al considerar que existían “contradicciones” que ameritaban su rechazo, valoración que no se puede compartir al considerar idónea la declaración del testigo presencial, sin que pueda recaer causa de sospecha sobre su credibilidad o apreciación de los hechos. Se debió considerar la prueba testimonial de Martínez, que más allá de la variante sobre las luces rojas a la que alude el Tribunal, siempre fue coherente y preciso al sostener que la producción del evento dañoso se debió al rebasamiento e invasión de la senda contraria del Ford Verona.
+
+Al respecto, obsérvese que se descartó la declaración porque en el presumario declaró: “... el choque fue al alcance de las luces rojas” (fojas 3 del agregado penal), lo que aclaró en la audiencia cuando se le preguntó por sus dichos, precisando que: “... no entiendo por qué en el parte habla de luces rojas, yo dije dentro del alcance de las luces de mi coche” (fs. 284), insistiendo en mantener su declaración en cuanto a los acontecimientos y que vio las luces del WGol que venía de frente por su carril, en forma normal.
+
+Diferencias que el Tribu-nal tomó para descartar la veracidad de la declaración del único testigo presencial, ignorando lo irregular del procedimiento, al punto que el Sargento Ferreira a fs. 212 declaró que cuando leyó el parte sostuvo que decía “chocó de frente invadiendo la senda contraria”, y que cuando se le pidió que aclarara dónde figuraba eso fue contundente al decir: “El parte está mal, porque donde dice lo cruzó el vehículo, debía decir lo pasó al rebasarlo, indudablemente pasó la senda contraria”, quedando por demás acreditadas las anomalías prove-nientes del memorando policial (veáse declaración del Oficial sobre los problemas con computadoras, la posibilidad de que existieran dos partes, etc.).
+
+En efecto, ya desde el inicio el parte policial adolece de errores, que fueron acreditados en las declaraciones de los policías y confirmados por el Comisario de la 7ª Sección Judicial cuando afirmó que las primeras anotaciones se hacen en un libro de novedades manuscrito, que luego es pasado por el funcionario administrativo, fs. 183, surgiendo de ese pasaje los errores que se le imputan al testigo Martínez en su declaración.
+
+Es claro que el testigo no pudo haber querido referirse a un radio de tan corto alcance pues, de haberse producido allí el accidente y de acuerdo con la velocidad que él reconoce que desarrollaba al momento (fs. 284), le habría sido imposible frenar a tiempo para evitar involucrarse en el siniestro.
+
+Tampoco los testimonios a que, en defensa del parte policial, refiere el demandado pueden enervar la eficacia de los dichos de Martínez, en tanto no son presenciales del accidente y están afectados por obvias causales de sospecha (Rodríguez era la novia de González De León desde hacía diez años y La Cruz conocía a su familia “de toda una vida”, fs. 193 y 262).
+
+Y, como es sabido, la circunstancia de que la versión de la actora esté avalada por un testigo singular no impide, de no mediar otras razones contrarias que en el caso no surgen en el expediente, atribuirle plena eficacia convictiva, en tanto nuestro ordenamiento procesal eliminó todo vesti-gio de prueba tasada en materia testimonial, al no incluir limitación alguna que se vincule con el número de deponentes (cf. Código General del Proceso, obra colectiva dirigida por el Prof. Vescovi, T. 5, págs. 47/48).
+
+Consiguientemente, la única prueba eficaz favorece la posición sustentada por la actora.
+
+Se configura, pues, la infracción de derecho a las normas de valoración alegada por los recurrentes, al constatarse la necesidad de una única apreciación posible, compatible con las reglas de la lógica y la experiencia, opuesta a la realizada en la sentencia recurrida (cf. Morales Molina, Hernando: “Técnica de casación civil”, pág. 157; De la Rúa, “El recurso...”, pág. 366; Vescovi, “La casación Civil”, pág. 78 y, entre otras, Sentencia Nº 199/2004).
+
+IV) En definitiva, corresponde proceder a casar la decisión hostilizada y confirmar la sentencia de primera instancia, en cuanto atribuye al demandado el 70% de responsabilidad en el siniestro, en tanto en su recurso de apelación la demandada no cuestionó, concretamente, los porcentajes de incidencia causal atribuidos (fs. 348) y la regla contenida en el art. 268 C.G.P. impide a esta Corporación imponer una condena más favorable a la actora que la establecida en el fallo de primera instancia.
+
+Tampoco existió en la apelación de la parte demandada puntual crítica en relación a los montos de condena fijados a favor de la actora, limitándose a expresar que resultaban excesivos (fs. 348 v.), por lo que procede, legalmente, ratifi-carlos en el grado (art. 198 C.G.P.).
+
+Finalmente, corresponde precisar que, puesto que la demandada no interpuso recurso de casación y expresó no encontrar mérito para ello (fs. 425 v.), quedó firme la desestimación de la reconvención resuelta en segunda instancia.
+
+V) La conducta procesal de las partes no ha dado mérito a una especial condenación en gastos procesales, por lo que las costas y costos se abonarán en el orden causado (art. 279 del C.G.P. en la redacción dada por la Ley Nº 17.731).
+
+Por estos fundamentos, la Suprema Corte de Justicia, por unanimidad de sus miembros naturales,
+
+FALLA:
+
+HACIENDO LUGAR AL RECURSO DE CASACIÓN Y, EN SU MÉRITO, CASANDO LA SENTENCIA HOSTILIZADA, AMPARANDO LA DEMANDA EN LOS TÉRMINOS DE LA DECISIÓN DE PRIMERA INSTANCIA.
+
+SIN ESPECIAL CONDENACIÓN PROCESAL.
+
+PUBLÍQUESE Y OPORTUNAMENTE DEVUÉLVASE
