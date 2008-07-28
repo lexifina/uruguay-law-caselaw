@@ -1,0 +1,43 @@
+# 274/2008 INTERLOCUTORIA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2008-07-28
+- Ficha: 449-131/2008
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO EJECUTIVO->AUDIENCIA EN PROCESO EJECUTIVO->INCOMPARECENCIA->INCOMPARECENCIA DEL ACTOR DERECHO PROCESAL->PROCESO EJECUTIVO->TITULO EJECUTIVO->INSTRUMENTO PRIVADO SUSCRIPTO->POR REPRESENTANTE DERECHO PROCESAL->PROCESO ORDINARIO->AUDIENCIA PRELIMINAR Descriptores
+- Resumen: El actor no justifico su inasistencia a la audiencia preliminar tampoco es válido la comparecencia de su representante procesal. Se le dio por desistido de la acción. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia No 274 MINISTRO REDACTOR: Dr. Roberto Hugo Molinari Montevideo, 28 de julio de 2008.-
+Vistos:
+para sentencia interlocutoria de segunda instancia - dictada como decisión anticipada - estos autos caratulados "FASCIOLO BRESQUE, Ricardo Daniel c/ TUR ESTE S.R.L. y otros, créditos salariales, I.P.D.", (Ficha No. 449-131/2008) venidos a conocimiento de este Tribunal en virtud del recurso de apelación interpuesto contra la sentencia interlocutoria No. 1548/2007 de 11 de junio de 2007, dictada por la Sra. Juez Letrado de Primera Instancia de Treinta y Tres de 3er. Turno, Dra. Ana Reloba Pereira.
+Resultando:
+I ) que por la referida resolución se señaló nueva fecha para la realización de audiencia preliminar para el 4 de setiembre de 2007 a la hora 14 (fs.74).
+II) que contra este pronunciamiento recurre con reposición y apelación la parte codemandada Expreso Rio Branco S.A., Elsa Caubarrere por sí y en representación de Tur-Este SRL. agraviándose por entender que el actor no justificó su incomparecencia a la audiencia preliminar violándose lo dispuesto por el art. 340.1 CGP. por lo que la sentenciante debió aplicar lo dispuesto por el art. 340.2 CGP.
+Pide que se revoque la sentencia que recurre y se disponga el desestimiento del actor (fs. 75-79v. y 83-83v.).
+III) que, evacuado el traslado de los recursos interpuestos (fs. 88-91v.); la Sra. Juez "a quo" mantiene la resolución recurrida y franquea la alzada concediendo la apelación (fs. 95-100) y venidos los autos a conocimiento de este Tribunal el 17 de abril de 2008 (fs. 105), previo su pase en estudio, se acordó, dictar esta sentencia en forma de decisión anticipada (art. 200 C.G.P.).
+Considerando:
+I) que esta Sala, procederá a revocar la interlocutoria recurrida.
+II) que en primer lugar el actor no justificó en modo alguno los motivos que aduce le impidieron concurrir a la audiencia de marras, pues solamente se cuenta con sus expresiones.
+En segundo lugar, la necesidad de asistir a un empleo (como manifiesta el actor, estar trabajando en un aserradero en Maldonado desde hace dos semanas y temer ser despedido por pedir asistir a la audiencia) es un acto voluntario y no impuesto de modo inexorable, de modo que imposibilite en términos objetivos y absolutos una volición contraria. Como dice GAMARRA en la fuerza mayor hay imposibilidad objetiva y absoluta. Absoluta porque la mera dificultad no exonera, porque el impedimento puede vencerse, y ello significa que no hay imposibilidad. El deudor debe emplear un esfuerzo superior al normal, un esfuerzo excepcional, si se quiere, para poder cumplir, pero puede hacerlo. Sólo hay imposibilidad cuando el deudor se enfrenta a un obstáculo que la fuerza humana no es capaz de superar. Y objetiva, en tanto la prestación no sólo es imposible para el deudor, sino también para cualquier otra persona (ampliamente, Trat., t. 17, 1976, p. 139-143).
+Es de resaltar que sublite el actor manifestó mero temor y no un hecho concreto: negativa de la empresa empleadora de concurrir a la audiencia preliminar. De seguir el criterio del accionante habría que haber esperado un tiempo considerable de trabajo - que no especifica - en su nuevo empleo para que planteara - sin temor - a su empleador la necesidad de concurrir a la audiencia de marras, lo que tampoco le aseguraba que se accediera a su solicitud por su patrono, todo lo que no tiene sentido.
+Tampoco asiste razón al actor en cuanto sostiene que en tanto sigue vigente el art. 9 del DecLey No. 14.188 de 5 de abril de 1974, su representante procesal tiene la investidura suficiente para comparecer a la audiencia preliminar dispuesta.
+Si bien el Cuerpo en reiterados pronunciamientos ha dicho que a su criterio sigue vigente la mentada disposición, asimismo ha señalado que dicha circunstancia no tiene incidencia respecto de la solución prevista en el art. 340.1 CGP.
+Una cosa es entender la forma de perfeccionarse la representación procesal del trabajador y su alcance y muy otra, es quién debe comparecer en la audiencia preliminar.
+El art. 340.1 inciso 1 -disposición que es la que nos interesa en tanto aplicable al trabajador, persona física-, reza: "Las partes deberán comparecer a la audiencia en forma personal, salvo motivo fundado, a juicío del tribunal, que justificara la comparecencia por representante".
+Obsérvese que dicha norma distingue claramente entre ''las partes" y el "representante"; señala que "las partes" deberán comparecer en forma ersonal y salvo motivo fundado se habilita la comparecencia por "representante" .
+La doctrina procesalista se ha exteriorizado abundantemente al tratar el alcance conceptual de partes" que no es del caso aquí exponer. Baste consignar con VARELA-MENDEZ que "partes son los sujetos expresamen te (mediante asunción o pretensión) en los intereses específicos del objeto, a quienes se atribuye la acción, la gestión y el poder de excepción. En otros términos: partes son el actor, demandado y tercerista. Actor el que se pretende titular del perjuicio en la insatisfacción; demandado el que se imputa como posible titular de la satisfacción injusta; tercerista el que pretende coadyuvar con el actor o con el demandado, o quien se opone de modo excluyente a aquéllos". Y más adelante señala que "la parte sustancial o material es el sujeto directamente implicado en los intereses específicos del objeto: el preten dido deudor y el pretendido acreedor; el pretendido propietario actor en la reivindicación; etc. Parte en sentido formal es el sujeto autorizado para ocupar el lugar del titular y ejercitar el correspondiente cupo funcional que la ley asigna a la parte material: el mandatario procesal, los padres que actúan en juicio por sus hijos, el curador, etc." . El art. 31 CGP. se limita a referir que son partes en el proceso el demandante, el demandado y los terceros en los casos previstos en el Código. Y también el art. 36. 1 CGP. señala que por la parte puede actuar un "representante"'', sea establecido por la ley o por poder otorgado al efecto, constituyendo la parte formal en el proceso de que se trate (ampliamente, Curso sobre CGP., IUDP., FCU. 1989, t. 1, p. 57 y ss.).
+Vale decir entonces, que cuando el art. 340.1 inc. 1 CGP. reza que "las partes'' deberán comparecer personalmente, establece preceptivamente la adopción de una específica conducta, que la parte en sentido material se presente ante el juez en la audiencia preliminar, so pena de aplicársela la solución del art. 340.2 CGP. Es posible que la "parte en sentido material" no comparezca personalmente y si lo haga un representante suyo, pero para ello, corresponde que se hubiere requerido previamente la anuencia del juez, quien así se expedirá sopesando el fundamento justificatorio de tal solución.
+Consecuentemente, aún cuando se entendiera vigente el art. . 9 del Dec-Ley No. 14.188, por la previsión de los arts. 340.1 inc. 1 y 340.2 CGP., la simple comparecencia del representante procesal sin coetánea conducta similar de la "parte actora", que no fuere justificada, conduce al desistimiento de la pretensión.
+Y lo mismo cabe expresar en cuanto a la representación judicial establecida por el art. 44 CGP.
+
+No media mérito para particular condena procesal en el grado.
+Es por lo expuesto y atento a los arts. 197, 1981 254 y 257 CGP., que el Tribunal,
+RESUELVE:
+Revócase la sentencia interlocutoria apelada y en su lugar téngase por no justificada la inasistencia del actor a la audiencia preliminar señalada en autos y por desestido de su pretensión.
+Sin condena procesal y devuélvase.
