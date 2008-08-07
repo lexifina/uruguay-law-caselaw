@@ -1,0 +1,42 @@
+# 299/2008 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2008-08-07
+- Ficha: 74-119/2003
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Gloria Estela GOMEZ FRANCO Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO DIRECTO DERECHO LABORAL->CARACTERES->CESE DE LA RELACION LABORAL DERECHO LABORAL->PROCESO CONCURSAL->PRIVILEGIOS DE LOS CREDITOS LABORALES DERECHO PROCESAL->PROCESO EJECUTIVO CAMBIARIO->OPOSICION DE EXCEPCIONES->EXCEPCIONES->FALTA DE LEGITIMACION->LEGITIMACION PASIVA DERECHO PROCESAL->PROCESO DE REGULACION DE HONORARIOS->PROCEDIMIENTO->CITACION EN GARANTIA Descriptores
+- Resumen: La citación en garantía es una verdadera demanda. No se hizo lugar a la falta de legitimación pasiva de los demandados y se declaro la falta de legitimación pasiva de la S.A. citada en garantía. Se condeno en créditos laborales, despido. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia No 299 MINISTRO REDACTOR: Dr. Roberto Hugo Molinari Montevideo, 7 de agosto de 2008.-
+Vistos:
+para sentencia definitiva de segunda instancia - dictada como decisión anticipada- estos autos caratulados "FONSECA, Rolando c/CORBO, Ana Laura y otros, créditos salariales, I.D.P., daños y perjuicios", (Ficha No. 74-119/2003) venidos a conocimiento de este Tribunal en virtud del recurso de apelación interpuesto contra la sentencia No. 54/2007 de 18 de setiembre de 2007 dictada por la Sra. Juez Letrado de Primera Instancia de Trabajo de 5to. Turno, Dra. Mary Cuello de Wilson.
+Resultando:
+I ) que por la referida sentencia - a cuya relación de antecedentes procesales cabe remitirse por ser exactos - no se hizo lugar a la excepción de falta de legitimación pasiva alegada por los demandados y se declaró la falta de legitimación pasiva de Bacar S.A. y se hizo lugar a la demanda condenándose a los demandados a pagar los rubros reclamados los que se liquidarán por el procedimiento previsto en el art. 378 CGP. con las pautas dadas en el Considerando V, reajuste, intereses, más el 25% por daños y perjuicios preceptivos sobre rubros de naturaleza salarial, sin especial condenación (fs. 272-281).
+II) que contra este pronunciamiento apela la parte demandada agraviándose, en síntesis, por entender que por inadecuada valoración de la prueba de autos se arribó a desajustada decisión en torno a su relación con el actor en tanto equivocadamente se entendió que existió una relación laboral cuando la misma se desarrolló con Bacar S.A. como patrones del accionante.
+Señala los elementos que a su entender denotan que existió una relación de dependencia de los demandados y del actor con Bacar S.A. y protesta porque no se aplicó el principio de primacía de la realidad para calificar la situación a resolver lo que hubiera conllevado a considerar a Bacar S.A. como empleador del actor.
+Agregan que surge probado que no son una empresa y que sólo fueron empleados de Bacar S.A.
+Pide que se revoque la sentencia y se condene a la citada en garantía Bacar S.A. por ser la empleadora real del actor (fs. 282-285).
+III) que, evacuado por Bacar S.A. el traslado del recurso interpuesto (fs. 291-295 v.), la Sra. Juez "a quo" franquea la alzada concediéndolo (fs. 296) y venidos a conocimiento de este Tribunal el 22 de febrero de 2008 (fs. 301), previo su pase en estudio, se acordó, dictar esta sentencia en forma de decisión anticipada (art. 200 C.G.P.).
+Considerando:
+I) que esta Sala, por unanimidad de sus miembros naturales procederá a emitir un pronunciamiento confirmatorio del recurrido en cuanto los agravios deducidos no son de recibo desde que la decisión impugnada no hace otra cosa que arribar a una conclusión en función de la valoración que en torno a la resultancia probatoria obrante le es dable efectuar y que a ello congruentemente le conduce y la parte demandada apelante no ha contribuido por su lado a desmerecer.
+En tal sentido, se comparten las apreciaciones formuladas en oportunidad de evacuarse el traslado de la apelación por parte de Bacar S.A. (fs. 291-295v.).
+Medularmente se discute quien fue el empleador del actor, en tanto la parte por él demandada - Srs. Grecco y Corbo - controvierten esta calidad atribuída por el accionante afirmando que la misma era atribuíble a Bacar S.A. a la que citan en garantía (contestación, fs. 50-55), postura que es ratificada en su apelación con la diferencia que en la misma piden que se condene a la citada en garantía como real empleador del actor.
+Es de destacar que la parte demandada incurre en error al citar en garantía a quien entiende fue el real empleador del actor sosteniendo coetáneamente que carece de legitimación sustancial en tanto el instituto manejado por la accionada implica lo contrario en el citante, o sea que posee legitimación ad caussam pues la citación en garantía es una verdadera demanda del citante frente al citado e implica que existió o existe entre ambos una relación sustancial que posibilita una acción de regreso del citante hacia el citado que sólo es posible que prospere si el citante - en este caso los Srs. Grecco y Corbo - fueran condenados frente al actor.
+O en otros términos: es incompatible sostener la falta de legitimación ad causam por los demandados frente al actor y al mismo tiempo citar en garantía a un tercero, porque de triunfar la postura de los demandados y declararse su falta de legitimación sustancial en el pleito deviene procesalmente imposible que sea condenado el citado en garantía por los demandados porque para ello es necesario que la parte demandada sea condenada frente al actor y en virtud de la relación sustancial existente entre los demandados y el citado en garantía se viabilice la demanda de aquellos frente a estos y para ser condenado o absuelto es necesario tener legitimación sustancial en la causa porque esta es un presupuesto material de la sentencia a dictarse que debe analizarse previamente a la razón o sin razón de la demanda, o sea antes de considerar o estudiar el fondo del asunto. Tan así es que de declararse la falta de legitimación ad caussam de los demandados en un pleito el actor podrá nuevamente iniciar la misma acción con identico contenido objetivo pero dirigiendo la misma hacia otras u otra persona, pues el juzgador no consideró al declarar la falta de legitimación sustancial el fondo del asunto.
+Por otra parte, en la contestación de la demanda por los demandados no existió una verdadera demanda de estos contra el citado en garantía, no se invoca una relación sustancial que habilite al regreso de lo que los demandados pagaren al actor y ni siquiera se pide la condena del citado en garantía.
+En cuanto al fondo del asunto entiene este Tribunal que la acción fue bien dirirgida por el actor hacia quienes fueron sus empleadores.
+El actor en su demanda expresó claramente que trabajó para los Srs. Corbo y Grecco de quienes recibía órdenes y de quienes recibía el salario (demanda, fs. 27v.-28) y agregó un conjunto de documentos emitidos por los demandados atinentes al cumplimiento salarial de la relación laboral invocada con los mismos (fs. 5-26).
+En rigor los demandados enfatizaron en la contestación de la demanda su falta de legitimación sustancial, pero en la parte relativa a la contestación de la demanda (fs. 52) no controvierten lss precedentes afirmaciones del actor no explicando porque le emitían recibos de pago de salarios diciendo al respecto que Bacar S.A. le pagaba el salario al actor a través de ellos (fs. 52), lo que en manera alguna probaron.
+La postura del actor resultó eficazmente respaldada por las declaraciones testimoniales de Rivero (fs. 224-228) que fuera compañero de trabajo del actor y de Laborde (fs. 232-234) quien administró la empresa de los demandados.
+En definitiva, el Cuerpo considera que los agravios de los demandados no son de recibo.
+No media mérito para condena procesal.
+Es por lo expuesto y atento a lo dispuesto por los arts. 56, 197, 198, 200, 254, 261 y 344 CGP., que el Tribunal,
+FALLA:
+Confírmase la sentencia apelada.
+Sin especial condena procesal. Y devuélvase.
