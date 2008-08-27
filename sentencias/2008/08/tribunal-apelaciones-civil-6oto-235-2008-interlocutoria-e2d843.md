@@ -1,0 +1,62 @@
+# 235/2008 INTERLOCUTORIA - Tribunal Apelaciones Civil 6ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 6ºTº
+- Fecha: 2008-08-27
+- Ficha: 2-26289/2007
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dra. Selva Anabella KLETT FERNANDEZ Ministro Tribunal Dra. Elena MARTINEZ ROSSO Ministro Tribunal Dr. Felipe Javier HOUNIE SANCHEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Selva Anabella KLETT FERNANDEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE REPOSICION->PROCEDENCIA DEL RECURSO DE REPOSICION DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE CASACION->ADMISIBILIDAD DEL RECURSO DE CASACIÓN Descriptores
+- Resumen: Por decisión anticipada se desestimará el recurso de reposición interpuesto. Entiende la Sala que respecto de las sentencias interlocutorias con fuerza de definitivas dictadas en segundo grado de conocimiento no procede el recurso de reposición, por cuanto, en dicho caso, el remedio específico lo constituye el recurso de casación. A juicio del Tribunal, debe adoptarse una solución sistemática que contemple los principios de legalidad, especificidad y proporcionalidad de los medios impugnativos. Respecto de la sentencia interlocutoria de segunda instancia de autos, que confirmó la decisión de primer grado desestimatoria de la excepción de incompetencia, el recurso de reposición interpuesto por los actores resulta inadmisible.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 235/2008.
+TRIBUNAL DE APELACIONES EN LO CIVIL DE SEXTO TURNO.
+MINISTRA REDACTORA: DRA. SELVA KLETT.
+MINISTROS FIRMANTES: DRES. S. KLETT, F. HOUNIE, E. MARTíNEZ.
+
+Montevideo, 27 de agosto de 2008.
+
+VISTOS:
+En segunda instancia y para resolución estos autos caratulados: "Mazza, Alvaro y otros c/ Nuevo Banco Comercial y otro. Daños y perjuicios", IUE: 2-26289/2007, venidos a conocimiento de esta Sala en virtud del recurso de reposición interpuesto por la parte actora contra la sentencia Nº 198/2008 dictada por esta Sala a fs. 344-350.
+
+RESULTANDO:
+1) Emerge de la presente pieza que la Sede a quo acogió la excepción de incompetencia y que, en su mérito, declinó competencia ante la Justicia Laboral, decisión que los actores apelaron y que esta Sala confirmó, con costas y costos de cargo de los apelantes.
+
+2) Efectuado el estudio de precepto en el Acuerdo, se dispuso emitir el presente dispositivo, al amparo de lo preceptuado en el art. 200.1 del C.G.P.
+
+CONSIDERANDO:
+I) La Sala, por unanimidad, reiterando su jurisprudencia en casos semejantes (sent. Nº 113/2008, entre otras), desestimará el recurso de reposición interpuesto.
+
+II) Rige, en la especie, lo preceptuado por el art. 258 del C.G.P., que parece referir, naturalmente, a la sentencia definitiva, respecto de la cual no previó la posibilidad de interponer el recurso de reposición que no se menciona en el texto, de conformidad con lo dispuesto por el art. 245 del C.G.P.
+
+III) En efecto, reza la norma en análisis: "Contra lo resuelto en apelación, solo se darán los recursos de aclaración, ampliación, casación y revisión, en los casos y por los motivos establecidos en este Código".
+La cuestión que plantea el presente caso es si resulta procedente el recurso de reposición respecto de las sentencias interlocutorias y si debe adoptarse una solución uniforme respecto de todos los supuestos.
+La duda podría suscitarse en lo concerniente a las sentencias interlocutorias, dada la expresión genérica del art. 245 y la omisión de toda referencia a este tipo de providencias en el art. 258.
+Entiende la Sala que respecto de las sentencias interlocutorias con fuerza de definitivas dictadas en segundo grado de conocimiento (esto es, cuando el Tribunal confirma o revoca la impugnada) no procede el recurso de reposición, por cuanto, en dicho caso, el remedio específico lo constituye el recurso de casación (art. 268 del C.G.P.).
+A juicio del Tribunal, debe adoptarse una solución sistemática que contemple los principios de legalidad, especificidad y proporcionalidad de los medios impugnativos, tal como esta redactora ha sostenido en: "Algunos temas de interés en el área de los medios impugnativos", Rev. U. Der. Proc. 2/2005, ps. 367 y sgtes., en especial, ps. 370-372 y 392-394).
+En tal sentido, entiende la Sala que únicamente respecto de las cuestiones resueltas ex novo por el órgano de segunda instancia, ya sea mediante el dictado de una sentencia interlocutoria simple o de una sentencia interlocutoria con fuerza de definitiva, corresponde el recurso de reposición, dada la generalidad de las previsiones de los arts. 245 y 254 num. 5 del C.G.P.).
+Tal podría ser el caso de la resolución concerniente a la recepción o denegación de un medio de prueba, a la admisión o rechazo de un hecho nuevo acaecido en el segundo grado, al dictado de una medida cautelar en el grado.
+Como se desprende del análisis de los ejemplos indicados, las hipótesis de admisión del recurso de reposición son excepcionales y se configuran siempre y cuando la decisión no obedezca al conocimiento de segundo grado. Debe tratarse de una cuestión resuelta ex novo en la segunda instancia, respecto de la cual el único órgano interviniente y decisor sea el de alzada.
+Es evidente, entonces, que respecto de la sentencia interlocutoria de segunda instancia de autos, que confirmó la decisión de primer grado desestimatoria de la excepción de incompetencia, el recurso de reposición interpuesto por los actores resulta inadmisible.
+
+POR ESTOS FUNDAMENTOS,
+EL TRIBUNAL,
+RESUELVE:
+Al recurso de reposición presentado, no ha lugar por resultar inadmisible.
+Oportunamente, devuélvase a la Sede de origen.
+
+Dra. Selva Klett
+Ministra
+
+Dr. Felipe Hounie
+Ministro
+
+Dra. Elena Martínez
+Ministra
+
+Dra. Elena Celi de Liard
+Secretaria Letrada
