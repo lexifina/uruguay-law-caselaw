@@ -1,0 +1,50 @@
+# 2.827/2008 INTERLOCUTORIA - Suprema Corte de Justicia - RECURSO DE CASACIÓN
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2008-10-06
+- Ficha: 60-44/2007
+- Procedimiento: RECURSO DE CASACIÓN
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Jorge RUIBAL PINO Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE REPOSICION Descriptores
+- Resumen: LA SUPREMA CORTE DE JUSTICIA HIZO LUGAR AL RECURSO DE REPOSICION INTERPUESTO, AL ENTENDER QUE SE PADECIO ERROR EN LA ACTUACION REFERIDA. PERO EN LO QUE DICE RELACION CON LA INTERLOCUTORIA QUE SE PRETENDE CASAR, CARECE DE FUERZA DE DEFINITIVA Y POR LO TANTO, NO ES REVISABLE EN SEDE CASATORIA.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, seis de octubre del dos mil ocho.
+
+VISTOS:
+
+Estos autos caratulados: AA - SUCESION - (FA. 2-40868/2004) - CASACION - Ficha: 60-44/2007.
+
+RESULTANDO:
+
+I.- Por Sentencia No. 2016 dictada el 27 de junio de 2008 la Suprema Corte de Justicia falló declarando inadmisible el recurso de casación interpuesto, con costas (fs. 307/308), decisión que fuera notificada a la promotora el 7 de agosto de 2008, según actuación luciente a fs. 311.
+El 13/8/2008 el representante de la accionante interpone recurso de reposición respecto de la Sentencia dictada, señalando en síntesis:
+- La providencia No. 957/2007 del Juzgado de Familia de Décimo Noveno Turno acogió la pretensión de la actora de que se librara orden de pago, que tiene su fundamento en el art. 1380 del C.C. por el cual, y en lo que respecta a los créditos, la partición no tiene efecto, puesto que todos ellos son divididos anticipadamente por la Ley. Por lo que la sentencia interlocutoria de segunda instancia No. 318, revocatoria de la anterior, centró la cuestión en la situación de indivisión en que quedan los coherederos con respecto a la propiedad de los bienes que integran el acervo a la apertura legal de la sucesión, y mirada la situación planteada desde ese punto de vista concluye que la única forma posible de salir de la indivisión es la partición, siendo su error ignorar la exigencia del art. 1380 que deja fuera de los principios generales de la partición, y resolver la situación recurriendo a los principios generales que rigen la indivisión hereditaria.
+- La sentencia que se pretende casar, impide en forma definitiva que la actora pueda dividir los créditos (dineros depositados en las cuentas bancarias) en una etapa anterior a la partición, lo que significa que se prive de poder ejercer un derecho. Por lo que en tanto la interpretación de la norma procesal tiene como premisa que el fin del proceso es la efectividad de los derechos sustanciales (art. 14 C.G.P.) en este caso, la providencia de segunda instancia definitivamente impide que entre en el goce de la parte del crédito que le corresponde a la actora, lo que permite afirmar que en la vía procesal utilizada para hacer valer el derecho, la interlocutoria que lo impide tiene estado de definitiva, ya que la misma hace cosa juzgada y no puede ser replanteada en otra oportunidad del proceso sucesorio.
+- En el caso la detención del proceso debió realizarse porque el incidente recae justamente sobre los bienes que integrarán el acervo sucesorio a partir. Si se le reconociera el derecho que le confiere la Ley y cuyo reconocimiento reclama la decisión sobre el punto es fundamental para determinar si en el inventario de los bienes a partir se incluyen o no los créditos que pueden y deben, frente a tal pedido, ser divididos antes y fuera de la partición quedando excluidos de ésta. Así, la partición judicial que según la contraparte ya había comenzado, no podría en realidad comenzar sin antes determinar si en el inventario se incluyen o no, los citados créditos. Por eso, en gran medida la cuestión que se discute tiene que ver con la integración del inventario a fin de decidir si determinados bienes (los depósitos bancarios) integran o no la masa partible.
+- La sentencia que resuelva cada uno de estos incidentes, cuando la diferencia versa sobre el derecho de fondo, causa estado y pasa en autoridad de cosa juzgada, no pudiéndose volver a discutir sobre la procedencia o no del derecho controvertido en otra oportunidad procesal posterior, y queda firme la posición sustentada en la interlocutoria que resuelve el incidente.
+- El efecto preclusivo sobre la discusión del punto, que posee la sentencia interlocutoria de segunda instancia que resuelve el incidente es, precisamente, lo que confiere a esa sentencia la fuerza de definitiva (art. 215 acápite y nal. 1) del C.G.P.), sin que la misma sea alcanzada por el art. 216 ya que ésta es de las sentencias que ponen fin al proceso controversial, cuyo contenido está dado por el punto discutido en el incidente. Naturalmente que el proceso sucesorio va a continuar, pero el derecho reconocido o cercenado por la interlocutoria de segundo grado que resuelve el incidente ha adquirido el carácter de inmodificable. Sobre ese punto no va a recaer una sentencia definitiva ni va a poder ser modificado el contenido de la recurrida al dictarse definitiva, porque no la habrá.
+- En consecuencia, solicita que por contrario imperio se reponga la recurrida, admitiendo el recurso de casación contra la sentencia del tribunal de segunda instancia (fs. 318).
+Por Interlocutoria No. 2490 de 8.IX.2008 la Corporación no hizo lugar al recurso de reposición interpuesto por extemporáneo (fs. 322/322 vta.).
+A fs. 330/330 vta. el representante de la parte actora interpuso recurso de reposición contra la Interlocutoria No. 2490 del 8.IX.2008.
+
+CONSIDERANDO:
+
+I.- La Suprema Corte de Justicia hará lugar al recurso de reposición interpuesto a fs. 330/330 vta., contra la Interlocutoria No. 2490/2008 al haberse padecido error en la actuación agregada en autos a fs. 311 donde dice 7 agosto habiendo sido notificada la parte el día 8 de agosto del año en curso -ver cedulón agregado a fs. 327-.
+En lo que dice relación con el recurso de reposición interpuesto a fs. 313/318 la Suprema Corte de Justicia desestimará el recurso interpuesto, manteniéndose firme la Interlocutoria No. 2016/08 en la medida que la sentencia recurrida no integra el elenco de las interlocutorias con fuerza de definitivas como lo requiere el art. 268 del C.G.P., impidiendo que prospere el recurso interpuesto.
+En este sentido la Corporación ha señalado en Sentencia No. 795/95 que: "El Maestro COUTURE define la sentencia definitiva como "...aquélla que recae normalmente sobre el mérito de la causa y mediante la cual se pone fin a la instancia y la interlocutoria con fuerza de definitiva como "...aquélla que, pronunciándose sobre un artículo o incidente, y en particular sobre las excepciones mixtas de cosa juzgada y transacción, pone fin al juicio, haciendo imposible su continuación" ("Vocabulario Jurídico", págs. 540 y 542; "Fundamentos...", págs. 301-302)".
+Estas últimas, son, como enseña VESCOVI, "...aquellas sentencias que si bien no son definitivas, por no darse al final del procedimiento ni resolver sobre lo principal, de cualquier manera hacen imposible la continuación del proceso" (Derecho Procesal Civil, T. 6, pág. 189) (citado en Sentencia No. 1227/04).
+Coincidentemente, la Corporación en Sentencia No. 243/94 expresó, respecto de las sentencias interlocutorias con fuerza de definitivas, que si bien el nuevo ordenamiento procesal no define su concepto, cabe entender que "... el C.G.P. refiere en principio a este tipo ?de sentencias en artículos tales como el 252.1? (?...que pongan fin al proceso y hagan imposible su continuación?) o el 281 (?...interlocutorias firmes que pongan fin al proceso...?), recepcionando así el criterio establecido en ?la legislación procesal anterior y en la doctrina precedente? (v. Couture, ?Vocabulario Jurídico?, 1960, pág. 554) (Cf. entre otras sentencias de la Corporación 368/85, 71/85, I-136/90 y 84/93)" (citadas en Sentencias Nos. 795/95, 273/04 y 1028/05).
+II.- En el subexamine, la sentencia interlocutoria de segunda instancia No. 318/2007 revocó la providencia recurrida que dispuso se librara la orden de pago solicitada por la Sra. BB sobre 2/3 de la cuenta de la causante en el Banco de la República Oriental del Uruguay y, en su lugar, dispuso dejarla sin efecto así como intimar en el plazo de cinco días hábiles a la coheredera para que depositara a la orden de autos las sumas retiradas en función de la misma bajo apercibimiento; decisión que no impide la prosecución del proceso.
+Para esclarecer la misma debe atenderse a los efectos propios del pronunciamiento en cuestión en el proceso trabado. Si el mismo da por conclusa la instancia imposibilitando su continuación, su naturaleza es, indudablemente, interlocutoria con fuerza de definitiva. No es el efecto que deviene del pronunciamiento impugnado, en tanto no finaliza el proceso ni resuelve sobre el mérito de la cuestión deducida.
+Ello por cuanto, como lo señala la Sala el procedimiento continuará a fin de determinar los derechos que a cada coheredero corresponden respecto a la herencia indivisa, por lo que, en la medida en que la providencia de segunda instancia impugnada, dado su naturaleza y contenido no pone fin al proceso ni hace imposible su continuación, no puede ser categorizada como interlocutoria con fuerza de definitiva, sino como interlocutoria simple, encontrándose excluida del elenco de sentencias contra las que procede el recurso de casación.
+Por estos fundamentos, la Suprema Corte de Justicia
+
+RESUELVE:
+
+HACER LUGAR AL RECURSO DE REPOSICION INTERPUESTO A FS. 330/330 VTA. CONTRA LA INTERLOCUTORIA No. 2490/2008.
+Y DESESTIMAR EL RECURSO DE REPOSICION INTERPUESTO A FS. 313/318 CONTRA LA INTERLOCUTORIA No. 2016/2008.
+Y, OPORTUNAMENTE, DEVUELVANSE LOS AUTOS.
