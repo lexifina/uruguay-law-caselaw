@@ -1,0 +1,113 @@
+# 294/2008 DEFINITIVA - Tribunal Apelaciones Civil 6ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 6ºTº
+- Fecha: 2008-10-15
+- Ficha: 2-7096/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Selva Anabella KLETT FERNANDEZ Ministro Tribunal Dra. Elena MARTINEZ ROSSO Ministro Tribunal Dr. Felipe Javier HOUNIE SANCHEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Selva Anabella KLETT FERNANDEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL DERECHO CIVIL->DAÑOS Y PERJUICIOS->DAÑO PATRIMONIAL->LUCRO CESANTE DERECHO CIVIL->DAÑOS Y PERJUICIOS->DAÑO PATRIMONIAL->DAÑO EMERGENTE DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL DERECHO CIVIL->RESPONSABILIDAD CONTRACTUAL->DAÑOS Y PERJUICIOS EN LA RESPONSABILIDAD CONTRACTUAL DERECHO CIVIL->ACCIDENTES DE TRANSITO DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->FUNDAMENTOS DE LA RESPONSABILIDAD->ART. 1.324 C.C. DERECHO CIVIL->ACCIDENTES DE TRANSITO->RESPONSABILIDAD EN ACCIDENTES DE TRANSITO->FUNDAMENTOS DE LA RESPONSABILIDAD->ART. 1.319 C.C. Descriptores
+- Resumen: En el caso, Grabel SA arrendó a Reg. SA (Diario La República) un automóvil. Tres días antes de vencer el contrato, en circunstancias que el auto estaba estacionado en un garage perteneciente a Reg SA, el vehículo fue tomado por uno de los empleados de Activa SRL, empresa que tenía a su cargo la custodia de los automóviles estacionados en dicho predio. El dependiente de Activia SRL chocó el vehículo contra varios objetos ubicados en una plaza, produciendo roturas de diversa entidad en el automóvil de referencia. Grabel SA solicitó se condenara a Reg SA y a Activia SRL al pago de los rubros daño emergente y lucro cesante.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA N° 294/2008.
+TRIBUNAL DE APELACIONES EN LO CIVIL DE SEXTO TURNO.
+MINISTRA REDACTORA: DRA. SELVA KLETT.
+MINISTROS FIRMANTES: DRES. S. KLETT, E. MARTíNEZ, F. HOUNIE.
+
+Montevideo, 15 de octubre de 2008.
+
+VISTOS:
+Para sentencia definitiva de segunda instancia, estos autos caratulados, "Grabel S.A. c/ Reg S.A. y otros. Daños y Perjuicios", IUE: 2-7096/2006, venidos a conocimiento de este Tribunal, en virtud del recurso de apelación interpuesto por el codemandado Reg S.A., contra la sentencia N° 53 del 18 de septiembre de 2007, dictada por la Sra. Jueza Letrada de Primera Instancia en lo Civil de 20º Turno.
+
+RESULTANDO:
+1) Por la mencionada sentencia definitiva, la Sra. Jueza a quo hizo lugar a la demanda, condenando solidariamente a Reg S.A. y a Activa S.R.L. a pagarle a Grabel S.A. la sumas de $ 259.176, en concepto de daño patrimonial, y de U$S 6.600, en concepto de lucro cesante, más reajustes e intereses conforme con lo establecido en el Decreto- Ley Nº 14.500 (fs. 90-98).
+
+2) Contra dicho fallo, interpuso recurso de apelación la codemandada Reg S.A. por entender, en síntesis, que:
+a) Quedó demostrado que el vehículo de autos fue hurtado del local de Reg S.A. por un dependiente de Activa S.R.L., lo cual determina que no se pueda responsabilizar a la primera por los daños sufridos por el automóvil, habida cuenta de que ella no ostentaba su guarda al momento del accidente. La guarda se trasladó hacia quien hurtó el vehículo.
+b) El hurto no lo cometió un empleado de Reg S.A., sino de Activa S.R.L., motivo por el cual ésta debe responder por el daño causado por su dependiente.
+c) La actora no logró acreditar el monto de los rubros de indemnización reclamados. Por otra parte, el monto excede el valor comercial del propio vehículo.
+
+3) El recurso fue debidamente sustanciado, habiendo la actora evacuado el traslado conferido.
+
+4) Franqueada la alzada, llegados los autos al Tribunal el 29.5.08, se efectuó el estudio de precepto, se acordó sentencia en legal forma, procediéndose al dictado de la presente decisión anticipada, por configurarse los requisitos del art. 200.1 CGP.
+
+CONSIDERANDO:
+I) La Sala, por el número de voluntades requerido por la ley (art. 61 inc. 1 LOT), habrá de confirmar, parcialmente, la sentencia recurrida.
+Cabe establecer que la codemandada Activa S.R.L. no recurrió la sentencia de primera instancia.
+Corresponde, pues, centrarse en el examen de los agravios articulados por la codemandada Reg S.A.
+
+II) El caso de autos
+En el caso, resultó un hecho no controvertido que el 28 de febrero de 2005 Grabel S.A. arrendó a Reg S.A. (Diario La República) el automóvil marca Kia, Modelo Avella GXI, matrícula de Montevideo SAL 0846. Dicho contrato vencía el 4 de marzo de 2005.
+El 1º de marzo de 2005, en circunstancias en que estaba estacionado en un garaje perteneciente a Reg S.A., el mencionado vehículo fue tomado por uno de los empleados de Activa S.R.L., empresa que tenía a su cargo la custodia de los automóviles estacionados en dicho predio. Al llegar a la intersección de las calles Colonia y Duvimioso Terra, el dependiente de Activa S.R.L chocó el vehículo contra varios objetos ubicados en la plaza existente en el lugar, produciendo roturas de diversa entidad en el automóvil de referencia.
+En base a la plataforma fáctica sucintamente reseñada, Grabel S.A. solicitó que se condenara a Reg S.A. y a Activa S.R.L. al pago de los rubros daño emergente y lucro cesante.
+
+III) En cuanto a la responsabilidad de las codemandadas. Marco normativo.
+En el caso, resulta claro que -aunque la actora no lo haya expresado en su demanda- se hallan en juego dos regímenes diversos de responsabilidad.
+Así, pues, si bien se comparte la opinión de que la responsabilidad civil es una sola, es unánimemente aceptada la diferenciación entre la responsabilidad contractual y la extracontractual. En tales términos, se reconoce que existe responsabilidad contractual siempre que se incumplan obligaciones emergentes de un contrato y toda vez que se incumple una obligación en general, cualquiera sea su fuente, incluso cuando se trata de una obligación legal o cuasicontractual. Fuera de esta hipótesis, la responsabilidad es extracontractual; no se genera por incumplimiento de obligaciones, sino infringiendo deberes no obligacionales. En tal sentido, en la responsabilidad extracontractual la obligación recién surge como consecuencia o efecto de la violación de un deber genérico de no dañar (neminem laedere), vinculando, entonces, a sujetos que antes no se encontraban relacionados entre sí (Gamarra, J., Tratado de Derecho Civil Uruguayo, t. XX, ed. 2003, ps. 25-33).
+En este marco, la responsabilidad que vincula a Reg S.A. con Grabel S.A. es de tipo contractual, en virtud de que se relaciona con el incumplimiento del contrato de arrendamiento de cosa entre ellas celebrado. Por otra parte, es claro que ningún vínculo obligacional unía a Activa S.R.L con Grabel S.A. antes del acaecimiento del accidente en examen, por lo que la responsabilidad de la primera sería, en la especie, de naturaleza extracontractual.
+Esta precisión liminar es importante al momento de delimitar el marco normativo aplicable al caso en estudio, puesto que, evidentemente, la solución a recaer varía según el régimen de responsabilidad llamado a regular la hipótesis planteada.
+La utilidad de la distinción establecida se aprecia a la hora de analizar los argumentos en base a los cuales Reg S.A. pretende exonerarse de responsabilidad.
+En tal sentido la apelante hace hincapié en que no puede ser responsabilizada por los daños sufridos por el vehículo arrendado porque, al momento del accidente, no tenía su guarda, ya que ésta había pasado al empleado de Activa S.R.L. que tomó indebidamente el automóvil.
+Corresponde examinar entonces el incumplimiento de Reg S.A. de las obligaciones emergentes del contrato de arrendamiento de cosa y, particularmente, si tal incumplimiento le es imputable o no.
+Pues bien, dentro de las obligaciones emergentes del contrato que estaban a su cargo se encuentra la establecida por el art. 1811 num. 2º CC que impone al arrendatario la obligación de emplear en la conservación de la cosa el cuidado de un buen padre de familia. Por otra parte, el art. 1827 ejusdem agrega que el arrendatario debe restituirla "en el mismo estado que se le entregó" y le hace responsable por los "daños y pérdidas sobrevenidos durante su goce". Por dichas razones, puede decirse que el arrendatario también está gravado por un deber que le impone adoptar todas las medidas que sean idóneas para evitar la pérdida o el deterioro de la cosa (Cf. Gamarra, J., Responsabilidad Contractual, t. II. El juicio de Responsabilidad, 1ª ed., Julio 1997, ps. 291-292).
+A su vez, el art. 1342 CC establece que el deudor solo puede exonerarse de responsabilidad justificando que la falta de cumplimiento proviene de causa extraña que no le es imputable, concepto que retoma el art. 1827 respecto de los "daños y pérdidas sobrevenidas durante su goce", al referir a la culpa propia o de las personas por quienes responde.
+De conformidad con las normas citadas, Reg S.A. solo podría excluir su responsabilidad mediante la prueba de que medió causa extraña que le impidió cumplir con la obligación de restituir la cosa arrendada en el mismo estado en que se le había entregado.
+Corresponde delimitar, en este punto, si el hecho de que un dependiente de la empresa con la que había contratado servicios de seguridad y vigilancia se hubiere apropiado indebidamente del vehículo alquilado puede erigirse como una causa extraña que justifique su incumplimiento.
+El art. 1342 del CC -como lo expresa claramente Gamarra- tiene por cometido establecer cuándo el incumplimiento es o no imputable al deudor. De tal modo, la imposibilidad del cumplimiento tiene un doble efecto; no solo exonera de responsabilidad, sino que también extingue la obligación. Dice el art. 1549 ejusdem que la obligación se extingue sin responsabilidad de daños y perjuicios cuando la prestación es imposible. Puede suceder que el acreedor no obtenga la satisfacción de su interés y a pesar de ello el deudor no incurra en responsabilidad, lo cual se explica porque el incumplimiento no le es imputable, ya que a su voluntad se le superpone una fuerza superior que no puede resistir. No hay duda, pues, que el incumplimiento no le es imputable al deudor cuando el deudor cede a la fuerza mayor o al caso fortuito, según lo dispone el art. 1343 (Tratado de Derecho Civil Uruguayo, t. XVII, 2ª ed., 1999, ps. 167-168).
+Pues bien, a juicio de la Sala, el hecho de que un empleado de la empresa de seguridad contratada por Reg S.A., a quienes se entregaban las llaves de los vehículos a custodiar -independientemente de las mayores o menores facultades que en estos se delegara- haya tomado y utilizado indebidamente el vehículo arrendado no posee las notas de imprevisibilidad e irresistibilidad que la doctrina exige para la configuración de la fuerza mayor o el caso fortuito como eximentes de responsabilidad.
+Se perfila en autos un claro caso de responsabilidad contractual por hecho ajeno. Como señala Gamarra, el deudor puede recurrir para el cumplimiento de la obligación al auxilio de terceros. Esta libertad tiene, sin embargo y al decir del autor, como reverso la cara amarga de la responsabilidad: cuando alguien se sirve de terceros para cumplir con su obligación debe responder por ellos.
+Tal principio se encuentra establecido, con carácter general, en el art. 1555 CC, que dispone: "En el hecho o culpa del deudor se comprende el hecho o culpa de las personas por quienes fuere responsable".
+En la parte especial del Código Civil, se hallan algunas aplicaciones concretas de este principio. En sede del contrato de arrendamiento de cosa, cabe tener presente lo previsto en los artículos 1822 y 1824.
+Se trata, como dice Gamarra, de una responsabilidad de tipo objetiva:
+"La persona del auxiliar no se confunde (ni física, ni jurídicamente) con la del deudor y, por ende, la culpa del auxiliar será siempre culpa propia de éste, y no culpa del deudor. Y, si el deudor responde (aunque no haya culpa de su parte) por culpa del auxiliar, es evidente que estamos ante un caso de responsabilidad objetiva (responsabilidad sin culpa) o de garantía." (Gamarra, J, Tratado, T. XVII, ps. 227- 230- 233; TAC 4º, ADCU T. XXVII, c. 590, ps. 226-227 y ADCU T. XXV, c. 763 y 764, ps. 257-258; TAC 3º, ADCU XXXI, c. 703, p. 321).
+Más adelante, enseña el Maestro que se responde aun por un hecho inculpable del auxiliar. La clave está -expresa- en la interpretación que corresponde hacer del art. 1555 y señala que, en la citada norma, "hecho" significa hecho inculpable. Por lo tanto, el deudor responde tanto por el hecho culpable como inculpable de su auxiliar (Gamarra, J., Tratado, T. XVII, p. 236).
+
+IV) La situación de Reg S.A.
+Pues bien, sentado el marco normativo aplicable, se allana el camino para subsumir los hechos en el Derecho. En el caso, Reg S.A. celebró con la actora un contrato de arrendamiento de cosa. Por lo tanto, estaba obligada a cuidar de la cosa como un buen padre de familia (art. 1811 num 2º del CC).
+Para cumplir con tal obligación emergente del contrato, recurrió al auxilio de Activa S.R.L., a quien encargó del cuidado de la seguridad de la planta donde se encuentra el Diario La República y a quien entregaba las llaves de los vehículos de la empresa, ente ellos, el arrendado a Grabel S.A.
+Es claro, para la Sala, que se trata de un hecho del auxiliar: el accidente de tránsito se produce por estar las llaves del vehículo arrendado en poder de Activa S.R.L. y haberlas tomado uno de sus dependientes.
+Sin embargo, esto carece de relevancia, pues la Sala participa de la interpretación del art. 1555 postulada por Gamarra que acaba de transcribirse, por lo que la suerte de la apelante está sellada: el deudor responde tanto por los hechos culpables como inculpables del auxiliar del que se sirve para cumplir con su obligación.
+De todas maneras, aun cuando no se siguiera tal criterio, cabe destacar que la demandada incumplió con la carga de acreditar los extremos que permitieran arribar a la convicción de que el hurto no es atribuible a Activa S.R.L. (arts. 137 y 139 CGP). Por ejemplo, no existen en obrados elementos probatorios acerca de si se inició o no proceso penal luego de la denuncia del accidente; tampoco respecto de la finalización de la relación laboral entre el Sr. González y Activa S.R.L., por causa del supuesto hurto del vehículo, pese a que esa prueba fue admitida y se intimó a Activa S.R.L. en la audiencia preliminar a presentar esa documentación.
+Empero, Reg S.A. no solicitó -como indicaría la diligencia de un buen litigante- que se reiterara esa intimación. Al contrario, parece surgir de su conducta procesal que resolvió renunciar a esa prueba, puesto que, finalizada la audiencia complementaria, se pasó a la etapa de alegatos finales sin que las partes hicieran mención alguna al diligenciamiento de las pruebas pendientes que habían sido ordenadas previamente.
+Por otro lado, parece claro que el hurto de un coche no constituye un hecho imprevisible y que denota que Activa S.R.L debía haber empleado controles que fallaron. De otro modo, no se entiende cómo un trabajador, que no se encontraba dentro de su horario de trabajo, tomó las llaves de un vehículo al cuidado de la empresa para realizar una diligencia particular.
+La redactora tuvo oportunidad de pronunciarse sobre una situación fáctica idéntica a esta integrando la Sala Homóloga de 3º Turno ( sentencia Nº 50 del 28.03.2001).
+En dicha situación se consignó que: "El hurto de un coche no constituye un hecho imprevisible ni irresistible, y por ende no idóneo para enervar la obligación de custodia que es dable exigir a ciertos sujetos en determinadas circunstancias (todo aquél a quien incumba una obligación al respecto). Por otra parte y como dice Gamarra "por aplicación de los principios generales (que recoge el propio Código) cuando el hurto se deba a culpa del deudor éste no puede invocar el caso fortuito". De conformidad con las enseñanzas del autor de la cita, el examen debe orientarse en función de las fases del juicio de responsabilidad: en primer término, a establecer cuál es el comportamiento a que estaba obligado el deudor para evitar el hurto (art. 1344 CC); y recién, "si el deudor empleó toda la diligencia a que estaba obligado, y ello no obstante el hurto aconteció, el juicio progresa abandonando la fase de la culpa para ingresar al examen de la causa extraña no imputable" (Ver Responsabilidad Contractual, t. II, ps. 30 y sgtes.; en especial ps. 313-314).
+En otro caso parangonable al de infolios, señaló la Sala de 4º turno: "las resultancias de autos excluyen de plano la aludida invocación de la causa extraña, por cuanto ha habido culpa inicial del dependiente del obligado y, por tanto, la de este (artículo 1555 del Código Civil) emergente del hecho de haberse llevado el dependiente el vehículo, en horas de la noche, del taller, a una distancia muy superior a aquella requerida por la prueba mecánica correspondiente, con el consiguiente incremento de los riesgos del tránsito. Precisamente, en ocasión de ese hecho, fue que resultara embestido por otro vehículo. Por consiguiente, siendo sabido que no existe causa liberatoria cuando el acontecimiento invocado al efecto fue precedido de culpa del deudor contractual (artículo 1343 del Código Civil; Gamarra, Tratado, t. XVII, 1978, p. 183 y siguientes; Sent. 108/90 de la Sala) la circunstancia invocada no es liberatoria, por consiguiente, de responsabilidad del tallerista. (TAC 4º, sentencia Nº 163/90, ADCU, T. XXI, c. 94, p. 40).
+Por lo expuesto, concluye el Tribunal que Reg S.A. debe de responder por los daños causados al vehículo de la actora.
+
+V) En cuanto a la cuantía de los daños a que fue condenada a reparar Reg S.A.
+Respecto del daño emergente, entiende la Sala que el agravio formulado respecto del daño emergente resulta de recibo, por cuanto la condena impuesta por la sentencia de primera instancia se revela como excesiva, al implicar que Reg S.A. resulte obligada a pagar, al menos, dos veces el valor comercial del vehículo siniestrado.
+Cabe partir de la premisa de que, según las alegaciones y pruebas aportadas por la actora, a la fecha de presentación de la demanda -el día 10.3.06- el automóvil no había sido aún reparado (ver manifestaciones de la demanda, fs. 20 vto., acta de constatación y fotografías del 20 de febrero de 2006, documentos que aluden inequívocamente al estado del vehículo en dicha data).
+"En tales condiciones, ha expresado la Sala, en anterior integración, en conceptos aplicables al subjudice, la cuantía de la indemnización por este rubro no puede superar el valor venal o de comercialización del vehículo, pues ello desvirtuaría el principio de reparación integral para transformarse en un enriquecimiento indebido de la víctima, criterio que esta Sala ha sostenido en sentencias Nos. 154 y 170/97" ( sentencia Nº 96/99, publicada en ADCU, T. XXX, c. 875, ps. 334-335; cf. T. XXX, c. 874, p. 334; T. XXVI, c. 815, p. 288; T. XXVII, c. 813, p. 301; ver, asimismo, de la Sala Civil 3ª, T. XXXIII, c. 816, p. 388).
+Echa de verse que la condena cuestionada asciende a $ 259.176, más los reajustes del Decreto-Ley Nº 14.500 e intereses, condena que, al valor actual del dólar, equivale -aproximadamente- a U$S 12.000.
+El temperamento adoptado en el grado anterior no resulta adecuado, puesto que el vehículo, como bien dijo Activa S.R.L. cuando contestó la demanda, podría valer en el entorno de los U$S 5.000. Por consecuencia, no resulta un criterio ajustado que el monto de la reparación signifique el doble del valor de reposición del automotor que, además, constituye un vehículo de alquiler, cuyo valor, por el simple hecho de su destino, debe situarse en un 20% menos (hecho notorio que no requiere de prueba, art. 138 CGP).
+Es cierto que Reg S.A. no agregó pruebas en apoyo de su afirmación de que la condena reclamada por el actor y establecida en la sentencia excedería el valor comercial del auto. Sin embargo, estima el Tribunal que resultan de aplicación los principios de comunidad y de adquisición de la prueba.
+El principio de comunidad de la prueba o de adquisición procesal significa que, una vez incorporada la prueba al proceso, deja de tener vinculación con la parte que la ofreció, para pasar a ser parte del expediente. Refiriéndose a este tema, Parra Quijano enseña: "No importa quién aporte una prueba o por iniciativa de quién se practique, la prueba es literalmente "expropiada para el proceso" y se pierde cualquier disponibilidad que sobre ella se haya podido tener. Las partes o los sujetos procesales, en términos generales, tienen la tendencia a referirse a las pruebas invocando una supuesta propiedad o disponibilidad; esto no es cierto cuando son aportadas o practicadas en el proceso". (Parra Quijano, J., "Manual de Derecho Probatorio", 12ª Ed., Bogotá, 2002, p. 65).
+En la especie, Activa S.R.L., cuando contestó la demanda promovida en su contra, agregó, como prueba documental, los recortes de los clasificados de "El Gallito" (fs. 27-28), donde consta que el valor de un vehículo como el siniestrado no supera los U$S 5.000. (cf. Klett, S.; Baluga, C.; Alvarez, F.; Castillo, J.; "Principios de la prueba en el sistema procesal civil", RUDP 1/2000, ps. 105-107).
+Por consecuencia, en opinión del Tribunal, el daño emergente debe establecerse en el valor de reposición del vehículo de alquiler, tomando en cuenta su valor de mercado, lo que determina que la condena por el rubro en examen ascienda a $ 100.000.
+En cuanto al rubro lucro cesante, la actora expresó en su demanda que su vehículo estuvo paralizado durante 330 días, hecho que fue acreditado mediante el acta notarial de constatación y las fotografías (fs. 11 y 8 a 10, respectivamente), levantadas el día 20 de febrero de 2006, esto es, once meses después de ocurrido el siniestro, el día 2.3.05 (fs. 55). La existencia del daño por el lapso indicado (330 días) fue, entonces, acreditado. No obstante, como no se probó el monto, corresponde derivar la determinación del quantum debeatur a la etapa y procedimientos previstos en el art. 378 CGP.
+
+POR ESTOS FUNDAMENTOS,
+EL TRIBUNAL,
+FALLA:
+Confírmase la recurrida, salvo: a) en cuanto al monto del daño emergente, que se establece en la suma de $ 100.000; y, b) en cuanto al monto del lucro cesante, cuya determinación se deriva al procedimiento del art. 378 CGP.
+Sin especial condenación en el grado.
+Oportunamente, devuélvase a la Sede de origen.
+Si//
+//guen firmas:
+
+Dra. Selva Klett
+Ministra
+
+Dra. Elena Martínez
+Ministra
+
+Dr. Felipe Hounie
+Ministro
+
+Dra. Elena Celi de Liard
+Secretaria Letrada
