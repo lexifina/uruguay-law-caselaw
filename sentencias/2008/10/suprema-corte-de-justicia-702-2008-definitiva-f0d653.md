@@ -1,0 +1,67 @@
+# 702/2008 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2008-10-27
+- Ficha: 1-301/2007
+- Procedimiento: PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO PROCESAL DERECHO TRIBUTARIO
+- Firmantes: Nombre Cargo Dr. Jorge RUIBAL PINO Ministro Suprema Corte de Justicia Dr. Leslie Alberto VAN ROMPAEY SERVILLO Ministro Suprema Corte de Justicia Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Dr. Hipolito Nelson RODRIGUEZ CAORSI Ministro Suprema Corte de Justicia Dr. Jorge Tomas LARRIEUX RODRIGUEZ Ministro Suprema Corte de Justicia Dra. Martha Beatriz CHAO FERNANDEZ Secretario/a Letrado/a SCJ
+- Redactores: Nombre Cargo Dr. Daniel Iberico GUTIERREZ PROTO Ministro Suprema Corte de Justicia Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->OBJETO DE LA DECLARACION->NORMA INCLUIDA DECRETO DEPARTAMENTAL DE MONTEVIDEO 11.812 ARTICULO 29 Y SUS MODIFICATIVAS DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->LEGITIMACION EN EL PROCESO DE INCONSTITUCIONALIDAD->LEGITIMACION ACTIVA->INICIATIVA DE PARTE->INTERES DIRECTO PERSONAL Y LEGITIMO DERECHO TRIBUTARIO->DERECHO TRIBUTARIO MATERIAL->IMPUESTO->CONCEPTO DERECHO TRIBUTARIO->DERECHO TRIBUTARIO MATERIAL->TASA->TASA BROMATOLOGICA DERECHO TRIBUTARIO->DERECHO TRIBUTARIO MATERIAL->OBLIGACION TRIBUTARIA->SUJETO PASIVO->CONTRIBUYENTE DERECHO TRIBUTARIO->NORMAS GENERALES->TRIBUTOS->BASE DE CALCULO DERECHO CONSTITUCIONAL->GOBIERNO DEPARTAMENTAL->POTESTAD TRIBUTARIA DEPARTAMENTAL->IMPUESTO DERECHO TRIBUTARIO->NORMAS GENERALES->TRIBUTOS->CREACION Descriptores
+- Resumen: LA SUPREMA CORTE DE JUSTICIA DECLARO INCONSTITUCIONAL E INAPLICABLE A LA PROMOTORA LA PRESENTE ACCION DE INCONSTITUCIONALIDAD. DICHA NORMA CREA UN TRIBUTO AL QUE SE DENOMINA TASA BROMATOLOGICA, PERO SU NATURALEZA JURIDICA COINCIDE CON LA DEL IMPUESTO, POR LO QUE RESULTA CONTRARIO A LO ESTABLECIDO EN LA CARTA.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, veintisiete de octubre de dos mil ocho.
+
+VISTOS:
+
+Para sentencia estos autos caratulados: "SECTOR S.A. C/ GOBIERNO DEPARTAMENTAL DE MONTEVIDEO - ACCION DE INCONSTITUCIONALIDAD ART. 29 DEL DECRETO LEGISLATIVO DEPARTAMENTAL DE MONTEVIDEO NO. 11.812 DEL 15 DE SETIEMBRE DE 1960", FICHA 1-301/2007.
+
+RESULTANDO QUE:
+
+I - A fs. 56/80 vto., Sector S.A. promueve por vía de acción la declaración de inconstitucionalidad del art. 29 del Decreto de la Junta Departamental de Montevideo No. 11.812 y sus modificativas, porque en su entender, viola el art. 297 numeral 5 de la Constitución.
+Con relación a la legitimación activa invoca que es contribuyente de la "tasa bromatológica" creada por el art. 29 del Decreto de la Junta Departamental de Montevideo No. 11.812 -a esos efectos adjunta la documentación agregada a fs. 1/55-, y por tanto titular de un interés directo, personal y legítimo en promover el presente accionamiento.
+Fundando su pretensión, manifiesta en síntesis que:
+- El tributo creado por las normas citadas no reviste el carácter de "tasa" sino de "impuesto", lo que es violatorio de lo dispuesto en el art. 297 numeral 5 de la Constitución.
+- Del concepto de "tasa" del Código Tributario, aplicable por analogía a los Gobiernos Departamentales, se desprenden los caracteres básicos que la definen y que no cumple el tributo establecido por la normativa impugnada, constituyéndose en definitiva en un impuesto al envasado o a las ventas.
+- En la especie no existe actividad específica del Estado hacia el contribuyente, por lo que el tributo en cuestión no puede revestir el carácter de tasa.
+- La base de cálculo del tributo no tiene relación alguna con el servicio o actividad específica del Estado hacia el contribuyente, sino que tiene una relación directa con la cantidad de mercadería comercializada, lo que apunta a la capacidad contributiva del sujeto pasivo, elemento caracterizante del impuesto.
+- Tampoco se cumple con el doble requisito del destino y la regla de la razonable equivalencia. Es imposible que exista una razonable equivalencia y que se cumpla con la regla del destino, si lo recaudado triplica el costo de los servicios.
+- En definitiva, el tributo por contralor bromatológico es un impuesto encubierto y no una tasa, por lo que teniendo en cuenta que no se encuentra dentro del elenco de impuestos que integran la potestad tributaria departamental el mismo es violatorio del art. 297 numeral 5 de la Constitución, deviniendo en consecuencia inconstitucional.
+- Ofrece la probanza que indica a fs. 77/79 y solicita se declare inconstitucional el art. 29 del Decreto No. 11.812 de la Junta Departamental de Montevideo y sus modificativas, retrotrayendo los efectos del fallo a la fecha de promoción de la demanda.
+II - Por auto No. 1614/2007, la Suprema Corte de Justicia dio ingreso a la acción de inconstitucionalidad deducida y confirió traslado por el término legal (fs. 82).
+III - El señor Fiscal de Corte al evacuar el traslado que le fuera conferido, estima que corresponde amparar el accionamiento promovido (fs. 88/89).
+IV - La representante de la demandada al evacuar el traslado conferido solicita, por los fundamentos que expone, que no se haga lugar a la demanda de inconstitucionalidad promovida (fs. 114/126).
+V - Por auto No. 164/08, previo pasaje a estudio, se acordó sentencia en forma legal (fs. 164).
+
+CONSIDERANDO QUE:
+
+I) La Suprema Corte de Justicia, por unanimidad de sus integrantes naturales -que suscriben el fallo por diversos fundamentos-, considera que corresponde el amparo de la demanda de inconstitucionalidad impetrada.
+II) Para los Dres. Van Rompaey, Rodríguez Caorsi, Ruibal Pino y Larrieux, la base de cálculo del tributo no corresponde a la especie "tasa" y en tal sentido se remiten a lo expresado por la Corporación en mayoría en la Sentencia No. 259/05:
+"El art. 6 del Decreto No. 24.622 sustituye el texto de los incisos a), f) e i) del art. 29 del Decreto Departamental No. 11.812, creador de la tasa por concepto de servicios de contralor bromatológico, estableciéndose que el fabricante, o en su caso el envasador, pagará una tasa por cada kilogramo, litro o fracción envasados de sustancias alimenticias, productos o bebidas sometidas al contralor y autorización municipal.
+Respecto a la conceptualización de impuesto y tasa, en posición que ha sostenido esta Corporación en pronunciamiento No. 252/97, resultan "... de aplicación -aun cuando no constituyan derecho departamental- las definiciones dadas en los arts. 11 y 12 del C.T., pues como lo tienen dicho esta Corporación (Sents. Nos. 266/86 y 110/96, entre otras) y el T.C.A. (Sents. Nos. 219/93, 216/94), dichas disposiciones son aplicables por constituir la doctrina más recibida en la materia".
+Tal tipo de tributo es definido por el Código Tributario en su art. 12 que expresa: "Tasa es el tributo cuyo presupuesto de hecho se caracteriza por una actividad jurídica específica del Estado hacia el contribuyente, su producto no debe tener un destino ajeno al servicio público correspondiente y guardará una razonable equivalencia con las necesidades del mismo".
+En la especie, conforme la norma que crea el tributo y sus modificativas, no se advierte que se relacione directamente con la actividad jurídica requerida legalmente del Estado hacia el contribuyente, por lo que al no existir la necesaria correlación entre el servicio estatal prestado y la imposición de tal especie tributaria se entiende que no se cumple con los demás requerimientos exigidos por la norma para su configuración, esto es, la afectación de su producido, ni tampoco con la razonable equivalencia que exige la disposición citada.
+Asimismo, debe tenerse especialmente en cuenta para dilucidar este aspecto la probanza obrante en autos, de la que se desprende que no obstante existir exámenes de productos de la accionante extraídos de la propia empresa así como de otras y que si bien se hicieron por el laboratorio bromatológico, lo fueron para el servicio de regulación alimentaria. Y procede considerar especialmente el informe adoptado por la División Administración Fiscal y la Asesoría Económica del Departamento de Descentralización (División Salud y Programas Sociales) según el cual en el ejercicio 2002 se recaudó por concepto de Tasa Bromatológica la suma de $130.610.549 en tanto los costos del servicio bromatológico ascendieron a tan solo $39.823.309; en el ejercicio 2003 se recaudó por el mismo concepto la suma de $136.443.899 y el costo del servicio fue de $43.528.655 y en el ejercicio 2004 las cifras provisorias aportadas son de $128.580.411 por recaudación, y de $43.173.597 el costo del servicio.
+Ello determina que asista razón al Sr. Fiscal de Corte cuando a fs. 476 vto. señaló que, de considerarse que el servicio se presta, también de la propia norma resulta que no existe la razonable equivalencia requerida entre el producto del tributo y el costo del servicio. Al determinarse la base de cálculo por el importe neto de ventas del contribuyente, o el número de unidades envasadas, dicha determinación nada tiene que ver con el costo del servicio de contralor bromatológico que debe prestar.
+Tal determinación se contrapone con la naturaleza misma del tributo establecida, en tanto la forma típica de establecer la cuantía de las obligaciones es la de relacionarla con los caracteres de la actividad desarrollada, en función de la importancia del servicio prestado, apreciada a través de la cantidad y complejidad de las prestaciones efectuadas, lo que no sucede en la especie sino que por el contrario, tomando características de otro tipo tributario determina la base de cálculo en el número de unidades envasadas, en lugar del servicio que se presta.
+Cabe concluir que en tanto en la especie la tributación no guarda relación con el servicio estatal brindado "... el tributo denominado "tasa" tiene en realidad naturaleza jurídica de "impuesto". El art. 11 del C.T. define impuesto como "... el tributo cuyo presupuesto de hecho es independiente de toda actividad estatal relativa al contribuyente", figura impositiva que se adecua al tipo de tributo impuesto por la norma cuya inconstitucionalidad se plantea, en tanto grava cada kilogramo, litro o fracción envasados de sustancias alimenticias, lo que no sólo resulta independiente de la actividad estatal sino que además se basa para su determinación no en la contraprestación, como sucede en el caso de las tasas, sino en el importe del precio de venta de los respectivos productos."
+Determinado entonces que nos encontramos ante un impuesto que grava la comercialización de las sustancias que enuncia, y en tanto tal hecho imponible no se encuentra previsto dentro del elenco de impuestos que la Constitución reserva a la potestad impositiva municipal (art. 297, numerales 1, 2, 6, 7 y 9), tal disposición colide con las normas de orden superior como consecuencia de lo cual deberá declararse su inaplicación al caso concreto.
+III) Para el redactor, la inconstitucionalidad anunciada se fundamenta exclusivamente, tal se sostuvo en casos sustancialmente idénticos al presente (Sents. Nos. 233 y 264/2007, entre otras), en que no existe la razonable equivalencia entre lo recaudado y la prestación del servicio.
+En efecto, la demandada al contestar no dice nada concreto sobre el punto, afirmando simplemente que "ya se demostró anteriormente en el caso de la norma impugnada la razonable equivalencia" (fs. 121 vto.).
+Por otro lado, si bien surge de la prueba trasladada que la Intendencia Municipal de Montevideo gastó en los años 2002 a 2004 en la prestación del servicio menos de la tercera parte que lo que recaudó (v.: testimonio Fa.: 1-215/2003, fs. 441/442), y tampoco hay datos sobre lo que se recauda posteriores al 2004, pues no los agregó la demandada, que tenía la carga de hacerlo.
+En consecuencia, estimo que la demandada no ha logrado cumplir con su carga ex lege (art. 139.1 C.G.P.), en cuanto a acreditar que se configura la razonable equivalencia entre lo recaudado y lo gastado en la prestación del servicio.
+Por lo que corresponde concluir que el tributo atacado es un impuesto y que, por tanto, excede la potestad tributaria departamental atribuida constitucionalmente (art. 297 de la Carta).
+IV) Por último, corresponde precisar que: a) la declaración de inconstitucionalidad -de acuerdo al principio dispositivo- producirá efectos a partir de la fecha de su promoción (v.: fs. 80 y 122 vto. y ss.); y b) pese a que la norma cuya regularidad constitucional se cuestiona ha sido derogada por el Decreto Legislativo Departamental No. 32.265 -v. art. 30, que rige a partir del 1/I/2008 conforme a lo establecido en el art. 2o.- el accionamiento mantiene su objeto, en tanto fue presentado con anterioridad a tal derogación (el 29/VIII/2007, nota de cargo de fs. 81), por lo que en esa fecha la accionante era titular del interés directo, personal y legítimo que alega.
+V) Las costas, por su orden.
+Por estos fundamentos y arts. 508 y siguientes del C.G.P. la Suprema Corte de Justicia
+
+FALLA:
+
+DECLARASE INCONSTITUCIONAL Y POR CONSIGUIENTE, INAPLICABLE A LA PARTE ACTORA, EL ART. 29 DEL DECRETO DEL EX CONCEJO DEPARTAMENTAL DE MONTEVIDEO No. 11.812 DE 15 DE SETIEMBRE DE 1960 Y MODIFICATIVAS, A PARTIR DE LA DEMANDA Y HASTA SU DEROGACION.
+LIBRESE MENSAJE A LA JUNTA DEPARTAMENTAL DE MONTEVIDEO.
+SIN ESPECIAL CONDENACION.
+HONORARIOS FICTOS: U.R. 100.
+OPORTUNAMENTE, ARCHIVESE.
