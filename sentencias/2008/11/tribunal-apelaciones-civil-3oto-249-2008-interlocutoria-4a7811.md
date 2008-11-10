@@ -1,0 +1,55 @@
+# 249/2008 INTERLOCUTORIA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-11-10
+- Ficha: 2-19439/2007
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->ACTO ADMINISTRATIVO DERECHO ADUANERO->IMPORTADORES Cobro de comision a las importaciones por el B.R.O.U.- DERECHO PROCESAL->PROCESOS PRELIMINARES->PROCESO PREVIO Y PREJUDICIAL DERECHO PROCESAL->CONTESTACION->CONTENIDO DE LA CONTESTACION->EXCEPCIONES PREVIAS->EXCEPCION PREVIA DE PREJUDICIALIDAD->PROCEDENCIA Falta de agotamiento previo de la via administrativa. DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA Descriptores
+- Resumen: Asiste razón al apelante en cuanto no resulta de autos -siendo carga de la actora el acreditarlo- que el supuesto del previo agotamiento de la vía administrativa se hubiera verificado en caso alguno respecto de las importaciones a que refieren estos obrados. Al no resultar cuestionado que el accionante -en caso alguno- hubiere dado cumplimiento al previo agotamiento de la vía administrativa respecto de las importaciones cuya comisión BROU es objeto de obrados, corresponde disponer la clausura y archivo del presente proceso.- Ello, teniéndose presente que, la pretensión declarativa que acumulativamente se instaurara, carece de objeto. La decisión que se adopta releva a la Sala de todo pronunciamiento sobre las demás cuestiones planteadas en esta segunda instancia (prescripción), en virtud de la ausencia de un verdadero presupuesto procesal -previo agotamiento de la vía administrativa- que inhibe la jurisdicción en sentido lato.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro. 249/08i.-
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministra Redactora: Dra.Mary Alonso Flumini
+Ministros firmantes: Dr.Fernando Cardinal; Dr.Julio Chalar; Dra.Mary Alonso.
+
+Montevideo, 10 de Noviembre de 2008.
+VISTOS:
+Para Sentencia Interlocutoria de segunda instancia, estos autos caratulados "Lage Cía. c/ Ministerio de Economía y Finanzas y Otros.-Daños y perjuicios, Cobro de Pesos" Ficha: 2-19439/2007, venidos a conocimiento de la Sala en virtud de los recursos de Apelación interpuestos por el representante del B.R.O.U. y por la representante del Ministerio de Economía y Finanzas (MEF) y Dirección Nacional de Aduanas (DNA), contra la Sentencia Interlocutoria Nº 670/2008 de fecha 12.3.2008, dictada por el Sr.Juez Letrado de Primera Instancia en lo Civil de 13º Turno, Dr. Alvaro França.
+
+RESULTANDO:
+I.- Que la Sentencia Interlocutoria impugnada, desestimó las excepciones de prescripción y de cuestión previa, sin especial condenación.-
+II.- Contra dicha Resolución se alzan los codemandados MEF y DNA, y el tercero citado BROU, quienes previo anuncio en audiencia (fs.457), formularon agravios en los términos que emergen de los escritos obrantes a fs.458 y ss., y 476 y ss., impetrando en ambos casos la revocatoria y en su lugar, se acoja la cuestión previa y el excepcionamiento de prescripción.-
+III.- Sustanciados los respectivos recursos, se franquea la alzada, asumiéndose competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes, completado el estudio, se acuerda el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+I.- La Sala habrá de revocar la Sentencia recurrida, por los fundamentos que seguidamente se expresan.-
+II.- Liminarmente corresponde abordar -dentro lo que constituye objeto de alzada- la desestimatoria de la oposición fundada en el no agotamiento de la vía administrativa, respecto del alegado crédito de que sería titular la actora en razón de lo pagado por concepto de la llamada "Comisión BROU", "TCI" (Tasa de Control de las Importaciones) o "Comisión sobre Importaciones".-
+La actora instaura acción a efectos de obtener una sentencia que condene al MEF y DNA a la reparación de los daños y perjuicios que, tendrían su origen en pagos ilegítimos realizados por Lage & Cía. por concepto de la llamada "Comisión BROU", en oportunidad de realizar operaciones aduaneras de importación, por el periodo que indica y el monto pretendido.-
+La recurrida desestimó la falta de agotamiento de la vía administrativa como cuestión previa al presente proceso, "en atención a que lo que se pretende es una acción por pago de lo indebido por concepto de la llamada comisión BROU, lo cual debe considerarse comprendido en una reclamación cuyo origen es contractual", estimando que se trata de un precio y no un tributo.-
+Se agravia medularmente el Ministerio de Economía y Finanzas y la Dirección Nacional de Aduanas (fs.458 y ss.), por cuanto la impugnada desestimó la falta de agotamiento de la vía administrativa como cuestión previa al presente proceso.-
+Expresa el recurrente que, la reclamación de la actora se origina en la expresión de voluntad de la Administración de proceder a controlar el previo pago de la llamada "comisión BROU" en ocasión de solicitarse la importación respectiva. Cuando la Administración emitió su voluntad de cobro lo hizo, a través de los respectivos actos administrativos. Cuando se impone al administrado la obligación de abonar los cargos previamente al despacho de la mercadería que se pretende importar, se emite un acto administrativo sujeto a control de legalidad a través de los recursos respectivos.- La Administración declaró su voluntad de cobro mediante los decretos Nº 332/992, 578/94, 217/001, 281/01 y 33/02, no siendo recurridos; como tampoco lo fueron los actos particulares y concretos por los cuales, mediante el Documento Único Aduanero (DUA), la Administración controla el pago y acepta o no la liquidación del importador en cada operación aduanera de importación en particular.- Por ende, se estima que no se ha cumplido con la cuestión previa (agotamiento de la vía administrativa), que nuestro ordenamiento jurídico prevé para deducir válidamente pretensiones como la de obrados.-
+Expresó en lo medular el BROU en su impugnación (fs.476) que, el cobro realizado de la llamada "comisión BROU", obedeció en todo caso a la ejecución de un acto administrativo de liquidación de tributos, previamente dictado por la DNA, lo que impone la necesidad de agotar la vía administrativa.-
+III.- Asiste razón al apelante en cuanto no resulta de autos -siendo carga de la actora el acreditarlo- que el supuesto del previo agotamiento de la vía administrativa se hubiera verificado en caso alguno respecto de las importaciones a que refieren estos obrados.-
+Y acerca ello entonces, cabe reproducir conclusiones de esta Sala en mayoría para situaciones similares a las de autos, expuestas en i.a., Sentencias Nº 99/2004, Nº 97/2005, Nº 238/06 y recientemente en Nº 178/07 y 197/07, en que se expresó: "la pretensión deducida en la demanda respecto del acto administrativo que aprobó (omissis), no puede prosperar al haberse omitido el agotamiento de la vía administrativa que permitiera, en el marco constitucional respectivo, promover la acción reparatoria (Art.312).-
+A este respecto, estima el Cuerpo, conforme se dijera en Sentencia Nº 184/03 que, se impone acoger la tesis sustentada en doctrina por Carlos Labaure Aliseris (Cf. "El agotamiento de la vía administrativa y la nueva redacción del art.312 de la Constitución", en Revista de Derecho Público, 1998, Nº 13, pág. 41 y ss.), en el sentido de que la opción consagrada por la nueva redacción del Art.312 de la Carta, atendiendo a la remisión de dicha normativa a los actos del Art.309, refiere a los actos definitivos, o sea, aquellos contra los cuales se ha agotado la vía administrativa, puesto que antes de ello no puede haber opción, ya que el no recurrir tornaría desde ya inviable una de las alternativas (la anulatoria) dada la exigencia del Art.319 y en virtud, además, que admitir la reparación sin previo agotamiento de la vía administrativa impediría el contralor de la actividad de los órganos sometidos a jerarquía o tutela administrativa, y a la revisión de su proceder por la propia Administración.
+El Art.312 de la Constitución regula la opción en caso de actos (administrativos) definitivos, porque presupone que se llegó hasta ese estado, esto es, hace nacer la opción porque parte de la base que, con anterioridad, el damnificado utilizó los medios a su alcance para obtener solución ante la propia Administración, a través del agotamiento de la vía administrativa.
+Ninguna necesidad habría tenido de aludirse a actos definitivos, si la opción se pudiera ejercitar antes (es decir, ante el solo dictado del acto). La opción se establece recién en el momento en que el acto es definitivo, porque el Art. 312 está refiriendo a dos vías jurisdiccionales de contralor (anulatoria y reparatoria), y no a la previa de contralor administrativo, que reglamentó mediante otra norma, el Art.317. Y asimismo: en esencia, todo el régimen recursivo administrativo perdería gran parte de su utilidad si pudiere acudirse directamente a la reparación... Y lo que es más grave: al no recurrir, el administrado estaría plegando su voluntad al proceder administrativo que luego cuestiona... (Cfm. Sentencia Nº 475 del 7.8.02 TAC 5º).-
+Por lo que, a modo de conclusión, cabe extraer de ese fallo, en sus mismas palabras, no es cierto que el art.312 de la Carta únicamente regule la impugnación anulatoria, también contempla la reparatoria, y para ambas exige la definitividad del acto, que no se obtiene si no se agota la vía administrativa.
+Por lo demás, la misma posición adoptaron los Tribunales de 1º y 4º Turno (Sentencias Nº 140/00 y Nº 116/03, respectivamente).- Y en el mismo sentido se ha pronunciado la Suprema Corte de Justicia, con anterior integración y en mayoría, en Sentencia Nº 126 de fecha 6 de Junio de 2005.-
+IV.- La decisión que se adopta releva a la Sala de todo pronunciamiento sobre la restante cuestión planteada en esta segunda instancia, en virtud de la ausencia de un verdadero presupuesto procesal -previo agotamiento de la vía administrativa- que inhibe la jurisdicción en sentido lato.-
+V.- Al no resultar cuestionado que el accionante -en caso alguno- hubiere dado cumplimiento al previo agotamiento de la vía administrativa respecto de las importaciones cuya comisión BROU es objeto de obrados, corresponde disponer la clausura y archivo del presente proceso.-
+VI.- La conducta procesal de las partes, no amerita especial condenación en el grado (art.688 C.Civil y art.57 C.G.P.).-
+Por tales fundamentos, el Tribunal
+
+RESUELVE:
+Revócase la Sentencia Interlocutoria recurrida, disponiéndose la clausura y archivo del presente proceso.-
+Las costas y costos del grado por su orden.-
+Honorarios Fictos: $ 5.000 a efectos de la vicésima a reponer.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen.-
