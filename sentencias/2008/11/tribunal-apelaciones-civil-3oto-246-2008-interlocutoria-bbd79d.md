@@ -1,0 +1,66 @@
+# 246/2008 INTERLOCUTORIA - Tribunal Apelaciones Civil 3ºTº - RECURSO DE QUEJA
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-11-10
+- Ficha: 431-591/2008
+- Procedimiento: RECURSO DE QUEJA
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->CONTESTACION->CONTENIDO DE LA CONTESTACION->EXCEPCIONES PREVIAS->EXCEPCION PREVIA DE INCOMPETENCIA->RESOLUCION->MEDIOS IMPUGNATIVOS DE LA RESOLUCION QUE LA RECHAZA->APELACION->EFECTO DIFERIDO DERECHO PROCESAL->PROCESO MONITORIO->PROCEDIMIENTO->OPOSICION DE EXCEPCIONES Incompetencia // Oportunidad // Rechazo. DERECHO PROCESAL->PROCESO MONITORIO->PROCEDIMIENTO->SENTENCIA->MEDIOS DE IMPUGNACION DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE QUEJA->ADMISIBILIDAD DEL RECURSO DE QUEJA->DENEGACION DEL RECURSO DE APELACION DERECHO PROCESAL->RESOLUCION JUDICIAL->FORMA DE LA RESOLUCION JUDICIAL->SENTENCIA INTERLOCUTORIA->INTERLOCUTORIA ATIPICA Descriptores
+- Resumen: En el caso de autos, planteada demanda de cesación de condominio, y acogida la misma por sentencia monitoria, la demandada opuso excepciones, entre las que se encontraba la de incompetencia de la Sede. En Audiencia Preliminar la a-quo desestimó, mediante interlocutoria, la incompetencia -lo que fue recurrido y denegada la apelación, originando la presente queja-, y procedió a la continuación del trámite sobre la otra excepción opuesta. En la sub causa, la a-quo alteró en forma clara el tracto; de tal manera, resolvió la excepción de incompetencia en forma previa, en Audiencia Preliminar, y con anterioridad a la fijación de los objetos del proceso y de la prueba, así como de la ordenación y diligenciamiento de los medios probatorios, tal como si se tratara de una estructura propia del ordinario. En punto al tipo de providencia que se recurriera mediante apelación y que fuera denegada por la a-quo, puede calificarse la misma como un claro caso de interlocutoria atípica. El apartamiento en la sub causae con la consiguiente resolución de una cuestión que, dado su contenido denegatorio de la incompetencia planteada, y existiendo otra defensa por resolver, debió ser materia de la sentencia definitiva, supone justamente que deba calificarse aquélla como atípica. Se acoge el agravio del quejoso en punto a la apelabilidad que le fuera denegada a la providencia resolutiva de la excepción de incompetencia, por aplicación de los principios de derecho a la impugnación y de igualdad frente al tracto. Finalmente corresponde pronunciarse sobre el efecto que se concederá al recurso admitido por esta sentencia, que, por obvias razones será decidido en base a la analogía con los fundamentos de las normas que prevén la apelación de las interlocutorias. Se concede al recurso planteado y que fuera denegado, el efecto diferido.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 246/08i.-
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO.
+MINISTRO REDACTOR: DR. CARDINAL
+MINISTROS FIRMANTES: DRA. ALONSO, DR. CARDINAL.
+
+Montevideo, 10 de noviembre de 2008.
+
+VISTOS:
+
+Para sentencia en segunda instancia, en decisión anticipada, estos autos caratulados "Albert Tondini, Alberto Víctor. Recurso de Queja", IUE 431-591/2008, venidos a conocimiento del Tribunal, en razón del recurso de queja por denegación de apelación interpuesto por el Sr Alberto Albert contra la de primera instancia N°4227/2008, de 19 de setiembre de 2008, del Juzgado Letrado de Primera Instancia de Mercedes de 3º Turno, a cargo de la Dra Mª del Rosario Montans.
+
+RESULTANDO:
+
+El objeto de la presente instancia ha sido determinado por la queja por denegación de apelación formulada por el Sr Alberto Albert en Audiencia Preliminar, documentada a fs.28 y ss, frente al dictado de una sentencia interlocutoria en el curso de un contradictorio de impugnación de un proceso monitorio de cese de condominio, y por el cual se resuelve negativamente la excepción de incompetencia planteada por el demandado -hoy quejoso-, quedando por resolver el resto de las excepciones opuestas.
+
+CONSIDERANDO:
+
+I.- El Tribunal amparará la queja interpuesta, y lo hará con el voto coincidente y necesario de los integrantes requeridos por la ley (art.61 inc. tercero LOT).
+En el caso de autos, planteada demanda de cesación de condominio, y acogida la misma por sentencia monitoria Nº1432 de 22 de abril de 2008, la demandada opuso excepciones, entre las que se encontraba la de incompetencia de la Sede. En Audiencia Preliminar la a-quo desestimó, mediante interlocutoria, la incompetencia -lo que fue recurrido y denegada la apelación, originando la presente queja-, y procedió a la continuación del trámite sobre la otra excepción opuesta.
+
+II.- En primer término ha de verse que el recurso de queja fue interpuesto en forma verbal y en Audiencia, en forma inmediata al dictado de la resolución denegatoria de la impugnación.
+El art.263 CGP. al regular las formas de presentación del recurso en trámite, únicamente prevé el plazo -cinco días- y la necesaria fundamentación de la impugnación. Si bien parecería que la forma estricta sería escrita, ha de entenderse que nada obsta a su presentación oral y en Audiencia, si se efectúa en el plazo previsto y fundadamente.
+Al no requerirse en forma expresa la presentación por escrito, resulta aplicable el art.64 CGP que establece el principio de idoneidad de las formas; y puede concluirse sin mayor hesitación que la interposición oral, si está fundada, es bastante para que pueda entenderse el medio impugnativo como idóneo, lo que se verifica en estos obrados.
+En virtud de ello, se considera admisible la forma de interposición, por lo que se procederá a ingresar a la fundabilidad de la queja.
+
+III.- Ha de partirse de que la normativa estatuida en el CGP indica que, el proceso monitorio de cesación de condominio, se rige por lo previsto en los arts.354 a 360 del mismo cuerpo; y que el art.358.1, en forma meridianamente clara, establece que todas las excepciones planteadas, incluida la de incompetencia, deben resolverse luego de concluida la causa, y en forma conjunta.
+En la sub causa, la a-quo alteró en forma clara el tracto; de tal manera, resolvió la excepción de incompetencia en forma previa, en Audiencia Preliminar, y con anterioridad a la fijación de los objetos del proceso y de la prueba, así como de la ordenación y diligenciamiento de los medios probatorios, tal como si se tratara de una estructura propia del ordinario.
+Corresponde entonces calificar tal apartamiento del rito legal, a los efectos de resolver si corresponde o no la apelación que fuera denegada. Antes de ingresar a tal tema se precisará que quienes acuerdan esta decisión, entienden no se verifica un supuesto de nulidad por apartamiento del tracto legal, en tanto no se ha producido indefensión, ya que dada la solución a que se arribará, el recurrente no vio afectado su derecho de defensa -en puridad, de impugnación-.
+En punto al tipo de providencia que se recurriera mediante apelación y que fuera denegada por la a-quo, puede calificarse la misma como un claro caso de interlocutoria atípica. Si bien en principio puede sostenerse que el CGP exilió tal categoría, como lo ha sostenido reiteradamente la jurisprudencia, la especialidad del caso de autos -flagrante apartamiento del modelo legal-, justifica el replanteo de tal opinión.
+En tal sentido, la doctrina ha mantenido la existencia de la categoría, vinculado con el tema de la inapelabilidad establecidas en ciertas estructuras, y como forma de precisar un posible régimen de excepción al limitativo en la impugnación. Así, Vescovi expresa "...se razona así: el legislador ha establecido la regla de la inapelabilidad en ciertos casos de excepción ... pero lo ha hecho ?pensando? en el tracto procedimental normal, corriente. Sin embargo, si se plantea una incidencia anormal (?atípica?), y por consiguiente se dicta una interlocutoria también anormal (?atípica?), hay que considerar que esta no se encuentra alcanzada por el régimen legal de excepción" (Cf. Derecho Procesal Civil, T.VI 2ª Parte, 1998, p.105). Y agrega que tal criterio ha de inclinarse por una aplicación restrictiva, pero no descarta su utilización en vigencia del CGP (ob.cit. p.106 y nota 36 de p.103).
+En consecuencia, debe entenderse que el legislador previó un modelo para el monitorio, con limitación en la apelabilidad de las interlocutorias dictadas durante su curso; y en el fundamento de tal restricción se encuentra, sin lugar a dudas, el hecho de que las cuestiones incidentales más importantes planteadas por los contendientes -entre las que se encuentran las calificadas como excepciones previas en el art.133 CGP-, deben ser resueltas luego de conclusa la causa y en una sentencia única, sentencia ésta que siempre es apelable por lo dispuesto en el nal.1º del art.360.
+El apartamiento de tal modelo -como en la sub causae- con la consiguiente resolución de una cuestión que, dado su contenido denegatorio de la incompetencia planteada, y existiendo otra defensa por resolver, debió ser materia de la sentencia definitiva, supone justamente que deba calificarse aquélla como atípica.
+
+IV.- Ahora bien, la atipicidad mencionada resulta relevante en el caso, dado el régimen de excepción establecido en el CGP en materia de limitación de la apelabilidad. Ello por cuanto el dictado de la resolución denegando la excepción de incompetencia fuera de su contexto previsto -en la definitiva y al final del proceso como se viera anteriormente-, supone un trato desigual en cuanto al ejercicio de la debida defensa, específicamente en cuanto al derecho a impugnar.
+Así, véase que de resolverse en el acto propio del modelo legal, el interesado está en condiciones de apelar la resolución, mediante la interposición del recurso respectivo; el haberlo hecho anticipadamente mediante una resolución propia del despacho saneador que, en materia de decisión acerca de las excepciones planteadas, está exiliado de la estructura monitoria, y conforme con la posición de la a-quo, le quita tal derecho. Y no puede sostenerse que el inciso final del art.360 sustituya dicho menoscabo, en tanto está previsto, justamente, para situaciones propias del modelo, que en el caso fue incumplido.
+En suma, se acogerá el agravio del quejoso en punto a la apelabilidad que le fuera denegada a la providencia resolutiva de la excepción de incompetencia, por aplicación de los principios de derecho a la impugnación y de igualdad frente al tracto.
+En cuanto al primero, en tanto la limitación impugnativa también debe ser restrictivamente analizada; y resulta que el contenido decisorio que fuera recurrido mediante apelación, conforme con el art. 360 nal.1º CGP es materia de dicho recurso -claro está que cuando se dicta en el momento legalmente previsto para ello-.
+En lo que refiere al segundo -igualdad- pues contraría la equidad en las posibilidades recursivas, el permitir que una decisión judicial claramente violatoria del rito legalmente establecido, determine un tratamiento desigual frente a una situación regular y querida por el legislador.
+
+V.- Finalmente corresponde pronunciarse sobre el efecto que se concederá al recurso admitido por esta sentencia , que, por obvias razones será decidido en base a la analogía con los fundamentos de las normas que prevén la apelación de las interlocutorias.
+En tal sentido, debe descartarse en primer lugar la aplicación del art.342.2 inciso segundo, justamente pues la voluntad del legislador fue excluir, en casos de monitorio, el sistema de resolución de las calificadas por el CGP como excepciones previas. Tal motivo es bastante para apartarse de dicha previsión.
+Así las cosas, parecería aplicable la solución general estatuida para las interlocutorias, esto es el efecto no suspensivo -art.252.2 CGP-. Sin embargo, es evidente que la voluntad legislativa se ve dominada por el principio de concentración de los actos procesales, a tal punto que incluye en la decisión contenida en la sentencia definitiva todas las cuestiones previas; consecuencialmente, es la apelación de dicha definitiva el acto impugnativo propio para cuestionar esas cuestiones previas. De allí que, existiendo en nuestro ordenamiento el efecto diferido que justamente privilegia aquél principio de concentración, es al mismo que ha de remitirse; ello pues de haberse seguido el modelo legal establecido en el art.358.1 inciso segundo, no cabe duda que la materia de impugnación debería plantearse en la apelación de la definitiva.
+En consecuencia, se concederá al recurso planteado y que fuera denegado, el efecto diferido apuntado.
+
+Por tales fundamentos, el Tribunal
+
+RESUELVE:
+
+Haciendo lugar al recurso de queja interpuesto, y en su mérito, admitiendo la apelación contra la sentencia interlocutoria Nº4226/2008 de 19 de setiembre de 2008, el que habrá de concederse con efecto diferido a la apelación de la sentencia definitiva.
+Sin especial condenación.
+Oportunamente devuélvase.
