@@ -1,0 +1,63 @@
+# 334/2008 INTERLOCUTORIA - Tribunal Apelaciones Civil 6ºTº - PROCESO CAUTELAR
+
+- Sede: Tribunal Apelaciones Civil 6ºTº
+- Fecha: 2008-11-12
+- Ficha: 467-134/2008
+- Procedimiento: PROCESO CAUTELAR
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Elena MARTINEZ ROSSO Ministro Tribunal Dra. Selva Anabella KLETT FERNANDEZ Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Elena MARTINEZ ROSSO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO CAUTELAR->PROCEDENCIA DE LA MEDIDA CAUTELAR Descriptores
+- Resumen: Por decisión anticipada se confirma la sentencia recurrida. Las medidas cautelares se podrán adoptar cuando el Tribunal estime que son indispensables para la protección de un derecho y siempre que exista peligro de lesión o frustración por la demora del proceso. La solicitud de medidas cautelares solo podrá efectuarse mediante resolución fundada del jerarca del organismo recaudador o de la Dirección General Impositiva, en todos los casos en los cuales exista riesgo para la percepción de sus créditos determinados o en vía de determinación. La peticionante cumplió satisfactoriamente con la carga de probar sumariamente la apariencia de buen derecho y el peligro de frustración que habilitan la adopción de las medidas cautelares reclamadas. Lo esencial y definitorio es su función de asegurar el resultado del juicio, facilitando la eficacia del proceso. Debe tenerse presente que lo que se busca en el cautelar es el aseguramiento de un derecho contencioso y no la adopción de una resolución sobre un derecho sustancial. Las defensas ensayadas por los codemandados están vinculados a aspectos que deberán ventilarse en vía administrativa, o bien en el proceso ejecutivo fiscal correspondiente, trámites en los cuales se podrá discutir y probar tales cuestiones con una amplitud mayor a la que, naturalmente, es inherente al ámbito de decisión en sede de medidas cautelares. La resolución de cuestiones que deben ventilarse en el correspondiente proceso ejecutivo fiscal es un tema que excede el ámbito de decisión en materia de medidas cautelares y que, por consiguiente, deberá ser dilucidado en dicho proceso
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 334/2008.
+Tribunal de Apelaciones Civil de 6º Turno.
+Ministro redactor: Dra. Elena Martínez.
+Ministros firmantes: Dra. Elena Martínez,
+y Dra. Selva Klett.
+
+Montevideo, 12 de noviembre de 2008.
+
+VISTOS:
+En segunda instancia y para sentencia interlocutoria estos autos caratulados: "D.G.I. c/ CAPOANO, Carlos y otros. Medida cautelar". Ficha 467-134/2008, venidos a conocimiento de este Tribunal en virtud del recurso de apelación interpuesto por los codemandados contra la sentencia interlocutoria Nº 5477/2007, de 7 de setiembre de 2007, dictada por la Sra. Juez Letrado de Primera Instancia de 2º Turno de la Ciudad de la Costa, Dra. Graciela Pérez Irazoqui.
+RESULTANDO:
+I) El referido pronunciamiento hizo lugar a la medida impetrada, disponiendo la traba de los embargos solicitados (fs. 151 de esta pieza).
+II) Contra dicha decisión, los codemandados interpusieron recursos de reposición y de apelación por entender, en síntesis, que:
+a) El organismo recaudador no acreditó la existencia del fumus bonis iuris ni del periculum in mora que justificaran la adopción de la medida cautelar impetrada.
+b) No realizaron ningún pago a cuenta porque entienden que nada deben a la D.G.I.
+c) No constituyen una sociedad de hecho y no defraudaron al Fisco.
+III) Por sentencia interlocutoria Nº 1109 de 26 de mayo de 2008, el Sr. Juez a quo mantuvo la recurrida y franqueó la apelación para ante esta Sala (fs. 148-149 de la presente pieza).
+CONSIDERANDO:
+I) En el caso, la D.G.I. solicitó, como medida cautelar y con vigencia de un año, la traba de embargos genéricos sobre los codemandados hasta cubrir la cantidad reclamada más los recargos que se generen hasta la fecha de su efectivo pago (fs. 9-13 de la presente pieza).
+II) A juicio del Tribunal, los agravios expresados no son de recibo, por lo que se confirmará la sentencia impugnada, en mérito a los siguientes fundamentos.
+En cuanto a que no se cumplieron los requisitos indispensables para la adopción de medidas cautelares en el ámbito fiscal, no es de recibo el agravio.
+El art. 312 CGP dispone que las medidas cautelares se podrán adoptar cuando el Tribunal estime que son indispensables para la protección de un derecho y siempre que exista peligro de lesión o frustración por la demora del proceso.
+A su vez, según el art. 87 inc. 1 CT, la solicitud de medidas cautelares sólo podrá efectuarse mediante resolución fundada del jerarca del organismo recaudador o de la Dirección General Impositiva, en todos los casos en los cuales exista riesgo para la percepción de sus créditos determinados o en vía de determinación.
+En materia de medidas cautelares en el ámbito fiscal, el punto neurálgico radica en determinar en base a qué elementos el Oficio deberá tener por acreditados los dos presupuestos esenciales para la adopción de medidas cautelares, esto es, la apariencia de buen derecho y el peligro de frustración. Sobre este aspecto, autorizada doctrina sostiene: "... De modo tal que lo único de especial, que respecto de estos supuestos tienen las medidas cautelares en el ámbito tributario, puede ser, en la configuración de cada caso, cuáles son los elementos que van a evidenciar el peligro en la demora o la sumaria existencia del derecho, y que van a derivar, en principio, en los fundamentos expuestos en la resolución por la cual se solicita la adopción de las medidas. Como esta no es una expresión de causa, sino que la propia Administración debe fundamentar en qué elementos se basa para solicitar la adopción de medidas, esta fundamentación va a derivar justamente de los elementos de juicio fáctico-jurídicos con que cuenta en vía administrativa la propia Administración y que le hacen presumir, en primer lugar, que tiene un derecho de crédito, y en segundo lugar que ese derecho de crédito corre riesgo por hechos concretos, objetivos y precisos atribuibles al sujeto contra quien se solicitan las cautelas y que hacen necesaria la adopción de precauciones, puesto que en definitiva eso es lo que son las cautelas: garantías, prevenciones, cuidados" (Simón, L., y Whitelaw, J., "Medidas cautelares en el Derecho Tributario", en Curso sobre medidas cautelares, 1ª ed., 1999, ps. 155-156).
+Dado que la finalidad del proceso cautelar consiste en asegurar la eficacia práctica de la sentencia o la resolución definitiva que debe recaer en otro proceso, el cual se halla necesariamente ligado por un nexo de instrumentalidad, la fundabilidad de la pretensión que constituye el objeto de aquél, no puede depender de un conocimiento exhaustivo y profundo de la materia controvertida en el proceso principal, sino de un conocimiento periférico o superficial, encaminado a obtener un pronunciamiento de mera probabilidad acerca de la existencia del derecho discutido en dicho proceso. De allí que, para obtener el dictado de una resolución que acoja una pretensión cautelar, resulta suficiente la comprobación de la apariencia o verosimilitud del derecho invocado por el actor (fumus bonis iuris), en forma tal que, de conformidad con un cálculo de probabilidades, sea factible prever que en el proceso principal se declarará la certeza de ese derecho (cfr. Palacio, L., "Medidas cautelares en general", en Revista del Instituto Colombiano de Derecho Procesal, Volumen II, Nº 10-11/1991, p. 101).
+Por lo tanto, corresponde preguntarse si se han cumplido en autos estos requisitos, a lo cual debe responderse afirmativamente.
+En efecto, la peticionante cumplió satisfactoriamente con la carga de probar sumariamente la apariencia de buen derecho y el peligro de frustración que habilitan la adopción de las medidas cautelares reclamadas.
+En el caso de autos, la solicitante acreditó la existencia del fumus bonis iuris mediante la presentación del testimonio de la Resolución de la D.G.I. Nº 888/2007 de 13 de agosto de 2007 (fs. 6-7 vto. de esta pieza). En dicha resolución se expresa que los codemandados son propietarios de 10 cabañas ("Cabañas Paradise") que desarrollan la actividad de Apart Hotel y del espacio donde se realiza la denominada "Expo Centro Atlántida". En base a las inspecciones realizadas, la División Fiscalización de la D.G.I. concluyó que la forma jurídica adoptada por la familia (inmobiliaria que realiza tareas administrativas de arrendamiento de cabañas, cobro, confección de contratos de arrendamiento, etc.) no coincide con la realidad de la actividad comercial desempeñada, puesto que ella es la que paga los gastos, los trabajos de mantenimiento y a las mucamas que están empleadas en las cabañas. Además, la única documentación que emiten para reflejar esta actividad comercial son los contratos de arrendamiento entre las cabañas y los huéspedes y una boleta contado de la inmobiliaria por concepto de comisión. Con respecto a la Expo Feria Atlántida, la actividad que llevan adelante es la puesta a punto de las estructuras, el pago de gastos, la fijación del horario de apertura y de cierre, la gestión operativa (ubicación de los feriantes) y la seguridad. Por el arrendamiento de los espacios se expide un recibo comercial sin las formalidades exigidas. En virtud de lo anteriormente descripto, el organismo recaudador entendió que la realidad económica responde a una sociedad de hecho entre los codemandados que combina capital y trabajo a los efectos de desarrollar su actividad comercial, que consiste en el arrendamiento de espacios en la Expo Feria Atlántida y en la explotación del Apart Hotel (especialmente, fs. 6-6 vto.).
+Por otra parte, la D.G.I. fundó el periculum in mora en el riesgo que supone: a) el importante monto del crédito en vías de determinación, que se seguirá incrementando con la aplicación de sanciones moratorias; b) la conducta fraudulenta de la empresa y de sus integrantes, configurándose la infracción de defraudación; c) la contribuyente nunca se registró ante la Oficina como era debido, esto es, como una sociedad de hecho; d) tampoco reconoció los adeudos, ni efectuó pagos a cuenta, ni presentó solicitud de convenio (en especial, fs. 7).
+III) Con relación a que no realizaron ningún pago a cuenta porque entienden que nada deben a la D.G.I., a que no constituyen una sociedad de hecho y a que no defraudaron al Fisco, los agravios no son de recibo.
+Como se señaló anteriormente, la idea fundamental en materia de medidas cautelares es evitar la frustración de la eficacia de una sentencia aún no dictada. Lo esencial y definitorio es su función de asegurar el resultado del juicio, facilitando la eficacia del proceso. Por ello, debe tenerse presente que lo que se busca en el cautelar es el aseguramiento de un derecho contencioso y no la adopción de una resolución sobre un derecho sustancial.
+En tal marco, las defensas ensayadas por los codemandados están vinculadas a aspectos que deberán ventilarse en vía administrativa, o bien en el proceso ejecutivo fiscal correspondiente, trámites en los cuales se podrá discutir y probar tales cuestiones con una amplitud mayor a la que, naturalmente, es inherente al ámbito de decisión en sede de medidas cautelares.
+Así, la Sala homóloga de 7º Turno sostuvo, en anterior integración y en conceptos perfectamente trasladables al caso sub-judice, que no es en el ámbito del proceso cautelar, en el que se hace lugar a una medida precautoria solicitada de acuerdo al art. 87 CT, donde deben discutirse cuestiones que, naturalmente, deberán dirimirse en el juicio ejecutivo pertinente. Esta no es la etapa para ingresar a un discursivo o a un contencioso que, evidentemente, no puede formar parte de las medidas preparatorias, ni de las cautelares (sent. Nº 48/1998, publicada en RUDP 3/1999, c. 482, p. 506).
+En similar sentido, esta Sala sostuvo, en recientes pronunciamientos, que la resolución de cuestiones que deben ventilarse en el correspondiente proceso ejecutivo fiscal es un tema que excede el ámbito de decisión en materia de medidas cautelares y que, por consiguiente, deberá ser dilucidado en dicho proceso (sents. Nos. 310/2007 y 143/2008).
+IV) De acuerdo con lo que dispone el art. 57 del C.G.P., las costas y costos del grado resultan de precepto, a cargo de los apelantes.
+Por tales fundamentos, el Tribunal
+RESUELVE:
+Confírmase la recurrida, con las costas y costos del grado a cargo de los apelantes.
+Ejecutoriada, devuélvase.
+
+Dra. Elena Martínez
+Ministra
+
+Dra. Selva Klett
+Ministra
+
+Dra. Elena Celi de Liard
+Secretaria Letrada
