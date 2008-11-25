@@ -1,0 +1,50 @@
+# 285/2008 DEFINITIVA - Tribunal Apelaciones Trabajo 2ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 2ºT
+- Fecha: 2008-11-25
+- Ficha: 304-187/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Nanci Amanda CORRALES GARCIA Ministro Tribunal Dr. Jose ECHEVESTE COSTA Ministro Tribunal Dr. Luis Domingo TOSI BOERI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Luis Domingo TOSI BOERI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA DERECHO LABORAL->CARACTERES->CESE DE LA RELACION LABORAL DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO Rubros salariales. DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->HORAS EXTRA->PRUEBA->CARGA->PRINCIPIO DE DISPONIBILIDAD DEL MEDIO PROBATORIO DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO DERECHO LABORAL->PROCESO LABORAL->CONDENA EN DAÑOS Y PERJUICIOS PRECEPTIVOS->PORCENTAJE DERECHO LABORAL->PRINCIPIOS DEL DERECHO DEL TRABAJO->PRINCIPIO DE PRIMACIA DE LA REALIDAD DERECHO LABORAL->PRINCIPIOS DEL DERECHO DEL TRABAJO->PRINCIPIO DE RAZONABILIDAD DERECHO PROCESAL->RESOLUCION JUDICIAL->DECISION ANTICIPADA Descriptores
+- Resumen: La Sala dicta decisión anticipada. Confirma la sentencia de primera instancia, condendando a la parte demandada al pago de los rubros diferencias de salario, horas extras, aguinaldo, licencia, salario vacacional e indemnización por despido. En cuanto a las fechas de ingreso y egreso se comparte la decisión del "a quo", en base al principio de disponibilidad del medio probatorio, corresponde al empleador acreditarla y si no lo hace debe estarse a lo denunciado por el actor. En lo que respecta a las horas extra deben ser probadas por quien las alega y una vez acreditadas las mismas, el quantum, debe ser probado por el empleador en aplicación del principio de disponibilidad de la prueba. El demandado no agregó medio probatorio alguno en relación al salario, y en cuanto a los rubros salariales no se acreditó con medio hábil el pago de los mismos. La indemnización por despido y la renuncia son institutos excluyentes, si se alega renuncia, es porque existió un acto de la trabajadora de poner fin a la relación laboral y entonces no se puede alegar notoria mala conducta que supone el cese por parte del empleador. De la propia declaración de parte de la demandada se acreditó el despido de la actora. Condena en costas y costos por conducta maliciosa.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, 25 de noviembre de 2008.-
+
+VISTOS EN EL ACUERDO:
+En autos caratulados: "FURTADO CHECHILE, ROXANA C/USLENGHI RODRIGUEZ, ANA- DEMANDA LABORAL" - FICHA 304-187/2006, venidos en apelación del Juzgado Letrado de Primera Instancia de Paysandú de 5º Turno.-
+Y RESULTANDO:
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la recurrida y dicta decisión anticipada en base a lo dispuesto por el artículo 200 del Código General del Proceso.-
+2) Por sentencia definitiva de primera instancia Nº50 de 28 de julio de 2008, se condenó a Ana Carolina Uslenghi a pagar a Roxana Furtado los rubros diferencias de salario, horas extras, aguinaldo, licencia, salario vacacional e indemnización por despido de acuerdo a los considerandos respectivos, más 15% sobre los rubros de naturaleza salarial en concepto de daños y perjuicios preceptivos. Liquidación que se realizará por la vía del 378 del CGP ordena actualización e intereses.-
+3) Apeló la demandada a fs. 84 agraviándose porque la sentencia recurrida ampara parcialmente la demanda, analiza lo resuelto con respecto a las fechas de ingreso y egreso, el quantum de las horas extras, el salario percibido, rubros salariales, despido y porcentaje de daños y perjuicios.-
+4) Por decreto Nº2405/2008 de 22 de febrero de 2008 se otorgó traslado del recurso de apelación al actor, quien lo evacuó de fs. 90 a 94 impetrando se confirme la recurrida con costas y costos a cargo de la apelante.-
+5) Por auto Nº2530/2008 se franqueó la alzada. Llegaron los autos al Tribunal con fecha 17 de setiembre de 2008, disponiéndose el 30 de ese mismo mes el pase a estudio en forma sucesiva, lo que se efectivizó el 1º de octubre del mismo año.-
+CONSIDERANDO:
+I) Con respecto al agravio por las fechas de ingreso y egreso de la actora, la Sala respecto de la de ingreso entiende, con el Sr. Juez de primer grado que debe aplicarse el principio de disponibilidad del medio probatorio y en base al mismo es el empleador el que se encuentra en mejores condiciones de acreditarla, en base a la documentación que las normas legales le imponen tener en su poder y si no lo hace debe estarse a lo denunciado por el trabajador. Y sobre la de egreso, se comparte la recurrida en cuanto al análisis efectuado por la fecha de la denuncia policial realizada por la Sra. Uslenghi y que la misma fue próxima al cese laboral, lo que lleva a que deba estarse a la determinada el 11 de julio de 2006. Lo analizado deriva en el rechazo del agravio.-
+II) En cuanto al agravio por las horas extra "La Sala tiene firme posición en el sentido de que la realización de las mismas debe ser probada por quien las alega, según lo dispuesto por el artículo 139 del Código General del Proceso y esa prueba debe ser plena, cabal, segura y eficaz, que no deje lugar a razonables dudas.-
+Acreditada la realización de trabajo extraordinario corre por cuenta de la empleadora la prueba del "quantum" de horas extra, ello en aplicación del principio de disponibilidad de la prueba y si no lo hace debe estarse a lo demandado por el trabajador, aunque en ese caso, también deben aplicarse entre otros los principios de primacía de la realidad y de razonabilidad (entre otras sentencias Nº312/2000, 14/2001, 51/2001, 141/2001, 245/2001 de la Sala) ( Sentencia Nº30 Anuario de Jurisprudencia Laboral 2002 págs. 168-169 caso Nº327) ( Sentencia Nº248 de 1 de agosto de 2002 recogida entre otras por sentencia Nº327 de 8 de octubre de 2007).-
+En el caso, se comparte también por la Sala la conclusión del Sr. Juez "a quo" respecto a la realización de las mismas los días sábados, teniéndose además, como hecho coadyuvante de que configura un elemento desfavorable a la misma. Por esto se rechaza este otro agravio.-
+III) Sobre el agravio por el salario percibido por la actora, basta aplicar el principio de disponibilidad probatorio para su rechazo. La demandada se limitó a negar el alegado por la trabajadora pero no agregó medio probatorio alguno que lo desvirtuase. Por esto debe desestimarse también este agravio.-
+IV) El agravio por el pago de los rubros salariales objeto de condena es objeto de rechazo ya que no se acreditó con medio hábil el pago de los mismos y aún si hubiera aparecido la cuadernola que refiere la accionada y en ella algo se expresara, la misma no es medio eficaz para acreditar el pago.-
+V) Respecto al agravio por la indemnización por despido, el Tribunal advierte que la demandada al contestar la demanda expresó en el Nº2 de fojas 13: "...y lo hizo hasta el día once de julio de 2006 fecha en la que se puso fin a la relación laboral por los motivos que se expresarán más adelante..."
+Y en el Nº23 de fojas 16 dijo: "Se puso fin a la relación laboral porque la actora renuncia a su puesto de trabajo en forma libre y voluntaria, firmando el correspondiente documento cuyo testimonio por exhibición se adjunta al presente escrito en su propia casa. Jamás el documento fue redactado, y mucho menos firmado en la Seccional 3º de Policía. En el citado documento expresa que no tiene nada más que reclamar por la relación laboral que nos unía" Y a fojas 17 en numeral 31 a su vez expresa: "El faltante de dinero y la cuadernola, es un hecho grave que configura la causal de despido por notoria mala conducta, otorgándole al empleador la potestad de despedir al trabajador sin derecho a abonar la indemnización por despido. Es un hecho grave que pone en duda la continuidad de la relación como sostiene doctrina y jurisprudencia".-
+O sea que si se considera por la Sede que no hubo renuncia existió despido por notoria mala conducta, ello es de total rechazo, ambos institutos son excluyentes, si se alega renuncia, es porque existió un acto de la trabajadora de poner fin a la relación laboral y entonces no se puede alegar notoria mala conducta que supone el cese por parte del empleador. Esto es claro y elocuente para desestimar el agravio, sin perjuicio de que por la propia declaración de parte de la demandada se acreditó el despido de la actora y se desvirtúa la notoria mala conducta que se le imputó. Por lo visto es de rechazo este agravio.-
+VI) En lo referente al agravio por el porcentaje de los daños y perjuicios preceptivos, la Sala entiende razonable el monto señalado y que el mismo se adecua a las pautas establecidas en el artículo 4 de la ley 10.449 en su inciso 3º por lo que es también de rechazo este agravio.-
+VII) Corresponde la condena preceptiva en costas de la accionada por ser ello de precepto según artículo 337 ley 16.226 y entendiéndose la conducta procesal de la misma como de mero ánimo dilatorio del proceso al lanzarse al juicio sin documentación que acreditara sus dichos, como al hecho de contradecirse, como se vio sobre el cese laboral de la trabajadora, su conducta es maliciosa por lo que se le condenará en los costos del grado (artículos 56 CGP y 688 CC).-
+
+Por los fundamentos expuestos y por lo dispuesto en los artículos 139, 140, 197, 198 y 344 del Código General del Proceso, el Tribunal,
+FALLA:
+CONFIRMASE LA SENTENCIA APELADA. COSTAS Y COSTOS DEL GRADO DE CARGO DE LA DEMANDADA APELANTE. HONORARIOS FICTOS: CUATRO BASES DE PRESTACIONES Y CONTRIBUCIONES. Y DEVUELVASE.-
+
+Dr. José Echeveste Costa
+Presidente
+Dr. Luis Tosi Boeri
+Ministro
+Dra. Nanci Corrales García
+Ministra
+Esc. Mireya Montemurro
+Secretaria
