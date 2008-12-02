@@ -1,0 +1,56 @@
+# 292/2008 DEFINITIVA - Tribunal Apelaciones Trabajo 2ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 2ºT
+- Fecha: 2008-12-02
+- Ficha: 330-685/2005
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL DERECHO PROCESAL SEGURIDAD SOCIAL
+- Firmantes: Nombre Cargo Dr. Jose ECHEVESTE COSTA Ministro Tribunal Dr. Luis Domingo TOSI BOERI Ministro Tribunal Dra. Nanci Amanda CORRALES GARCIA Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Luis Domingo TOSI BOERI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->SEGURIDAD SOCIAL DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO INDIRECTO DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->LICENCIA DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->AGUINALDO DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO VACACIONAL DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->DESCANSO SEMANAL DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->FERIADOS DERECHO LABORAL->PROCESO LABORAL->CONDENA EN DAÑOS Y PERJUICIOS PRECEPTIVOS DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->PROCESO LABORAL DERECHO PROCESAL->RESOLUCION JUDICIAL->DECISION ANTICIPADA Descriptores
+- Resumen: La Sala dicta decisión anticipada, en base al Art.200 del C.G.P. y se pronuncia confirmando la sentencia apelada con algunas salvedades. Confirma la condena al pago de aguinaldo, licencia y salario vacacional por el principio de disponibilidad probatoria ya que obra en poder de los demandados recibos cancelatorios que acreditan el pago parcial efectuado al actor. Se rechaza el agravio que condena al pago de feriados trabajados, debido a que la parte demandada reconoce que el actor trabajó todos los días, y surge también de la declaración de testigos. La Sala rechaza el agravio de los descansos semanales y confirma la condena al pago de la misma ya que la empleadora no presenta control horario ni días laborados. Se revoca la condena de daños y perjuicios por no aportes al Banco de Previsión Social por entender que no corresponde el reclamo por vía judicial sino por la vía administrativa. La parte actora tenía conocimiento de que no se realizaban los aportes correspondientes. Distinto sería si hubiera diferencia en la aportación de la que el trabajador no tenía conocimiento, allí si corresponderían los daños y perjuicios. Se absuelve a la parte demandada al pago del Despido Indirecto. El Tribunal entiende que debe acreditarse por parte del trabajador la existencia de un incumplimiento de las obligaciones contractuales del empleador, de entidad tal que ponga en crisis la existencia del contrato, y torne insoportable el mantenimiento del vínculo laboral. El Art.139 del C.G.P. impone la carga de la prueba al trabajador acreditar sus hechos. En el despido indirecto, la posición del trabajador es activa pero por hechos imputables al patrón. La sentencia cita a "Plá Rodríguez" que define al despido indirecto como un acto rescisorio que pone fin a la relación laboral por decisión unilateral del trabajador por actos u omisiones del empleador que hacen imposible la prosecución del contrato de trabajo. Hay 3 elementos necesarios: incumplimiento del empleador; decisión del trabajador y retiro del trabajador de la empresa. Costas del grado a cargo de los demandados, sin especial imposición en costo.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Montevideo, 2 de diciembre de 2008.-
+
+VISTOS EN EL ACUERDO:
+En autos caratulados: "MARINO LAMEIRA, SELVA C/ PEDEMONTE MORTEYRU MIRTA Y OTRO - DEMANDA LABORAL" - FICHA 330-685/2005, venidos en apelación del Juzgado Letrado de Primera Instancia de Rivera de 4º Turno.-
+Y RESULTANDO:
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia y dicta decisión anticipada en base a lo dispuesto por el artículo 200 del Código General del Proceso.-
+2) Por sentencia definitiva de primera instancia Nº30 de 30 de abril de 2008, se acogió parcialmente la demanda, y en su mérito, se condenó a los demandados a pagar a la actora, descansos semanales, licencia, salario vacacional, aguinaldo, feriados, despido indirecto, aportes al BPS y más un 10% de los rubros salariales en concepto de daños y perjuicios preceptivos, más reajustes desde que cada suma fue exigible e intereses desde la fecha de la demanda, todo de acuerdo a las especificaciones de los considerandos correspondientes, difiriéndose la liquidación de los montos a la vía procedimental dispuesta por el artículo 378.1 del CGP Costas y costos en el orden causado (fojas 73-84).-
+3) Apelaron los demandados a través de su representante agraviándose por estos puntos: a) despido indirecto; b) aguinaldo, licencia y salario vacacional; c) feriados; d) descansos semanales; e) daños y perjuicios por omisión de aportes al BPS (fojas 83-88).-
+4) Por auto Nº2436/2008 de 27 de mayo de 2008 se otorgó traslado del recurso de apelación a la actora (fs.89) quien lo evacuó solicitando se mantenga la sentencia impugnada (fojas 91-92).-
+5) Por auto Nº3579/2008 de 8 de agosto de 2008 se franqueó la alzada (fojas 94).-
+6) Llegaron los autos al Tribunal con fecha 15 de setiembre de 2008, disponiéndose el 26 del mismo mes el pase a estudio en forma sucesiva (fojas 96), lo que se efectivizó el día 9 de octubre del corriente año(fs. 97).-
+CONSIDERANDO:
+I)Respecto al agravio por la condena al pago de aguinaldo, licencia y salario vacacional, la Sala comparte la correcta conclusión de la Sra. Juez de primer grado en cuanto analiza la declaración de la actora que admite haber cobrado parte de lo reclamado y sobre lo demás, debe aplicarse el principio de disponibilidad probatoria que se concreta en que la empleadora tiene a su disposición los medios eficaces para acreditar el pago de rubros salariales que lo son los recibos cancelatorias y en el caso no se presentaran las mismas por lo que debe rechazarse este agravio.-
+II) En cuanto al agravio por los feriados trabajados, de las declaraciones de los testigos que deponen de fojas 31 a 39 se acredita que la actora trabajaba todos los días, por lo que debe entenderse que trabajó los feriados, máxime teniéndose presente que la demandada en su declaración de parte aceptó que trabajaba todos los días y no se agregó por su parte control alguno de las mismas lo que lleva al rechazo de este agravio.-
+III) El agravio por los descansos semanales será también desestimado por el Colegiado en razón que los testigos que depusieron según fojas antes mencionadas en el anterior considerando fueron contestes en manifestar que la actora trabajaba todos los días y cuando el trabajo se reducía en ocasiones se le daba un domingo libre. Además, como se dijo en el agravio por los feriados, la empleadora no presentó control horario y de días laborados.-
+IV) Sobre el agravio por la condena al pago de daños y perjuicios por no aportes al Banco de Previsión Social, el Tribunal tiene posición en el sentido de que cuando hay no aportación total y que por ello el trabajador tiene conocimiento, tiene la vía administrativa para su reclamo, no siendo en consecuencia competencia jurisdiccional su reclamo. Si hubiera diferencia en la aportación de la que el trabajador no tiene conocimiento, si corresponderían los daños y perjuicios, pero no es el caso de autos. Por esto se admite el agravio y se revocará la condena por este rubro.-
+V) El primer agravio de la demandada es sobre el despido indirecto y el Tribunal entiende que para que se configure el mismo debe acreditarse por parte del trabajador la existencia de un incumplimiento de las obligaciones contractuales por parte de su empleador, de entidad tal, como para poner en crisis la pervivencia del contrato, y tornen insoportable el mantenimiento del vínculo, lo que deriva en que el trabajador se de por despedido, siendo de su carga el acreditar los hechos según lo dispuesto por artículo 139 del Código General del Proceso.-
+"En el despido indirecto el empleado se ve constreñido a rescindir el contrato de trabajo en virtud del comportamiento del empleador que ha hecho imposible la continuación de la relación de empleo, aclarando que la resolución ocurre por culpa del empleador, tal como si fuera él quien disolviese el contrato. En base a esa construcción, el derecho del trabajo, atribuye al empleado el derecho a reclamar la misma indemnizacion a la que tendría derecho si fuera despedido injustamente" ( sentencia Nº389 de 5.11.2002 de la Sala según caso Nº259 Anuario de Jurisprudencia Laboral 2002 recogida entre otras por sentencia Nº248 de 1.08.2007).-
+En el despido indirecto, la posición del trabajador es activa, es él quien se despido, pero por hechos imputables al patrón (Conf. Cabanellas "Compendio de Derecho Laboral" tomo I pág.778).-
+Plá Rodríguez sostiene que el despido indirecto "es un acto rescisorio que pone fin a la relación laboral por decisión unilateral del trabajador basadas en que con sus actos u omisiones el empleador ha hecho imposible la prosecución del contrato de trabajo." Los elementos componentes del despido indirecto son: a) el incumplimiento del empleador; b) decisión del trabajador y c) retiro del trabajador de la empresa (Conf autor citado "El despido indirecto" en Revista de Derecho Laboral Nº122 págs. 283/302) (Plá Rodríguez "Curso de Derecho Laboral" tomo II vol I pág. 249) (Conforme sentencia Nº73 de 13.3.2007 de la Sala según caso Nº249 Anuario de Jurisprudencia Laboral 2007 pág. 152).-
+En el caso, solo existió condena en los rubros aguinaldo, licencia y salario vacacional, no en la forma reclamada, se rechazó el reclamo de horas extra y en esta segunda instancia, se rechaza el rubro daños y perjuicios por no hacerse los aportes al Banco de Previsión Social, lo que hace a juicio de la Sala que no exista incumplimiento grave de parte de los empleadores por lo que se hará lugar al agravio revocándose la condena por ese rubro indemnizatorio.-
+II) Corresponde disponer las costas del grado de cargo de los demandados por ser ello de precepto (artículo 337 ley 16.226), no ameritándose especial imposición de costos (artículos 56 CGP y 688 CC).-
+
+Por los fundamentos expuestos y por lo dispuesto en los artículos 139, 140, 197, 198 y 344 del Código General del Proceso, el Tribunal,
+
+FALLA:
+CONFIRMASE LA SENTENCIA APELADA, SALVO EN CUANTO AL RUBRO DAÑOS Y PERJUICIOS POR NO APORTES AL BANCO DE PREVISION SOCIAL Y DESPIDO INDIRECTO, EN LO QUE SE REVOCA Y DE CUYAS CONDENAS SE ABSUELVE A LA PARTE ACCIONADA. COSTAS DEL GRADO DE CARGO DE LOS DEMANDADOS, SIN ESPECIAL IMPOSICION DE COSTOS. HONORARIOS FICTOS: TRES BASES DE PRESTACIONES Y CONTRIBUCIONES.- Y DEVUELVASE.-
+
+Dr. José Echeveste Costa
+Presidente
+
+Dr. Luis Tosi Boeri
+Ministro
+
+Dra. Nanci Corrales García
+Ministra
+Si//
+//guen firmas de los Sres. Ministros
+
+Esc. Mireya Montemurro
+Secretaria
