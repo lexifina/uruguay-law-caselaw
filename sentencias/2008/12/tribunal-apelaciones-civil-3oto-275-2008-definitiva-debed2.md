@@ -1,0 +1,50 @@
+# 275/2008 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO DE EJECUCIÓN
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2008-12-02
+- Ficha: 176-80/2006
+- Procedimiento: PROCESO DE EJECUCIÓN
+- Materias: DERECHO PROCESAL DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->CONTRATO DE TRANSACCION Ausencia de Legitimacion. DERECHO PROCESAL->DERECHO AL PROCESO->INTERES DERECHO PROCESAL->DEMANDA->CONCEPTO DE DEMANDA->PRETENSION DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA DERECHO PROCESAL->PROCESO DE EJECUCION->TITULO DE EJECUCION Inexistente. DERECHO PROCESAL->PROCESO DE EJECUCION->TITULO DE EJECUCION->REQUISITOS DEL TITULO->CANTIDAD DE DINERO LIQUIDA Y EXIGIBLE No resulta. DERECHO PROCESAL->RESOLUCION JUDICIAL->DECISION ANTICIPADA->CAUSAL DE DECISION ANTICIPADA->CUESTIONES SIMPLES O REITERADAS Descriptores
+- Resumen: La Sala comparte la argumentación que la apelante subsume en la afirmación de que "no existe título de ejecución alguno y que reproduce en su expresión de agravios, destacando aquí que de lo que se trata en autos es de "una transacción celebrada exclusivamente entre la Sra. F. y su hijo". Se asiste en autos- la prestación debida por la convención se reclama de quien no se obligó por la misma a cumplirla. Asimismo, asiste razón a la recurrente en cuanto opone, e incluso insiste en ello en vía de apelación trayéndolo como tema de alzada, la inexistencia de título hábil, por no ocurrir el supuesto de tratarse de cantidad líquida.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 275/08.-
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+MINISTRO REDACTOR: DR. JULIO CÉSAR CHALAR
+MINISTROS FIRMANTES: DR. CHALAR, DRA. ALONSO, DR. CARDINAL.
+
+Montevideo, 3 diciembre de 2008.-
+
+VISTOS:
+Para sentencia en segunda instancia, estos autos caratulados "Santórsola, Jorge Luis c/ Santórsola, María del Rosario - ejecución de transacción judicialmente aprobada", iue 176-80/2006, venidos a conocimiento del Tribunal en razón del recurso de apelación interpuesto por María del Rosario Santórsola contra la de primera instancia n° 204, de 22 de octubre de 2007, del Juzgado Letrado de Primera Instancia de Pando de 4º Turno.
+
+RESULTANDO:
+El objeto de la alzada está delimitado por la pretensión revisiva actuada por María del Rosario Santórsola quien en su escrito de apelación de fs. 153 y ss., solicitara "se revoque la recurrida haciendo lugar a los excepcionamientos oportunamente opuestos, condenándose al [actor] en las costas y costos de este proceso".
+
+CONSIDERANDO:
+I) El Tribunal, con el voto coincidente de sus miembros naturales acogerá el recurso de apelación interpuesto y, en su mérito, revocará la sentencia impugnada.
+Y lo hará en decisión anticipada por tratarse de cuestiones simples (art. 200.1 Código General del Proceso).
+II) Se comenzará por examinar el memorial de agravios en la parte en que por el mismo se cuestiona lo resuelto en el grado anterior en relación al presupuesto de la legitimación. Y en tal sentido, de inmediato se constata -a partir de lo expresado en dicho escrito- la procedencia de amparar la apelación en cuanto por la misma se propone corregir la atacada en relación al punto de la ausencia de legitimación de la recurrente.
+Al respecto, la Sala comparte la argumentación que la apelante subsume en la afirmación de que "no existe título de ejecución alguno contra la Sra. María del Rosario Santórsola" (fs. 39 vto.) y que reproduce en su expresión de agravios a fs. 168 vto. destacando aquí que de lo que se trata en autos es de "una transacción celebrada exclusivamente entre la Sra. Fernández y su hijo".
+Porque, en efecto, según claramente se indicara por el actor a fs. 1, su pretensión tiene por objeto y fundamento "lo que surge de autos [ficha 179-584/1997] fojas 233 numeral 6"; y es igualmente claro, entonces, que la invocación refirió a un contrato de transacción celebrado el 22 de setiembre de 1999 entre, "por una parte: Jorge Luis Santórsola Fernández", "y por otra parte: María Dolores Fernández Carballeira de Santórsola", exclusivamente.
+Y de ello, entonces, que conforme a lo edictado en art. 1293 Código Civil el crédito cuya existencia afirma el actor por fundamento de su pretensión, nunca podría ser reclamado a quien no participó en su alegada creación convencional ni, por consecuencia, podría invocar los efectos del pacto ni éstos serle opuestos.
+III) La Sala ha dicho antes (i.a., sentencia nº 155/01) acerca de la procedencia de examinar la efectiva afirmación de un interés jurídicamente tutelado, como requisito determinante de la admisibilidad del reclamo de una concreta actuación jurisdiccional, que cabe convocar a Gelsi Bidart (Rev. de la Facultad de Derecho y Ciencias Sociales, año I, 1950, nº 2, págs. 587 y ss.), quien partiendo de que "el proceso se presenta como un instrumento para lograr la garantía esencial de los derechos" y que el sistema de éstos "traduce un ordenamiento social", con la consecuencia de que el proceso "no es un mero debate académico, sino una dialéctica ordenada a alcanzar un resultado que incida en la posición individual y social de los hombres", enseña que el Legislador, explícita o implícitamente requiere, para la iniciación del proceso, el elemento que suele denominarse "del interés": "el interés se vincula con el proceso, de tal modo que de la solución a que se llegue en él deriven directamente, consecuencias beneficiosas o perjudiciales para el derecho de la parte".
+Y concluye: siendo las acciones "los medios más adecuados para obtener la garantía de los derechos", que pueden ser usados por los sujetos interesados "para uno de los varios fines que cabe alcanzar por su intermedio", "el Juez que debe acceder o denegar una petición mediante la cual se persigue exclusivamente determinado fin, debe examinar si ese fin puede ser jurídica o prácticamente conseguido; si no puede serlo, corresponde la denegación, so pena de violar el principio de libre disponibilidad de las partes".
+También acerca de esto y para esto el Tribunal reiterará en esta oportunidad conclusiones en que fundara anteriores y múltiples pronunciamientos.
+En, i.a., sentencias nº 12 de 4 de marzo de 1996 y nº 44 de 7 de mayo de 1997, se dijo que "el órgano jurisdiccional del que se requiere un pronunciamiento, necesariamente y por esa normativa ha de actuar el poder-deber de rechazar liminarmente la demanda cuando, según lo destaca caracterizada doctrina (Véscovi e.a., Código General del Proceso, T. 1, págs. 365 y sgtes.), de su propio texto [se exterioriza] la imposibilidad jurídica de que finalmente pueda siquiera recaer una decisión de mérito [favorable], cualesquiera que sean las posteriores derivaciones del procedimiento; o en palabras de Barrios de Angelis (El proceso civil, Código General del Proceso, págs. 130 y sgtes.), cuando se constata la carencia inmediatamente perceptible de elementos de la pretensión (subjetivos u objetivos), que hace prácticamente inconcebible el éxito de ésta. En torno al concepto de improponibilidad, también señala Barrios de Angelis (loc. cit.) citando a Torello y Viera (R.U.D.P., 1983, 3, págs. 227 y sgtes.) que es una forma de la inadmisibilidad y, precisamente, de la inatendibilidad; primer grado o escalón, o aptitud controlable del acto. Situación a la que se asiste para los autores citados en aquellos casos en que, como en el presente, desde el propio inicio se exterioriza, de manera clara y evidente, la absoluta imposibilidad jurídica de que, al final del proceso, pueda recaer una decisión de mérito en el sentido pretendido por el actor (op.cit., pág. 228)".
+Asimismo, ha relevado este Tribunal ( sentencia nº 169/95) la hipótesis a contemplar en orden a hacer aplicación de lo edictado en el primer numeral del art. 24 C.G.P.: "La proponibilidad o improponibilidad referida a la fundabilidad de la demanda, a su idoneidad para alcanzar un resultado final útil, en función de que el proveimiento que se reclama, abstractamente considerado, es consentido por la ley en razón de su adecuación relacionada al objeto o a la causa (Torello - Viera, en R.U.D.P., 1988/3, pág. 228). La improponibilidad manifiesta se pre­sentaría cuando la pretensión que contiene no se adecua a unos de los esquemas legales que la regulación positiva admite o no es idónea para permitir, al final del proceso, dictar una sentencia en el sentido requerido (ibídem, pág. 229)".
+Tal la hipótesis, entre otras, en que -según es la situación a que se asiste en autos- la prestación debida por la convención se reclama de quien no se obligó por la misma a cumplirla.
+IV) Asimismo, asiste razón a la recurrente en cuanto opone, e incluso insiste en ello en vía de apelación trayéndolo como tema de alzada, la inexistencia de título hábil, por no ocurrir el supuesto de tratarse de cantidad líquida.
+Como se dijo antes, en la demanda se pide con base en lo instrumentado a fs. 233 del agregado mencionado, y de tal recaudo no resulta suma líquida alguna, siendo que el pacto tuvo por objeto un porcentaje; y por otro lado, tampoco una suma líquida surge de otro título, por lo que sólo resta constatar que ha de tenerse como bastante, en orden a resolver acerca de este punto, que en la etapa de intimación el hoy ejecutante pidió el libramiento de un oficio para que un tercero (la Banca) aportara la base de cálculo.
+V) Las costas y los costos del grado serán soportados en el orden causado (arts. 688 Código Civil y 261 Código General del Proceso).
+Por tales fundamentos, el Tribunal
+
+FALLA:
+Revócase la sentencia apelada y, en su lugar y en su mérito, acógense las excepciones de ausencia de legitimación pasiva de la recurrente y de inhabilidad de título.
+Sin especial condenación en las costas y los costos del grado.
+Oportunamente, devuélvase.
