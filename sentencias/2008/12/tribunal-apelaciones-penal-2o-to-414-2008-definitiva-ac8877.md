@@ -1,0 +1,20 @@
+# 414/2008 DEFINITIVA - Tribunal Apelaciones Penal 2º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2008-12-11
+- Ficha: 104-264/2007
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE->HURTO (ARTS. 340 A 342 DEL C.P.)->TENTATIVA Descriptores
+- Resumen: Se confirmó la calificación delictual se trató de un reato de hurto, pero la Sala consideró que fue en grado de tentativa.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 414/2008
+
+Montevideo, 11 de diciembre de 2008.-
+
+VISTOS, para definitiva de segunda instancia esta causa seguida contra AA, por Hurto, ficha 104/264/2007; venida a conocimiento de esta Sala, en virtud del recurso de apelación interpuesto por la Defensa, contra la sentencia Nº 36, del 15 de mayo de 2007, de fs. 46 y ss., dictada por el Señor Juez Letrado de Primera Instancia en lo Penal de Decimoquinto Turno, Doctor Ricardo Miguez Isbarbo; proceso seguido con la intervención de la Señora Fiscal Letrado Nacional en lo Penal de Sexto Turno, Doctora Elsa Machado de Saravia y del Señor Defensor (de Oficio), Doctor Ronald Herbert; RESULTANDO: I) Que, por ajustarse a las resultancias del proceso, se aceptan y se dan por reproducidas, la relación de hechos y actos procesales, que se formulan en la sentencia impugnada. II) Que, por la precitada decisión, se condenó a AA Figueredo como autor penalmente responsable de un delito de hurto, a la pena de quince meses de prisión, con descuento de la preventiva sufrida y de su cargo los gastos de alimentación, vestido y alojamiento durante su reclusión. Se computó la agravante específica de penetración en lugar destinado a habitación y la genérica de la reincidencia. III) Que a fs. 51 - 56 y ss., impugnando con apelación el pronunciamiento en estudio, la Defensa se agravia del monto de la pena impuesta a su defendido, de la que solicita un prudencial abatimiento. Evacuando el traslado conferido (fs. 61 y ss.), por las razones que expone, el Ministerio Público aboga por el mantenimiento de la recurrida. Franqueada la alzada, los autos vinieron a conocimiento de esta Sala a fs. 65. Pasados a estudio por su orden, se citó a las partes para sentencia , la que se acordó en legal forma. CONSIDERANDO: Que el concreto motivo de agravio radica en el monto de la pena impuesta al imputado. Si bien es cierto que se trata de un delito de hurto que, en su íter, se detuvo en la etapa de tentativa, a juicio del Colegiado, resultan convincentes los argumentos expuestos por el Ministerio Público, defendiendo el guarismo punitivo impuesto a AA. No se trata sólo del profuso historial delictivo con que cuenta AA: nueve procesos (incluido el presente), en nueve años; sino que, además, resulta singularmente grave la osadía patentizada en el comportamiento del encausado, en ocasión de la comisión del reato que motivó la presente causa. En efecto, como consigna la Señora Fiscal "...ingresó a sabiendas en una vivienda en que estaba su morador, pretendiendo dirigirse a una habitación sin ser visto...." (fs. 62). Sin ninguna clase de dudas, si el ilícito se hubiera consumado, hubiera ameritado imponerle al imputado pena de penitenciaría, por lo que, la pena establecida al conato, con los supuestos que vienen de verse, se encuentra plenamente justificada. En otro orden, corresponde señalar que el Señor Juez a quo padeció error en la redacción del fallo, desde que lo escriturado en el mismo, no se corresponde con lo expuesto en los Considerandos de la sentencia . Por los fundamentos expuestos, el Tribunal, FALLA: Confírmase la sentencia de primera instancia, salvo en cuanto a que AA debe responder como autor de un delito de hurto en grado de tentativa. Y devuélvase.-
