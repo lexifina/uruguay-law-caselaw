@@ -1,0 +1,20 @@
+# 418/2008 INTERLOCUTORIA - Tribunal Apelaciones Penal 2º Tº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Penal 2º Tº
+- Fecha: 2008-12-17
+- Ficha: 380-405/2008
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Dr. William CORUJO GUARDIA Ministro Tribunal Dr. Alfredo Dario GOMEZ TEDESCHI Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Jose Alberto BALCALDI TESAURO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->DERECHO AMPARO Descriptores
+- Resumen: Los recurrentes promovieron acción de amparo contra el acto del Director de Cárcel Departamental de Soriano, por el cual se dejó sin efecto el beneficio de salidas laborales. En primera instancia, se desestimó la acción por considerarla manifiestamente improcedente. Finalmente el Colegiado confirmó dicha resolución.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 418/2008
+
+Montevideo, 17 de diciembre de 2008.-
+
+V I S T A: Para sentencia interlocutoria de segunda instancia estos autos caratulados "AA; BB y CC. Acción de amparo. IUE-380-405/2008. R E S U L T A N D O: 1) Los comparecientes promueven acción de amparo contra el acto del señor Director de la Cárcel Departamental de Soriano, Comisario Malvin Odriozola, del día 11 de agosto de 2008, por la cual se dejó sin efecto el beneficio de salidas laborales. 2) Que la señora Juez Letrado de Primera Instancia de Mercedes de 1er. Turno, por resolución Nro. 2.348 de fecha 10 de setiembre de 2008 desestimó la acción por considerarla manifiestamente improcedente. 3) Contra dicha providencia se alzó la Defensa del enjuiciado interponiendo los recursos de reposición y apelación en subsidio, expresando en lo sustancial: Descarta toda duda sobre la competencia de la Sede Penal para fallar sobre el tema planteado, ya que entiende que es una decisión que afecta derechos de un ciudadano sometido a proceso penal. Solicita se revoque la resolución atacada, disponiendo en su lugar la sustanciación del trámite legalmente previsto. 4) La señora Juez de primera instancia en resolución que luce a fojas 10 mantuvo la recurrida y franqueó la alzada. 5) Esta Sala por sentencia Nro. 323 de fecha 9 de octubre entendió que no era competente para conocer declinando ante la jurisdicción civil. 6) El Tribunal de Apelaciones en lo Civil de 2do Turno inició contienda negativa de competencia la que fue resuelta por la Suprema Corte de Justicia por sentencia Nro. 3.265 declarando competente a este cuerpo. 7) Se recibió la causa en este Tribunal, fue estudiada por los integrantes del mismo y se acordó en la forma ordenada por la ley el siguiente fallo. C O N S I D E R A N DO: La Sala confirmará la sentencia de primer grado por los siguientes fundamentos.- En efecto, como acertadamente expresa la señora Juez de primera instancia:"... En el caso de autos no se ha producido un daño irreparable al derecho de los comparecientes a redimir su pena por trabajo y existiendo medios impugnativos administrativos a los que no recurrieron porque "demanda, conforme a nuestra legislación, un tiempo que excede todo lo razonable..." no corresponde hacer lugar a la acción de amparo impetrada...".- En suma, no se agotaron los procedimientos naturales legalmente previstos para resolver el asunto, por lo cual mal puede sostenerse, como lo hace el recurrente, que se haya visto en la necesidad de movilizar la presente acción de amparo, puesto que "... la vía recursiva administrativa es claramente ineficaz ... para obtener resultados aceptables....".- El argumento, entendido como demora en los plazos consumidos para llegar a la resolución del punto cuestionado, sería obviamente aplicable a todo acto administrativo, por lo cual su simple invocación no es fundamento válido para deducir la presente vía procesal.- Por los fundamentos expuestos y de conformidad con lo establecido por las leyes 15.881, 16.011 y 16.226, el Tribunal. R E S U E L V E: CONFÍRMASE LA SENTENCIA DE PRIMERA INSTANCIA APELADA.- Oportunamente devuélvase al juzgado de origen.-
