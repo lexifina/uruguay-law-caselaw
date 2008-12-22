@@ -1,0 +1,61 @@
+# 509/2008 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2008-12-22
+- Ficha: 172-198/2007
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Juan Carlos CONTARIN VILLA Ministro Tribunal Dr. Roberto Hugo MOLINARI D'ANGELO Ministro Tribunal Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Elias Moises PIATNIZA ALTMAN Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL No afiliacion al BPS DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO INDIRECTO DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->HORAS EXTRA->PAGO HORAS EXTRAS IMPLICA PAGO INCIDENCIAS EN OTRO DERECHO LABORAL->PROCESO CONCURSAL->PRIVILEGIOS DE LOS CREDITOS LABORALES Descriptores
+- Resumen: Hubo incumplimiento del empleador en pagos de horas extras. Se condeno en créditos salariales, horas extras, despido indirecto. Liquidación vía Art. 378.1CGP. Decisión anticipada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+tencia Nº509 Montevideo, 22 de Diciembre de 2008
+MINISTRO REDACTOR: Dr. Elías M. Piatniza Altman
+VISTOS:
+para sentencia definitiva de segunda instan cia los autos caratulados "Pintado, José c/ Transportes Lazaro SRL. y otros. Reclamo de créditos salariales e in demnización por despido" (F.Nº172/198/07) venidos en co nocimiento de este Tribunal en mérito al recurso de ape-lación interpuesto contra la sentencia Nº 34 de 27 de ju nio de 2008 dictada por la Sra. Juez Letrado de Primera Instancia de Las Piedras de 4º Turno, Dra. Estela Fernandez Garda, y,
+RESULTANDO:
+1.-Por el referido pronunciamiento se dispu so condenar el pago de la diferencia por 3 horas extras laboradas por el período no caduco y hasta el 13/6/07 con excepción de 4 días al mes por dedicarse al mantenimiento de la retroexcavadora por lluvias y el período de licen cia; diferencia de salario, licencia, salario vacacional y aguinaldo por egreso más las diferencias en aguinaldo, licencia y salario vacacional por diferencia de horas ex tra, más el 16% en concepto de daños y perjuicios precep tivos; difiriéndose la liquidación al procedimiento del art. 378.1 CGP., reajuste e intereses.
+2.-Contra dicho pronunciamiento se alza la parte demandada agraviándose en cuanto inadecuada valora ción del aporte probatorio obrante arribándose a desajus tada decisión.
+Apela asimismo la parte actora en lo refe rente a que se difiere la liquidación al art. 378.1 CGP., no se condena el despido indirecto, no se condena por ina decuado aporte al BPS., se fija inadecuada cuantía de da ños y perjuicios preceptivos.
+3.-Se confirió traslado de la recurrencia que se evacuo en los términos obrantes a fs. 189-191 y 192-195.
+4.-Se otorgó la alzada y venidos los autos en conocimiento de esta Sede, se dispuso su pasaje a estu dio, acordándose ulteriormente dictar decisión anticipada (arts. 200 y 344.2 CGP.), y,
+CONSIDERANDO:
+I.- Apelación de la parte demandada.
+Entiende el Cuerpo que sublite corresponde arribar a un pronunciamiento confirmatorio del recurrido en cuanto el mérito de la causa así lo determina y los agravios deducidos no conmueven tal Decisión, habida cuen ta que la misma efectúa adecuada valoración de la resul tancia probatoria emergente para arribar a una respuesta dilucidatoria compartible.
+II.- Apelación de la parte actora.
+1.- En lo que refiere al diferimiento de la liquidación de la condena a la vía del art. 378.1 CGP., la Sala mantiene la Decisión en la medida que ello no es legalmente obstativo con la premisa que no media determi nación cuantitativa en la propia sentencia emitida en el proceso de conocimiento.
+En la recurrida no se fundamenta la razón por la que se dispone diferir la liquidación de lo que se condena pagar empero, no corresponde que se descarte la procedencia de un trámite liquidatorio en sí legalmente previsto, para sustituirlo por una determinación cuantita tiva que no es viable producir en única instancia.
+2.- Respecto de la procedencia del despido indirecto, contrariamente a lo sustentado en la recurri da, el Cuerpo admite el agravio.
+Cierto es, que la parte demandada no efec tuó adecuado pago de horas extras que al caso se condena satisfacer conforme dispositivo de la recurrida, importan do ello un incumplimiento en la prestación del empleador del pago del salario, contando las horas extras con tal naturaleza, lo que conlleva que sea admisible que el tra bajador pueda entenderse despedido, esto es, inútil el procurar mantener vigente la relación laboral.
+En su fundamentación, la Decisora "aquo" se ñala que el no pago de horas extras no es motivo sufi ciente para la ruptura laboral, que la misma pudo haberse mantenido.
+Es de tener presente que en la demanda se adujo una relación laboral entre el 13/5/999 al 29/6/07 y que durante la misma las horas extras realizadas fueron abonadas simples, fuera de planilla, "en negro" (fs. 6); que el actor permanentemente planteaba al demandado su as piración a que la situación no persistiera (fs. 6 v. num. 4). La postura demandada fue la de negar la realización de horas extras.
+Nos dice la sentencia recurrida -y que en tal aspecto se confirma- que el actor realizó horas ex tras que no fueron abonadas y se condena a su pago "por 3 horas extras laboradas por el período no caduco y hasta el 13/6/07 con excepción de 4 días al mes por dedicarse al mantenimiento de la retroexcavadora por lluvias y el período de licencia".
+En rigor, de la objetividad de obrados, emerge que el trabajador tuvo que soportar un inadecuado incumplimiento del empleador, el cual se extendió en el tiempo, que fue negado la procedencia e incluso en oportu nidad de la definición en primera y ahora segunda ins tancia, tal tesis persiste. No se alcanza a comprender de qué conducta tendiente a mantener vigente la relación la boral refiere la sentenciante "aquo".
+3.- Respecto la argumentación de inadecuado aporte al Banco de Previsión Social, como lo tiene dicho la Sala en diversas ocasiones, ello es ajeno a la Deci sión Judicial: el reclamo el trabajador debe hacerlo en vía administrativa.
+Ya en Anuario de Jurisprudencia Laboral 1998, c. 199, se publicita la postura de esta Sala en la temática en referencia lo que posteriormente se ha visto reiterado en sent. Nº 570/00; AJL., 2000, c. 148; sent. Nº 101/01; Anales de Jurisprudencia Uruguaya, t. 15, Edic. Del Foro 2002, pág. 27-32; sent. Nº 147/02; AJL. 2002, c. 35; sent. Nº 477/05; AJL., 2005, c. 170.
+Medularmente el Cuerpo ha dicho: "Es de te nerse presente que conforme normativa vigente (ley Nº 16.713 de 3 de setiembre de 1995), el registro de histo ria laboral de afiliados activos que lleva el Banco de Previsión Social, se realiza en función de la declaración del "sujeto pasivo o el interesado" (art. 86 lit. A), siendo "sujeto pasivo" el previsto en el art. 87 al que la norma se remite, al caso, el empleador y, el "interesa do", al que se refiere en el art. 88 que asimismo se alu de, esto es, el trabajador individual o colectivo. La obligación de verter los aportes, tanto patronales (como obligado tributario) como de los trabajadores subordina dos (como agente de retención), es del empleador".
+"En principio, la obligación de suministrar información y realizar aportes es del empleador, siendo tal conducta en su inobservancia, dable de suplirse por el trabajador (art. 88), sin perjuicio de las actuaciones inspectivas del Banco de Previsión Social (art. 86 lit. A)".
+"El trabajador debe tener conocimiento del contenido de la información que suministre su empleador (art. 89), pudiendo en su caso formular observaciones, de contrario, se entiende que acepta el contenido (art. 90)".
+"El amparo que el Legislador expresa para el trabajador que formula observaciones al contenido de la información durante la vigencia de la relación laboral y a raíz de ello es despedido, es contemplar una única in demnización especial igual al triple de la correspondien te a la indemnización tarifada por despido común e imposi ción de sanciones administrativas (art. 91)".
+"Es de apreciar entonces que en el ámbito administrativo, tiene el trabajador una camino para con cretar de modo veraz -o que entienda así serlo- la infor mación de su realidad laboral; es primordial para el tra bajador que su situación frente a Organismos de Seguridad Social se vea plenamente regularizada, y ello en el crite rio de la Sala, sólo es viable en función de la puesta en marcha de los mecanismos administrativos pertinentes, con forme iniciativa de quienes son mencionados, en la norma tiva aplicable, como protagonistas: en principio, el em pleador, y ante su omisión o desajustado actuar, el traba jador. No parece que el trabajador reciba adecuada cober tura de la Seguridad Social si en lugar de gestionar en dicho ámbito la situación jurídica que entiende correcta -de cuyos resultados es principal beneficiario-, sobre el tiempo de servicio, las asignaciones computables y los aportes pertinentes, se moviliza en vía judicial procuran do una satisfacción económica por daños y perjuicios. La vía jurisdiccional no tiene porque entenderse supletoria, alternativa u opcional".
+"El argumento de que el trabajador durante la vigencia de la relación laboral se encuentra en situa ción desfavorable frente a su empleador, con temor de per der su trabajo, es relativo, en cuanto no menos peso pue de tener, el pensar que la respuesta del empleador de de cidir el despido del trabajador puede plasmarse tanto se formule cuestionamiento en sede administrativa como en vía jurisdiccional; por otro lado, el referido argumento deja de tener mayor incidencia luego de la extinción de la relación laboral, y no obstante, persistir el desampa ro de afiliación del trabajador o ya, de insuficiente aportación".
+Es por ello que entiende la Sala que si bien puede existir para el empleador una obligación legal de afiliación respecto del trabajador, su inobservancia no deriva en la viabilidad de plantear ante la esfera ju-dicial un reclamo de daños y perjuicios sino, precisamen te el actuar la hipótesis legalmente habilitante de su plir a su empleador en sede administrativa denunciando la existencia de la relación laboral y el requerimiento de implementación de su afiliación regularizando su situa-ción frente al Banco de Previsión Social.
+La circunstancia que el empleador tenga la obligación de registrar al trabajador en la referida Enti dad Pública, no excluye "en su caso" -como reza el art. 86 lit. A)- que el interesado, esto es, el trabajador, su pla (art. 88) la inobservancia. En tal caso, podrá el em pleador ser pasible de respuesta sancionatoria (art. 87) cuyo destinatario es el Órgano de la Seguridad Social, sin perjuicio de que el trabajador podrá obtener su regis tración.
+En el sentido expresado, la Sala comparte el criterio exteriorizado por el Sr. Ministro de Corte discorde Dr. Rodríguez Caorsi en sentencia Nº 271/05 y 272/05 al sostener que: "no puede considerarse que exis tan perjuicios en lo atinente al régimen jubilatorio del trabajador por la no afiliación al BPS., por estar contem plado el derecho de iniciativa del mismo con respecto a brindar información para poder así reconstituir su histo ria laboral...; el trabajador puede y debe denunciar el incumplimiento de las obligaciones tributarias, dentro de las cuales también está comprendido...".
+Lo que antecede el Tribunal lo ha dicho en sent. Nº 162/07 la cual dio merito a que Isabel Abarno la analizare en Rev. De Derecho y Tribunales Nº 5, pág. 173 y ss., compartiendo el enfoque del Tribunal.
+4.- Finalmente, sobre la cuantía de daños y perjuicios preceptivos, la Sala comparte la misma.
+No media mérito para particular condena pro cesal en el grado. Es por lo expuesto y atento a los arts. 197, 198, 253 y 257 CGP., que el Tribunal,
+FALLA: Confírmase la sentencia recurrida salvo en lo relativo a la procedencia de la indemnización por despido en lo que se revoca, y en su lugar, condénase al pago del rubro, sin condena procesal y devuélvase.
+
+Dr. Elías M. Piatniza Altman.
+Ministro.
+
+Dr. Roberto Hugo Molinari. Dr. Juan Carlos Contarin Villa.
+Ministro. Ministro.
+
+Esc. Rodolfo Benzano López
+Secretario Letrado.
