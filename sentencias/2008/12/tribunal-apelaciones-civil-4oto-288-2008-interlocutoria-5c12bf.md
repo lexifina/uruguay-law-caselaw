@@ -1,0 +1,39 @@
+# 288/2008 INTERLOCUTORIA - Tribunal Apelaciones Civil 4ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 4ºTº
+- Fecha: 2008-12-23
+- Ficha: 2-61633/2008
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Dr. Eduardo Julio TURELL ARAQUISTAIN Ministro Tribunal Dra. Ana Maria MAGGI SILVA Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Juan Pedro TOBIA FERNANDEZ Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->PRESUPUESTO DE LA ACCION DE AMPARO->INEFICACIA DE OTRO MEDIO No. DERECHO PROCESAL->PROCESO DE AMPARO->RESOLUCIONES->RECHAZO LIMINAR DEL AMPARO Descriptores
+- Resumen: Se confirma la sentencia que desestimó liminarmente el accionamiento de amparo promovido. / En el caso, cuando sustancialmente se pretende ejecución forzada específica de obligación negocial que se dice incumplida y de cargo de la arrendadora, no parece posible sostener inexistencia de otros medios jurisdiccionales que permitieran obtener el msmo resultado perseguido por la apelante, como señala la sentenciante de 1er. grado en argumentaciones que se comparten.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA Nº 288
+Montevideo, veintitrés de diciembre de dos mil ocho.
+TRIBUNAL DE APELACIONES EN LO CIVIL DE CUARTO TURNO.
+Ministro Redactor: Dr. Juan P. Tobía Fernández
+Ministros Firmantes: Dr. Eduardo J. Turell
+Dra. Ana M. Maggi
+
+AUTOS: "CABALLERO, ANAMARIA C/ VENTURINO, CAROLINA - PROCESO DE AMPARO" -- Ficha Nº 2-61.633/2008.
+
+VISTOS EN EL ACUERDO:
+Los agravios patrocinados por la accionante (fs. 26-29) contra la sentencia Nº 3866 de fecha 4/12/2008 dictada por la titular del Juzgado Letrado de Primera Instancia en lo Civil de 15º Turno, Dra. Teresita Macció (fs. 24), en cuanto desestimó liminarmente el accionamiento de amparo promovido, se estima no resultan de recibo, razón por la cual, se arribará a decisión confirmatoria del fallo apelado en los fundamentos y contenidos que se intentarán explicitar a continuación.
+La Sala tiene reiteradamente admitido, que procede ser especialmente riguroso en el ejercicio de la facultad de rechazo de plano de la acción de amparo, propiciando siempre la posibilidad de oír a las partes y de acreditar los hechos en que se basa la pretensión, enfatizándose que tal facultad debe ejercitarse sólo en casos absolutamente claros de inutilidad de la sustanciación (Torello-Viera, en R.U.D.P., Nº 3/81, p. 228 y ss.; de la Sede Sents. Nos. 12, 161/90; 30, 46/91; 170/92; 14/96; 112/00; 59/01; 223/02; 184/07, etc.).
+No obstante, también es claro que los presupuestos sustanciales del accionamiento deben calificarse previamente, habida cuenta que por su esencia y por ser un remedio extraordinario de carácter excepcional y restrictivo, el amparo sólo es procedente en los casos en que de modo preciso y manifiesto se acredite la restricción ilegal a los derechos individuales establecidos en la Constitución, o una amenaza inminente que aquello pueda razonablemente ocurrir, y cuando no exista en los procedimientos administrativos o judiciales normales la vía necesaria de protección que permitiera obtener el mismo resultado (de la Sede Sents. Nos. 27, 95/01; 163, 223/02, etc.).
+En tal sentido, aún cuando de principio resulte posible proponer el tipo de accionamiento en supuestos de actos, omisiones o hechos de particulares con las características reseñadas ejecutados en el marco de una relación contractual, como tiene sostenido el Tribunal en argumentaciones a las conviene remitirse evitando inútiles reiteraciones (ampliamente de la Sede Sent. No. 36/01, etc.), debe advertirse sobre la necesidad de precaver sobre el mal uso del proceso de amparo, pues no tiene ni puede tener la virtud de ser un medio genérico, universal, totalizador capaz de suplir todas las acciones y recursos establecidos en la ley (Rippe, en A.D.C., Nº 4, p. 203-296; de la Sede Sent. cit., etc.).
+Para el caso debe de verse, que rectamente interpretada la demanda movilizada (fs. 19-23 especialmente pet. 3 en fs. 23), en los criterios generales de aplicación en la materia (Odriozola, en Judicatura, año I, Nº 10, p. 244 y ss.), denunciando paralización de obras (de cargo de la propietaria y por expresas órdenes de ésta) de único baño existente en la unidad arrendada por la promotora según negocio perfeccionado con fecha 1/10/2007 (fs. 2-6) en la que habita conjuntamente con sus hijas menores, lo que determinó que el habitáculo quedara en condiciones ruinosas e inutilizable, se estima se reproduce ilegitimidad manifiesta en la conducta desplegada por la arrendadora al consolidar accionar en franca contradicción con las previsiones de arts. 1798 y conc. C.C. que provocan lesiones de derechos consagrados constitucionalmente para los habitantes de la unidad, y se solicita, puntualmente, se disponga la obligación inmediata a la indicada para culminar con las necesarias reparaciones en el plazo considerado.
+Por consecuencia, cuando sustancialmente se pretende ejecución forzada específica de obligación negocial que se dice incumplida y de cargo de la arrendadora (arts. 1341, 1431, 1798 y conc. C.C.), no parece posible sostener inexistencia de otros medios jurisdiccionales que permitieran obtener el mismo resultado perseguido por la apelante, como señala la sentenciante de primer grado en argumentaciones que contextualmente se comparten.
+Por ejemplo, a través de actuación de proceso provisional que tiene lugar cuando la pretensión es de urgente resolución y si no se resuelve puede causarse un daño especialmente grave a aquel al que la medida protegerá una vez dictada, lo que posibilita disponer sobre la pretensión principal (condena en obligación de hacer) antes de concluido el proceso, razón por la cual, la decisión confirmatoria preanunciada deviene ajustada porque la ley refiere a medios claramente ineficaces lo que es cierto, podrían dilatarse en el tiempo, pero no por ello ser claramente ineficaces (arts. 1, 2, 6, 10, 12 y conc. Ley Nº 16.011; 311, 312, 317, 398 y conc. C.G.P.; Abal, en Curso sobre el C.G.P., I.U.D.P., T. III, p. 79 y ss., 83 y ss, 91-92, 94 y ss.; de la Sede Sents. Nos. 18/89; 116/98; 201, 281/02; 1, 174/03; 6/04; 112/06; 22/07; 209/08, etc.).
+Sin perjuicio de anotarse, abundantemente, que parece clara la inutilidad de la sustanciación en atención a los contenidos de cláusulas 12da., 13era. del negocio perfeccionado (fs. 2-6), que ponen de cargo de la arrendataria la totalidad de reparaciones necesarias, locativas, de estructura, etc., que pudieran resultar imprescindibles durante la vigencia del arriendo, y determinan exoneración integral de responsabilidad para la parte arrendadora sobre los extremos en relación.
+Porque permiten introducir al debate cuestiones técnico-jurídicas, tal cual el despejar sobre la validez- eficacia de las disposiciones negociales de mención, que deben ser ventiladas y resueltas en los procedimientos adecuados al efecto al exceder largamente su análisis la cognición sumaria que implica este accionamiento y el ámbito preciso de la acción interpuesta, lo que determina sobre imposibilidad actual para calificar la conducta que se denuncia desplegada por la arrendadora como manifiestamente ilegítima (ampliamente de la Sede Sents. Nos. 301/04; 153/05 y otras en ellas citadas).
+No existen méritos para la imposición de especiales condenas procesales en el grado (arts. 688 C.C.; 56 y conc. C.G.P.).
+Por los fundamentos expuestos, disposiciones enunciadas y aplicables, el Tribunal FALLA:
+Confirmando la sentencia apelada, sin especiales condenaciones procesales.
+Habilítase el feriado (arts. 97 y conc. C.G.P.) para el cumplimiento de las notificaciones debidas y demás actos procesales que se estimen del caso corresponder.
+Oportunamente, devuélvanse.
