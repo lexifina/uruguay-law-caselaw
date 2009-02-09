@@ -1,0 +1,78 @@
+# 19/2009 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2009-02-09
+- Ficha: 31-177/1999
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dra. Sandra Ignacia PRESA BAYCE Ministro Tribunal
+- Redactores: Nombre Cargo Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Discordes Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->PRESCRIPCION DERECHO CIVIL->PRESCRIPCION->PRESCRIPCION ADQUISITIVA DERECHO CIVIL->PRESCRIPCION->PRESCRIPCION ADQUISITIVA->DE BIENES INMUEBLES Rurales / Aplicacion Ley Centros Poblados / Interpretacion. DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA TESTIMONIAL DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA TESTIMONIAL->VALORACION DE LA PRUEBA TESTIMONIAL DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA->PRUEBA DOCUMENTAL Expediente Administrativo. DERECHO PROCESAL->SEGUNDA INSTANCIA->DISCORDIA DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA Descriptores
+- Resumen: Se declaró que los actores han adquirido por prescripción treintenaria las fracciones de que se trata del padrón ..., ordenándose se oficie a Catastro a los efectos de que atribuya número de padrón individual para cada una de las fracciones y al Registro de la Propiedad Inmobiliaria de Montevideo. La Sala integrada confirma la recurrida, salvo en lo que refiere a la usucapión de la fracción 4 de autos en cuyo caso se revoca, desestimando la pretensión en tal sentido. En lo que refiere a los dos primeros agravios consistentes en afirmar que existió imprecisión en la individualización de los predios a prescribir, existe resolución de esta Sala, en segunda instancia, obrante que ya se pronunciara sobre la cuestión. En lo que hace al tercer agravio, también es de claro rechazo. En suma, la adjudicación del predio menor a 3 hás no significa violación alguna, ni directa ni oblicua de la Ley de Centros Poblados, pues es el destino de la división lo que la haría aplicable, que en el caso no emerge sea para efectuar un "centro poblado". Tampoco prospera el cuarto agravio, consistente en afirmar que no están debidamente probados los extremos necesarios para la prescripción, no habiéndose agregado prueba documental alguna, siendo cuestionables los testigos, y equívoca la inspección ocular, y existiendo prueba de su parte en contrario. La prueba testimonial diligenciada es conteste en que las fracciones que ocupan los actores no forman parte del "asentamiento"; que éstos edificaron casas de material y vinieron primero al lugar, hace mucho más de treinta años, refiriéndose a 40 o 45 años atrás. Si se tiene presente que tales deposiciones son del año 2006 y el proceso se promovió en 1999, va de suyo que a esta última fecha había pasado más de la treintena necesaria. Únicamente se acoge el agravio respecto de la parte del dispositivo atacado que acogió la pretensión de prescripción adquisitiva referida a la fracción 4 del Padrón Nº42563, por asistir razón al recurrente. En dicha fracción actualmente funciona una Policlínica del Ministerio de Salud Pública, que, según los propios dichos del co-actor, fue cedida a éste con tal finalidad, voluntariamente y "...hace 5 años". DISCORDE: en tanto procede revocar la sentencia y, en su lugar y en su mérito, desestimar la demanda. En el caso y de acuerdo al instrumento de fojas 40 y siguientes no cabe plantearse una modificación de la titularidad del dominio, pero sí la realización de actos de los referidos en el segundo inciso del artículo 647 del Código Civil incompatibles con la alegada posesión de la actora, base de su pretensión y supuesto de la usucapión.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro. 19 /09.-
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministro Redactor: Dr Fernando Cardinal.
+Ministros firmantes: Dr. J.C. Chalar; Dra. M. Alonso; Dr. F. Cardinal; Dra. Sandra Presa
+Ministro Discorde: Dr. J.C. Chalar.
+
+Montevideo, 9 de febrero de 2009.-
+
+VISTOS:
+
+Para Sentencia definitiva de segunda instancia, estos autos caratulados "Escobar Tomas, Domingo y otros. Auxiliatoria de Pobreza. Prescripción", i.u.e.31-177/1999, venidos a conocimiento de la Sala en virtud del recurso de Apelación interpuesto por la demandada Ministerio de Vivienda Ordenamiento Territorial y Medio Ambiente (MVOTMA) contra la Sentencia Nº 72 de fecha 12 de diciembre de 2007, dictada por la Sra. Juez Letrado de Primera Instancia en lo Civil de 15º Turno, Dra. Graciela Berro.-
+
+RESULTANDO:
+
+I.- Que por la referida Sentencia , se declaró que los actores han adquirido por prescripción treintenaria las fracciones de que se trata del padrón 42563 que surgen de los planos de mensura realizados por fracción, correspondientes a cada uno de ellos, ordenándose se oficie a Catastro a los efectos de que atribuya número de padrón individual para cada una de las fracciones y al Registro de la Propiedad Inmobiliaria de Montevideo.
+
+II.- Contra dicho dispositivo deduce recurso de Apelación la parte demandada, formulando agravios en los términos explicitados en escrito obrante a fs.289 y ss., expresando en lo medular que: a.- existió imprecisión en la individualización de los predios a prescribir, la que no fue posteriormente salvada, ya que los planos últimamente agregados no coinciden con los datos de la demanda; b.- la atacada es imprecisa en la individualización de los predios a prescribir, arrojando dudas sobre cuál es el plano que los determina, así como quiénes son los prescribientes, dado que el Sr. Pintos se desinteresó del trámite; c.- existe imposibilidad jurídica para prescribir parte de los predios de un inmueble en mayor área, por estar fuera del comercio de los hombres; d.- no están debidamente probados los extremos necesarios para la prescripción, no habiéndose agregado prueba documental alguna, siendo cuestionables los testigos, siendo equívoca la inspección ocular y existiendo prueba de su parte en contrario; e.- respecto de la fracción 4, merece especial análisis ya que en la misma no había plantío alguno, no existiendo construcciones y surgiendo que en ella funciona una policlínica. Por ello solicita se revoque la recurrida.
+
+III.- Sustanciada la impugnación, se evacua el traslado conferido, en escrito obrante a fs.304 y ss., abogando por la desestimatoria de los agravios sostenidos por el contrario.-
+
+IV.- Franqueada la alzada, se asume competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes y completado el estudio, en virtud de existir discordia de uno de los integrantes naturales, se procedió al sorteo e integración del Tribunal, con la Sra Ministro Dra. Sandra Presa. Y oportunamente, se acuerda el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+
+I.- Que la Sala integrada, por el número de voluntades requerido por la ley (Art.61 inc.1 LOT), habrá de confirmar la Sentencia recurrida, salvo en lo que refiere a la usucapión de la fracción 4 de autos en cuyo caso se revocará, desestimando la pretensión en tal sentido; todo por los fundamentos que seguidamente se expresan.-
+
+II.- En lo que refiere a los dos primeros agravios formulados por la recurrente, consistentes en afirmar que existió imprecisión en la individualización de los predios a prescribir, la que no fue posteriormente salvada, ya que los planos últimamente agregados no coinciden con los datos de la demanda, y que la atacada es imprecisa en la individualización de los predios a prescribir, arrojando dudas sobre cuál es el plano que los determina, así como quiénes son los prescribientes, dado que el Sr Pintos se desinteresó del trámite, los mismos habrán de rechazarse, sin perjuicio de especificar en el fallo, los alcances subjetivos del dispositivo impugnado.
+Sobre tal punto ha de consignarse que existe resolución de esta Sala, en segunda instancia, obrante a fs.175-177, que ya se pronunciara sobre la cuestión. En efecto, en la misma se tuvo por individualizada la pretensión en la forma que fuera objeto de decisión en definitiva por la a-quo, y el plano sobre el que se formulara -del año 2004- se encontraba ya agregada infolios. Por tanto corresponde una solución confirmatoria sobre el punto.
+No obstante ello, y a los solos efectos aclaratorios, habrá de tenerse presente en el dispositivo de esta Sentencia , que los sujetos prescribientes son los comparecientes a fs.81-82, y el plano el obrante a fs.145 y ss.
+
+III.- En lo que hace al tercer agravio formulado, esto es que existe imposibilidad jurídica para prescribir parte de los predios de un inmueble en mayor área, por estar fuera del comercio de los hombres, y ser imposible su inscripción en el Catastro, también es de claro rechazo.
+En cuanto al posible problema en punto a la aplicación de la Ley de Centros Poblados, la interpretación de la Dirección Nacional de Catastro -fs.117 del expedientillo acordonado de dicha Dirección- es claramente errónea. Entender que está "fuera del comercio de los hombres" una fracción menor de tres hás es incorrecta, y contraviene toda la práctica tradicional de la jurisprudencia uruguaya que admite prescripciones de fracciones aún menores de padrones rurales que son ocupados.
+Una lectura atenta de la ley 10.723, arts. 1º y 2º, permite aseverar que lo que necesita autorización es la subdivisión para constituir "centros poblados". En ningún momento la pretensión ni la sentencia se pronuncian sobre la naturaleza de los predios, que, como está demostrado por las probanzas de autos, se utilizan en funciones de plantío, lo que es absolutamente compatible con la naturaleza rural de los mismos.
+Y el art.2º lo que hace es simplemente calificar la característica de urbano, suburbano o rural de los predios divididos por la Junta Departamental, pero jamás puede entenderse que le otorga carácter de voluntad de crear centros poblados a los particulares que posean fracciones menores.
+De todos modos, existe además otra razón indubitable: si el propio MVOTMA está "regularizando" un asentamiento, va de suyo que el mismo, al menos, tendrá carácter de centro poblado, por lo que mal puede ahora argumentar como lo hace.
+En suma, la adjudicación del predio menor a 3 hás no significa violación alguna, ni directa ni oblicua de la Ley en cuestión, pues es el destino de la división lo que la haría aplicable, que en el caso no emerge sea para efectuar un "centro poblado".
+En lo que refiere a la otra observación -la de la ley 16462-, el inciso segundo admite la inscripción, ya que la constancia de la imposibilidad de dar número individual del Catastro ya existe en el expediente -el informe citado-; y si se admite la inscripción registral aún en tal hipótesis, se reafirma la posibilidad de usucapir menos de tres hectáreas.
+
+IV.- Tampoco habrá de prosperar el cuarto agravio impetrado, consistente en afirmar que no están debidamente probados los extremos necesarios para la prescripción, no habiéndose agregado prueba documental alguna, siendo cuestionables los testigos, y equívoca la inspección ocular, y existiendo prueba de su parte en contrario.
+La prueba testimonial diligenciada -fs.208 y ss- es conteste en que las fracciones que ocupan los actores no forman parte del "asentamiento"; que éstos edificaron casas de material y vinieron primero al lugar, hace mucho más de treinta años, refiriéndose a 40 o 45 años atrás. Si se tiene presente que tales deposiciones son del año 2006 y el proceso se promovió en 1999, va de suyo que a esta última fecha había pasado más de la treintena necesaria.
+Por su parte, en la inspección ocular de fs. 22 y ss se constata por la Sra Juez las construcciones y plantaciones en cada uno de los predios, excepto en la Fracción Nº4 de Fernández, donde se encuentra la policlínica del Ministerio de Salud Pública.
+Finalmente, la inexistencia de prueba documental no es tal, ya que, como emerge del expediente administrativo acordonado, y a fs.22, dos de los actores se presentaron ante el anterior titular del predio, Ministerio de Ganadería Agricultura y Pesca denunciando que se intentaba obligarlos a fraccionar las tierras que tenían plantadas, para dar ocupación a familias de bajos recursos. De todos modos, no existe necesidad, en casos como el de autos, de acreditar los extremos por dicho tipo de medio probatorio, por lo que la crítica carece de envergadura suficiente para enervar las conclusiones a la que arriba la a-quo.
+En lo que hace a la contraprueba invocada por la recurrente, la misma tampoco es eficaz para destruir la conclusión probatoria apuntada, ya que si el MVOTMA, a partir de la resolución del 21 de abril de 1998, efectuó un "pre-censo" de regularización del asentamiento, que no fue firmado por los accionantes quienes consideraban que su situación era distinta, y no adoptó las medidas correspondientes para interrumpir la prescripción; no puede a esta altura desconocer la posesión pacífica, pública e ininterrumpida por más de treinta años.
+En suma, se desestimará el agravio en análisis, con excepción de lo relativo a la fracción 4, como se verá seguidamente.
+
+V.- Únicamente se habrá de acoger el agravio respecto de la parte del dispositivo atacado que acogió la pretensión de prescripción adquisitiva referida a la fracción 4 del Padrón Nº42563, por asistir razón al recurrente.
+En efecto, como se expresara en el Considerando anterior, en dicha fracción actualmente funciona una Policlínica del Ministerio de Salud Pública, que, según los propios dichos del co-actor Sr Fernández, fue cedida a éste con tal finalidad, voluntariamente y "...hace 5 años".
+Tal afirmación es bastante para concluir que sobre tal fracción no se verifica el ánimo de dueño del referido co-accionante, en virtud de lo cual no puede entenderse exista prescripción adquisitiva a su respecto.
+
+VI.- La solución revocatoria parcial y la conducta procesal de las partes, determinan que los gastos causídicos sea abonados por su orden (art.688 C.Civil y art.261 C.G.P.).-
+
+Por los fundamentos expuestos y normas legales citadas, el Tribunal
+
+FALLA:
+Confirmando la Sentencia impugnada, salvo en cuanto acoge la pretensión declarativa de prescripción adquisitiva respecto de la fracción Nº4 del Padrón Nº42563 de Montevideo, en cuyo aspecto se revoca, desestimándola.-
+Téngase presente lo expresado en el Considerando II de esta Sentencia .-
+Sin especial condenación procesal en el grado.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen, con copia para la Sra. Juez a-quo.-
+
+DISCORDE: en tanto procede revocar la sentencia y, en su lugar y en su mérito, desestimar la demanda.
+Por ésta se incluyó; entre los sujetos contra los que se enderezó la pretensión, al Ministerio de Vivienda, Ordenamiento Territorial y Medio Ambiente, al que a fs. 29 se calificó por la actora como " último propietario del bien que se intenta prescribir". De ello resulta claramente que, incluso en los propios términos de la pretensora, corresponde reconocer a dicho Ministerio la posición de adquirente derivado y, consecuentemente, de serlo en razón de título y modo.
+En el caso y de acuerdo al instrumento de fojas 40 y siguientes no cabe plantearse una modificación de la titularidad del dominio, pero sí la realización de actos de los referidos en el segundo inciso del artículo 647 del Código Civil incompatibles con la alegada posesión de la actora, base de su pretensión y supuesto de la usucapión.-
