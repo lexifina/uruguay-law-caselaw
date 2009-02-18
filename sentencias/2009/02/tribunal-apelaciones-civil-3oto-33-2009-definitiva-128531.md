@@ -1,0 +1,69 @@
+# 33/2009 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2009-02-18
+- Ficha: 2-24681/2006
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Julio Cesar CHALAR VECCHIO Ministro Tribunal Dr. Fernando Raul CARDINAL PIEGAS Ministro Tribunal Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal
+- Redactores: Nombre Cargo Dra. Mary Cristina ALONSO FLUMINI Ministro Tribunal Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->CONTRATO DE COMPRAVENTA DERECHO CIVIL->ACCION SIMULATORIA DERECHO CIVIL->ACCION SIMULATORIA->SIMULACION ABSOLUTA DERECHO CIVIL->ACCION SIMULATORIA->PRUEBA DERECHO CIVIL->NULIDAD->NULIDAD ABSOLUTA Compraventa entre conyuges por interpuesta persona. DERECHO PROCESAL->SANCIONES PROCESALES->COSTAS->PROCEDENCIA DE SANCION EN COSTAS DERECHO PROCESAL->SANCIONES PROCESALES->COSTOS->PROCEDENCIA DE SANCION EN COSTOS DERECHO PROCESAL->CONTESTACION->CONTENIDO DE LA CONTESTACION->CARGA DE LA CONTRADICCION->INCUMPLIMIENTO DE LA CARGA DE CONTRADICCION DERECHO PROCESAL->SEGUNDA INSTANCIA->DECISION ANTICIPADA Descriptores
+- Resumen: A criterio del Tribunal, en el caso se impone la confirmatoria por una sola razón: se violó la prohibición de la venta entre cónyuges utilizando una interpuesta persona, lo que se encuentra relatado en la sentencia y acreditado. Tal relato fáctico -venta por interpuesta persona- no fue cuestionado en la recurrencia, por lo que se debe tener por admitido por todas las partes. Ya en el libelo introductorio se manifestó que los dos negocios jurídicos rotulados "Compraventa" celebrados ambos el día 18 de Noviembre de 1999, son "compraventas" afectadas de nulidad absoluta, pues contravienen la norma prohibitiva del art.1675 del Código Civil. El sentenciante, entre otras consideraciones, afirma: "Las compraventas tuvieron por finalidad tratar de eludir la prohibición legal que impide a los cónyuges celebrar tales negocios", argumentando en tal sentido. No encontrándose cuestionado pues, que existió una venta entre cónyuges, lo que emerge de los propios actos proposicionales de la hoy apelante, corresponde confirmar la declaración de nulidad absoluta de ambas operaciones que conforman un solo negocio, por violación de lo dispuesto en el art.1675 del C.Civil. Se imponen las costas y costos del grado de cargo de la apelante.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nro 33/09.-
+
+Tribunal de Apelaciones en lo Civil de Tercer Turno.-
+Ministra Redactora: Dra.Mary Alonso Flumini
+Ministros firmantes: Dr.Julio Chalar; Dr.Fernando Cardinal; Dra.Mary Alonso.
+
+Montevideo, 18 de Febrero de 2009.
+
+VISTOS:
+Para Sentencia definitiva de segunda instancia, estos autos caratulados "Miguelez, Leonardo Gabriel c/ Llofriu Ferraz, Carlos Cecilio y Otros.- Acción Simulatoria, Acción de Nulidad", Ficha: 2-24681/2006, venidos a conocimiento de la Sala en virtud del recurso de Apelación interpuesto por la codemandada Sheila Stamato, contra la Sentencia Nº 3 de fecha 6 de Febrero de 2008, dictada por el Sr.Juez Letrado de Primera Instancia en lo Civil de 13º Turno, Dr. Alvaro França.
+
+RESULTANDO:
+I.- Que la Sentencia impugnada, cuya correcta relación de hechos se tiene por reproducida, amparó la demanda y en su mérito, declaró la nulidad absoluta por simulación de las compraventas celebradas el 18 de Noviembre de 1999 respecto del Padrón 9094 sito en la manzana 11, solar 49 de la Ciudad de la Costa, con costas y costos de la instancia de cargo de la demandada Sheila Rosario Stamato y sin especial condenación de los demás demandados.-
+II.- Contra dicha Sentencia deduce recurso de Apelación la codemandada Sheila Stamato, formulando agravios en los términos explicitados en escrito obrante de fs.180 y ss., impetrando la revocatoria de la impugnada.-
+III.- Sustanciada la impugnación, evacua el traslado conferido la parte actora (fs.186 y ss.), abogando por el mantenimiento de la recurrida en todos sus términos, con expresa condena en costas y costos.-
+IV.- Franqueada la alzada, se asume competencia por esta Sala.-
+Cumplidos los trámites legales pertinentes y completado el estudio, se acuerda el dictado de decisión anticipada (Art.200.1 C.G.P.).-
+
+CONSIDERANDO:
+I.- Que la Sala, por el número de voluntades requerido por la ley (Art.61 inc.1 LOT), habrá de confirmar la Sentencia recurrida, por los fundamentos que seguidamente se expresan.-
+II.- En el caso que se analiza, se ha tenido por probado a los efectos de la resolución de la litis, los hechos siguientes:
+"Que los señores Carlos Cecilio Llofriú y Sheila Rosario Stamato Perlas contrajeron matrimonio el día 23 de setiembre de 1993 y otorgaron en forma previa capitulaciones matrimoniales el día 2 de setiembre de ese mismo año. Del matrimonio nacieron dos hijos.
+"Que en el transcurso del año 1998 el señor Llofriú adquirió el inmueble padrón 9094 sito en la Ciudad de la Costa (Canelones) la cual constituyó el hogar conyugal y familiar. La señora Stamato no trabajaba y el nivel de vida de la familia era considerado alto.
+"El señor Llofriú se dedicaba al comercio y en el transcurso de tal actividad se endeudó en forma importante constituyendo uno de sus acreedores el actor en este juicio.
+"En el año 1999 Llofriú, aconsejado por sus profesionales y con la finalidad de salvaguardar su patrimonio, procede a solicitarle a su amigo Miguez que le "compre" su casa de la Ciudad de la Costa y se la "venda" a su vez a su cónyuge Stamato. Los referidos negocios se realizaron en el mes de noviembre de 1999 y en los mismos no hubo intercambio de dinero, ni se cambió la situación del bien en lo que tenía relación con la ocupación efectiva de éste (siguió siendo la vivienda de la familia Llofriú-Stamato)." (Considerando III de la sentencia ).-
+III.- Manifestó la Sra. Stamato en su escrito de apelación, que causa agravio la sentencia recurrida por cuanto declara simuladas las compraventas otorgadas en el año 1999.-
+Se expresa -en lo medular- que la sentencia "Hace hincapié en el hecho de la simulación o no de los negocios de compraventa celebrados el día 18 de noviembre de 1999 y no se toma en cuenta el aspecto temporal, es decir la diferencia de 5 años entre la compraventa antes mencionada y la emisión del Vale cuyo acreedor es el hoy actor..."(fs.182); refiere que en Considerando IV "Se manifiesta que el Sr.Carlos Llofriú reconoce la existencia de la deuda que fuera generada en el año 2004; que el Sr.Miguez expresara su participación en la "supuesta" venta que según sus dichos fueron realizadas para salvaguardar el patrimonio de Llofriú en el año 1999, pero no se reconoce que con el desenlace de este juicio lo que se está haciendo es ...atacando la única propiedad de la Sra.Stamato" (fs.182 vto.).-
+Reconoce seguidamente la apelante que tal como se afirma por el sentenciante, ella no ha probado el origen del dinero utilizado para la compraventa de autos, "dado que no se creyó conveniente...ya que no existía documentación alguna al respecto, más cuando en la propia escritura dice expresamente que el dinero en los hechos fue entregado al Sr.Miguez." (fs.182 vto.)
+Retomando su primer agravio manifiesta que, el actor "jamás podría decir que un negocio celebrado en el año 1999 podría haberlo perjudicado en su derecho al cobro de una deuda generada en el año 2004 y exigible en Setiembre de 2005..." (fs.183); que "no puede verse perjudicado por una compraventa totalmente atemporal a la generación de su derecho al cobro del vale, en todo caso debería dirigirse contra el inmueble donde reside actualmente el Sr.Llofriú que es de su propiedad o impetrar las acciones que correspondan contra las ventas realizadas a fines del año 2005"(fs.184).-
+Por otra parte señala que, el "precio vil" y asistencia de un mismo profesional, han sido elementos requeridos por la jurisprudencia constante, lo que no se da en el caso (fs.184).-
+Finalmente alude a la existencia de otro patrimonio del deudor que puede satisfacer al acreedor accionante, por lo cual estima injusta la decisión que declara "...Simulado un negocio que en los hechos existió despojando del mismo a su única y verdadera propietaria" (fs.184).
+IV.- La Sala comparte los argumentos que sustenta el Sr.Juez a-quo en su ponderada Sentencia , los que no son conmovidos por la acotada crítica de la apelante.-
+Véase que, el sentenciante expresó en su Considerando IV, en primer término, que si bien los codemandados Llofriú y Miguez no se allanaron expresamente, lo hicieron en forma tácita en tanto "no cumplieron con la carga de controvertir los hechos alegados por el actor, reconociendo en forma implícita la existencia de los mismos (artículo 130 del CGP)..."; lo cual tiene por consecuencia, según lo consignado por el decisor de primer grado dos elementos relevantes: a) el reconocimiento de la deuda y/o las circunstancias que la generaron; b) el reconocimiento del codemandado Miguez en punto a la solicitud que le hiciera su amigo para que prestara su participación en la "supuesta" venta que realizaría para salvaguardar el patrimonio de Llofriú frente a potenciales acreedores, de forma tal que su familia (entonces cónyuge y sus hijos) no se vieran afectados.-
+En segundo lugar manifestó el sentenciante que "si bien la codemandada Sheila Rosario Stamato contestó la demanda y se opuso a la misma, la conducta de esta parte debe considerarse al menos reticente sin brindar explicaciones respecto a la causa real del negocio impugnado o respecto de donde obtuvo el supuesto dinero para llevarlo a cabo (ya que está probado que no poseía bienes propios o fortuna personal)".- Y seguidamente se acota por el decisor de primer grado: "Por un lado se alegó que la acción de nulidad forma parte de una maniobra de su ex esposo o cónyuge para eludir el pago de la pensión alimenticia y perjudicarla en connivencia con el actor (cosa que no prueba ni ofrece probar) lo que no llegó a acreditar ni aún en forma indiciaria...".-
+De ambas consideraciones emerge la conclusión.-
+Estima el Tribunal que ninguno de ellos ha sido debidamente criticado, al punto que se reconoce por la apelante no haber acreditado siquiera el origen del dinero de la compraventa cuya eficacia insiste en sustentar.-
+Las razones que expone la recurrente, amén de la ausencia de explicaciones valederas en apoyo de la supuesta realidad de los negocios impugnados, no justifican una modificación de lo resuelto en el grado anterior.-
+En puridad, no refiere otra razón que la ya manifestada al contestar la demanda; cuestión que fuera analizada fundadamente por la sentenciante de primer grado.-
+El Tribunal comparte el planteo que se realizara en la atacada, en punto a los hechos acreditados, su valoración y respecto a lo que interesa en la presente etapa por conformar los antecedentes lógicos del fallo recurrido, estimándose que la codemandada compareciente no ha cumplido con su carga de demostrar que la recurrida fuera errónea o contraria a derecho.-
+V.- A mayor abundamiento, a criterio del Tribunal, en el caso se impone la confirmatoria por una sola razón: se violó la prohibición de la venta entre cónyuges utilizando una interpuesta persona, lo que se encuentra relatado en la sentencia (Considerando III) y acreditado con documentos obrantes a fs.5, 9 y 13.- Tal relato fáctico -venta por interpuesta persona- no fue cuestionado en la recurrencia, por lo que se debe tener por admitido por todas las partes.-
+Ya en el libelo introductorio se manifestó que los dos negocios jurídicos rotulados "Compraventa" celebrados ambos el día 18 de Noviembre de 1999, son "compraventas" afectadas de nulidad absoluta, pues contravienen la norma prohibitiva del art.1675 del Código Civil (fs.57).-
+En la contestación que formulara la Sra. Stamato, se omite toda consideración respecto a la acción de nulidad con base en la violación del art.1675 C.Civil.-
+De igual forma procedieron en su contestación los restantes demandados, Sr.Llofriú y Miguez, aún cuando el último de los mencionados admite en Nral.1 y 3 (fs.94), como cierto que actuó como intermediario, tal como lo expresara el demandante en Nral. 11 del escrito introductorio (fs.53).-
+El sentenciante, entre otras consideraciones, afirma: "Las compraventas tuvieron por finalidad tratar de eludir la prohibición legal que impide a los cónyuges celebrar tales negocios" (fs.178), argumentando en tal sentido.-
+Conforme enseña Gamarra ("Tratado ..." T.XVI, Ed.1974, p.82 y ss.), el tipo de nulidad que produce la violación de una ley prohibitiva -como en el caso de la compraventa entre cónyuges- está prevista allí en el objeto y la causa ilícitos: es ilícito el objeto "prohibido por las leyes" (art.1284); la causa es ilícita cuando "es prohibida por la ley" (art.1288). Dicha solución determina que se trata de nulidad absoluta, por cuanto el art.1560 contempla el objeto y la causa ilícitos dentro del elenco de tales nulidades.-
+No encontrándose cuestionado pues, que existió una venta entre cónyuges, lo que emerge de los propios actos proposicionales de la hoy apelante, corresponde confirmar la declaración de nulidad absoluta de ambas operaciones que conforman un solo negocio, por violación de lo dispuesto en el art.1675 del C.Civil.-
+VI.- Se impondrán las costas y costos del grado de cargo de la apelante, en virtud de que habiendo participado de negocios cuya causa y objeto son ilícitos, postula su eficacia, accionando a conciencia de su sinrazón (art.688 C.Civil y art.261 C.G.P.).-
+Por los fundamentos expuestos y normas legales citadas, el Tribunal
+
+FALLA:
+Confirmando la Sentencia impugnada.-
+Las costas y costos del grado de cargo de la apelante.-
+Honorarios Fictos: $ 10.000.- a efectos de la vicésima a reponer.-
+Oportunamente, devuélvanse estos obrados a la Sede de origen.-
