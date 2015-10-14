@@ -1,0 +1,63 @@
+# sef-0511-000226/2015 DEFINITIVA - Tribunal Apelaciones Trabajo 4ºT - OTROS
+
+- Sede: Tribunal Apelaciones Trabajo 4ºT
+- Fecha: 2015-10-14
+- Ficha: 0002-052773/2014
+- Procedimiento: OTROS
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Rita Beatriz PATRON BETANCOR Ministro Trib.Apela. Dra. Sylvia Judith DE CAMILLI HERMIDA Ministro Trib.Apela. Dr. Adolfo FERNANDEZ DE LA VEGA MENDEZ Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Rita Beatriz PATRON BETANCOR Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->PROCESO LABORAL->EXCEPCIONES PREVIAS AL PROCESO LABORAL->COSA JUZGADA Descriptores
+- Resumen: La sentencia de primera instancia, acoge la excepción de falta de legitimación pasiva y en su mérito acoge parcialmente la demanda. La parte demandada interpone recurso de apelación agraviándose en cuanto: - La recurrida nada dice sobre un juicio tramitado preciamente ante el Juzgado Laboral de 22º Turno, debiendo aplicar el instituto de la Cosa Juzgada. - Sobre los rubros reclamados, no surge con claridad y hay discordancia entre los testigos sobre la fecha de ingreso de la actora quien no logró acreditar no haber gozado de los descansos ni en cuanto no haber recibido el npago del aguinaldo. La sentencia de segunda instancia, revoca la sentencia apelada y declara de oficio la excepción de cosa juzgada.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA Nº
+DFA-0511-000314/2015 SEF-0511-000226/2015
+TRIBUNAL DE APELACIONES DEL TRABAJO DE 4º TURNO
+MINISTRO REDACTOR: DRA. DRA. RITA PATRÓN BENTANCOR.
+MINISTROS FIRMANTES: DR. ADOLFO FERNÁNDEZ DE LA VEGA MÉNDEZ, DRA. SYLVIA DE CAMILLI HERMIDA Y DRA. RITA PATRÓN BENTANCOR.
+
+Montevideo, 14 de octubre de 2015.
+VISTOS EN EL ACUERDO:
+Estos autos caratulados: “MORON PEREYRA, MARIA c/ BERRUTTI, ADRIANA Y OTRO – PROCESO LABORAL ORDINARIO (LEY 18.572), RECURSOS TRIBUNAL COLEGIADO” IUE: 0002-052773/2014, venidos en apelación del Juzgado Letrado de Trabajo de la Capital de 4º turno, a cargo de la Dra. Silvana Gianero.
+RESULTANDO:
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada procediendo al dictado de la presente.
+2) Por sentencia definitiva de Primera Instancia Nº 28/2015, de fecha 29 de julio de 2015, se acogió la excepción de falta de legitimación pasiva y en su mérito se acogió parcialmente la demanda y se condenó a Adriana Berrutti a abonar a la parte actora los rubros generados por salarios impagos, licencia no gozada, salario vacacional, aguinaldo, descanso intermedio, indemnización por falta de aportes más indemnización por despido común rubros estos que ascienden a $441.804,38 (suma ésta que incluye actualización intereses, multa y daños y perjuicios preceptivos a la fecha del dictado de sentencia ). Costas a cargo de la demandada (fs.96-106).
+3) El representante de la parte demandada interpone recurso de apelación agraviándose en cuanto: A) la recurrida nada dice sobre un juicio tramitado previamente ante el Juzgado Laboral de 22º Turno, que se encuentra en etapa de ejecución, debiendo aplicar de oficio el instituto de la Cosa Juzgada según lo preceptuado por el art. 133 del CGP; dándose en autos la triple identidad requerida de sujeto, causa y objeto. B) Sobre los rubros reclamados, descansos intermedios, licencia y salario vacacional, aguinaldo y despido: no surge con claridad y hay discordancia entre los testigos sobre la fecha de ingreso de la actora, quien no logró acreditar no haber gozado de los descansos, ni en cuanto no haber recibido el pago del aguinaldo.
+4) Por Decreto Nº 985/2015 de 17 de agosto de 2015, se confirió traslado del recurso de apelación interpuesto por el término legal (fs. 122), el que resultó evacuado por la contraria de fs. 130-134
+5) Por autos Nº 1094/2015 y 1191/2015 de fechas 1 de setiembre y 15 de setiembre respectivamente, se tuvo por evacuado el traslado conferido, franqueándose la alzada (fs. 135 y 141)
+6) Llegados los autos al Tribunal con fecha 21 de setiembre de 2015 se señaló fecha de acuerdo y se dispuso el pase a estudio simultáneo de los Sres. Ministros de la Sala, conforme a la normativa laboral vigente. (fs.144).
+CONSIDERANDO:
+I) La Sala, por voluntad coincidente de sus integrantes entiende que procede revocar la sentencia apelada, y declarar de oficio la excepción de cosa juzgada, por los siguientes fundamentos:
+En puridad, la parte demandada se agravia por la desestimación de la excepción de cosa juzgada, la falta de legitimación pasiva opuesta por su parte, el amparo de la fecha de ingreso, del cálculo de los rubros de licencia y salario vacacional, de la condena al pago del aguinaldo, los descansos intermedios reclamados, el despido y los daños y perjuicios por no aportes. Tales agravios se analizarán por separado
+II) Por una cuestión de orden procesal corresponde pronunciarnos sobre el agravio relativo a que la recurrida no tuvo en cuenta la cosa juzgada verificada por la tramitación de un mismo juicio contra Martin Do Nacimento (ex marido de la demandada), a quien los testigos sindicaron como dueño y Adrimar (nombre de fantasía de la empresa) y contra quien reclamó los mismos rubros y sobre los que recayó sentencia que pasó en autoridad de cosa juzgada ante el similar de 22º Turno.
+Al respecto cabe señalar, que si bien no se planteó derechamente como excepción en la contestación de demanda, no es menos cierto que se hizo a fs. 37 vto., referencia a que la actora promovió un juicio por el mismo monto y los mismos rubros que reclama (identificando entre paréntesis el Juzgado y los autos), haciendo alusión en el numeral III) a la acumulación de autos y a la excepción de cosa juzgada, solicitando en el capítulo de prueba se libre oficio al referido Juzgado, medio probatorio que no fue diligenciado por la Sede al fijar el objeto provisorio del litigio y de la prueba de conformidad con lo preceptuado en el art. 13 de la ley 18.572, en la redacción dada por el art. 3º de la ley 18.847.
+No obstante lo cual, asiste razón al recurrente, en que la excepción de cosa juzgada es relevable de oficio de acuerdo a lo dispuesto en el art. 133.2 CGP. Empero, aun cuando se haya omitido el diligenciamiento del mentado medio probatorio, igualmente la propia parte actora reconoce en su declaración de parte (fs. 80) y en la contestación de la apelación, la existencia del juicio referido y de la sentencia favorable que está en etapa de ejecución, donde demandó por la misma relación laboral a Martin Do Nacimento y a la empresa por el nombre de fantasía Adrimar.
+Del informativo testimonial recogido en audiencia surge acreditado, sin dubitaciones, que la persona que dirigía la actividad de la actora era Martín, ya que las otras personas eran sindicadas como dueñas por los lazos familiares. Asimismo, se probó que la relación laboral fue una sola, ubicada entre el 2009 y diciembre de 2013, y que los rubros generados eran los mismos (licencia, salario vacacional, aguinaldo, descansos intermedios, despido).
+Por lo tanto, más allá que en el caso en debate, se haya demandado al hijo y a la esposa del condenado Martin Do Nacimento, el objeto de la pretensión y la causa (relación laboral) era la misma.
+En consecuencia, la cosa juzgada desplegó sus efectos de acuerdo a lo dispuesto en el art. 218 CGP, lo que a nuestro modo de ver, le da la razón a la recurrente.
+III) Siguiendo la opinión de Véscovi y sus distinguidos colaboradores en el Código General del Proceso Comentado, Anotado y Concordado, Tomo 3, pág. 388-391, la cosa juzgada funciona como una excepción más que impide el nuevo conocimiento de un asunto ya resuelto por la jurisdicción en forma definitiva a fin de evitar la duplicación de esfuerzos y la existencia de decisiones contradictorias sobre el mismo juicio. Este instituto es considerado en doctrina como una cualidad de la sentencia , su particular autoridad que determina su inmodificabilidad.
+Tarigo (Lecciones de Derecho Procesal Civil, Tomo II, pág. 295), enseña que el límite objetivo de la cosa juzgada está constituido por el objeto o cosa reclamada y por la causa o título jurídico en cuya virtud se reclama, esto es, la causa petendi. El límite subjetivo, está configurado por las partes en el proceso.
+Nuestra jurisprudencia, ha señalado (TAC 1º Sent.Nº405 de 29.7.2009) citando doctrina procesal que: “…para que proceda la excepción de cosa juzgada no es necesario que se dé la triple identidad. Así entiende la doctrina procesalista que, si bien esa regla constituye un eficaz auxilio en la tarea de interpretación para identificar las pretensiones, no es la adoptada por nuestro codificador que prefirió dejar en libertad al Juez para apreciar la cuestión según las reglas de la lógica y que lo que interesa es determinar si la controversia misma está explícita o implícitamente comprendida en otra. Postulan que esta interpretación resulta de la regulación de la eficacia de la cosa juzgada frente a terceros (art. 218) y en el caso de procesos promovidos en representación de intereses difusos (art.220) así como de lo dispuesto en sede de acumulación de autos (art, 323 num.4º)…”. (Cf. CGP comentado, Véscovi y otros, T.3, P.48-49). En idéntico sentido se expresó el TAC4º), cuando sostuvo: “… Es dable recordar que para que proceda la excepción de cosa juzgada no es necesario que se dé la triple identidad. Nuestro codificador que prefirió dejar en libertad al Juez para apreciar la cuestión según reglas de la lógica y que lo que interesa es determinar si la controversia misma está explícita o implícitamente comprendida en otra…”. (Cf. Sent, 183/2011 de 8.8.2011). En consonancia con los criterios y conceptos que vienen de señalarse, se ha sostenido que: “básicamente- lo que interesa para establecer la existencia de cosa juzgada es la coincidencia –total o parcial- del objeto y de la causa petendi. La eadem questio queda configurada por el objeto conjugado con la causa petendi, de tal manera que se podrá invocar la cosa juzgada toda vez que determinada cuestión resuelta en un proceso anterior se reproponga en otro por el sujeto que contribuyó a su configuración y resulte imposible jurídicamente compatibilizar eventuales decisiones distintas sobre este punto. Resulta contrario a principios procesales básicos, que un sujeto que participó (o tuvo oportunidad de hacerlo) en determinado proceso, contribuyendo a la conformación de la cosa juzgada, pretenda luego desconocer sus efectos, negando la eficacia vinculante de la decisión anterior sobre la misma cuestión, sin incurrir en grave violación de los principios de certeza, inmutabilidad y paz social inherentes a la noción de cosa juzgada y de los principios de buena fe y probidad, origen del venire contra factum propium” (Cf. TAC3º sent. Nº209/02, sent. Nos. 232/06 y 244/08).
+Tales conceptos doctrinales y jurisprudenciales son aplicables al caso objeto de agravios, pues –como se dijo supra- se trató de una misma plataforma fáctica derivada de una misma relación laboral, que fue objeto de pronunciamiento judicial, en etapa de ejecución. No mudando los efectos de la cosa juzgada que se haya planteado nuevamente, pero contra otras personas, de las que tenía conocimiento que formaban parte de la empresa para quien trabajó y sobre las que recayó los efectos de la cosa juzgada. Nada de lo que fue objeto de pronunciamiento en la sentencia atacada, aún cuando fue planteado en la contestación de demanda, surge de la prueba y se analizó en los alegatos, más allá de que pueda ser relevada de oficio. De ahí que, corresponda hacer lugar al agravio deducido y revocar la sentencia apelada.
+IV) Tal conclusión, nos exime de pronunciarnos sobre los demás agravios de fondo y la legitimación pasiva de la parte que resultó condenada.
+V) Sobre la conducta procesal observada por las partes no se hará especial condenación en el grado (art.688 C. Civil, art.261 C.G.P).
+Por los fundamentos expuestos, las normas legales citadas, los arts. 17 y 18 de la ley 18.572 modificada por ley 18.847, arts. 133 ordinal 8º); 197 y 198 C.G.P. y su modificativa 19.090, el Tribunal,
+FALLA:
+REVOCÁSE LA SENTENCIA APELADA Y EN SU LUGAR, DECLÁRASE OPERADA LA EXCEPCIÓN DE COSA JUZGADA Y EN SU MÉRITO DESESTIMÁSE LA DEMANDA PROMOVIDA EN AUTOS.
+SIN ESPECIAL CONDENACIÓN EN EL GRADO.
+NOTIFÍQUESE ELECTRÓNICAMENTE Y DEVUÉLVASE CON COPIA PARA LA SRA. JUEZ.
+HONORARIOS FICTOS: 5 BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+DR. ADOLFO FERNÁNDEZ DE LA VEGA MÉNDEZ
+MINISTRO PRESIDENTE
+
+DRA. SYLVIA DE CAMILLI HERMIDA
+MINISTRA
+DRA. RITA PATRÓN BENTANCOR
+MINISTRA
+
+ESCRIBANA GLADYS PAIVA PACHECO
+SECRETARIA I
