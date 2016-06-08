@@ -1,0 +1,90 @@
+# 88/2016 DEFINITIVA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2016-06-08
+- Ficha: 226-121/2011
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Trib.Apela. Dra. Graciela Susana GATTI SANTANA Ministro Trib.Apela. Dr. Sergio TORRES COLLAZO Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Graciela Susana GATTI SANTANA Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACIÓN->APELACION DEFINITIVA->EXPRESION AGRAVIOS DERECHO PENAL->DELITOS PREVISTOS EN LA LEY DE ESTUPEFACIENTES->SUMINISTRO, ADMINISTRACION Y USO DE FARMACOS DEPRE DERECHO PROCESAL PENAL->PENA->CONDENAS ACCESORIAS->CONFISCACION Descriptores
+- Resumen: El único motivo de agravio del M. Público llevaría a examinar exclusivamente la procedencia o no del decomiso del vehículo. Se coincide con la calificación. No corresponde exigir mayor precisión a la Fiscalía para disponer un decomiso que sin duda alguna fue solicitado por su parte. Por otra parte, no parece sensato negar el decomiso de la herramienta de trabajo (automóvil), de quien es legítimo decir que mintió en todo lo que no tuvo más remedio que admitir, a lo que le aderezó verdades a medias o mentiras burdas sobre sus planes con la cocaína que no llegó a entregar para su comercialización, porque se la incautaron. Se condfirma la sentencia, salvo en cuando el guarismo de la pena, y en cuanto no hizo lugar al decomiso del vehículo, al que se hace lugar.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS
+
+para definitiva de segunda instancia en autos: “1- AA. UN DELITO CONTINUADO DE TRANSPORTE Y NEGOCIACIÓN DE SUSTANCIAS ESTUPEFACIENTES. 2- BB. DELITO CONTINUADO DE VENTA Y NEGOCIACIÓN DE SUSTANCIAS ESTUPEFACIENTES” IUE Nº: 226-121/2011, venidos del Jdo. Ltdo. de Carmelo de 1º Turno, por apelación de la Sra. Fiscal Ltdo. Dptal. Dra. Alicia Ghione, contra la Sent. Nº 100 de 3/11/2014, dictada por la Dra. Alexandra Facal, , con intervención de la Defensa Pública a cargo del Dr. Pedro J. Montando y el Defensor Privado Dr. Enrique Erramuspe, respectivamente.
+
+RESULTANDO
+
+I)La recurrida (fs. 277/286vto.), cuya correcta relación de actos procesales se tiene por reproducida, condenó al acusado AA, (alias “Carpincho”, oriental, soltero, 45 años de edad, vendedor, con antecedentes múltiples (fs. 177/185), a la pena de tres (3) años y cuatro (4) meses de penitenciaría como autor de un delito continuado de Negociación o venta de estupefacientes, en concurrencia fuera de la reiteración con un delito de Transporte. Y condenó al acusado BB, (alias “Banana”, oriental, soltero, 30 años de edad, empleado, con antecedentes, uno graciado y otro por delito “culposo” (fs. 174/175), a la pena de tres (3) años y un (1) mes de penitenciaría, como autor de un delito continuado de Negociación o venta de estupefacientes.
+
+Computó como agravantes las reincidencia y la continuidad y como atenuante, la confesión en vía analógica, respecto de BB.
+
+No hizo lugar al decomiso del vehículo incautado (VW “escarabajo” de AA), ordenando oficiar urgente a División Remate del Poder Judial y a la Junta Nacional Antidrogas. Ordenó así mismo formar pieza por la situación de la encausada CC, para quien dispuso orden de captura.
+
+La atacada acogió parcialmente la acusación, amparando la demanda de la Dra. Alicia Ghione (fs. 268/272), salvo en cuanto al “Decomiso de todos los bienes incautados” (pet. 2 de fs. 272 y fs. 286), la habitualidad respecto del delito de transporte imputado a AA y a la pena, que fue solicitada en 4 años para AA y 3.8 años para BB.
+
+La Defensa Pública de AA se allanó (Dr. Pedro J. Montano, fs. 274) y la Defensa privada de BB no evacuó el traslado (Dr. Enrique Erramuspe, fs. 276).
+
+II) El Ministerio Público interpuso recurso de apelación (fs. 308/313) exclusivamente en cuanto la sentencia dispuso: “No ha lugar al decomiso del vehículo incautado…” (fs. 286), Sostuvo: 1) el rechazo estuvo basado en que el decomiso no se solicitó en forma, “porque no fue introducido en el libelo acusatorio del Ministerio Público y no puede entenderse que el <etc.> utilizado por el representante del Estado incluye, tal vez, el bien más importante de los incautados. En segundo lugar, tampoco introdujo el Ministerio Público el supuesto de hecho que haría aplicable los arts. 42 y 63 del DL 14.294” (fs. 283). Alude la Jueza al principio de congruencia y señala: “…los hechos descripto(s) por el ministerio Público en su acusación son vinculantes para el juez” (fs. 284). Luego cita a Tomassino sobre el “error manifiesto” y dijo que “Si bien el Ministerio Público utilizó la expresión <etc.>, debe entenderse en ésta los bienes que surgen de las actas de fs. 37 y 40 que son los enumerados en la acusación”. 2) No es así: en la demanda no hay que suponer porque claramente el MP utilizó la palabra “auto” e indicó las fojas donde lucían el acta de incautación y los restantes documentos del mismo. Además, en más de una oportunidad este Ministerio refirió “al auto” incautado, y no puede interpretarse que refiriera a otro que al VW Sedan 1.300 mat. EM 52842 de AA, incautado el 22/8/2011 (fs. 38). También en el capítulo de “Prueba”, se hizo referencia a dicha acta (fs. 269 y vto.) y en el capítulo de “Derecho” se hizo expresa referencia al “auto”, entre otros de los bienes incautados (fs. 270), por lo que el petitorio de fs. 272 lo comprende. 3) No es posible concluir que AA no lo usaba en la venta de estupefacientes o que fue comprado con dinero obtenido en actividad ilícita. El encausado no confesó los hechos, todo el tiempo trató de ocultar su proceder delictivo, por lo que no es razonable esperar que dijera que traía estupefacientes de la frontera o que viajaba o usaba el auto para ello. Cuando AA se escuchó en la interceptación telefónica, aceptó haber ido a Montevideo, diciendo datos vagos, de personas no ubicables, inexistentes, como suelen hacer los encausados para conformar una coartada que no existe (fs. 77). 4) Analizando la prueba y los hechos (fs. 270) se expresó claramente que AA se desplazaba por diferentes lugares del país y transportaba cocaína que luego distribuía en Carmelo. Y de las declaraciones de BB (fs. 100/106) surge que AA le traía la droga “en un auto, es un auto azul, no sé qué marca, hace un mes que lo vi en ese auto”. Si bien este Ministerio no copió lo expresado por BB, sin dudas relató el accionar del mismo e hizo referencia a sus declaraciones, las que completaban la prueba acerca de que AA vendía cocaína hacía seis meses y que usaba su auto para distribuirla. 5) AA dijo dedicarse a la venta de autos y tener un VW escarabajo año 66 color gris oscuro, adquirido en Río Branco por 1.800 dólares: “…yo había vendido un Chevrolet año 87 modelo Chevette, color azul…” (fs. 78). Pero su pretendido negocio era tan informal, que al justificarse, dijo: “…yo los compro en la frontera y los vendo acá y a veces en toda la zona de la frontera, la gente de la vuelta sabe que yo vendo y compro lo saben porque preguntan y por las conversaciones que se dan. La gente que anda en eso sabe que los autos están para la venta” (fs. 78). A la pregunta sobre cantidad de vehículos a la venta, respondió: “el fusca” (fs. 79).
+
+Si tuviera un negocio de compra y venta de autos, habría surgido de las llamadas; o sea, AA iba a la frontera a conseguir la cocaína que vendía en Carmelo. 6) De todas maneras, de interpretarse que el M. Público no solicitó el decomiso, el mismo correspondía de oficio, en función de la normativa aplicable, o en aplicación del error manifiesto al que alude la sentencia sin extraer consecuencia alguna.
+
+III)Al evacuar el conferido respecto a la admisibilidad del recurso del MP (fs. 213, 302/304), la Defensa Pública de AA (Dr. Pedro J. Montero) cuestionó la imputación por Transporte, por entender que no existe prueba del mismo, ya que su defendido admitió haber viajado a Río Branco, pero negó haber comprado droga allí, no existiendo ningún medio de prueba que lo desmienta. En base a ello y a cuestionar la continuidad, solicitó abatimiento de la pena, pero concluyó estar de acuerdo con el resuelto por la Sra. Juez (fs. 303).
+
+La Sra. Juez a quo no dio traslado de ese escrito al Ministerio Público, tuvo por evacuado el traslado conferido a AA, y por no evacuado el traslado por BB (fs. 305).
+
+Recibidos los autos, se citó para sentencia que previo pasaje a estudio, se acordó en legal forma (fs. 343 y ss.).
+
+CONSIDERANDO
+
+I) El único motivo de agravio del M. Público llevaría a examinar exclusivamente la procedencia o no del decomiso del vehículo matrícula EM 52842: “Empero, tratándose de una sanción superior a los tres años de penitenciaría, el efecto revisivo de la instancia es pleno, en cuanto se trata de un recurso otorgado en beneficio del imputado, pudiendo el Cuerpo realizar el examen de la sentencia en todos sus aspectos, con la única limitación de que con ello no se perjudique su situación (Bolani: “Reflexiones sobre el proceso penal uruguayo, pág. 41.- Publicación Asociación de Magistrados Judiciales del Uruguay).-“ (de la Sala, Sent. N° 300 de 22/12/1975, entre muchas otras).
+
+En suma: de acuerdo con el inc. 2° del art. 255 CPP, corresponde que la Sala se pronuncie sobre todos los aspectos implicados en la decisión de primera instancia, en garantía del justiciable que atiende la magnitud de la sanción. Es solo para los supuestos allí contemplados, que incluso antes de la vigencia del CPP (como viene de verse), el legislador estableció la obligatoriedad del reexamen de la causa, comprensivo de su mérito y legalidad, en garantía del justiciable, por la gravedad de la pena (Sent. 208/2012, etc.). II) La causa tuvo duración extendida en el tiempo y se observa que el trámite aparece como desprolijo; constan actuaciones foliadas reiteradas veces sin las debidas constancias. La intimación de Defensor (art. 113 CPP) fue la primera actuación como corresponde (fs. 56/57).
+
+En la resolución autorizando el allanamiento, dictada por la anterior titular de la Sede, no constan los fundamentos de hecho considerados para el otorgamiento de la misma (fs. 3).
+
+Al final de la primera instancia se recogió – parcialmente- la plataforma fáctica de la acusación la que tiene su respaldo en medios de prueba que, apreciados individualmente y en su conjunto según la sana crítica, justifican la condena por lo que motivó la sujeción.
+
+III) Merced a interceptación telefónica, la Brigada Dptal. Antidrogas supo que AA se comunicaba con BB para negociar y vender en Carmelo cocaína adquirida -dijo- en Montevideo.
+
+BB reconoció ser comprador de droga para su consumo y venta, en varias oportunidades, en “papeles” o “lágrimas” de aproximadamente 1 gr. Y según las escuchas, la coencausada CC, en ausencia de su concubino (BB) hacía entregas. El 22/8/2011, que erróneamente la Sra. Fiscal menciona como año “2014”, (fs. 268) se allanó el domicilio de AA y la Policía incautó 297 gr. de cocaína en estuche oculto en el cielorraso, una balanza de precisión, una cucharita, etc. (fs. 44/46); al ser detenido, tenía $ 22.120, U$S 450, R$ 24 (fs. 118).
+
+En el domicilio de BB (fs. 42 y 58), la Policía incautó $ 7.800 y U$S 300, teléfonos, una balanza, once trozos de nylon, un envoltorio blanco y marihuana.
+
+BB vendía cocaína y marihuana, lo llamaban por teléfono para consultarlo y encargar. En algún caso les llevaba la droga a un sitio determinado y en otras la venían a buscar a su domicilio. En una ocasión el consumidor DD le pidió que le llevara la droga en un taxi a la ciudad de Ombúes de Lavalle. El taxi conducido por EE se dirigió a la casa del imputado, donde su concubina le entregó un paquete con sustancias estupefacientes que el taximetrista llevó a DD en Ombúes. Cobraba $ 500 la lágrima de cocaína.
+
+En una oportunidad AA trajo del barrio de Colón, (Montevideo) cocaína hasta la ciudad de Carmelo.
+
+IV) En consecuencia, se coincide con la calificación: ello en tanto, por oficio 172/N/2011 la Brigada Departamental Antidrogas y la Fiscalía de Carmelo solicitaron la interceptación de los celulares usados por BB, ante la sospecha de que éste vendía cocaína. Previa vista fiscal, la misma se dispuso por Res. N° 370 de 29/6/2011. Luego, por Oficio N° 233, la Brigada solicitó la interceptación de AA, quien se comunicaba con BB, a quien proveía de estupefacientes. Éste a su vez, preparaba las dosis con su concubina y ambos la vendían a diversos consumidores (DD, fs. 61; EE, fs. 66, 86) FF, (fs. 70). Como la familia de BB tuvo panadería, en las conversaciones telefónicas se refería a la droga como “leña” (fs. 94), lo que fue aclarado y reconocido por BB: “…me llaman por teléfono, me piden si tengo les doy y si no se van. La entrega se hace en mi casa, afuera en el garaje o por la ventana. Preguntado: Cuánto hace que usted vende drogas. Contesta: Hace como 6 meses, cuando me fundí…” (fs. 103/104). También vendía marihuana, como surge de los dichos de un consumidor (EE, fs. 66) y de las escuchas telefónicas. AA admitió que la droga que le fue incautada la quería vender y que la había comprado dos semanas atrás en Montevideo (barrio Colón): “Yo le quería sacar el doble de lo que la había pagado. No se la ofrecí a nadie” (fs. 77); “Era la primera vez” (fs. 78), dijo, no obstante las escuchas y dichos de BB. En efecto, éste declaró al ser preguntado si conocía a AA: “… hace poco lo vi en la calle, hablamos, fue un par de veces a mi casa, fue porque soy consumidor de cocaína, no vendo. El fue, le compraba unas cositas a él, le compraba cocaína, le compré dos veces, consumo los sábados….. No se si vende pero a mi me vendió” (fs. 101/102) para finalmente expresar que “… Si, para ser más exacto, 10 gramos, de a 10 gramos le compro a “capincho” y le compro cada semana o cada 10 días, viene en polvo, no sé si está cortada y como viene la tomo y así también la vendo”… (fs. 103).
+
+En virtud de la negativa de AA y haciendo caudal de la indivisibilidad de la confesión, que no existió, la Sra. Juez A quo descartó que hubiera prueba de que ese acusado viajara a varias ciudades del interior (y Montevideo) “para comercializar” (debió decir, para conseguir) la droga (fs. 248/248 vto.) condenando por lo tanto a AA únicamente por un delito continuado de negociación o venta de estupefacientes y un delito de transporte de estupefacientes, en lugar de apelar a la modalidad continuada para éste último, reclamada por la Sra. Fiscal.
+
+Respecto de las condenas impuestas, la prueba es plena y los delitos no merecen objeciones.
+
+En relación a las agravantes computadas a BB, dado que el primer delito fue graciado y el segundo es un homicidio culpable (arts. 109 y 49 CP), la reincidencia computada no correspondía, motivo por el cual se abatirá la pena impuesta a fin de contemplar dicho extremo.
+
+V)En relación a los agravios formulados por la Fiscalía, no se advierte a qué refiere la A quo cuando establece que el planteo del decomiso del automóvil VW no fue introducido en la acusación, pese a que existen de ello referencias en la propia sentencia : “A fs. 229 vto. Expresó: <Asimismo, conforme la plena prueba reunida en autos, corresponde procede el Decomiso de todos los bienes incautados, (balanzas, celulares, auto, dinero, etc.)>” (fs. 202 vto.). El término “auto” no hay que imaginarlo dentro del “etc.”, siendo la tercera palabra del paréntesis, por lo que hubo lapsus de la A quo; de otra manera no se explica que no advierta dónde está referido el auto a confiscar, dentro de la demanda acusación.
+
+Distinto sucede con respecto a la objeción de que no se articuló el fundamento fáctico para disponer el decomiso, entendido como pena accesoria.
+
+AA solo admitió la tenencia de la droga incautada y el haberla adquirido en Montevideo para vender al doble.
+
+De todas formas, BB declaró que hacía 6 meses que le compraba a “Capincho” (AA), y que la última vez había sido unos 10 días atrás (fs. 105): “va para mi casa, y va en un auto, es un auto azul, no sé qué marca, hace un mes…” (fs. 106).
+
+Como se dio por probado el transporte de la droga, la acusación dio por acreditada la utilización del VW que AA había cambiado por el Chevette (auto en el que fue visto yendo al domicilio de BB, fs. 44), para buscar y traer cocaína, pese a que AA declaró que lo había adquirido la semana pasada, o sea, luego de haber comprado la droga en el barrio Colón (fs. 81), de donde dijo (y no hay por qué creer, como entendiera la A quo) haber traído en ómnibus (fs. 83).
+
+En su defecto, no cabe duda que el VW fue adquirido en todo o en parte, gracias a la “leña” (para él leña de verdad, para el expediente, droga) que AA dijo haber vendido a BB “como 3 o 4 veces” (fs. 80), “en 4 o 5 veces, y la última vez fue la semana pasada o la otra, en el mes de junio y antes” (fs. 82).
+
+En cualquier hipótesis, no corresponde exigir mayor precisión a la Fiscalía para disponer un decomiso que sin duda alguna fue solicitado por su parte, al punto que el fallo expresa que no hace lugar a la solicitud del mismo. Por otra parte, no parece sensato negar el decomiso de la herramienta de trabajo (automóvil) de AA, de quien es legítimo decir que mintió en todo lo que no tuvo más remedio que admitir, a lo que le aderezó verdades a medias o mentiras burdas sobre sus planes con la cocaína que no llegó a entregar para su comercialización, porque se la incautaron.
+
+Por cuyos fundamentos y lo previsto en arts. 12, 15, 18, 22, 26 y cc. de la Constitución de la República; arts. 174, 251 ss. y cc. CPP; 85 y cc. CP; el Tribunal,
+
+FALLA:
+
+CONFÍRMASE LA SENTENCIA DE PRIMERA INSTANCIA, SALVO EN CUANTO AL GUARISMO DE LA PENA IMPUESTA A BB QUE SE ABATE A TRES (3) AÑOS DE PENITENCIARÍA, Y EN CUANTO NO HIZO LUGAR AL DECOMISO DEL VEHÍCULO MARCA VOLKSWAGEN MATRICULA EM 52842 AL QUE SE HACE LUGAR.
+
+OPORTUNAMENTE DEVUÉLVASE.
