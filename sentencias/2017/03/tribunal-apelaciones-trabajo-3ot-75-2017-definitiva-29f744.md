@@ -1,0 +1,86 @@
+# 75/2017 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - OTROS
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2017-03-16
+- Ficha: 2-16538/2016
+- Procedimiento: OTROS
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Juan Carlos CONTARIN VILLA Ministro Trib.Apela. Dra. Lina Silvia FERNANDEZ LEMBO Ministro Trib.Apela. Dra. Gloria Elisa SEGUESSA MORA Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Gloria Elisa SEGUESSA MORA Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA->PROCESO LABORAL DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->DESCANSO INTERMEDIO Descriptores
+- Resumen: Se confirma la recurrida en todos sus términos. No habiendo podido gozar la actora del descanso intermedio en la forma legalmente prevista, corresponde confirmar la sentencia recurrida, en cuanto condenó a la demandada al pago de los descansos intermedios por el período establecido en la sentencia y la incidencia en licencia, salario vacacional y aguinaldo.- En cuanto al despido directo, la demandada no cumple con la carga de probar la notoria mala conducta.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+DFA-0014-000110/2017 SEF-0014-000075/2017
+
+TRIBUNAL DE APELACIONES DEL TRABAJADO DE TERCER TURNO
+
+MINISTROS FIRMANTES: Dres. Juan Carlos Contarin Villa, Lina Fernández Lembo y Gloria Seguessa Mora.-
+
+MINISTRA REDACTORA: Dra. Gloria Seguessa Mora.-
+
+Montevideo, 16 de marzo de 2017.-
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “PEREZ, LAURA c/ KLAU S.A. -DEMANDA LABORAL-” IUE 2-16538/2016, venidos a conocimiento de la Sala en virtud del recurso de apelación interpuesto contra la Sentencia Definitiva N 69/2016 del 16 de setiembre de 2016, dictada por la Sra. Juez Letrado de Trabajo de la Capital de 20º Turno, Dra. María Cristina Zas.-
+
+RESULTANDOS:
+
+1) Por el aludido pronunciamiento, a cuyo correcto relato de antecedentes cabe remitirse, se hizo lugar parcialmente a la demanda y en su mérito a se condenó a la demandada a pagar a la actora la suma correspondiente a descansos intermedios, teniendo en cuenta el período correspondiente a dichos descansos señaladas en el Considerando VII tratándose de suma fácilmente liquidable y sus incidencias en licencia, salario vacacional y aguinaldo, más la suma correspondiente al despido común y aguinaldo conforme la liquidación formulada por la parte actora, más el daño moral equivalente a dos unidades de despido común, más actualizaciones, intereses y multa conforme a los artículos 16 y 29 de la Ley 18.572 respectivamente más el 20 % por concepto de daños y perjuicios preceptivos sobre los rubros de naturaleza salarial comprendidos en el fallo.- 2) A fs. 272 comparece el representante de la demandada interponiendo recurso de apelación contra la referida sentencia , deduciendo agravios en cuanto se condenó al pago de descansos intermedios y sus incidencias, despido común, aguinaldo y daño moral, solicitando se ampare el recurso de apelación interpuesto y se revoque la sentencia apelada.- 3 ) Por auto 1479/2016 se dio traslado del recurso de apelación el que fue evacuado por el representante de la parte actora a fs. 280 solicitando se desestimen los agravios expresados por el recurrente.-
+
+4) Por auto 1554/2016 se ordenó la elevación de los autos para ante el Tribunal de Apelaciones del Trabajo que por turno cor responda.-
+
+5) Una vez recibidos los autos en el Tribunal, el 17 de octubre de 2016 se señaló fecha de Acuerdo disponiéndose el pasaje de los mismos a estudio de los Sres. Ministros.-
+
+CONSIDERANDO:
+
+1) La Sala por la voluntad unánime de sus integrantes naturales, procederá a confirmar la sentencia recurrida al entender que los agravios esgrimidos contra la misma, no logran conmover sus sólidos fundamentos.-
+
+2) La demandada se agravia por cuanto se condena al pago de descansos intermedios, manifestando que ha quedado probado que la media hora la utilizaban para comer y si bien es cierto que los testigos mozos (como la actora) han reconocido que muchas veces optaban voluntariamente para utilizar menos de la media hora (para ir a cobrar mesas que como es lógico dejaban buena propina que es parte de su sueldo) ello no implica que la empleadora los obligara a dejar de comer, haciendo referencia asimismo a declaraciones testimoniales parciales de las que surgen que gozaban de media hora de descanso.- El agravio no es de recibo. Se comparte plenamente la valoración de la prueba efectuada por la Sra. Juez A quo al respecto.- El descanso intermedio es el período de tiempo (media hora), que en el medio de la jornada de trabajo, el trabajador debe recuperar la libertad, sin hallarse por ese tiempo a disposición del empleador, con el objetivo de recuperar energías para continuar con su labor.-
+
+Si el descanso es concedido en forma sui generis, esto es, contraria a su propia finalidad u objeto, como ocurrió en el caso de la actora, ya que si bien podía cenar, aunque no siempre disponía de media hora para ello, y además debía hacerlo en el local, donde estaban los clientes que en parte ella misma atendía, sin poder salir del mismo, debe concluirse que no lo gozaba y en consecuencia puede reclamarlo.-
+
+Surge de los propios términos de la contestación de la demanda y del recurso, que la demandada no permitía ni garantizaba a sus empleados el real goce del descanso intermedio, por cuanto se limita a manifestar que permitía a los empleados comer, pero nada dice en cuanto a que éstos pudieran recuperar su libertad, desligándose de sus responsabilidades funcionales.-
+
+El empleador por el poder de dirección que detenta, es custodio de los derechos del trabajador por lo que tiene la obligación de garantizar que los trabajado res gocen en forma del descanso intermedio.-
+
+Todos los testigos deponentes en autos que trabajan o han trabajado para la demandada son coincidentes en cuanto a que durante la jornada laboral, no recuperaban la libertad, porque no podían desligarse de su responsabilidad funcional, incluso del Puerto y Pagliaso, actualmente dependientes de la demandada, el primero de ello s encargado, al ser interrogado respecto a si durante el descanso intermedio los empleados se podían ausentar del local, ambos fueron contestes en manifestar que no, que el descanso se hace durante la cena (o almuerzo dependiendo del horario de trabajo), que nadie sale, salvo que se pida para hacer algún mandado o a fumar (fs. 186 vuelta y 197), circunstancia contraria a la posibilidad de recuperar la libertad durante el período de descanso.-
+
+En definitiva no habiendo podido gozar la actora del descanso intermedio en la forma legalmente prevista, corresponde confirmar la sentencia recurrida, en cuanto condenó a la demandada al pago de los descansos intermedios por el período establecido en la sentencia y la incidencia en licencia, salario vacacional y aguinaldo.-
+
+4) La demandada también deduce agravio por cuanto se condenó al pago de indemnización por despido común y aguinaldo, manifestando al respecto que surge con claridad que el despido se debió a los insultos realizados por la actora al encargado frente al público (hecho reconocido por la actora) cuando llegando tarde al trabajo (hecho también reconocido) demoró en cambiarse por estar trancado el ascensor.-
+
+El agravio no es de recibo.- También en lo que respecta a este punto, se comparte plenamente el encuadre jurídico y valoración de la prueba efectuado por la Sra. Juez A quo.- En efecto, admitido el despido directo por parte de la demandada, recae sobre ésta la carga probar en forma fehaciente la configuración de la notoria mala conducta alegada para eximirse del pago de la indemnización por despido y el aguinaldo de egreso.-
+
+Carga que en forma alguna cumplió.- No es cierto que la actora haya reconocido que insultó al encargado, sino que lo admitido es que gritó para llamar el ascensor que estaba trancado porque sino no se escucha, que discutió, y que fue el encargado quien la insultó (fs. 215 y 216).-
+
+Los testigos presentes ese día manifestaron, Zabala, que escuchó al encargado insultar a la actora (fs. 187 vuelta y 188), López, que el señor le hablaba fuerte a la muchacha le decía que no servía para nada (actora) (fs. 192), Pagliasso, que el día que la actora se fue no vio levantar la voz a nadie, no vio ninguna discusión (fs. 195 y 196) y Antuña, que ese día la actora discutió con el encargado, se escuchó que gritó “ ascensor ” pidiéndolo, es algo que pasa, al rato vuelve cambiada y se escucha que discute, escuchó que le dijo a los compañeros “ este viejo de mierda me dejó abierto el ascensor ” (fs. 202 y 203), asimismo manifestó que si el encargado le decía que no gritara o no dijera malas palabras o dejara el celular ella hacía caso, no le retrucaba (fs. 204).-
+
+No surge de las declaraciones testimoniales referidas que la actora hubiera insultado o faltado el respeto al encargado. La única referencia de que la actora dijo “viejo de mierda” no fue directamente al encargado sino a los compañeros de trabajo, además solo hizo referencia a ese hecho la testigo Antuña, que admitió que en ese momento tenía mala relación con la actora (fs. 203).-
+
+Haber llamado el ascensor en voz fuerte y tener una discusión con el encargado no son conductas que revistan gravedad tal que hagan imposible la continuación de la relación laboral configurando la eximente de notoria mala conducta.- Máxime si se tiene en cuenta que no surge de autos que la actora hubiera tenido sanciones anteriores, ya que si bien la demandada lo menciona al contestar la demanda, y lo manifiesta el testigo del Puerto a fs. 185 vuelta, las que dicen fueron escritas, no surgen acreditadas en autos, lo que era carga de la demandada; y que según manifiesta la testigo Antuña, cuando el encargado le daba una orden a la actora esta acataba y no le retrucaba, lo que descarta que el hecho ocurrido el día en que se resolvió el despido de la actora fuera un condu cta recurrente de ésta.-
+
+Por ú ltimo, también es relevante para concluir que no se configuró notoria mala conducta, que el día en que ocurrió el incidente, la persona involucrada en el mismo no despide a la actora, sino que le dice que se retire porque está suspendida, es recién al otro día, sin que se haya acreditado en autos haber efectuado una investigación en forma de los hechos y con garantías para el trabajador, que se resuelve por ese mismo hecho despedir a la trabajadora; y que cuando se contesta el telegrama enviado por la trabajadora se establece que se había configurado despido por la causal notoria mala conducta “por falta gravísima de su conocimiento” sin hacer mención expresa a cuales serían las causas gravísimas por la cual se habría configurado la notoria mala conducta, lo que da cuenta de que los hechos por los cuales se decidió el despido de la actora no eran gravísimos ni configuran notoria mala conducta.-
+
+5) Por último, se agravia la parte demandada por cuanto se condena la pago de dos unidades de despido en concepto de daño moral, manifestando que la sentencia padece de varios errores importantes, pero el principal tiene que ver en la forma que se analiza y conceptúa cada una de las declaraciones recogidas en autos, omitiendo analizar las contradicciones de las testigos Torres y Rolero en que se funda la sentenciante y además su grado de sospecha en mérito a que Rolero se declara amiga de la actora, sin considerar los testimonio de Pagliasso y Antuña, quienes niegan los episodios que relata la actora; y en cuanto se consideró que la empresa tuvo conocimiento del supuesto acoso laboral.-
+
+Este agravio tampoco es de recibo.- El fundamento del agravio radica en la valoración de la prueba testimonial.- La sala comparte la valoración de la prueba efectuada por la Sra. Juez A quo y las conclusiones a las que arribó conforme a ello.-
+
+En lo que respecta a la testigo Zabala, las contradicciones referidas por el recurrente no s on tales. En efecto, el hecho de que sea soltera y haya manifestado que concurre habitualmente al restoran con su esposo, no significa que haya faltado a la verdad, en mérito a que es habitual que los concubinos se llamen “esposos” , además si tenía dudas al respecto debió haberla interrogado más exhaustivamente al respecto para despejarlas; en cuanto a que la testigo dijo que el restoran le quedaba en la zona, lo que no sería correcto en virtud de su dirección, tiene su explicación en lo manifestado a fs. 189 en cuanto dice que con su esposo van a la Sala Zitarrosa o Adela Reta, las que si están en la zona del restoran; también hace referencia el recurrente a que la testigo manifestó que el encargado le decía a la actora que firmara la renuncia, al respecto cabe tener en cuenta que en su declaración de parte, la actora manifestó que el encargado tenía un papel en blanco y le dijo que firmara (fs. 216); de acuerdo a lo expuesto debe concluirse que no surgen de autos elementos que determinen restar eficacia convictiva a la declaración de la testigo Zabala.-
+
+Tampoco son relevante s las cuestiones referidas por el recurrente en cuanto a la declaración del testigo López, se trata de un cliente que estaba en el restoran reunido con amigos, escucha una discusión, y en una posición comprometida y solidaria le ofrece sus datos a la actora, no se puede pretender que haga un relato detallado de un hecho que presenció en las circunstancias referidas, entendiendo los integrantes de este Tribunal que su declaración es coherente y razonable, por lo que tampoco existe motivo alguno para restarle eficacia convictiva a la misma.-
+
+En cuanto a la sospecha de la testigo Rolero por haber manifestado ser amiga de la actora, cabe tener en cuenta que la amistad puede ser considerada de diferentes formas e intensidad, la testigo no fue interrogada al respecto, esto es por ejemplo cada cuanto se encuentra o tiene contacto con la actora, ni cual era el tipo de relación que tenían, por lo que el solo hecho de haber manifestado que era amiga de la actora no puede restar eficacia convictiva a su declaración, máxime cuando sus dichos surge n confirmados por la declaración de otros testigos respecto de los cuales no existe causal de sospecha.- Por último, en lo que tiene que ver con los cuestionamiento a la declaración de la testigo Torres y el careo de la misma con el testigo Seferian, cabe tener presente que ésta testigo manifestó que trabajó en dos oportunidades para la demandada (fs. 183), lo que es confirmado por del Puerto a fs. 187, una de esas veces fue entre enero y junio de 2015, pero la otra oportunidad no quedó establecida en autos, por lo que no es cierto lo manifestado por el recurrente en cuanto a que es imposible que si las reuniones a que refiere esta testigo y la actora con Seferian, para ponerlo en conocimiento de la conducta inapropiada de del Puerto fueron en 2013/2014 Torres hubiera participado. Por otro lado respecto de esta testigo no pesa ninguna causal de sospecha, en el careo mantuvo firme su posición y no existe entre lo manifestado por ésta y la actora en el careo con el mismo testigo contradicción alguna, debiendo tener presente al respecto que la actora fue retirada de la sala de audiencia durante el careo entre Torres y Seferian; en efecto, ambas coincidieron en cuanto a los términos de la conversación, la respuesta de Seferian, el lugar en que se llevó a cabo la misma y el período de tiempo transcurrido entre una y otra reunión (1 mes), todo ello sumado a que Seferian al ser personal de confianza de la demandada es un testigo altamente sospechoso, determina concluir que el testimonio de Torres, tanto individual como en el careo, es verídico.- En definitiva, los testigos respecto de los cuales no recae causal de sospecha, como exhaustivamente lo relevó la sentenciante A quo, fueron contestes en manifestar que del Puerto, encargado del local donde trabajaba la actora, la insultó y faltó el respecto en forma reiterada en el tiempo, y que el supervisor, y en consecuencia la empresa, estaban en conocimiento de estos hechos sin que hubiera tratado de revertir la situación para evitar que se continuara vulnerando el derecho a la dignidad de la actora en su condición de persona y trabajadora, compartiéndose en consecuencia lo concluido por la sentenciante A quo en cuanto a que la demandada ha incurrido en una conducta omisiva en tanto no ha dado cumplimiento a su deber de prevención del acoso y violencia en el trabajo, por lo que debe responder por el daño moral que tal situación produjo en la actora.-
+
+6) Habiendo sido correcta la conducta pr ocesal de las partes no corresponde especial imposición de costas y costos en el grado.-
+
+Por los fundamentos expuestos, el Tribunal,
+
+FALLA:
+
+CONF ÍRMASE LA SENTENCIA RECURRIDA EN TODOS SUS TÉRMINOS; SIN ESPECIAL IMPOSICIÓN EN COSTOS Y COSTAS EN EL GRADO.- NOTIFÍQUESE Y DEVUÉLVASE CON COPIA PARA LA SENTENCIANTE A QUO.-
+
+Dra. Gloria Seguessa Mora – Ministra,Dr. Juan Carlos Contarin Villa – Ministro, Dra. Lina Fernández Lembo – Ministra, Esc. Roberto Fernandez Olivera - Secretario Letrado
