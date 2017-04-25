@@ -1,0 +1,84 @@
+# 130/2017 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2017-04-25
+- Ficha: 452-71/2016
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Trib.Apela. Dr. Pedro Maria SALAZAR DELGADO Ministro Trib.Apela. Dr. Sergio TORRES COLLAZO Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Pedro Maria SALAZAR DELGADO Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PENAL->DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA->ENCUBRIMIENTO DERECHO PENAL->DELITOS CONTRA LA PROPIEDAD MUEBLE E INMUEBLE DERECHO PENAL->DELITOS CONTRA LA ECONOMÍA Y LA HACIENDA PÚBLICA DERECHO PENAL->DELITOS CONTRA LA SALUD PUBLICA DERECHO PROCESAL PENAL->MEDIOS DE IMPUGNACIÓN DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACIÓN->APELACION INTERLOCUTORIA->NATURALEZA AUTO PROCESAMIENTO DERECHO PROCESAL PENAL->PROCESAMIENTO->ELEMENTOS DE CONVICCIÓN SUFICIENTES Descriptores
+- Resumen: La Sala por unanimidad si bien confirmará el procesamiento impugnado, habrá de corregir la calificación jurídica, al entender que la establecida en la Instancia anterior es errónea. El presumario fue instruido con respeto de los plazos y garantías del debido proceso.- No obstante se enlenteció en la tramitación de los recursos; pero se debe destacar que hizo muy bien la Sede A-quo en remitir testimonio de la causa, para neutralizar más demoras.- El encausado al adquirir la carne bovina no incurrió en un delito de receptación de abigeato como equivocadamente se le tipificó, sino en un delito de encubrimiento de Faena clandestina .- “La cuestión a decidir en esta etapa del proceso consiste en establecer si efectivamente se está en presencia de un hecho ilícito y si los enjuiciados han tenido en él algún grado de participación (art. 125 CPP).- La decisión que en tal sentido se pronuncie tendrá carácter provisional (art. 132 CPP), puesto que será en oportunidad del fallo definitivo que habrá de establecerse el juicio de responsabilidad consustancial al proceso penal (art. 245 No. 4 CPP)” (Sents, 109/97; 124/97 y 123/98).-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+// tencia Nº 130
+
+Min. Red.: Dr. Pedro Salazar Delgado
+
+Montevideo, 25 de abril de 2017.-
+
+V I S T O S
+
+para sentencia interlocutoria de segunda instancia en autos “ AA . UN DELITO DE RECEPTACIÓN AGRAVADO” (IUE. 452.71/2016) , venidos a conocimiento del Tribunal en virtud del recurso de apelación en subsidio interpuesto en tiempo y forma por la Defensa, contra la providencia interlocutoria No. 27/2016 de 6.2.2016 y 11.2.2016 por el Sr. Juez Letrado de Primera Instancia de Young de 1º Turno, Dr. Eduardo Fernán Guevara Areco, con intervención de la Sra. Fiscal Letrado Departamental Dra. Fanny Malán y el Sr. Defensor de particular confianza Dr. Leonardo Agustín Cheppi Bicca.-
+
+RESULTADO :
+
+I) La recurrida (fs. 141-142, 153-157), con el Ministerio Público (fs. 135-138) y contra la opinión de la Defensa (fs. 138-140), decretó el procesamiento -sin prisión, bajo caución juratoria y con medidas sustitutivas- del indagado (oriental, soltero, 45, comerciante -carnicero, sin antecedentes) “por la comisión prima facie de un delito de receptación agravado” .-
+
+Ello en tanto consideró semiplenamente probado -en lo que importa- que:
+
+“… entre los días 30 y 31 del pasado mes, los indagados BB, CC, DD y EE concurrieron al Establecimiento “El Rinconcito”, propiedad del Sr. FF donde faenaron 16 ovinos … de los campos del Establecimiento. BB y CC realizaron la faena con la colaboración de DD y EE, por su parte AA permaneció en el exterior en su vehículo hasta que le avisaron y concurrió para cargar los animales. Fue necesario realizar dos viajes trayendo 8 animales cada vez, que fueron llevados a la casa de la hermana de DD ”.-
+
+“ Al día siguiente, CC,DD y EE llevaron dos animales faenados cada uno para consumo propio, mientras que los restantes quedaron en poder de BB y GG. Ese mismo día BB fue al Autoservice “La Proa” y abordó a su propietario AA, le ofreció tres corderos faenados a $1.500 cada uno, lo cual fue aceptado por el comerciante, recibiéndolos un empleado de nombre HH, quien abonó el precio, solicitando dinero de la caja del comercio a la esposa del Sr. AA, BB le entregó a CC $3.000 por concepto de $1.500 por cada viaje … AA … negó conocer el origen ilícito de los animales, pero admitió saber que no habían sido sometidos a los controles reglamentarios para la faena, así como que cuando le ofreció una segunda vez en venta BB, no aceptó por sospechar que fueran de origen ilícito …”.-
+
+II) En la fundada pieza de agravios que siguió (fs. 214-216 vto.), la Defensa interpuso recurso de apelación, impetrando la revocación del auto de procesamiento. Hizo caudal, en lo medular, en que: a) el delito tipificado a su defendido resulta inexistente, desde que no existen reunidos elementos de convicción suficientes que avalen la decisión de procesamiento; b) está acreditado que el comprador desconocía el origen ilícito de la mercadería. El precio que abonó no puede considerarse vil, en tanto es el que normalmente se cobra; y el comprador, tal cual emerge de lo que declara, nunca lo puso al tanto de dicha circunstancia; c) que la carne haya sido adquirida a una persona física y no a un frigorífico, incumpliendo actos administrativos del MGAP, por sí solo nada aporta a la receptación atribuida, a falta de otros elementos de prueba; d) además, la convicción que tenía su defendido de que estaba comprando a un tal II (quien vende al padre de su empleado), más el promedio de venta mensual de ovinos de su comercio (40 animales), también desvirtúan las conclusiones a la que arribó la recurrida.-
+
+III) El Ministerio Público evacuó en tiempo el traslado conferido (fs. 219-222vto.), impetrando el rechazo del recurso incoado, sostuvo en síntesis: a) al contrario de lo que señaló la Defensa sobre el precio que AA pagó por la carne ovina adquirida, como emerge de las boletas que adjuntó, éste fue sin duda menor al que habitualmente paga a sus proveedores ( “… tomando el precio menor, abonado dos días antes al distribuidor SKARNICO”S, el pago de cada cordero debió oscilar en $1.950 cada uno, lo que multiplicado por tres, daría la suma de $5.850 y no $4.500 como pagó el enjuiciado…” , (fs. 220vto.) Con lo que el provecho económico que logró a partir de esta operación, surge palmario; b) su acabado conocimiento de la normativa sobre compra de este tipo de mercadería es ingrediente que respalda la hipótesis de la recurrida: “… conocía la legalidad de la conducta desarrollada ya que, en su comercio, compra abastos habilitados por INAC y MGAP por lo que conoce la normativa vigente … ”); c) a ello cabe añadir su absoluto desconocimiento de BB (el vendedor), y su afirmación, notoriamente mendaz de que pensó que quien le vendía era una persona de apellido “ Rasqueño ”, que vendía al padre de su empleado Tabárez. Pues bastaba consultarlo para aclarar tal extremo; d) la cantidad de venta promedio que realizaba el imputado en su comercio (40 animales), tampoco constituye indicador de que la compra no la realizó con un fin lucrativo, pues es evidente que por los mismos obtenía una ganancia; e) en suma, concluyó que la conducta “… encuadra en el tipo previsto por el Art. 350 bis del C. Penal, en la medida que recibió carne ovina, respecto de la cual tenía conocimiento o al menos sospechaba su procedencia ilícita, para su venta y así obtener un provecho propio” .-
+
+IV) La actual A-quo (Dra. Alejandra Sánchez Altieri), por providencia No. 204/2016 dictada el 20.6.2016, mantuvo la recurrida, siguiendo los mismos fundamentos que esgrimió el Ministerio Público para ello (fs. 247-251).-Recibidos los autos en este Tribunal, se citó a las partes y luego de su pasaje a estudio, sus integrantes acordaron el dictado de sentencia en legal forma (fs. 257 ss.).
+
+C O N S I D E R A N D O
+
+I) La Sala por unanimidad si bien confirmará el procesamiento impugnado, habrá de corregir la calificación jurídica, al entender que la establecida en la Instancia anterior es errónea, por lo que se dirá.
+
+II) El presumario fue instruido con respeto de los plazos y garantías del debido proceso.- No obstante se enlenteció en la tramitación de los recursos; pero se debe destacar que hizo muy bien la Sede A-quo en remitir testimonio de la causa, para neutralizar más demoras.-
+
+III) Como tiene dicho la Sala: “ … Atendiendo al motivo que convoca la alzada la decisión a recaer, debe circunscribirse a establecer si se dan en el subespecie los elementos que la ley requiere necesarios para disponer el procesamiento de una persona.- La existencia del art. 125 inc. 4º del Código del Proceso Penal impone al instructor para la iniciación del sumario dos situaciones a valorar: a) que conste la existencia de un hecho delictivo; y b) que haya elementos de convicción suficientes para juzgar que el imputado tuvo participación en el mismo.- Consecuentemente la cuestión sometida a decisión no implica realizar un juicio de culpabilidad ni de responsabilidad, materia propia de la sentencia definitiva.- Por tanto bastará que las probanzas recogidas en este etapa, conduzcan razonablemente y objetivamente a la convicción de que están presentes los elementos (contenidos en la norma), habilitando la iniciación del sumario. Siendo del caso destacar además, que la norma del art. 132 creada por el nuevo CPP consagra el carácter especial del auto de procesamiento al establecer que, el mismo “no causa estado” y es reformable de oficio.- La Sala ha sostenido reiteradamente, en conceptos trasladables: “La cuestión a decidir en esta etapa del proceso consiste en establecer si efectivamente se está en presencia de un hecho ilícito y si los enjuiciados han tenido en él algún grado de participación (art. 125 CPP).- La decisión que en tal sentido se pronuncie tendrá carácter provisional (art. 132 CPP), puesto que será en oportunidad del fallo definitivo que habrá de establecerse el juicio de responsabilidad consustancial al proceso penal (art. 245 No. 4 CPP)” (Sents, 109/97; 124/97 y 123/98).- En la última de las citadas se expresa: “Por estas mismas razones es que la existencia de las pruebas sobre los elementos componentes de la decisión procesante, no tiene el mismo rigor que el exigido para el dictado de la sentencia definitiva.- Si bien puede admitirse que haya sólo prueba aproximativa en cuanto a la participación del indagado, lo que efectivamente requiere el respaldo probatorio para dictar un procesamiento es la existencia del hecho ilícito”.- De manera que no puede “inferir agravio una decisión de tal naturaleza por el hecho de no haberse fundado en pruebas cuya plenitud sólo es exigible para dictar sentencia definitiva.- A esta última etapa le es exigible el acopio de prueba necesaria para la “obtención de la verdad respecto de los hechos que integran el objeto del proceso penal” (art. 172 CPP).- Pero como fundamento del auto por el cual se inicia el sumario, alcanza con que los elementos de juicio que valora el Juez, le permitan afirmar con grado de probabilidad la ocurrencia de los hechos que indaga y la participación de imputado” ( Sentencia No. 123/98, que a su vez cita Sents. 171/89 en Rev. D. Penal No. 9 p. 604; Cafferata Nores en La prueba en el proceso penal p. 9; Arlas en El proceso penal pp. 11 y 12) ” (S. 236/1999).-
+
+IV) En cuanto al fondo, si bien el caso fue razonablemente bien instruido, culminó con una calificación errónea.-
+
+Por lo que diáfanamente se desprende de la instrucción, dicho con la provisoriedad de la impugnada, es palmario que AA al adquirir la carne bovina en cuestión, no incurrió en un delito de receptación de abigeato (ambos protectores de la propiedad mueble) como equivocadamente se le tipificó, sino en un delito de encubrimiento de Faena clandestina (protector -este último- de la economía o la salud pública), lo que es bien distinto.-
+
+Así el art. 8 de la Ley 12.120 establece: “….El que faenare clandestinamente cualquier animal cuya carne se destine al abasto, industrialización o comercio será castigado con pena de seis a veinticuatro meses de prisión ” (texto dado por el art. 4 del D.L. 14.855), ver Sents. 179/05 y 245/05 de la Sala en RDP Nº 17, cs. 188/189 y de TAP 2º 233/12, en RDP Nº 22, c. 250.
+
+En efecto, contrariamente a lo que sostienen el A-quo y el Ministerio Público, asiste razón a la Defensa en cuanto a que no hay prueba suficiente de que AA cuando adquirió la mercadería, haya estado en antecedentes de su origen ilícito, y por ende no es posible afirmar que estaba en conocimiento o sospechaba que había sido previamente sustraída a terceros. “… PD. Ud compró ovinos. C. Yo le compré el viernes 29 de enero, 3 corderos a BB , me dijo que eran de él. Yo no lo conocía a BB . Yo estaba en el comercio “La Proa” y en el salón él me paró y me dijo que tenía 3 guachos que últimamente no lo dejaban dormir que tenía que levantarse a vigilar porque supuestamente se los querían carnear. Y me comentó que se los había ofertado al padre de mi empleado Tabarez, yo lo consulté a Tabarez y él me dá otro nombre “Rasqueño” que le vende al padre y que cría guachos ….. PD. Si la primera conversación que tuvo con BB notó algún aspecto que le hiciera sospechar que esa carne era hurtada. C. En ningún momento ….” (AA fs. 88- 90).
+
+Al punto que cuando BB se apersonó en la carnicería para ofrecerle animales por segunda vez, desconfió y se rehusó a adquirirlos: “……..Habló primero con HH y quiso venderme más corderos, me dijo “mirá que tengo más corderos” yo le dije cómo si te compré para hacerte un favor, y esos otros no se los compré. P. Cuantos más le ofreció. C. Me comentó de 8, me comentó dentro del comercio y yo le dije que se fuera, no sé en que andaba o con quien andaba…” ( AA a fs. 89-90); “…. PD. Si en la segunda oportunidad que le fue a ofrecer notó algo raro. C. para la segunda vez sí, me pareció raro porque yo ya le había comprado los animales … me ofreció 8, sospeché la segunda vez que vino, se lo notaba nervioso. Dijo “vengo con otro cordero más” … Habló con el patrón y el patrón le dijo que no la segunda vez … ” (HH a fs. 83).-
+
+Pues si bien, BB nunca llegó a corroborar esta segunda concurrencia. Lo cierto es que lo asertivo del testimonio de los antes mencionados sobre el punto, lo dubitativo del suyo (apelando al consabido: “ … que yo recuerde … ”, ver fs. 122), más la omisión de disponer un careo entre todos (que era de orden), llevan razonablemente a inferir - in dubio pro reo - que en este aspecto lo afirmado por el imputado y su empleado fue veraz.-
+
+Por ende, si ello fue así, es claro que AA no adquirió la carne a sabiendas -o sospechando- que era producto de un abigeato, sino porque era producto de una faena clandestina (extremo que por otra parte confesó) y así poder abonar un precio menor por ella, para luego obtener, con su venta al público, una ganancia mayor que la que normalmente hubiera obtenido si la tuviera que adquirir a un proveedor habilitado (extremo que al parecer -tal lo que se infiere de lo que declaró- era práctica habitual para él: “… PD. Si es habitual que productores, vecinos y clientes le ofrezcan carne sin las inspecciones correspondientes y cuál es su actitud. C. Prácticamente todos los días me ofertan … PD: De todos modos Ud. pensaba comprarle a Rasqueño animales que no tenían los controles correspondientes. C. Sí …”, (ver fs. 90).-
+
+Lo depuesto por BB corrobora la citada faena clandestina: “…. P. Quien los carneaba. C. Los que faenábamos eran CC y yo…el de mango de madera es de DD y lo usamos para carnear, había un cuchillo mas que falta. Carneamos 16 animales en total, lo llamamos a DD, se acercó donde estábamos y cargamos 8 animales….. ” (fs. 119); que confirmaron: FF: “…. Yo participé en una carneada, con BB y DD….P. Ya estaba oscuro cuando carnearon las ovejas. C. Si ya estaba oscuro… ” (fs. 108), DD (fs. 113); GG: “… P. Ud. participó de la carneada. C. En realidad yo no carnié porque no sé pero ayudé …” (fs. 116) y Santiago Diaz: “… hablaron entre BB y CC. Agarramos los bichos, carneamos …” (fs 124).
+
+En definitiva, y en los términos del tercer considerando, se confirmará la recurrida, pero modificando la calificación, como se expuso ut- supra.
+
+Por cuyos fundamentos y lo previsto en arts. 12, 18, 22 y cc. de la Constitución, 252 y cc. CPP;
+
+EL TRIBUNAL
+
+R E S U E L V E
+
+CONFIRMASE LA RECURRIDA, MODIFICANDO LA CALIFICACIÓN, QUE PASA A SER POR UN DELITO DE ENCUBRIMIENTO DE FAENA CLANDESTINA .
+
+NOTIFÍQUESE Y DEVUÉLVASE A LA SEDE DE ORIGEN A QUIEN SE COMETE REALIZAR LAS COMUNICACIONES DE RIGOR Y MODIFICAR LA CARÁTULA .
+
+Dr. Sergio Torres Collazo Dr. Pedro Salazar Delgado
+
+Ministro Ministro
+
+Dr. Alberto Reyes Oehninger
+
+Ministro
