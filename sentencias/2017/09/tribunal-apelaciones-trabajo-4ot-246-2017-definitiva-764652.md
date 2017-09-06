@@ -1,0 +1,141 @@
+# 246/2017 DEFINITIVA - Tribunal Apelaciones Trabajo 4ºT - OTROS
+
+- Sede: Tribunal Apelaciones Trabajo 4ºT
+- Fecha: 2017-09-06
+- Ficha: 525-279/2016
+- Procedimiento: OTROS
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Rita Beatriz PATRON BETANCOR Ministro Trib.Apela. Dr. Adolfo FERNANDEZ DE LA VEGA MENDEZ Ministro Trib.Apela. Dra. Sylvia Judith DE CAMILLI HERMIDA Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Adolfo FERNANDEZ DE LA VEGA MENDEZ Ministro Trib.Apela.
+- Descriptores: Resumen Créditos laborales
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA N ?
+
+DFA-0511-000337/2017 SEF-0511-000246/2017
+
+TRIBUNAL DE APELACIONES DE TRABAJO DE 4 ? TURNO
+
+MINISTRO REDACTOR: DR. ADOLFO FERN ? NDEZ DE LA VEGA M ? NDEZ.
+
+MINISTROS FIRMANTES: DRA. RITA PATR ? N BETANCOR, DRA. SYLVIA DE CAMILLI HERMIDA, DR. ADOLFO FERN ? NDEZ DE LA VEGA M ? NDEZ.
+
+Montevideo, 6 de setiembre de 2017
+
+VISTOS EN EL ACUERDO:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: ? OCHA, MIGUEL C/ GALFARM S.A- DEMANDA LABORALIUE: 0525-000279/2016 , venidos en apelaci? del Juzgado Letrado de Rocha de 5 ? Turno, a cargo de la Dra. Dionisia Paganini.
+
+RESULTANDO :
+
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada procediendo al dictado de la presente.
+
+2) Por sentencia definitiva de Primera Instancia N ? 29/2017, de fecha 29 de mayo de 2017, se fallhaciendo lugar (parcialmente) a la demanda de autos, condenando a la demandada al pago al actor de la suma l ? uida seg ? considerando IV punto 2, con m ? el 10% de multa y 10% de da?s y perjuicios, monto que deberser actualizado a la fecha de pago m ? intereses legales (153-160).
+
+3) El representante judicial de la parte actora, interpone recurso de apelaci? contra la sentencia definitiva (fs. 163-170), agravi ? dose por cuanto la recurrida tiene por configurada la eximente de notoria mala conducta y desestima la pretensi? por despido y aguinaldo, rechaza el da? moral por despido abusivo y estima el porcentual de los da?s y perjuicios preceptivos en un 10 %.
+
+4) Por Decreto N ? 1512/2017 de 8 de junio de 2017 se confiritraslado del recurso de apelaci? interpuesto (fs. 171), resultando evacuado a fs. 173-180.
+
+5) Por resoluci? N ? 1774/2017, de 27 de junio de 2017, se tuvo por evacuado el traslado conferido, franque ? dose la alzada (fs. 181)
+
+6) Llegados los autos al Tribunal con fecha 9 de agosto de 2017 se dispuso el pase a estudio simult ? eo de los Sres. Ministros de la Sala de conformidad con lo dispuesto en el art. 17 de la ley 18.572 en la redacci? dada por el art. 6 ? de la ley 18.847 (fs.194).
+
+CONSIDERANDO:
+
+I) Entiende el Colegiado que corresponde confirmar la sentencia apelada, salvo en cuanto desestima la condena de indemnizaci? por despido y aguinaldo, en lo que se revoca y se hace lugar a las mismas por las sumas respectivamente de $ 114.668 y de $ 26.909, con m ? sus accesorios, y en cuando al porcentual de da?s y perjuicios preceptivos de un 10% del monto correspondiente a los rubros salariales, en lo que se revoca y en su lugar se fija en un 20% del total de tales rubros, siendo f ? ilmente liquidable el monto total del condena, por los fundamentos que seguidamente se expondr ? .
+
+II) Son recibo los agravios por haberse desestimado las pretensiones de condena a indemnizaci? por despido y aguinaldo, al asistirle raz? al recurrente, en cuanto a que no ha sido probada la notoria mala conducta que se le atribuye.
+
+A diferencia de lo que sucede en otros pa ? es, en los que se enumeran y describen diversas causas justas de despido, que excluyen el pago de indemnizaci?, en el sistema patrio nuestro legislador optpor un concepto amplio y el ? tico, como el de "notoria mala conducta", con el agregado que la ley no definital concepto, limit ? dose a referirlo primero en el art. 158 del C?igo de Comercio, y luego en el art. 10 de la Ley N ? 12.597 del 30.12.1958. Esta ? tima disposici? citada reza: "Todo trabajador que fuera despedido por notoria mala conducta, no tendrá derecho a indemnizaci? por despido. El empleador deberprobar los hechos constitutivos de la notoria mala conducta."
+
+Doctrina y jurisprudencia debieron suplir la falta de definici? legal realizando una labor de interpretaci?, dando una cantidad de pautas, llegando, al decir del Dr. Santiago P ? ez del Castillo, a una casu ? tica mucho m ? afinada de lo que a primera vista puede parecer (Cfr. "Manual Pr ? tico de Normas Laborales", F.C.U., 1990, 11 ? . ed., p ? . 146).
+
+Se ha dicho: "Desde del punto de visto doctrinario, la mala conducta justificativa del despido aparece integrada por los mismos elementos de la noci? legal entendida en su sentido natural y obvio. En particular se considera mala conducta toda especie de comportamiento culposo (y desde luego intencional) que apareja da? para el empleador o que de cualquier modo perturbe gravemente las condiciones de trabajo o lesione la reputaci? de la empresa. De acuerdo a nuestros Tribunales, se considera notoria mala conducta, todo acto del trabajador que lesione de una manera evidente los derechos del empleador o comprometa el orden interno del establecimiento (Cfr. "Anuario de Derecho Civil Uruguayo" , A? 1979, c. 561).
+
+A los efectos de desarrollar el concepto, debe precisarse que la nota de la notoriedad requerida por el precepto legal es interpretada como referida no a su difusi? sino a su evidencia. En efecto, como establece Carozzi: "una mala conducta tiene la nota de notoriedad cuando conforme al consenso general una cierta conducta que ha sido probada, es calificada indiscutiblemente como mala, atento al medio en el cual se realizan los actos que la configuran" (Cfr. "Las leyes de 1944 sobre indemnizaci? por despido" , p ? . 73). Conceptos similares expresa De Ferrari: "No exige el legislador que sea una inconducta de la que se tenga noticia o conocimiento p ? lico, algo que por su evidencia haya trascendido al p ? lico convirti ? dose en un hecho sabido por todos. El legislador parece m ? bien haber querido aludir a una mala conducta que no admita discusi?, empleando el t ? mino notoria por evidente, como resulta del examen del derecho comparado, lo que determina la p ? dida del derecho es la naturaleza del hecho, y no su notoriedad" (Cfr. "Derecho del Trabajo" , vol. II, p ? s. 504 y 505). Por ende, la notoria mala conducta deberser probada. Sintetiza P ? ez del Castillo: "La expresi? "notoria" que integra la frase elegida por el legislador no tiene el sentido procesal y adjetivo de cosa p ? lica que hace innecesaria su prueba, sino el sentido sustantivo de evidente e indiscutible" (Cfr. "La Justicia Uruguaya" , c. 9216; "Anuario de Derecho Civil Uruguayo" , A?s 1984-1987, c. 681; A? 1979, c. 571, etc.).
+
+Y la mala conducta se evidencia en la medida de la gravedad que tuvo el hecho. Aparece asla nota de la gravedad como requisito exigido un ? imemente por doctrina y jurisprudencia (Cf. "Anuario de Jurisprudencia Laboral" , A? 1978, c. 972, 973, 985, 1007, 1008, 1012, 1023, 1025, 1034, 1038, 1043 y 1055; A? 1979, c. 576, 580, 593, 599, 615 y 620; A?s 1980-1981, c. 788; A?s 1984-1987, c. 656, 663, 689, 699, 704, 730 y 745; A?s 1988-1991, c. 795; A? 1992, c. 1066 y 1094; A? 1993, c. 647 y 648; A?s 1994-1995, c. 853, 864 a 867; A?s 1996-1997, c. 1314; A? 1998, c. 635 y 651; A? 1999, c. 856, 858, 860 y 861; A? 2000, c. 841, A? 2001, c. 687; A? 2002, c. 418). En tal sentido, numerosos pronunciamientos jurisprudenciales han establecido que por notoria mala conducta entenderse un comportamiento de tal gravedad que aparezca como incompatible con la continuaci? de la relaci? laboral, no ya para el erudito, sino para el hombre com ? , "el hombre de la calle" que juzga los hechos seg ? los dictados corrientes de la experiencia y del sentido com ? . (Cfr. ob. cit., A? 1979, c. 552; A?s 1980-1981, c.789, 792, 822, 834 y 897).
+
+Se encadenan de esta manera los conceptos de "notoriedad", "evidencia" y "gravedad". La notoriedad equivale a evidencia, y hay evidencia cuando se la nota de la gravedad, recurri ? dose al car ? ter proteccionista del Derecho Laboral a los efectos de justificar la exigencia de la gravedad para la configuraci? de la causal que privar ? al trabajador de la indemnizaci?.
+
+Seg ? escribe el Prof. Unsain: "las faltas que el empleado puede cometer son varias y diversas y las sanciones que a ellas puede corresponder deben igualmente serlo. El despido, que es la sanci? m ? grave porque compromete la privaci? del empleo, no puede ser, para que lo califique justificado, sino la sanci? correlativa a una falta muy grave...debe fundarse en una causa grave y plenamente justificada como lo admite la doctrina y una jurisprudencia reiterada y uniforme y sobre todo teni ? dose en cuenta, que en un mismo hecho puede tener gravedad diversa."
+
+Como bien se?lan De la Cueva, De Vitale y Ram ? ez Gonda: "el criterio de apreciaci? de la notoria mala conducta puede ser cuantitativo y cualitativo. Un solo hecho por su gravedad puede ser en funci? del contrato de trabajo, raz? suficiente del despido por mala conducta y muchos actos lesivos pueden dar base a esa calificaci?. La esencia es que dentro del hecho o de los hechos que dan base a la rescisi? se refieran al contenido de la relaci? laboral en cuanto esos hechos desnaturalicen la triple subordinaci? t ? ica y esencial de estos contratos (subordinaci? personal, t ? nica y econ?ica). Por consiguiente, el trabajador, al decir de De Ferrari, pierde el derecho a la indemnizaci? solamente en casos excepcionales frente a hechos graves o simplemente reiterados de inconducta, porque la gravedad del hecho da notoriedad, del mismo modo que la reiteraci? de faltas de escaso monto, terminan por hacer notoria la inconducta del trabajador" (Cfr. "Revista de Derecho Laboral" , tom. III, p ? . 383; en id ? tico sentido puede verse Barbagelata en "Panorama de la legislaci? del trabajo" , p ? . 164; Plen "Curso de Derecho Laboral" , tom. II, vol. I, p ? . 271; "Anuario de Jurisprudencia Laboral" , A?s 1984-1987, Sunhary, c. 718; A?s 1988-1991, T.A.T. 2 ? , c. 795; A? 2002, T.A.T. 2 ? , c. 419). Nuestra jurisprudencia se refiere a la expresi? "que ponga en crisis el contrato de trabajo" (vide: "Anuario de Jurisprudencia Laboral" , A?s 1988-1991, c. 811) que como dice P ? ez del Castillo, dentro de la vaguedad de los t ? minos indica un grado de gravedad de la conducta que no puede pasarse por alto.
+
+Es que, dentro de nuestro derecho laboral, el despido justificado y sin indemnizaci?, es la m ? ima sanci? al trabajador, por ello requiere que exista una falta de tal gravedad que guarde relaci? l?ica con la severidad de la medida.
+
+Por ello, el r ? imen legal, edicta en el art. 10 de la Ley N ? 12.597, que la carga de la prueba de los hechos constitutivos de la eximente recae en el empleador (Cf. "Anuario de Jurisprudencia Laboral" , A? 1978: c. 956, 963, 977, 1024, 1029, 1059 y 1072; A? 1979: c. 575, 619, 638 y 639, A?s 1980-1981: c. 774, 920, 922, 926, 939 y 932; A?s 1984-1987: c. 300, 675, 677, 693, 701, 730, 731, 733, 734, 736, 737, 739, 740, 805 y 811; A?s 1988-1991: c. 786 y 792; A? 1992, c. 1054, 1057 y 1060; A? 1993, c. 665; A?s 1994-1995: c. 897, 899 y 904; A?s 1996-1997, c. 1315; A? 1998, c. 636 y 638; A? 1999, c. 864; A? 2000, c. 841, 849, 854, 856 a 859; A? 2001, c. 691; A? 2003: c. 725, 728, 744, 747 y 750; A? 2004, c. 591, 593 a 595; "La Justicia Uruguaya" , c. 12.700); preceptuando la jurisprudencia la exigencia de una prueba "clara", "plena", "firme", "seria", "eficiente", "cierta", "acabada", "convincente", "incuestionable", "irrefragable", "indubitable", "rigurosa", "que no deje lugar a dudas razonables" (Cf. "Anuario de Jurisprudencia Laboral" , A? 1976, c. 778; A? 1978, c. 946, 977, 996, 1006, 1038, 1050, 1061, 1077 y 1081; A? 1979, c. 580, 637 y 639; A?s 1980-1981, c. 775, 803, 815, 832, 838, 844, 859, 919, 921, 928 y 933; A?s 1984-1987, c. 687, 692, 713 y 730; A?s 1988-1991, c. 787, 792, 806, 809, 813 y 815; A? 1992, c. 1050, 1051, 1055, 1056, 1060, 1079, 1094, 1097 y 1099; A? 1993, c. 667; A?s 1994-1995, c. 860 y 878; A?s 1996 y 1997, c. 1317; A? 199, c. 635 y 637; A? 2000, c. 850, 862 a 865; A? 2002, c. 434, 435 y 452; A? 2003, c. 739, 745, 746, 748 y 750; A? 2004, c. 590, 591, 592 y 596; "La Justicia Uruguaya" , c. 12.081 y s. 127.049).
+
+Aplicando las precedentes consideraciones al caso que nos ocupa, a criterio del Colegiado, resulta evidenciado que la parte demandada no ha cumplido con su carga de acreditar fehacientemente la notoria mala conducta que esgrimiera en su contestaci?, como eximente de su obligaci? de indemnizar el despido del actor y abonarle el aguinaldo de egreso.
+
+III) En efecto, no hay prueba fehaciente que demuestre que realmente el actor cuando fue visto por el testigo Sr. Jourdan fuera del galp? tomando mate, estuviere realmente haciendo de ? ampanade la actividad de hurto de combustible del tambi ? cesado, Sr. Montes de Oca, no pudiendo darse por verificada tal hip?esis, solamente en base a meras conjeturas o sospechas. Por lo que declara haber constatado el Sr. Jourdan cuanto ingresa al galp?, acerca de c?o encuentra las tapas de los tanques del tractor y del veh ? ulo de Montes de Oca y la mancha de combustible en el sueldo, ello es indicativo de que efectivamente Montes de Oca hab ? estado sacando combustible al tractor de la demandada para pasarlo a su veh ? ulo, tambi ? gasolero. Pero el actor, seg ? el testigo estaba afuera, tomando mate. No alcanza con los testimonios del Director de la demandada, Sr. Benech y de su capataz, Sr Urioste, que declaran que les reconocique estaba de ? ampana para dar por fehaciente probado ello, cuando el actor niega hab ? selos dicho, siendo que se trata de dependientes calificados ( Cfr. Dra. Rosina Rossi en ? articularidades de la prueba testimonial en el proceso laboral” en revista ? udicatura” , N ? 40, p ? . 243 ), por lo que, sus dichos no son id?eos por si solos para acreditar los hechos de referencia, sin otros medios corroborantes complementarios. Como refiere la distinguida autora en la citada monograf ? : ..la ? ependencia calificada en puridad, constituiruna incuestionable circunstancia de sospecha confirmada por una doble cualidad de la relaci? sustancial que vincula al sujeto declarante y al litigante: la subordinaci? y la jerarqu ? del cargo que aquel ocupa.”
+
+El tema de la mercader ? que trajo el actor de Chuy, para los compa?ros de trabajo tampoco puede ser considerado configurativo de la eximente, a lo sumo podr ? dar lugar a una advertencia o suspensi?.
+
+La circunstancia de que el presumario penal haya sido archivado sin que se determinara la comisi? de un delito por parte de la actora, no permite concluir la inexistencia de la notoria mala conducta ya que sus conclusiones no obligan a la sede laboral, no solo por lo dispuesto en forma expresa en la Ley N ? 16.162, sino por cuanto los criterios de valoraci?, los bienes tutelados, la incidencia de una conducta, ya sea en relaci? con la sociedad o con el contrato de trabajo, son diferentes y deben ponderarse con ?tica propia. Extra?s a la relaci? de trabajo son los objetivos del aplicador del derecho penal, muchas veces movido por razones de pol ? ica criminal, muy v ? idas en su ? bito, pero que pueden resultar inocuas respecto del accionar de los sujetos inmersos en una relaci? de trabajo, al amparo del derecho laboral.
+
+En suma, los testimonios que lo vieron tomar mate no pudieron acreditar el hecho grave (notoriedad) de que lo hiciera oficiando de campana para que su compa?ro hurtara gasoil del cami?. Por ende, siendo que trat ? dose de la eximente, que priva al trabajador del pago del despido y fracci? de aguinaldo, no surge fehacientemente probada con declaraciones testimoniales de dependientes que carecen de la nota de parcialidad, no resultan suficientemente cre ? les o veraces para acreditar la causal de excepci? en debate.
+
+Por tal raz?, corresponde se revoque la sentencia apelada en este punto y se condene a la demandado al pago de indemnizaci? por despido y aguinaldo impetradas.
+
+IV) Sin embargo, la conclusi? arribada precedentemente, no amerita el amparo del da? moral por despido abusivo, pues la empresa ante un hecho il ? ito tiene la obligaci? de hacer la denuncia penal que causa molestia, pero es ajena a la causa laboral y /o con intenci? de da?r a la empresa, nada de lo que surge probado en autos. De ah que no se entienden de recibo los agravios por el rechazo a la pretensi? de condena a despido abusivo.
+
+Seg ? el Dr. Barbagelata se entiende que hay despido abusivo cuando ha sido impuesto en forma dolosa o culpable, con motivo il ? ito y en general siempre que pueda considerarse que ha habido exceso en el uso de la facultad de despedir (Cf. "Derecho de Trabajo" , p ? . 362; "Anuario de Jurisprudencia Laboral" , A?s 1988/1991, c. 400). Para el Dr. Ermida Uriarte: "existe abuso de un derecho cuando ? te se ejerce sobrepasando los l ? ites internos o propios, para definir los cuales la moderna doctrina civilista maneja preponderantemente, dos criterios fundamentales: el de la buena fe y el especialmente el de la justa causa ... si el derecho se ejerce sin justa causa y provoca un da?, hay abuso ... y esta teor ? del abuso del derecho, es aplicable al derecho laboral, por ser un principio general y no contradecir los principios propios de esta rama jur ? ica ... y ser regulador de determinados poderes y facultades patronales, incluido el de despedir, en aquellos sistemas que a ? no se ha conseguido plenamente la estabilidad absoluta" (Cf. "Anuario de Jurisprudencia Laboral" , A? 1992, c. 526; A? 1999, c. 366). De acuerdo a los Dres. Cristina Margarelli y Jorge Rosenbaum, para que sea abusivo y arbitrario el despido, es necesario que el poder disciplinario se ejerza por causa no laboral y el ejercicio de ese derecho potestativo del empleador no es en smismo il ? ito, sino hay una desviaci? grave y una conducta particularmente injusta lesiva del empresario (Cf. "Revista Uruguaya de Derecho Laboral" , N ? 151, p ? s. 530 a 531; "Anuario de Jurisprudencia Laboral" , A?s 1988-1991, c. 400 y 403).
+
+A nivel jurisprudencial, se ha entendido que: "requiere para operar, que de una manera grave el empleador se haya excedido en su facultad de despedir, que el poder disciplinario de la empresa se ejerza por causa o motivo no laboral y que sus m?iles sean ajenos con las obligaciones derivadas del contrato de trabajo" (Cf. "Anuario de Jurisprudencia Laboral" A?s 1984-1987, c. 424; A?s 1988-1991, c. 404), ascomo que: "el despido abusivo es aquel que se produce por razones extralaborales, para satisfacer fines il ? itos, con intenci? de da?r al trabajador o por alguna circunstancia an ? oga, que se traduzca en un perjuicio gratuito e innecesario para el trabajador, derivado entonces, de las motivaciones objetivas o subjetivas que determinaron el despido" (Cf. "Anuario de Jurisprudencia Laboral" , A? 1992, c. 537; A? 1993, c. 329). Finalmente, la Suprema Corte de Justicia ha establecido que, conforme a los lineamientos del instituto: "el despido abusivo debe de quedar reservado a situaciones de abuso flagrante, notorio del derecho de despedir que nuestro ordenamiento legal otorga al patrono" (Cf. "Anuario de Jurisprudencia Laboral" , A?s 1988-1991, c. 360; igualmente ob. cit. A? 1992, c. 542; A? 1998, c. 299; A? 1999, c. 404; A? 2000, c. 388, 389, 425 y 438).
+
+Puede concluirse que el despido abusivo se trata de un acto de rescisi? decidido unilateralmente por el patrono, pero inficionado o il ? ito, sea en los motivos (que ha de ser espurios), en los fines objetivos (que han de ser antijur ? icos), o en las formas (que deben ser violatorias de un ordenamiento m ? imo de respeto y trato) (Cf. "Anuario de Jurisprudencia Laboral" A?s 1988-1991, c. 367; A? 1992, c. 551 y 558; A? 1993, c. 311; A? 2000, c. 421; "La Justicia Uruguaya" , c. 11.927).
+
+Por otra parte, se ha destacado que no debe confundirse el despido sin justa causa o el despido injusto, que generan indemnizaci? por despido com ? o forfaitaire, con el despido abusivo, ya que este ? timo requiere la nota de especial antijuricidad; de donde, el despido sin causa o sin justa causa o injusto por ssolo no es abusivo, para lo que sea tiene que aparecer un comportamiento il ? ito del empleador. "Despido sin justa causa no es igual a despido abusivo. Para que ? te se configure es menester que haya un apartamiento visible en la instauraci? o en la finalidad del acto que importe una grave separaci? o apartamiento de un "standard" de normalidad. El empleador tiene la facultad derivada del poder de direcci? de poner t ? mino en cualquier momento a la relaci? de trabajo, pero salvo en caso de notoria mala conducta, debe pagar la indemnizaci? respectiva. Pero para que el patrono estobligado al pago de da?s y perjuicios originados en la ruptura abusiva del contrato de trabajo, es necesario que exista por su parte una actitud particularmente censurable e il ? ita. En tanto no estprohibido el despido es l ? ito. El empleador tiene el derecho de despido, pero ese derecho est limitado y debe ejercerse razonablemente" (Cfr. "Anuario de Jurisprudencia Laboral" A?s 1988-1991, 361, 373 y 419; A? 1992, c. 532, 555, 556, 559, 585, 589, 593 y 594; A? 1993, c. 316; A? 1999 c. 375). Todo cese decidido por el empleador que genere la indemnizaci? tarifada por no haber mediado notoria mala conducta, es injusto. Pero injusto como consecuencia del ejercicio de una facultad del arbitrio, lo que no debe confundirse con el ejercicio abusivo o arbitrario o il ? ito de dicha facultad, que supone desviaci? grave y una conducta particularmente lesiva del empleador (Cfr. "Anuario de Jurisprudencia Laboral" , A?s 1984-1987, c. 433; A? 1992, c. 593 y 594; A? 1993, c. 313 y 317; A?s 1994-1995, c. 431).
+
+De lo expuesto, resulta que en cada caso deberser particularmente analizado para detectar si en el proceder del empleador ha existido motivaci? il ? ita, recayendo sobre quien invoca el abuso en el derecho de despedir la carga de su acreditaci?, conforme a los principios generales de la carga de la prueba establecidos en el art. 139 del C.G.P. (Cfr. "Anuario de Jurisprudencia Laboral" , A? 1992, c. 562 y 587; A? 1993, c. 306; A?s 1994-1995, c. 429, 442 y 443; A? 2000, c. 398).
+
+En el caso que nos ocupa, no se ha configurado abuso de derecho por parte de la empleadora, ya que no surge acreditado que el poder disciplinario de la empresa se ejerciera por causas o motivos no laborales o que sus fines hayan sido ajenos a las obligaciones emanadas del contrato de trabajo. Las razones invocadas para el despido no tuvieron motivos personales ni ofensivos para la accionante, ni tampoco que tuviera como m?il causarle un da? y aunque no se recibiera la excepci? de notoria mala conducta la causal laboral es inobjetable y los m?iles resultan impersonales, al no haberse demostrado que no existiera por parte de la empleadora una motivaci? distinta a la disciplinaria y de mantener las normales condiciones de trabajo, al perderse la confianza en el trabajador a ra ? que estaba en las afueras del galp?, mientras otro compa?ro estaba sustrayendo combustible.
+
+Para nada se comparte que la intenci? de la demandada fue con la denuncia policial forzar a una negociaci?. D ebe tenerse en cuenta que la jurisprudencia laboralista en reiterados fallos ha sido conteste en que el mero hecho de presentar una denuncia ante la autoridad policial de un hecho que podr ? ser delictivo, aun cuando no luego no hubiere procesamiento, no origina responsabilidad por despido abusivo sino se acredita que la misma se usespuriamente con un fin ajeno al que virtualmente tiene o maliciosamente con la intenci? de da?r sabiendo que los hechos no eran ciertos o que no estaba involucrada la persona denunciada, ya que fuera de estos casos en principio es claro que toda persona tiene derecho a efectuar una denuncia policial ante la eventualidad de un hecho con apariencia delictiva y las molestias naturales que pueda provocar la indagatoria policial, como tantas otras que implican la vida en sociedad, no dan m ? ito por ssolas a una indemnizaci? por da? moral, so riesgo de limitar sensiblemente el derecho de acudir a los ?ganos competentes, ante la sospecha de la existencia de un delito (Cf. "Anuario de Jurisprudencia Laboral" A?s 1984-1987, c. 412; A? 1992, c. 582; 1994-1995, c. 463 y 465; 1996-1997, c. 649 y 650; A? 1998, c. 306; A? 1999, c. 379; A? 2001, c. 290).
+
+En ilustrativa sentencia del J.L.T. de 14 Turno, la Dra. Doris Perla Morales establecilos siguientes conceptos, plenamente aplicables en el ocurrente: "En cuanto a si el despido ocurrido fue abusivo debemos decir que para que un acto de este tipo pueda ser considerado como configurante de un despido agravado por un fin espurio que determina el abuso del derecho de despedir, debe de tratarse de un supuesto en que el instituto de la denuncia se uscon un fin ajeno al que virtualmente tiene o con la intenci? de da?r conociendo que los hechos alegados no son ciertos o que estar ? involucrada la persona denunciada y que fuera de esos casos debe entenderse que toda persona puede efectuar la denuncia policial ante un hecho con apariencia delictiva" (Cf. sent. N ? 151 del 8.11.2000 del JLT 14 en "Anuario de Jurisprudencia Laboral" A? 2000, c. 406).
+
+En consecuencia, no habi ? dose acreditado abuso en el derecho de despedir, los da?s y perjuicios que produce el despido se encuentran cubiertos por la indemnizaci? tarifada, prevista en las leyes del 1944.
+
+V) No son de recibo los agravios por haberse recepcionado la liquidaci? alternativa realizada por la demandada en sus alegatos.
+
+En efecto, resulta aceptable y hasta recomendable que las partes hagan en sus alegatos liquidaciones alternativas, de acuerdo a lo que entienden ha resultado probado en autos, cuando por ello pueda variar las que efectuaran en su contestaci?. Tambi ? se comparte que la sentencia se remita a la liquidaci? de la parte demandada de los alegatos porque es la que resulta correcta, compulsada la documentaci? agregada.
+
+De ah que tambi ? se tomarla misma para liquidar los rubros recepcionados en este fallo. Pero como en cuanto al aguinaldo, es evidente que adolece de un error porque $ 53.819 % 2 no da $ 11.910 sino $ 26.909, se deberestar a este monto. Para la indemnizaci? por despido se acepta la suma de $ 114.668 a la fecha del cese.
+
+Los accesorios son f ? ilmente liquidables.
+
+V) Que los da?s y perjuicios preceptivos fijados en un 10%, atendido que el actor tiene dos hijos menores seg ? los recaudos de fs. 4 y 5, tal como postula el recurrente en sus agravios resultan exiguos conforme a los par ? etros jurisprudenciales, incluidos los de esta Sala seg ? las pautas establecidas en el art. 4 de la ley 10.449 a la que remite el art. 16 de la ley 18.572, por lo que, se fijaran en un 20% del total correspondiente a los montos de naturaleza salarial.
+
+VI ) No se establecerespecial imposici? de costas y costos en el grado.
+
+Por tales fundamentos, disposiciones legales citadas y as como en los arts. 17, 18, 28, 29 y concordantes de la Ley N ? 18.572 del 13.9.2009, art. 7 de la Ley N ? 18.847 del 15.11.2011, el Tribunal,
+
+FALLA:
+
+CONF ? RMASE LA SENTENCIA APELADA, SALVO EN CUANTO DESESTIMA LA CONDENA DE INDEMNIZACI ? N POR DESPIDO Y AGUINALDO, EN LO QUE SE REVOCA Y SE HACE LUGAR A LAS MISMAS POR LAS SUMAS RESPECTIVAMENTE DE $ 114.668 Y DE $ 26.909, CON M ? S MULTA, REAJUSTES E INTERESES LEGALES, Y EN CUANTO AL PORCENTUAL DE DA ? OS Y PERJUICIOS PRECEPTIVOS DE UN 10% DEL MONTO CORRESPONDIENTE A LOS RUBROS SALARIALES, EN LO QUE SE REVOCA Y EN SU LUGAR SE FIJA EN UN 20% DEL TOTAL DE DICHOS RUBROS, SIENDO F ? CILMENTE LIQUIDABLE EL MONTO TOTAL DE LA CONDENA .
+
+SIN ESPECIAL IMPOSICI ? N DE COSTOS Y COSTAS EN EL GRADO.
+
+HONORARIOS FICTOS: CINCO BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+NOTIF ? QUESE ELECTR ? NICAMENTE Y DEVU ? LVASE.
+
+DRA. RITA PATR ? N BETANCOR
+
+MINISTRA PRESIDENTE
+
+DRA. SYLVIA DE CAMILLI HERMIDA
+
+MINISTRA
+
+DR. ADOLFO FERN ? NDEZ DE LA VEGA M ? NDEZ
+
+MINISTRO
+
+ESCRIBANA ALICIA DAMINI
+
+SECRETARIA LETRADA
