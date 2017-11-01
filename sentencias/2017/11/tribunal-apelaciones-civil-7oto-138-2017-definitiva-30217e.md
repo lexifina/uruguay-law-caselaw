@@ -1,0 +1,130 @@
+# 138/2017 DEFINITIVA - Tribunal Apelaciones Civil 7ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 7ºTº
+- Fecha: 2017-11-01
+- Ficha: 172-141/2014
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Maria Cristina CABRERA COSTA Ministro Trib.Apela. Dra. Josefina Beatriz TOMMASINO FERRARO Ministro Trib.Apela. Dra. Selva Anabella KLETT FERNANDEZ Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Josefina Beatriz TOMMASINO FERRARO Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL->LEGITIMACION CAUSAL->LEGITIMACION PASIVA DERECHO CIVIL->DAÑOS Y PERJUICIOS->DAÑO NO PATRIMONIAL->DAÑO MORAL DERECHO CIVIL->DAÑOS Y PERJUICIOS->DAÑO PATRIMONIAL->LUCRO CESANTE DERECHO CIVIL->DAÑOS Y PERJUICIOS DERECHO CIVIL->RESPONSABILIDAD EXTRACONTRACTUAL->ELEMENTOS->HECHO ILICITO Descriptores
+- Resumen: El Tribunal, por el número de voluntades requerido legalmente habrá de confirmar la sentencia dictada. La sentencia definitiva Nº 93/2016 de Primera Instancia, declaró la ausencia de legitimación pasiva de los co-demandados. Condenó en forma solidaria a los co-demandados CRAMI y Mariela Beatriz CUNIETTI SBURLATTI a pagar a Sr. Juan Carlos PERALTA FERNÁNDEZ la suma de $ 200.000 con más los intereses y reajustes legales desde la manifestación dañosa del hecho ilícito culpable y hasta su efectivo pago. Desestimó la demanda en lo demás. El caso de autos dice relación con la indemnización por daños y perjuicios solicitada por Juan Carlos Peralta Fernández y su compañera Yamila Solange Suárez Scaniello, ambos por sí y en representación de su hija menor de edad Jazmín Vera Peralta Suárez, quienes accionaron contra la Cooperativa de Asistencia Médica Integral (CRAMI), y contra las personas físicas, estas últimas, todas ellas intervinientes, en distintos roles, en los hechos fundantes de la pretensión. Juan Peralta sufrió consecuencias dañosas por la acaecencia, en una de las intervenciones médicas que se le practicara en CRAME, de un oblito quirúrgico, consistente en una compresa que fue dejada en el interior de su cuerpo.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+DFA-0008-000319/2017 SEF 0008-000138/2017
+TRIBUNAL DE APELACIONES EN LO CIVIL DE SEPTIMO TURNO
+MINISTRA REDACTORA: Dra. Beatriz Tommasino.
+MINISTROS FIRMANTES: Dras. Mª. Cristina Cabrera, Selva Klett y Beatriz Tommasino.
+
+Montevideo, 1º de noviembre de 2017.
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “PERALTA Juan Carlos y otro c/ CRAMI y otros. DAÑOS Y PERJUICIOS” IUE 172-141/2014 venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte actora y por la parte demandada Mariela Cunietti contra la Sentencia Definitiva de primera instancia Número 93/2016 de fecha 15 de diciembre de 2016, que luce a fs. 495/513, dictada por el titular del Juzgado Letrado de Primera Instancia de Las Piedras de 4° turno, Dr. Leonardo Méndez Martínez.
+
+RESULTANDO:
+
+1) La sentencia definitiva dictada, a cuya relación de antecedentes procede remitirse por acompasarse a las resultancias de autos, declaró la ausencia de legitimación pasiva de los co-demandados Eduardo Omar OLIVERA SUÁREZ, Myriam Zully ESTEVEZ LARROSA y Daniel Alberto BORDES LEONE.
+Condenó en forma solidaria a los co-demandados CRAMI y Mariela Beatriz CUNIETTI SBURLATTI a pagar a Sr. Juan Carlos PERALTA FERNÁNDEZ la suma de $ 200.000 con más los intereses y reajustes legales desde la manifestación dañosa del hecho ilícito culpable (22/9/2012) y hasta su efectivo pago. Desestimó la demanda en lo demás. Sin especial condena procesal.
+2) A fs. 514/516 vta. interpuso recurso de apelación la co-demandada Mariela CUNIETTI, quien expresando agravios, manifestó, en forma suscinta, lo siguiente:
+Entiende que no existe acervo probatorio importante y de idoneidad técnica, como sostiene el sentenciante, para apartarse de la pericia médica realizada en autos. La prueba se limita a la declaración del testigo Traibel, quien no descartó la posibilidad que se utilizaran compresas en una operación de apendicetomía, sino que expresó que su uso no es tan frecuente en este tipo de operaciones.
+Lo mismo opina el testigo Dávila. Sus opiniones también son irrelevantes.
+También es un error de la sentencia consignar que el recuento hecho en la intervención de apendicetomía es el correcto porque no hay consignada ninguna utilización de una compresa y que el recuento realizado en la intervención de obstrucción intestinal fue errado porque sí se consignó en el protocolo de esta. Perfectamente podríamos pensar a la inversa.
+También le infiere agravio que la sentencia afirme que el riesgo de la existencia de un oblito era evitable de haberse adoptado las precauciones debidas.
+Como bien lo definió el Perito, “el oblito quirúrgico es un rasgo o contingencia inherente al accionar médica ya que durante este accionar se utilizan innumerables “cuerpos extraños”, es decir diferentes a la naturaleza biológica del paciente y el equipo quirúrgico para ayudar a curar la enfermedad.
+En autos, de la declaración de los testigos e historias clínicas acompañadas, surge probado que se siguieron los protocolos existentes en CRAMI para evitar dejar cualquier elemento extraño dentro del cuerpo del paciente.
+La apelante, realizando un acto profesional, tiene una obligación de medios. Realizó su trabajo de acuerdo a los protocolos existentes en CRAMI, aplicando para su trabajo toda su formación profesional y su buena fe.
+Por tanto su actuación ha sido correcta, diligente y prudente y corresponde al grado de evolución de la ciencia. No existió culpa por parte de la Sra. Cunietti.
+Asimismo le agravia la fijación del monto de $ 200.000 por concepto de daño moral, ya que el actor no tuvo ninguna consecuencia limitante de su salud, no posee ninguna discapacidad ni sufrimiento derivado del oblito. No se probaron los dolores desesperantes alegados en la demanda, salvo por la prueba de testigos, pero no surge consulta alguna en CRAMI por este motivo.
+3) A fs. 518 interpuso recurso de apelación la parte actora, quien en lo medular, sostuvo:
+En cuanto a la fuente jurídica de la responsabilidad, expresa que la demanda se fundó en la responsabilidad contractual como usuario del servicio social de salud (L. 17.250, relaciones de consumo y usuarios). También se fundó la responsabilidad de CRAMI por sus dependientes. Así mismo se citó la L. 18.355 sobre derecho de los pacientes y usuarios del sistema de salud. La referencia a la responsabilidad extracontractual (art. 1319 C.Civil) fue efectuada clara y expresamente en carácter de argumentación subsidiaria y expresamente para los familiares del causante (mujer e hija).
+La exigibilidad de la obligación coincidirá con la fecha de la segunda intervención quirúrgica, el 13 diciembre 2011.
+Sostiene asimismo que la suma fijada por concepto de daño moral constituye una revictimización y no está en consonancia con antecedentes jurisprudenciales similares, los cuales invoca.
+Le agravia que se hubiere desestimado el rubro lucro cesante, ya que como parte del proceso dañoso desarrollado por el oblito, Peralta estuvo expatriado del mercado de trabajo formal entre febrero 2012 y junio 2014 (recién obtiene nuevo empleo en julio 2014) o sea por 45 meses.
+La sentencia no ampara el rubro daño psíquico, omisión que solicita sea salvada en segunda instancia. Otro tanto ocurre con los gastos paramédicos, que fueron reclamados en la demanda y la sentencia no admite.
+Controvierte asimismo que la sentencia desestime el daño moral de la compañera e hija de Peralta, basada en que a la fecha del hecho dañoso no convivían con el actor ni tenían vínculo alguno.
+La crisis familiar y separación fue, por el contrario, una más de las circunstancias dañosas padecidas por toda la familia. Ya no podían convivir con él porque estaba sin empleo, depresivo, todo consecuencia del daño reclamado en autos. Eso no borra el perjuicio sino que lo potencia, tanto para la madre como para la hija.
+4) Conferido traslado de los recursos interpuestos, es evacuado a fs. 532 por Daniel BORDES LEONE; y a fs. 535 por parte de CRAMI, quienes solicitan por la confirmatoria de la sentencia dictada, aun cuando CRAMI niega que sus dependientes hubieran incurrido en culpa, atento al seguimiento de los protocolos existentes en la institución para los actos de naturaleza quirúrgica.
+5) Con fecha 27 de marzo 2017 fue concedida la alzada para ante este Tribunal (fs. 548), donde fueron recibidos los autos en fecha 26 de abril 2017 (fs. 556).
+Ante el derecho de abstención solicitado por el Dr. Edgardo Ettlin, miembro natural de este Cuerpo, el cual le fue concedido según surge de fs. 562, se procedió a la diligencia de sorteo, que fue cumplida en fecha 4 setiembre 2017, recayendo la suerte en la Ministra Dra. Selva Klett.
+Una vez cumplida la etapa de pasaje a estudio sucesivo en toda su extensión, se decidió en el acuerdo dictar la presente sentencia en calidad de decisión anticipada, conforme a lo dispuesto por el art. 200 C.G.P. en la redacción dada por la Ley N° 19.090.
+
+CONSIDERANDO:
+
+I) El Tribunal, por el número de voluntades requerido legalmente -art. 61 de la Ley 15.750-, habrá de confirmar la sentencia dictada, habida cuenta que los agravios deducidos no resultan eficientes para conmover sus fundamentos, conforme a las explicitaciones siguientes.
+II) DEL OBJETO DE LA APELACIÓN
+En función del principio del doble grado, la apelación es el medio impugnativo que provoca la instancia superior con la finalidad de obtener la revisión de lo decidido. Es un recurso ordinario porque se deduce contra sentencias que no pasan todavía en autoridad de cosa juzgada y porque no es necesario además invocar causales taxativamente impuestas por la ley. Además es esencialmente devolutivo, en el sentido que se envía el asunto al superior. (Jorge Perera, Apelación y Segunda Instancia Proceso civil y penal, 2da. Ed. AMF 2009).
+El juez de la apelación, no tiene más poderes que los que caben dentro de los límites de los recursos deducidos. No hay más efecto devolutivo que el que cabe dentro del agravio y del recurso: “tantum devolutum quantum apellatum” (Eduardo J. Couture “Fundamentos del Derecho Procesal Civil”, abril 1993, pág. 366/368).
+Por consiguiente, el objeto de la alzada queda restringido a los agravios deducidos por ambas partes apelantes en sus respectivos libelos recursivos.
+III) LA ESPECIE OBJETO DE JUZGAMIENTO.
+El caso de autos dice relación con la indemnización por daños y perjuicios solicitada por Juan Carlos Peralta Fernández y su compañera Yamila Solange Suárez Scaniello, ambos por sí y en representación de su hija menor de edad Jazmín Vera Peralta Suárez, quienes accionaron contra la Cooperativa de Asistencia Médica Integral (CRAMI), y contra las personas físicas Eduardo Omar OLIVERA SUÁREZ, Myriam Zully ESTEVEZ LARROSA, Daniel Alberto BORDES LEONE y Mariela Beatriz CUNIETTI SBURLATTI; estas últimas, todas ellas intervinientes, en distintos roles, en los hechos fundantes de la pretensión.
+Juan Peralta sufrió consecuencias dañosas por la acaecencia, en una de las intervenciones médicas que se le practicara en CRAME, de un oblito quirúrgico, consistente en una compresa que fue dejada en el interior de su cuerpo.
+El 24.8.2011 se le practicó en CRAMI una intervención quirúrgica consistente en una apendicetomía.(v. fs. 31 IUE 172-53/2013. Diligencias Preparatorias, informe de CRAMI a fs. 31).
+La segunda cirugía, realizada también en CRAMI, fue tres meses más tarde, el 13.12.2011, por oclusión intestinal postoperatoria, provocada por adherencias fruto de la anterior intervención quirúrgica.(fs. 31).
+En esta segunda cirugía, sostiene que se incurrió en el olvido quirúrgico que motiva su demanda, salvo que se hubiera producido en la primera cirugía de apéndice.
+Ante la ocurrencia de dolores agudos desesperantes, finalmente en el hospital de ASSE de Durazno, lugar al que había mudado su residencia, se le practica una tercera intervención, el 22.12.2012, de urgencia, por obstrucción intestinal, la que es realizada por el Dr. Traibel y su equipo, en la que se constató que se había incurrido en un oblito quirúrgico, al dejarle una compresa a nivel del mesenterio con asa intestinal ileal.
+Reclaman por los daños padecidos, por concepto de daño moral y lucro cesante, respecto de cada uno de los integrantes de la parte actora.
+IV) LOS AGRAVIOS DEDUCIDOS.
+IV.1 De la fuente jurídica de la responsabilidad.
+En este aspecto, la sentencia se basa en las normas sobre responsabilidad extracontractual (arts. 1319 y 1324 C.Civil).
+En cuanto a la responsabilidad de la institución demandada, la demanda menciona el Decreto Ley 15.181 y la Ley 18.335. La primera establece normas para el funcionamiento de las instituciones privadas de asistencia médica colectiva, como lo es la demandada, y la segunda establece los Derechos y Deberes de las personas usuarias del Sistema Nacional Integrado de Salud (SNIS).
+No fue absolutamente clara la demanda en cuanto a si invocada la responsabilidad contractual para el caso de Juan Peralta, ya que sostuvo que en todo caso, responsabilidad contractual o extracontractual, el oblito quirúrgico constituye una causa jurídica de responsabilidad manifiesta, ya sea como vehemente presunción de culpa o directamente como la violación de un deber de resultado.
+Asimismo, funda su pretensión en el hecho de los dependientes profesionales de la salud, conforme a la normativa de la responsabilidad extracontractual establecida por el art. 1319 C.Civil, alegando omisión culpable en el inventario y recuento de las piezas quirúrgicas y su olvido en el cuerpo del paciente (fs. 13).
+Respecto de la compañera e hija de Peralta, se funda en las normas sobre responsabilidad extracontractual.
+El fundamente utilizado en la sentencia apelada, que invoca las normas que regulan la responsabilidad extracontractual, arts. 1319 y 1324 C.Civil, por hecho de los dependientes, no violenta en absoluto la pretensión actoral, por lo cual no es susceptible de causar agravio alguno al demandante.
+IV.2) DE LA RESPONSABILIDAD.
+El caso dice relación con lo que se conoce en materia médica como olvido quirúrgico u “oblito”, definido por Vázquez Ferreira, citado por Gamarra como “aquellos casos en los cuales con motivo de una intervención quirúrgica, se dejan olvidados dentro del cuerpo del paciente instrumentos o materiales utilizados por los profesionales”, pinzas, agujas, esponjas y más frecuentemente gasas o compresas. (Gamarra, Responsabilidad Médica, Tomo I pág. 253).
+En materia de oblito, Gamarra en su citada obra Responsabilidad Médica, critica el fundamento de la responsabilidad desde el punto de vista de un incumplimiento de la obligación de seguridad, cuando el caso concreto no se vincula con la acaecencia de un “accidente” (por ejemplo la caída de la cama del paciente). En el caso del olvido de gasas, compresas, o incluso de pinzas, el concepto de accidente es inaplicable, porque se trata del error, la omisión, o descuido del personal actuante.
+Entonces, por tanto, el problema planteado por el oblito debe ubicarse y resolverse en el área de la culpa, como corresponde al incumplimiento de una obligación de medios. Se imputa a culpa por prescindir de aquellas precauciones preventivas que permiten evitar tales situaciones, o por lo menos advertirlas rápidamente cuando se han verificado: los instrumentos, las gasas, etc. deben contarse antes y luego de la operación. (Responsabilidad civil médica, Tomo 1, abril de 1999, p. 255 y 267).
+Sin olvidar, por otra parte, que el terreno de la obligación de seguridad se ubica en la responsabilidad de naturaleza contractual. Dicho concepto, en su acepción originaria, gira en torno al eje de la indemnidad en la persona y bienes que un contratante debe prestar al otro durante la ejecución del contrato y aún con posterioridad a su agotamiento. (Dora Szafir y Silvia Carretto Pereira “La obligación de seguridad en las relaciones de consumo. A propósito de un fallo de la Corte”, A.D.C.U. Tomo XLIV, pág. 798). Las citadas autoras colacionan la opinión de Vázquez Ferreyra, para quien, en materia de responsabilidad extracontractual, fundada en el deber genérico de no dañar (neminen laedere) puede hablarse no de una obligación, sino de un deber de seguridad. (ob.cit., p. cit.).
+El punto central de la cuestión consiste, pues, resultando probada y admitida la verificación del oblito, en determinar cuándo se produjo y si existió o no culpa del equipo médico actuante en la especie.
+Respecto a en cuál de las dos intervenciones tuvo lugar el obligo, el Sr. Juez asevera, con altísimo grado de certeza, que ello ocurrió en la segunda intervención practicada al actor en CRAMI el 13.12.2011, esto es, el abordaje de la primera patología de obstrucción intestinal provocada por adherencias post operatorias, en la que intervino el co-demandado Daniel Bordes Leone como cirujano y la co-demandada Mariela Beatriz Cunietti Sburlatti como instrumentista. Las razones de peso que cimentan la decisión ante dicha, las ubica en las declaraciones testimoniales de los Dres. Eduardo Traibel (fs. 289/293) y Roque Dávila (fs. 295/296), así como en las propias contradicciones en las que incurrió, sobre el punto, el Sr. Perito en su dictamen a fs. 398/400; 404, 410/411 y 421 y sus declaraciones en audiencia a fs. 448/119 y 451.
+A fs. 48 del expediente por diligencias preparatorias IUE 172-52/2013, luce la descripción operatoria de esta intervención, en la cual se procedió a la apertura del peritoneo se encontró un vólvulo del última asa ileal sobre brida de delgado a ciego. Se colocaron compresas calientes en asa ileal. Se hace constar sobre el recuento de material blanco: completo.
+El razonamiento llevado a cabo por el Sr. Juez de instancia para arribar a la conclusión de que el oblito se produjo en esta segunda cirugía, es compartible.
+Tiene como base un razonamiento lógico, apoyado en las pruebas producidas en el expediente, lo cual le permite concluir que la hipótesis de que el oblito se haya producido en la segunda intervención realizada en CRAMI, tiene mayores visos de probabilidad, o, en el lenguaje de Taruffo, es la probabilidad lógica prevaleciente entre ambas disponibles respecto a cuál fue la causa del daño. (Michele Taruffo, La Prueba, Ed. Marcial Pons, p. 252 y ss.; 274).
+El juez civil está obligado a decidir sobre la base de la pruebas aportadas al proceso y la valoración de la prueba debe ser racional, en su conjunto y de acuerdo a las reglas de la sana critica (art. 140 C.G.P.).
+Examinadas las hipótesis posibles, que el propio actor planteó, tiene mayor peso convictivo, de acuerdo a la prueba de autos, sostener que el oblito tuvo lugar en la segunda intervención, como bien analiza el juez de mérito.
+IV.3) MOMENTO A PARTIR DEL CUAL SE CONSIDERA EXISTENTE EL DAÑO.
+La sentencia toma como “dies a quo” de los daños padecidos, la fecha en la cual el paciente realiza la primera consulta por dolores abdominales, luego de la segunda intervención quirúrgica realizada.
+Ello ocurrió, de acuerdo a la prueba obrante en autos, el 22 de setiembre 2012, no existiendo constancia de consultas anteriores por parte de Peralta, conforme también sostiene el Perito actuante.
+La parte actora se agravia, y sostiene que debe computarse el daño a partir de la existencia del cuerpo extraño en el organismo del paciente, esto es, la fecha de la segunda intervención que se le practicara: 13.12.2011.
+Sin perjuicio de conocer la existencia de fallos que sostienen esta postura, parece adecuado que, si los efectos dañosos del oblito se manifestaron en esa fecha determinada, sea esta última la tomada en consideración a fin de determinar la entidad o gravedad del daño extrapatrimonial sufrido por el actor, ya que con anterioridad a ese momento, no sufrió perjuicio ni menoscabo alguno en su calidad de vida ocasionado por el oblito.
+IV.4) DEL LUCRO CESANTE Y DE LOS GASTOS INDOCUMENTADOS.
+En este aspecto, no se estiman de recibo los agravios deducidos.
+El lucro cesante resulta de una orfandad probatoria total, al igual que el restante rubro, lo cual no permite su amparo.
+IV.5) DEL MONTO INDEMNIZATORIO FIJADO POR CONCEPTO DE DAÑO MORAL PARA JUAN PERALTA.
+El juez “a quo” fijó este rubro en $ 200.000, suma que más el reajuste desde el 22.9.2012 e intereses desde la demanda al día de hoy, asciende a $ 352.017,39; convertida al valor dólar ($ 28,97) equivale a U$S 12.487, suma que el Tribunal estima prudente y razonable para ponderar el sufrimiento que el oblito le causó al actor, teniendo presente que debió someterse a una invervención quirúrgica para que le fuera extraído de su organismo.
+Suma, por otra parte, acorde con los parámetros jurisprudenciales existentes sobre el tema (cfr. Sentencia de este Tribunal Nro: SEF-0008-000040/2013 y Sentencias Nro: 0006-000098/2013 y Nro: 0006-000060/2014, T.A.C. 6° turno).
+Resulta cierto que el paciente sufrió una afectación de su condición física, lo cual repercutió en su estado anímico, como es lógico. Sin perjuicio de ello, no puede sostenerse la existencia de nexo causal entre el accionar de los demandados y los hechos vividos por Peralta, consistentes en su intento de autoeliminación o la separación de su compañera y de su hija.
+Obsérvese que la primera intervención por oclusión intestinal, luego de la primera – apendicetomía – no se encuentra registrada como un episodio del hecho lesivo verificado, el cual se produce recién a partir de la segunda operación en CRAMI.
+Los dolores abdominales recién reciben atención por parte de Peralta, como para efectuar una consulta médica, en setiembre 2012, con lo cual el lapso de sufrimiento se sitúa entre esta fecha y diciembre 2012, cuando es intervenido en ASSE, y la recuperación posterior de esta última operación.
+No resulta ser un periodo tan prolongado de sufrimiento, con directa conexión con el daño infringido, como para provocar en Peralta los graves hechos que relata, que no guardan, entonces, conexión causal con el perjuicio padecido.
+Asimismo se aclara que el daño extrapatrimonial, de acuerdo a la jurisprudencia del Tribunal, se evalúa en su globalidad, en la totalidad del infortunio que sufre el sujeto a consecuencia del hecho lícito, sin diferenciar distintas categorías, como puede ser el daño psíquico invocado por el apelante.
+IV.6) DE LA DESESTIMATORIA RESPECTO DE YANILA SUÁREZ Y JAZMÍN PERALTA.
+La falta de legitimación activa de estas integrantes del litisconsorcio activo voluntario compareciente, compañera e hija del reclamante, se acompasa con las resultancias probatorias, habida cuenta que surge de autos que cuando se producen los efectos dañosos en Peralta, éste se encontraba residiendo en Durazno, donde vive su padre, quien lo asistió en la emergencia, mientras que las actoras se domiciliaban en Las Piedras. Por tanto, el detrimento al afecto sufrido por Peralta en el período considerado, no fue vivido por estas reclamantes, lo cual ahuyenta la posibilidad de amparar el reclamo deducido.
+IV.7) APELACIÓN DE MARIELA BEATRIZ CUNIETTI.
+En lo que dice relación con esta impugnación, se habrán de desestimar los agravios introducidos.
+En su calidad de instrumentista en el acto quirúrgico llevado a cabo en CRAMI en fecha 13 diciembre 2011, Cunietti es responsable del conteo del material blanco en forma previa y posterior al acto médico.
+De acuerdo a la función del instrumentista en esto casos, lo cual es refrendado por la pericia médica realizada (fs. 410; fs.; fs. 412 numeral 3°), el cirujano o sus ayudantes no intervienen en el control del material blanco utilizado, sino que ello es responsabilidad del instrumentista, quien comunica al cirujano si el recuento está completo o no, en forma previa a cerrar la herida y proceder a su sutura.
+A este respecto, es merecedora de reproche la actitud endoprocesal asumida por esta co-demandada, quien se limitó, en su contestación (fs. 181/182) a desconocer la veracidad de la plataforma fáctica esgrimida por la parte actora, inclusive en lo relativo a su efectiva participación como instrumentista en el acto referido. Su contestación se restringió a manifestar que, dado su profesión de instrumentista en block quirúrgico, y las múltiples operaciones quirúrgicas en las que interviene, le era imposible recordar la operación realizada al Sr. Peralta.
+Ello, amén de constituir un incumplimiento de la carga de efectiva contradicción estatuida en la cabeza del demandado por el art. 130.2 C.G.P., significa una falta al deber de colaboración establecido en el art. 5° C.G.P., al haberse parapetado en una mera negativa de los hechos.
+Estas manifestaciones son contrastables con la declaración de parte de esta misma co-demandada, diligenciada a fs.369, oportunidad en la que la Licenciada Cunietti expresa “En el caso de autos intervine en la segunda oportunidad…”; y acto seguido relata la forma de recuento para el material blanco utilizado en la intervención.
+Si bien el protocolo de la operación consigna que el recuento del material blanco fue correcto, lo cierto es que no lo fue, lo cual constituye una omisión de la instrumentista en su calidad de dependiente de CRAMI.
+Esta circunstancia moviliza asimismo la responsabilidad de CRAMI por el hecho de sus dependientes o auxiliares (art. 1324 y art. 1555 C.Civil).
+V) CONDENACIONES ACCESORIAS.
+No se efectuarán condenas causídicas procesales especiales en la instancia, atento a la recta conducta procesal desplegada por las partes. (art. 56 y 198 CGP; 688 C.Civil).
+Por los expresados fundamentos, normas citadas y lo establecido en los arts. 197, 198, 200 y 344 C.G.P., el Tribunal
+FALLA:
+Confirmase la sentencia apelada.
+Sin especiales condenaciones procesales en la instancia.
+Oportunamente, devuélvase a la Sede de origen.
+
+Dra. Ma. Cristina Cabrera Dra. Selva Klett Ministra Ministra
+
+Dra. Beatriz Tommasino
+Ministra
+
+Esc. Mariela Decaro
+Secretaria Letrada Subrogante
