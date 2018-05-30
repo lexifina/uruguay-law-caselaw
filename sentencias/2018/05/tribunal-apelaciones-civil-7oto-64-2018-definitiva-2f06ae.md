@@ -1,0 +1,68 @@
+# 64/2018 DEFINITIVA - Tribunal Apelaciones Civil 7ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 7ºTº
+- Fecha: 2018-05-30
+- Ficha: 2-29888/2016
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Maria Cristina CABRERA COSTA Ministro Trib.Apela. Dra. Josefina Beatriz TOMMASINO FERRARO Ministro Trib.Apela. Dr. Edgardo Mateo ETTLIN GUAZZO Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Edgardo Mateo ETTLIN GUAZZO Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO ADMINISTRATIVO->CONTENCIOSO DE REPARACION->PROCEDIMIENTO->PLAZO PARA ACCIONAR->CADUCIDAD No. Descriptores
+- Resumen: El Tribunal revoca la resolución apelada en cuanto fue objeto de agravio, y en su mérito declara que la acción no ha caducado, debiendo continuar su secuencia de conformidad. La resolución apelada, acogió la excepción de caducidad interpuestas y declaró precluida la acción impetrada. El Tribunal entendió que no ha caducado la posibilidad del actor de demandar por acción reparatoria patrimonial al BCU.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+DFA-0008-000139/2018 SEF 0008-000064/2018
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE SEPTIMO TURNO
+
+MINISTRO REDACTOR: Dr. Edgardo Ettlin.
+
+MINISTROS FIRMANTES: Dra. Ma. Cristina Cabrera, Dr. Edgardo Ettlin y Dra. Beatriz Tommasino.
+
+Montevideo, 30 de mayo de 2018
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados “BENETUCCI JORGE y otros c/ BANCO CENTRAL DEL URUGUAY. Daños y Perjuicios” (I.U.E. No. 0002-029888/2016), venidos a conocimiento merced a la apelación tramitada desde fs. 2412 contra la Resolución N. 1583/2017 del Juzgado Letrado de Primera Instancia de lo Contencioso Administrativo de 3º Turno, dictada a fs. 2408-2411 de obrados.
+
+RESULTANDO:
+
+1) La resolución apelada, a cuyos antecedentes remite este pronunciamiento por acompasarse en general a las resultancias del expediente, en cuanto importa al objeto de esta Alzada (arts. 197, 198 y 257 del Código General del Proceso) acogió la excepción de caducidad interpuestas a fs. 2090 v.-2091 v. y 2311 v.-2314, y declaró precluida la acción impetrada, ordenando el archivo de los procedimientos.
+
+2) Se alza la parte actora manifestando en síntesis (fs. 2412-2423 v.), que critica que la recurrida no haya considerado la pretensión de demanda, y que implicó un prejuzgamiento creyendo que la caducidad se computa desde que tuvieron conocimiento del Acuerdo Global Transaccional de abril de 2011 y ocurrieron cuando solicitaron al BANCO CENTRAL DE URUGUAY no desistiera de la pretensión y de las medidas cautelares. Entiende que el término de caducidad se computa desde que el reclamante toma los elementos mínimos para decidir racionalmente si ejercerá o no la acción reparatoria. Cuestiona que se pensara que el BANCO CENTRAL DEL URUGUAY fuera parte del Acuerdo Global Transaccional cuando es al revés, y aun así, la toma de conocimiento del mismo (de fecha 7.4.2011) no es relevante para computar la caducidad. Ese Acuerdo, hecho entre el Banco codemandado y tres Bancos internacionales, es ajeno a los actores. Entienden que el daño no se ocasiona por la firma de aquel Acuerdo, ya que a esa fecha no había daño, ni posibilidad de ejercitar la presente acción judicial. Tampoco es relevante la petición hecha al BANCO CENTRAL DEL URUGUAY (en adelante también indistintamente “BCU”) por Abogados de algunos acreedores de CGN SAIFE (COMPAÑÍA GENERAL DE NEGOCIOS URUGUAY S.A.I.F.E.,) para el cómputo de la caducidad, solicitándole no desistir de cualquier acción principal o cautelar cuya titularidad correspondiera a esta última. El término de caducidad se computa a partir de que los créditos pudieron ser exigibles. Debe tenerse como relevantes los dichos del accionante en cuanto al daño reclamado, para saber desde cuándo se reclama. Son los actos ilegítimos y unilaterales del BCU como liquidadora los que dañan a los acreedores de CGN SAIFE en Liquidación; por eso hasta el 26 y 27 de julio de 2012, cuando el Directorio resuelve desistir del embargo y de la pretensión, y el BCU no hizo nada que ameritara mantener los embargos cautelares trabados, no había posibilidad de entender el daño. El crédito se hace exigible desde que los acreedores tomaron conocimiento de la concreción de los daños. Se solicita se revoque el fallo impugnado, y se considere una recusación por prejuzgamiento del Juez actuante en primera instancia.
+
+3) Dado traslado (fs. 2425), comparece el citado en garantía MINISTERIO DE ECONOMÍA Y FINANZAS (en adelante también indistintamente “MEF”), alegando (fs. 2428-2431) que sin perjuicio de lo que se planteó en su contestación de la demanda, el desistimiento del BANCO CENTRAL DEL URGUAY no tuvo incidencia sobre los embargos trabajados, ya que habían sido previamente levantados por decreto No. 331/2011 de la Sede entonces actuante, al considerar no hubo peligro de lesión. Plantea que hay una incongruencia de los actores, porque aun cuando el BCU no hubiera firmado el multicitado Acuerdo, los actores tenían conocimiento de sus términos, y así se presentaron ante el BCU y el MEF para deducir su reclamo, careciendo de trascendencia que el BCU no fuera parte del Acuerdo General de Transacción (en adelante también indistintamente “AGT”) y que el MEF no hubiere intervenido en los desistimientos. Los actores además, mantienen procesos contra los bancos extranjeros en el Juzgado Letrado de Concursos de 1º Turno. Resulta relevante que el levantamiento de los embargos se produjo en cumplimiento de lo pactado, no importando quiénes lo convinieron. Por lo que no es cierto que los eventos dañosos ocurrieron a partir de los desistimientos del BCU a las acciones judiciales en el Juzgado Letrado de Primera Instancia en lo Civil de 14ºTurno, porque cuando se presentó la solicitud de levantamiento de embargo por cumplimiento por el AGT, el embargo ya había sido levantado. Se solicita se confirme la sentencia apelada.
+
+4) Abogando por la recurrida (fs. 2432-2438), el BANCO CENTRAL DEL URUGUAY sostiene que para que la acción pueda ser exigible, debe haber una posibilidad práctica de su ejercicio; el punto de partida para el cómputo de la caducidad viene a coincidir con el de la posibilidad práctica jurídica del ejercicio. Si bien es cierto que el Estado suscribió un Acuerdo Global Transaccional comprometiendo acciones del BCU, éste y la Resolución del Directorio D/187/2012 se hicieron bajo coordinación con el Poder Ejecutivo. El requerimiento del levantamiento del embargo y desistimiento por el BCU que incluía el AGT fue conocido por los actores. A petición hecha por nota del 30.12.2011 pidiendo se abstuviera el BCU de desistir de cualquier acción principal acción principal o cautelar, pretensión de crédito cuya titularidad corresponda a la CGH (Uruguay) SAIFE, revelaba su conocimiento del contenido del AGT y de lo que habían en él lesivo para el interés de los accionantes, quedando en condiciones de ejercer la pretensión reparatoria judicial. Dicho Ente Autónomo hace consideraciones en cuanto a que no existió ningún daño para los actores.
+
+5) Franqueada la apelación y recibidos los autos, previo pasaje a estudio por su orden se conforman las voluntades necesarias para dictar un pronunciamiento en Alzada (arts. 203 del Código General del Proceso, art. 61 y 62 de la Ley No. 15.750, fs. 2439 y siguientes).
+
+CONSIDERANDO:
+
+I) Por su naturaleza y características, la cuestión es pasible de anticipada decisión conforme al artículo 200 del Código General del Proceso.
+
+II) En su demanda impetrada contra el BANCO CENTRAL DEL URUGUAY (fs. 718-746), los demandantes sostienen su menoscabo en base a que con fecha 26.7.2012 dicho Ente Autónomo, en su calidad de liquidador de (COMPAÑÍA GENERAL DE NEGOCIOS (URUGUAY) S.A.I.F.E. (también indistintamente en adelante “CGN SAIFE”), habría solicitado en el expediente No. 29-103/2002 del Juzgado Letrado de Civil de 14º Turno, en base a la Resolución del Directorio del BCU No. D/187/2012 del 25.7.2012, el levantamiento del embargo cautelar específico que CGN SAIFE tenía trabado sobre el crédito que Crédit Suisse First Boston, Dresdner Bank Lateinamerika AG y Chemical Overseas Holding Inc. tenían contra el Estado uruguayo en virtud del laudo arbitral internacional emitido en el caso 12557/KGA/CCO de la Corte de Arbitraje de la Cámara Internacional de Crédito (fs. 720-720 v.). Imputándose que gracias a ello, y por actos de su liquidador, la COMPAÑÍA GENERAL DE NEGOCIOS (URUGUAY) S.A.I.F.E. habría perdido un embargo por más de U$S 170:000.000, y un crédito en litigio por más de U$S 526:648.999 (fs. 721 v.).
+
+III) Debe advertirse que el acto supuestamente detonador de la responsabilidad estatal, en el marco del art. 24 de la Constitución nacional, no se trataría ni del Acuerdo Global Transaccional (en adelante también indistintamente “AGT”) pactado entre el Estado-Poder Ejecutivo con Crédit Suisse First Boston, Chemical Overseas Holding Inc. y Dresdner Lateinamerika AG el 7.4.2011, ni de la Resolución del Directorio del BANCO CENTRAL DEL URUGUAY No. D/187/2012 del 25.7.2012. Fue la manifestación del desistimiento de pedir el levantamiento del embargo el 26.7.2012, acto unilateral de voluntad, el hecho concreto que comprometió con actualidad e inminencia supuestas los derechos por los que se reclama.
+
+Si bien con anterioridad podría admitirse que los actores habían tenido conocimiento del AGT de abril de 2011, dicha Convención en sí misma no afectaba a los reclamantes, sin perjuicio que era respecto a ellos “res inter alios” (arts. 1293 del Código Civil y 226 del Código de Comercio), mientras no se ejecutara a través del levantamiento del embargo. Hasta el 26.7.2012, cuando se presentó por el Ente demandado el desistimiento del embargo relacionado, podría haber un peligro latente, hipotético, pero nada en particular que afectara un derecho actual en forma probable como para dar lugar a una reclamación exigible, a los efectos del art. 39 de la Ley No. 11.925.
+
+Es cierto, porque los mismos reclamantes lo admiten y no se encuentra discutido (art. 137 del Código General del Proceso), que con fecha 30.12.2011 éstos solicitaron al BANCO CENTRAL DEL URUGUAY se abstuviera de desistir de cualquier acción principal o cautelar cuya titularidad correspondiera a la COMPAÑÍA GENERAL DE NEGOCIOS (URUGUAY) S.A.I.F.E. (“CGN SAIFE”) o ejecutar cualquier otra obligación que conforme al Acuerdo suscrito entre el Uruguay y los tres Bancos sobrecitados estuviere a cargo del Estado uruguayo, que pudiera perjudicar los intereses de los acreedores accionantes de CGN SAIFE (fs. 724 v.-725). Pero es menester precisar que a esa fecha (30.12.2011) no se había todavía desatado ningún hecho pretendidamente menoscabante, que en realidad se efectivizó más tarde, en la petición de desistimiento del BCU del 26.7.2012.
+
+IV) Teniendo en cuenta, por tanto, que el acto supuestamente ubicable como lesivo, base de la reclamación actoral, data del 26.7.2012, al 21.7.2016 cuanto se impetró la acción reparatoria de obrados (fs. 747-750), el término para demandar todavía no había precluido por caducidad a los efectos de lo dispuesto por el art. 39 de la Ley No. 11.925.
+
+Si se entendiera que el hecho menoscabante fue la Resolución del Directorio del BANCO CENTRAL DEL URUGUAY No. D/187/2012 del 25.7.2012, que se plasmó en la solicitud en vía judicial del 26.7.2012 de desistimiento del embargo, vemos que en ese caso tampoco había caducado la posibilidad de demandar por acción reparatoria patrimonial, porque si bien trasuntó en un acto administrativo se constituyó en realidad como un antecedente de hecho en lo que se reputa como la actividad dañosa, que fue la petición judicial del levantamiento de las medidas cautelares del 26.7.2012, con lo que se habría perdido la oportunidad (según se dice en la requisitoria actoral) de tener cómo recuperar los activos de CGN SAIFE a través de proceso judicial, para repartir lo que se produjere entre los acreedores.
+
+V) En cuanto corresponde al objeto de agravio (arts. 197, 198 y 257 del Código General del Proceso), se revocará la resolución en recurso.
+
+VI) La parte actora aprovecha su apelación contra lo que es una cuestión formal (fs. 2412-2423 v.), para deslizar un petitorio recusatorio contra el sentenciante de primera instancia bajo el entendimiento de su declaración de caducidad implica un prejuzgamiento, porque consideraría lícito el desistimiento del BANCO CENTRAL DEL URUGUAY no causó daño en cuanto a que era un acto de ejecución de un acuerdo previo del 7.4.2011 (el AGT) en el cual dicho Ente en realidad no habría sido parte (fs. 2413 y 2423 v.).
+
+Porque extravasa el objeto de lo impugnado, no constituye objeto de esta Alzada pronunciarse sobre el punto al considerar la apelación. Se trata de una cuestión ajena, que en todo caso deberá tramitarse oportunamente de conformidad al art. 326.4 del Código General del Proceso, aunque no se hizo así (ver fs. 2425 y 2439).
+
+VII) A los efectos de los arts. 56, 198 y 261 del Código General del Proceso más art. 688 del Código Civil, no se impondrá condena especial ya que las partes actuaron correctamente dentro de su línea argumental, en cuestión discutible.
+
+Por estos fundamentos, el Tribunal FALLA:
+
+Revócase la resolución apelada en cuanto fue objeto de agravio, y en su mérito declárase que la acción no ha caducado, debiendo continuar su secuencia de conformidad, sin condena especial. Téngase presente lo expuesto en el Considerando VI, a sus efectos. Notificada y ejecutoriada, devuélvase a la Sede remitente a sus efectos.
