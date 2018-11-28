@@ -1,0 +1,59 @@
+# 439/2018 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - OTROS
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2018-11-28
+- Ficha: 2-19066/2017
+- Procedimiento: OTROS
+- Materias: DERECHO LABORAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Juan Carlos CONTARIN VILLA Ministro Trib.Apela. Dra. Lina Silvia FERNANDEZ LEMBO Ministro Trib.Apela. Dra. Gloria Elisa SEGUESSA MORA Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Juan Carlos CONTARIN VILLA Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->MEDIOS DE IMPUGNACION DE LAS RESOLUCIONES JUDICIALES->RECURSO DE APELACION->FUNDAMENTACION DEL RECURSO DE APELACION->AGRAVIO Art. 253.1 CGP. DERECHO LABORAL->RELACION DE TRABAJO->CATEGORIAS DERECHO LABORAL->RELACION DE TRABAJO->CATEGORIAS->DIFERENCIA DE CATEGORIA DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->LICENCIA DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO VACACIONAL Descriptores Resumen
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+DFA-0014-000675/2018 SEF-0014-000439/2018
+
+Ministros Firmantes: Dres. Lina Fernández Lembo, Gloria Seguessa Mora y Juan Carlos S. Contarin Villa.-
+
+Ministro Redactor: Dr. Juan Carlos S. Contarin Villa.-
+
+Montevideo, noviembre veintiocho de 2018.-
+
+Vistos;
+
+Para definitiva de primera instancia estos autos caratulados “Ismael, Cabrera Ramos c/ Rocco, Langone – Demanda Laboral” IUE 2-19066/2017 del Juzgado Letrado de Trabajo de la Capital de 9º Turno venidos a conocimiento del Tribunal en mérito al recurso de apelación deducido por la parte actora contra la sentencia Nro. 4 de fecha 08.02.2018 dictada por el Sr. Juez Letrado Dr. Pablo Misa Reboledo.-
+
+Resultando:
+
+1º) Por el aludido pronunciamiento que relaciona en forma ajustada las emergencias procesales de la anterior instancia no se hace lugar a la demanda de autos. (vide fojas 546).-
+
+2º) Obra la comparecencia a fojas 551 y siguientes del Dr. Joaquin Quiró Saldaña en la representación procesal de la parte actora quien interpone sobre lo resuelto en la definitiva cuyo dispositivo viene de transcribirse, recurso de apelación.- En lo principal señala como agravios de su representada, en primer término sobre la categoría.- Recuerda que ella “…Quedó claramente acreditado que en Valizas (Rocha) las demandadas no contaban con servicio de limpieza de coche, tarea que siempre fue realizada por el Chofer o el Guarda”(vide. fs. 551). Cita prueba testimonial sustentando su agravio. En cuanto a la diferencia en licencia y salario vacacional, expresa que “... También quedo probada la diferencia en el pago de la licencia y salario vacacional (…) De la prueba obrante en autos surge claramente que asiste razón al actor en sus dichos respecto a los salarios impagos adeudados por sus tareas de limpiador-lavador del ómnibus, la cual nunca fue abonada y la diferencia adeudada de licencia y salario vacacional (…) Y, si aún, alguna duda cupiese, se activaría la aplicación del “Principio Protector” con una de sus regla: “in dubbio pro operario” que direcciona el derecho laboral todo, teniéndose presente la preeminencia de los derechos sustanciales sobre los adjetivos, lo que coadyuvaría a sellar la suerte adversa de los codemandados de esta litis” (vide. fs. 553).- Pide que en definitiva previa la tramitación de rigor se revoque la sentencia dictada y en su mérito se acoja la demanda.-
+
+3º) Sustanciada la impugnación deducida con el traslado de rigor resulta evacuado por la parte demandada a fojas 556 y siguientes en la persona de su representante Dr. Pedro Irigoyen Pagola, quien aboga por su rechazo y por la confirmatoria de la recurrida en todos sus términos.- Sobre el agravio relativo a la categoría de la actora advierte que “…parece claro de las manifestaciones vertidas por la unanimidad de los testigos que se expresaron en la audiencia correspondiente que RUTAS DEL SOL LTDA. Posee dos lavaderos con personal dedicado en forma exclusiva a la limpieza completa exterior e interior.- Los mismos están radicados en Montevideo y Chuy”.-(vide. fs. 556 vto.). “(...) las tareas menores de acomode del vehículo y vinculadas al confort de los pasajeros corresponden a todo guarda, ello es de uso y costumbre, pero en nada se acercan a la realidad de la tarea de un limpiador” (vide fs. 557). En cuanto al agravio de licencia y salario vacacional, expresa que “el actor no cumple con su carga de informar la razón por la cual el mismo sostiene que no se ha abonado en forma dichos rubros” (vide fs. 560).
+
+4º) Que franqueada la apelación deducida por la parte actora, recibidos los autos en el Tribunal pasan a estudio sucesivo de los Sres. Ministros ante la imposibilidad de proceder al simultáneo, quienes en el día de la fecha acuerdan el dictado de la presente definitiva de conformidad con lo establecido por el artículo 61 inciso 1º de la Ley Nro. 15750, y los artículos 15, 16 y 17 de la Ley Nro. 18572 y su modificativa Nro. 18847, y artículos 56 y 200 del Código General del Proceso .-
+
+Considerando:
+
+Que a juicio de la unanimidad de los integrantes del Tribunal corresponde confirmar íntegramente la sentencia definitiva recurrida por entender no ser sus fundamentos conmovidos por la articulación de agravios del escrito de apelación introducido por la parte actora.-
+
+Que liminarmente entiende el Cuerpo que en la impugnación promovida no se cumple con la carga establecida por el artículo 17 de la Ley Nro. 18572 en la redacción dada por el artículo 6 de la Ley Nro. 18847, que prevé que el escrito de apelación debe ser fundado siguiendo el criterio previsto en el artículo 253.1 del Código General del Proceso.- Como se expresa en conceptos trasladables al caso: “La presente apelación no cumple con los extremos de un agravio debidamente fundado, no pasa de ser una disconformidad con lo resuelto, que solicita una revisión de extremos que ya quedaron firmes en autos. (…) Puntualiza Alsina (‘Tratado…’ tomo IV, p. 389-391) que por expresión de agravios se entiende el escrito en el cual el apelante examina los fundamentos de la sentencia y concreta los errores que, a su juicio, ella contiene, de los cuales derivan los agravios que reclama y agrega que no es una simple fórmula carente de sentido, sino un análisis razonado de la sentencia y una demostración de los motivos que tiene para considerar que ella es errónea. (…) Señala Tarigo (‘Lecciones de Derecho Procesal Civil’, tomo II, pág. 240) que ‘la apelación, por ser fundada, contendrá la expresión de agravios, esto es, la pormenorización de los errores en que habría incurrido la sentencia .’ La segunda instancia no se trata de una nueva proposición de los mismos puntos de la primera instancia, sino del análisis de los agravios que la decisión produce, por lo que es ésta la base del cuestionamiento, por lo que es el razonamiento de la sentencia de primera instancia el que debe pretenderse destruir mediante la invocación de los agravios que causa, a la luz de los extremos probados.” (cfm. Sentencia de la Sala homóloga de 2do. Turno 0013-000123. De fecha 30.7.2015 redactada por la Sra. Ministro Dra. Nanci Corrales, citada en el “Anuario de Jurisprudencia Laboral 2015”, summa 38, página 44).- En suma pues, s in perjuicio de tal conclusión, pese a la ausencia de análisis racional, crítico y circunstanciado en el escrito de la parte actora, igualmente se ingresará al examen de su mérito, privilegiando las garantías inherentes al doble grado de jurisdicción.-
+
+Así pues, en punto al reclamo por las diferencias de categoría el Cuerpo atiende a la circunstancia de no existir verificada en obrados demostración cabal e inequívoca sobre que la parte actora realizaba tareas de lavado completo de ómnibus, aseo de la unidad, siendo contestes los testigos, lo alegado por la parte demandada, en cuanto a que dichas tareas de lavado y limpieza son destinadas a un personal especializado y no son desarrolladas por los choferes. Asimismo surge acreditado en autos que el periodo reclamado por el actor sufrió una incapacidad física, problemas de columna, el cual le impedía realizar diferentes tipos de tareas. Como bien sostuvo el sentenciante, la categoría de chofer ejercida por el Sr. Cabrera es de naturaleza superior en cuanto a su remuneración a la categoría limpieza, según lo cual el mismo podría realizar las tareas sin necesidad de percibir una remuneración diferenciada por tal concepto.- Debe tenerse presente que l a categoría laboral es una cuestión fáctica –de hecho- que se plasma confrontando las tareas efectivamente realizadas por el trabajador con aquéllas descriptas por el laudo que corresponde a la actividad o al grupo respectivo.- Por cierto en el caso la parte actora no cumplió con la carga de acreditar dicho extremo, lo que le corresponde de conformidad con lo establecido por el artículo 139 del Código General del Proceso, y debe cargar con las consecuencias de su omisión.- No se puede vía testimonios establecer la calificación de las tareas realizadas dentro de las diversas categorías; sólo en el caso de duda –que en el caso no existen- se puede convocar a los principios del Derecho Laboral de primacía de la realidad y del in dubio pro operario.- Pero es también incuestionable por estar verificado debidamente que durante la parte demandada posee maquinaria para lavadero propio y personal a tales efectos que realiza la limpieza completa de las unidades.- Por consiguiente atendiendo a lo que viene de decirse corresponde probar a quien pretende algo los hechos constitutivos de su pretensión y quien contradiga la pretensión de su adversario, tiene la carga de probar lo que afirma (art. 139 CGP.). Es decir, que Corresponde probar los hechos que invoquen las partes y sean controvertidos, sólo es necesario probar los hechos que se controvierten, vale decir, aquéllos sobre los que las partes discuten, discrepan, o no están de acuerdo. Surge acreditado que el demandado controvirtió la procedencia del reclamo, por consiguiente era el actor quien debía probar que cumplía tareas de limpieza.
+
+En cuanto al agravio por no haberse amparado el reclamo de diferencia de licencia y salario vacacional, el actor no cumple con la carga de sustanciación, no fundamentó la diferencia entre los parámetros de liquidación por lo cuales se liquidaba los referidos rubros por la demandada y cuales correspondían traducido en dinero. No cumpliendo el presente agravio con lo establecido en el art. 253.1 del CGP. Lo cual en definitiva, sella la suerte de la actora, sumado a ello, la ausencia de prueba eficiente sobre lo afirmado en la misma, en particular, todo lo que conduce a la confirmatoria anunciada.-
+
+En atención a la solución a que se llega en la presente instancia y sus fundamentos, dada la correcta conducta desarrollada por las partes, en virtud de lo dispuesto por los artículos 688 del Código Civil, 56 y 261 del Código General del Proceso se establecerán las costas y costos en el orden causado.-
+
+Por las normas citadas, lo establecido en los artículos 197 y 198 del Código General del Proceso, fundamentos expuestos y opiniones transcriptas,
+
+El Tribunal Falla:
+
+Confirmase íntegramente la sentencia definitiva dictada sin particular condena procesal en la presente instancia.-
+
+Deje constancia la Secretaría Letrada de la fecha de las licencias ordinaria y extraordinaria usufructuadas por los integrantes del Tribunal, con las formalidades de estilo.-
+
+Notifíquese personalmente a las partes y oportunamente devuélvase con copia para el Sr. Decisor de primer grado.-
+
+Dr. Juan Carlos Contarin Villa – Ministro, Dra. Lina Fernández Lembo – Ministro, Dra. Gloria Seguessa Mora – Ministro, Esc. Roberto Fernández Olivera - Secretario Letrado
