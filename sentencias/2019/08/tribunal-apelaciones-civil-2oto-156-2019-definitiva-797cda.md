@@ -1,0 +1,82 @@
+# 156/2019 DEFINITIVA - Tribunal Apelaciones Civil 2ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 2ºTº
+- Fecha: 2019-08-26
+- Ficha: 2-34426/2019
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO ADMINISTRATIVO DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dr. Alvaro Jose FRANCA NEBOT Ministro Trib.Apela. Dr. Tabare SOSA AGUIRRE Ministro Trib.Apela. Dr. John PEREZ BRIGNANI Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Alvaro Jose FRANCA NEBOT Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->PRESUPUESTO DE LA ACCION DE AMPARO->DERECHO RECONOCIDO CONSTITUCIONALMENTE DERECHO PROCESAL->PROCESO DE AMPARO->PRESUPUESTO DE LA ACCION DE AMPARO->ILEGITIMIDAD MANIFIESTA Descriptores
+- Resumen: En 1ª Instancia se hizo lugar a la demanda de amparo y se condenó al FNR y al MSP a la entrega al actor del fármaco EVEROLIMUS en el plazo de 24 horas y hasta tanto su médico tratante lo prescriba.- En 2ª Instancia se confirma la apelada.- La Sala también de consuno con su jurisprudencia entiende que al estar plenamente respaldada la prescripción realizada de ese medicamento para el actor , donde cabe resaltar la ausencia de toda controversia técnica a la misma, se configura omisión reprensible en el reglamento restrictivo del protocolo guía de uso de los medicamentos incorporados al FTM por no haberse contemplado casos como el de la situación clínica del actor. Es decir entonces que la ilegitimidad manifiesta está al no brindarse cobertura fundada únicamente en razones formales (las cuales fueron puntualmente rebatidas) cuando no se ha siquiera controvertido la corrección de la prescripción médica.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+DFA-0005-000545/2019
+
+SEF-0005-000156/2019
+
+Tribunal de Apelaciones en lo Civil de Segundo Turno
+
+Ministro redactor: Dr. Álvaro Franca
+
+Ministros Firmantes: Dr. John Pérez, Dr. Álvaro Franca y Dr. Tabaré Sosa
+
+Montevideo 26 de agosto de 2019.
+
+FICHA No. 2 34426/2019 (AA c. FONDO NACIONAL DE RECURSOS y Otro – Acción de amparo )
+
+V I S T O S Y C O N S I D E R A N D O:
+
+I.- Se apela en autos la sentencia 33/2019 de fecha 15 de julio de 2019 dictada por el Juzgado Letrado de Primera Instancia en lo Civil de 12º Turno por la cual se hizo lugar a la demanda de amparo y se condenó al FNR y al MSP a la entrega al actor del fármaco EVEROLIMUS en el plazo de 24 horas y hasta tanto su médico tratante lo prescriba sin especial condenas en la instancia (fs. 683/687 vto.).
+
+La sentencia no fue apelada por el FNR.
+
+II.- El representante del MSP interpuso el recurso de apelación que funda, básicamente, en los siguientes motivos: no estamos ante una actividad administrativa manifiestamente ilegítima , no existió acción u omisión que pueda calificarse como tal ya que el MSP no es un financiador de medicamentos. Que su parte incorporó el medicamento en el FTM anexo III de cargo del FNR . No hay omisión de su parte quién no está obligada a proporcionar un medicamento que no está registrado para la patología que padece el actor , la Constitución y la ley le obligan a velar por la higiene y salud públicas pero en ningún momento le coloca en una situación de deber y poder dispensar directamente por si medicación a la población. El medicamento pedido se encuentra en el anexo III del FTM para una patología que no es la del actor por lo que cabe concluir que fue incorporado. Cita en su apoyo sentencia de la SCJ referida a la separación de poderes que entiende que el Poder Judicial no puede resolver casos concretos en casos de prestaciones de salud y de TAC que entiende que la falta de registro para una determinada patología excluye la nota de ilegitimidad manifiesta. No existe omisión de tipo alguno así como releva que no existe un derecho constitucionalmente protegido ya que el artículo 44 de la Constitución no establece un derecho sino un deber. En definitiva , solicitó se desestimara la demanda a su respecto.
+
+III.- Consta además en autos que la recurrencia fue sustanciada correctamente y que el proceso fue recibido por esta Sala con fecha 21 de agosto del corriente (fs. 710 ) luego de haber sido remitido el TAC 3 . En acuerdo celebrado al efecto se dispuso el dictado de la sentencia de segunda instancia.
+
+IV.- La Sala irá a la solución confirmatoria por no ser de recibo los agravios esgrimidos en contra de la recurrida.
+
+V.- En primer lugar, se comparte el enfoque de la Sra. Magistrado “A quo” ya que es la posición histórica de la Sala en la materia así como el marco jurídico en el cual se debe analizar la existencia de la ilegitimidad manifiesta que no puede ser otro que el de los Derechos Constitucionalmente agredidos cuya tutela por la vía del amparo se reclama .
+
+Conforme la jurisprudencia del Tribunal (entre otras SEF 5-90/2015) es de ver que el actor no reclama directamente al Estado sino que, se trata de una persona afiliada al CIRCULO CATOLICO (fs. 2 Y siguientes). Es por tanto Usuario del Sistema Nacional Integrado de Salud (art. 49 Ley 18211 -al registrar en una de las entidades prestadoras de servicios de salud-). Subsecuentemente, el afiliado/usuario del sistema no debe demostrar ser indigente para solicitar a los obligados las prestaciones de salud que requiera, a los órganos correspondientes del Sistema Nacional Integrado de Salud -atención integral que implementa el MSP ex-Ley 17930, art. 264-, para que cumplan con las obligaciones de cobertura de atención médica que les corresponden. Sólo debe probar su calidad usuario del SNIS y como lo ha señalado el Tribunal debe subrayarse que la Observación General No. 14 del Comité de Derechos Económicos, Sociales y Culturales establece la accesibilidad económica en el sentido de que todas las personas deben tener acceso al nivel más alto posible de servicios de salud independientemente de sus ingresos. También debe observarse que teniendo en cuenta el interés superior que se trata de proteger y la urgencia en encontrar una solución acorde con la situación planteada, no parece razonable ser tan rigurosos con la exigencia indefectible de una prueba negativa (no tener recursos para adquirirlo particularmente) que es de muy difícil producción todo ello es sin perjuicio de señalar que no se ha objetado por la contraria tal extremo.
+
+Despejado lo anterior, debe tenerse en cuenta que la prescripción médica para el tratamiento de la patología que tiene el actor ( cáncer renal con metástasis en los huesos ) se acreditó plenamente por medio de Historia Clínica , declaración de la médico tratante Dra. MARIA ISABLE ALONSO FERNANDEZ (fs.159 registrada en AUDIRE ) sin perjuicio de señalar, como bien se relevó en el primer grado (fs. 687 ) que no fue objeto de controversia. Surge también acreditado que el “EVEROLIMUS” está incluido en el FTM anexo III, pero para pacientes en otras condiciones y patologías conforme protocolos del FNR .
+
+A este respecto la Sala también de consuno con su jurisprudencia entiende que al estar plenamente respaldada la prescripción realizada de ese medicamento para el actor , donde cabe resaltar la ausencia de toda controversia técnica a la misma, se configura omisión reprensible en el reglamento restrictivo del protocolo guía de uso de los medicamentos incorporados al FTM por no haberse contemplado casos como el de la situación clínica del actor. Es decir entonces que la ilegitimidad manifiesta está al no brindarse cobertura fundada únicamente en razones formales (las cuales fueron puntualmente rebatidas) cuando no se ha siquiera controvertido la corrección de la prescripción médica.
+
+En cuanto al alcance del texto constitucional y deber del Estado , el Tribunal refiriéndose a éste mismo medicamento en reciente fallo ( SEF 005 - 92/2018 en BJN ) sostuvo lo siguiente que se puede convocar ….Con relación a que se ha vulnerado el art 44 de la Constitución cabe señalar que como expresara la Sala en anterior pronunciamiento en conceptos trasladables: "el MSP como órgano de regulación y vigilancia del Sistema, tiene el deber de adoptar las medidas encaminadas a asegurar que se proteja de manera efectiva el derecho a la salud de los habitantes Por consiguiente la Sala entiende que se desconoce el derecho a la salud cuando la entidad encargada de garantizar la prestación de los servicios no autoriza a una persona un medicamento ,que requiere y no puede costearlo por sí misma, por el hecho de que no se encuentra incluido en el plan general de cobertura que ella mismo diseño. Ello por cuanto toda persona tiene el derecho constitucional a acceder a los servicios de salud que requiera con necesidad, es decir, que hayan sido ordenados por el médico tratante que ha valorado científicamente la necesidad del mismo y sino tiene la capacidad económica para costearlo por sí mismo el Estado debe asistirlo de conformidad a lo claramente preceptuado por el art 44 de la Constitución de la República. Cabe resaltar asimismo que no surge acreditado que la actora tenga recursos suficientes para solventar el costo del tratamiento prescripto .dado el valor del medicamento. En este orden cabe señalar que el art. 44 de la Constitución -no solo prevé que el Estado debe proporcionar gratuitamente los medios de prevención y de asistencia a los indigentes sino también a aquellos que carecen de recursos suficientes. En cuanto a estos últimos ,es decir los que carecen de recursos suficientes, la Sala estima que a efectos de establecer si la persona encuadra dentro de esta categoría no solo se deben considerar los ingresos y bienes de las personas sino ,si los mismos son o no suficientes para costear los medicamentos o el tratamiento respectivo teniendo en cuenta la relación entre ambos. Asimismo como ha afirmado la Sala en reciente pronunciamiento ",.... teniendo en cuenta el interés superior que se trata de proteger y la urgencia en encontrar una solución acorde con la situación planteada, no parece razonable extremar el rigorismo en la exigencia indefectible de una prueba negativa (no poder pagar el costo del medicamento que se solicita) que es obviamente de muy difícil producción.- Véase que el actor no reclama directamente al Estado sino que, se trata de una persona afiliada a CAMS (Cooperativa de Asistencia Médica de Soriano). Es por tanto Usuario del Sistema Nacional Integrado de Salud (art. 49 Ley 18211 -al registrar en una de las entidades prestadoras de servicios de salud-). Subsecuentemente a juicio de la Sala, el afiliado usuario del sistema no debe demostrar ser indigente para solicitar a los obligados las prestaciones de salud que requiera, a los órganos correspondientes del Sistema Nacional Integrado de Salud -atención integral que implementa el MSP ex-Ley 17930, art. 264-, para que cumplan con las obligaciones de cobertura de atención médica que les corresponden. Sólo debe probar su calidad usuario del SNIS y como lo ha señalado el Tribunal debe subrayarse que la Observación General No. 14 del Comité de Derechos Económicos, Sociales y Culturales establece la accesibilidad económica en el sentido de que todas las personas deben tener acceso al nivel más alto posible de servicios de salud independientemente de sus ingresos"(Cfm Sentencia de la Sala 90/2015). III) En cuanto a que se viola lo dispuesto por los arts 168 de la Constitución y la ley 9302 cabe señalar que como afirmara el Tribunal de Apelaciones en lo Civil de 1er Turno y comparten los integrantes del Tribunal que conforma el presente pronunciamiento: "Al respecto, cabe remitirse a lo expresado en sentencias anteriores entre otras, Nº84 de 30/6/11, Nº123 de 27/9/11 y Nº186 de 16/12/11- donde se afirma que cuando el juez condena al Estado a entregar un cierto medicamento a un paciente que lo necesita para sobrevivir y no puede adquirirlo a su costo, no está decidiendo políticas de salud –que son indudablemente competencia de otros poderes instituidos- sino solamente reconociendo un derecho humano de rango constitucional y ordenando al Estado que cumpla, en el caso concreto, con la obligación que una norma constitucional le impone" (Cfm TAC 1er S 58/2012). IV) Respecto a que el Ministerio de Salud Pública no está obligado, a prestar directamente los medicamentos cabe señalar que si bien no existe una obligación directa, desde el punto de vista legal, como aduce la recurrente, no es menos cierto que como se expresara anteriormente, en sentencia del Tribunal de 4to. Turno que el redactor integró "Además de los argumentos antes relacionados, consideran también las integrantes naturales de la Sala, Dras. Maggi y Gatti, y el Ministro integrante Dr. Pérez, que el M.S.P. debe proporcionar el medicamento al reclamante, aún cuando no esté incluido en el FTM, y ello, porque a dicho Ministerio corresponde preservar la salud de los habitantes, bien fundamental que no puede estar supeditado a las contingencias y dilaciones de un trámite burocrático, por lo que debe inferirse que mediante el cumplimiento de los requisitos formales que el apelante alega para fundar su negativa a suministrar el medicamento (inclusión en FTM, así como la necesidad de cumplir con el procedimiento técnico-científico a tales efectos), se está, en puridad, desconociendo derechos fundamentales reconocidos en la Constitución. Todo ello, sin perjuicio de anotar, en especial, y en relación con el tema del derecho prestacional, que el art. 44 inc. 2 de la Carta es claro cuando dice que el Estado proporcionará gratuitamente los medios de prevención y asistencia las "personas de recursos insuficientes", lo que se da en la especie atento a los altos costos de la medicación recomendada." (Cfm Tribunal 4to. Sentencia DFA-0009-000004/2015 SEF-0009-000003/2015).
+
+A juicio del Tribunal la demandada no posee el libre arbitrio de decidir, cuando y en que casos presta la asistencia a la cual está obligado constitucionalmente y en cuáles no- De admitirse la tesis contraria estaríamos legitimando la clara violación de disposiciones constitucionales tales como el Derecho a la Salud y el principio de igualdad. Tal como se señalara en el fallo citado , tampoco se desaplica el sistema de incorporación ni se viola el principio de separación de poderes por cuanto como afirmara el Tribunal de Apelaciones en lo Civil de 7º Turno en sentencia No. 320/2011: “La solución que se propicia no implica violación al principio de separación de poderes, porque no involucra decidir sobre políticas de salud – donde ciertamente el Poder Judicial carece de competencia – sino de reconocer un derecho de rango constitucional y ordenar a la Administración que lo cumpla.” Y en cuanto a que el MSP incluyó el medicamento en el FTM cabe señalar que tal extremo no es totalmente exacto ya que limito sin motivos científicamente valederos su inclusión para casos como el de autos.
+
+En suma , todo conduce entonces a mantener la solución condenatoria ya que su negativa a atender el pedido del actor , a pesar de no cuestionar la indicación médica y reconocer implica un atentado –por omisión- al derecho a la salud y su corolario la vida. El actor se halla asistido de un derecho subjetivo, ligado a la personalidad, dignidad e integridad de la persona, así como al propio derecho a la vida, derecho que a su vez debe concebírselo como un mandato objetivo dirigido al Estado, que obliga a las administraciones públicas a acciones positivas en resguardo de la salud.
+
+En el uso de los recursos públicos no debe discriminarse entre los ciudadanos (cabe preguntarse qué diferencia existe entre pacientes en las condiciones del actor y pacientes en las condiciones que reconoce la reglamentación frente a la contundencia de la indicación médica refrendad por el informe pericial ) y debe exigirse a la administración el más cabal ajuste al principio de igualdad y buena fe que es la única razón que fundamenta su accionar.
+
+VI.- Costas y costos de la presente instancia por su orden (arts. 56 y 261 [red. L. 16699] CGP y 688 C. Civil).
+
+Por los expresados fundamentos y preceptos que se incluyen el Tribunal, F A L L A:
+
+Confirmase la recurrida sin especial condenas en la instancia.
+
+Notifíquese personalmente y oportunamente devuélvase con copia para la Sra. Juez en la forma de estilo ( honorarios fictos 10 bpc ).
+
+Dr. Tabaré Sosa
+
+Ministro
+
+Dr. John Pérez Brignani
+
+Ministro
+
+Dr. Álvaro França
+
+Ministro
+
+Esc. Lucía Carballa
+
+Secretaria Letrada
+
+Concuerda bien y fielmente con el tenor que tengo a la vista.
