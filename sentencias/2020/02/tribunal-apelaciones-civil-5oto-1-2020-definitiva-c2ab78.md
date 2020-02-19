@@ -1,0 +1,508 @@
+# 1/2020 DEFINITIVA - Tribunal Apelaciones Civil 5ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 5ºTº
+- Fecha: 2020-02-19
+- Ficha: 2-64116/2019
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO CONSTITUCIONAL DERECHO ADMINISTRATIVO
+- Firmantes: Nombre Cargo Dr. Luis Maria SIMON OLIVERA Ministro Trib.Apela. Dra. Loreley Beatriz PERA RODRIGUEZ Ministro Trib.Apela. Dra. Analia GARCIA OBREGON Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Analia GARCIA OBREGON Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->IMPROCEDENCIA DE LA ACCION DE AMPARO Descriptores
+- Resumen: Pembrolizumab- Se desestima la demanda en 2ª Instancia
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia Nº 1/2020
+
+IUE 2-64116/2019
+
+Montevideo, 19 de febrero de 2020
+
+Ministra Redactora: Dra. Analía García Obregón
+
+Ministros Firmantes: Dra. Loreley B. Pera
+
+Dr. Luis María Simón
+
+Dra. Analía García Obregón
+
+VISTOS :
+
+Para sentencia definitiva de segunda instancia, estos autos caratulados: .AA c/ Fondo Nacional de Recursos y otro - Amparo"; IUE N° 2-64116/2019, venidos a
+
+conocimiento de la Sala en virtud del recurso de apelación deducido a fs. 359/364 por el
+
+demandado Ministerio de Salud Pública, contra la sentencia nº 82/2019, dictada a fs. 353/358
+
+por el Sr. Juez Letrado de Primera Instancia en lo Civil de 20º Turno, Dr. Pablo Benítez.
+
+RESULTANDO :
+
+I.-Por el referido pronunciamiento de primer grado se amparó la excepción de falta de
+
+legitimación pasiva interpuesta por el Fondo Nacional de Recursos y se acogió parcialmente la
+
+demanda, condenándose al Ministerio de Salud Pública a suministrar al actor, Sr. AA, el medicamento Pembrolizumab, de acuerdo a las indicaciones formuladas por
+
+el médico tratante, y durante todo el tiempo que el mismo lo indique, en un plazo de 24 horas.
+
+Todo sin especial condenación.
+
+II.-Contra el mismo se alzó en tiempo y forma la parte condenada, agraviándose en
+
+síntesis por entender que no medió ilegitimidad de su actuación, y mucho menos que revista el
+
+carácter de manifiesta, en tanto se cumplieron con todas las atribuciones y competencias
+
+encomendadas por la Constitución y la Ley a dicha Secretaría. No comparte la interpretación
+
+del art. 44 que realiza el sentenciante, no encontrándose el Poder Judicial preparado para
+
+asumir la responsabilidad de decidir directamente, sin contar con los elementos suficientes,
+
+sobre temas altamente técnicos, como es ponderar si realmente es cierto que determinada
+
+solución es la adecuada, en el contexto general de actuación del Estado, sin perder de vista
+
+que cuenta con recursos limitados y que con ellos debe atender las necesidades de salud de
+
+todos los habitantes. Cita la Ley 18335, así como Ley 19355. La decisión recaída desatiende el
+
+proceso de evaluación de un fármaco para ser incluido como estrategia de tratamiento de una
+
+enfermedad en el sistema de salud. Le agravia asimismo el plazo establecido para el
+
+cumplimiento de la condena, entendiendo asimismo que la eventual condena debe referir al
+
+principio activo o genérico y no una determinada marca comercial.
+
+III.-Sustanciadas las recurrencias, el Fondo Nacional de Recursos abogó por la
+
+confirmatoria de su absolución, que no fue recurrida y la parte actora arguyó que ha de
+
+mantenerse la condena al MSP, contestando los agravios con apoyo doctrinario y
+
+jurisprudencial.
+
+IV.-Franqueada la alzada, se elevaron los autos, que fueron recibidos en este Tribunal
+
+el 3 de febrero de 2020. Encontrándose el Tribunal desintegrado por motivo de la licencia
+
+reglamentaria de la Dra. Pera, en virtud de haber trabajado en feria judicial, por mandato verbal
+
+de fecha 12.2.2020 se dispuso volvieran los autos a su reintegro, acaecido el 17.02.2020.
+
+V.-Realizado el estudio sucesivo por los integrantes del Tribunal, se acordó sentencia
+
+por unanimidad, que se dicta el día de hoy.
+
+CONSIDERANDO :
+
+I.
+
+La Sala, revocará la condena recaída en el primer grado; en mérito a los fundamentos
+
+que se expondrán a continuación.
+
+II.
+
+Desde anteriores integraciones, este Tribunal ha entendido que a la hora de resolver un
+
+accionamiento de la naturaleza del que se ventila infolios, deben valorarse principalmente las
+
+alegaciones y pruebas concretas de cada caso en particular, no la genérica consideración de
+
+medicamentos o tratamientos ni la fundamentación abstracta en las normas y principios
+
+constitucionales generales sobre el derecho a la salud e igualdad.
+
+En esa línea, en sentencia N° 77/2015 dictada en autos IUE 2-15142/2015, expresó
+
+sobre la obligación o no del Estado de proveer medicamentos o costear procedimientos no
+
+incluidos, la necesidad de consultar las particulares aristas de los casos a consideración,
+
+circunstancia que explica que no todas las decisiones deban ser monolíticas ni a favor ni en
+
+contra de una u otra de las partes en litigio, sino, adecuándose a las concretas circunstancias
+
+del caso a resolución.
+
+III .-
+
+Según emerge de la prueba documental y testimonial aportada, el accionante, es
+
+portador de carcinoma de vejiga, siendo asistido en SMI, habiendo sido intervenido
+
+quirúrgicamente a nivel de vejiga y recibido 4 ciclos de quimioterapia con mala tolerancia,
+
+evidenciando en biopsia de fecha 30 de setiembre de 2019, secundarismo con compromiso
+
+cutáneo de su cáncer de vejiga en párpado superior derecho. Su médico tratante indicó rotar al
+
+tratamiento en base a inmunoterapia con Pembrolizumab, hasta progresión o tolerancia. El
+
+fármaco no se encuentra incorporado al FTM, contando con autorización por el MSP para su
+
+comercialización. El costo es de $ 330.000 cada 21 días, no contando con recursos para
+
+abonarlo. Compete al MSP la implementación del Sistema Nacional Integrado de Salud,
+
+debiendo asegurar dicho sistema el acceso a servicios integrales de salud a todos los
+
+habitantes residentes del país, siendo un sistema solidario donde todos los uruguayos
+
+aportamos. El sistema debería cubrir el medicamento requerido por el actor ya que está
+
+disponible y registrado ante el MSP, en caso contrario se estaría violando el principio de
+
+igualdad, en tanto ninguna de las demandadas se hace cargo de financiar el medicamento al
+
+actor, existe una omisión injustificable que importa ilegitimidad manifiesta. El medicamento es
+
+el indicado por su médico tratante y el recomendado por la literatura médica nacional e
+
+internacional, accediendo a la posibilidad de una mayor sobrevida libre de progresión de la
+
+enfermedad.
+
+IV.-
+
+Es relevante consignar, que en el caso no se allegó a la causa, prueba pericial, ni se
+
+identificaron en la demanda los estudios científicos que avalan la indicación del medicamento
+
+solicitado para la patología y actual estado de salud del actor. Solicitó el actor, al Laboratorio
+
+Cibeles, la agregación de los principales estudios que avalan el tratamiento con pembrolizumab
+
+de pacientes con carcinoma urotelial, agregando el Laboratorio a fs. 274 y ss copia simple en
+
+idioma inglés, lo que impidió acceder al contenido del documento. No se acreditó asimismo,
+
+que a nivel nacional se hubiera solicitado por la Cátedra respectiva la incorporación al FTM, del
+
+medicamento requerido, para el padecimiento de salud del actor.
+
+El medicamento se halla registrado en el país para comercialización desde 2018; no
+
+encontrándose incluido en el Formulario Terapéutico Nacional actualizado en diciembre de
+
+2018.
+
+Releva la redactora, y en tal entendido vota la revocatoria, que en ciertos casos (que no
+
+es el de autos) puede resultar injustificada la no inclusión del medicamento en el FTM, y
+
+pacible de ser considerada como manifiestamente ilegítima, la conducta del MSP, si se verifica
+
+una demora irracional en decidir su incorporación. También en caso de relevarse un infundado
+
+apartamiento de sugerencias o peticiones presentadas por entidades científicas del medio o
+
+internacionales, quienes por sus conocimientos y elevado criterio, no deberían ser
+
+desatendidas salvo por motivos fundados. En efecto, la inclusión de un medicamento en el
+
+FTM se trata de una actividad reglada, y ante el apartamiento de ella por parte del MSP en
+
+forma infundada o arbitraria, debe sustituirse al prestador natural y de esa forma asegurar el
+
+efectivo acceso del paciente a las prestaciones de salud a las que tenga derecho. Es decir que
+
+la situación que habilita a que un medicamento sea proporcionado a un paciente por orden
+
+judicial sin que esté incluido en el FTM es por una actitud groseramente ilegítima de quienes
+
+tienen dicha competencia natural.
+
+Dicha situación no se da en autos, en tanto se desconoce si el medicamento solicitado
+
+fue admitido por la FDA para la patología del actor, y en su caso en que fecha, no
+
+encontrándose demostrado mediante los estudios científicos o perica pertinentes, la eficacia
+
+para la patología del actor, lo que no permite tener la misma por acreditada.
+
+Consecuentemente, no se ha demostrado, en el marco limitado del presente proceso
+
+sumario, la existencia de evidencia científica que avale la indicación, lo que no significa que la
+
+misma no sea la correspondiente a este paciente o que no deba recibir el medicamento
+
+indicado por el prestigioso médico tratante, sino solamente que en el marco del presente
+
+proceso de amparo, no ha logrado demostrarse que la omisión de la demandada en
+
+proporcionar el medicamento revista la nota de manifiesta ilegitimidad, por falta de evidencia
+
+científica sobre la eficacia del medicamento en la situación clínica del actor, no siendo la vía del
+
+amparo la única prevista para la protección de los derechos fundamentales.
+
+Es requisito a texto expreso conforme lo edictado por la Ley 16011, la acreditación de
+
+una conducta manifiestamente ilegítima en la actuación de la demandada, lo que se entiende
+
+en autos, dadas las conclusiones del cúmulo probatorio relevado, no ha acaecido.
+
+V .-
+
+Es indiscutible el reconocimiento del derecho fundamental a la protección de la salud de
+
+las personas y que éste debe ser puesto en práctica por el Estado a través de todos los medios
+
+disponibles y en beneficio de todas las personas; que se debe garantizar el igual acceso de las
+
+personas a los cuidados necesarios de acuerdo con su estado de salud, y particularmente, el
+
+derecho de acceso a los medicamentos y prestaciones necesarias forma parte esencial del
+
+derecho a la salud. Tales derechos conforman la legalidad en sentido amplio del Estado
+
+constitucional de derecho como normas sustanciales y al igual que el principio de igualdad y
+
+otros derechos fundamentales, de modo diverso limitan y vinculan el poder administrador,
+
+imponiéndole determinados contenidos en su accionar (TAC 3º, en sent. 3/2011).
+
+Pero no menos cierto es que el amparo procede cuando se acredita la existencia de una
+
+acción manifiestamente ilegítima que daña o que amenaza derechos fundamentales, de forma
+
+irreparable a menos que se actúe rápida y eficazmente, y en autos tal conducta
+
+manifiestamente ilegítima no ha logrado acreditarse.
+
+VI .-
+
+Entienden los Dres. Simón y Pera trasladables a este caso conceptos vertidos por este
+
+Tribunal en sentencia nº 30/2019 del 6/3/2019, se indicó en esa decisión: .Con relación a la
+
+interpretación del art. 44 de la Constitución en el cual se basa principalmente la pretensión, se
+
+coincide con la Sala de Primer Turno (Dres Nilza Salvo y Eduardo Vázquez) en que: 'El
+
+derecho supranacional en la materia protege el derecho a la salud como 'el derecho de toda
+
+persona al disfrute del más alto nivel posible de salud física y mental' (Pacto Internacional de
+
+Derechos Económicos, Sociales y Culturales ratificado por Ley Nº13.751 de 11/7/69 art.12) y, a
+
+su vez, el art. 44 de la Constitución Nacional remite la cuestión a la ley y cuando dispone que el
+
+Estado proporcionará medios de asistencia a quienes carezcan de recursos, expresa una
+
+directriz para la política sanitaria estatal. Esa política ha sido implementada y regulada por las
+
+leyes actualmente vigentes, que han establecido un Sistema Nacional Integrado de Salud
+
+según el cual toda la población nacional tiene el grado de cobertura máximo posible en las
+
+actuales circunstancias. Por lo que el Estado no puede ser obligado más allá de lo que han
+
+dispuesto las leyes dictadas con aquellas bases constitucionales. En efecto, el mentado art. 44
+
+comienza por indicar que el Estado legislará en todas las cuestiones relacionadas con la salud
+
+y luego indica el doble propósito de trabajar para el perfeccionamiento físico, moral y social de
+
+todos y de asistir a los carentes de recursos. Todo ese sistema ha sido implementado a partir
+
+de diversas leyes y en particular la Ley Nº 18.211, ha reglamentado el derecho a la protección
+
+de la salud que tienen todos los habitantes residentes en el país, estableciendo las
+
+modalidades para su acceso a servicios integrales de salud. Según dicha ley, compete al
+
+Ministerio de Salud Pública la implementación del Sistema Nacional Integrado de Salud, que
+
+articula prestadores públicos y privados de atención integral a la salud determinados en el art.
+
+265 de la Ley No. 17.930, de 19 de diciembre de 2005, organizando el sistema sobre ciertos
+
+principios que aseguren el acceso a servicios integrales de salud a todos los habitantes
+
+residentes en el país, entre los que están a cobertura universal y la accesibilidad y la
+
+sustentabilidad de los servicios de salud. Como señaló la Suprema Corte de Justicia en
+
+sentencia N° 1.981/2017, citando prestigiosa doctrina argentina, sobre la salud: '... bien jurídico
+
+privado que integra la esfera íntima del sujeto. Como tal, dice el autor, el derecho a la salud
+
+constituye un derecho negativo, en el sentido de que impide que alguien pueda avasallarlo,
+
+salvo con el consentimiento de su titular o una causa legitimada por el ordenamiento jurídico.
+
+La violación de ese derecho a la salud da lugar a la tutela preventiva y resarcitoria. El segundo
+
+aspecto es mal llamado .derecho a la salud., ya que en realidad se trata de un derecho a
+
+prestaciones de salud; a diferencia del anterior es una pretensión positiva contra el Estado o
+
+aquellos a quienes éste ha encomendado el cumplimiento'. (Lorenzetti, R., Responsabilidad
+
+civil de los médicos, t. I, ps. 130-131).
+
+El Estado no tiene la obligación de curar, ni la de lograr la salud, sino la de dar
+
+prestaciones médicas. Enseña Lorenzetti que las prestaciones de salud constituyen un recurso
+
+escaso, de manera tal que no es actualmente posible que todos los individuos tengan acceso a
+
+todas las prestaciones que desean en lo atinente a la salud. Este presupuesto podría ser
+
+puesto en duda si la sociedad decidiera asignar todos sus recursos a la salud y, luego de
+
+lograda una plena satisfacción, se decidieran otros temas. Sin embargo, esto no sucede,
+
+puesto que la sociedad debe utilizar recursos para satisfacer también otros bienes igualmente
+
+escasos e importantes, como el trabajo, la vivienda, la educación o la justicia. Concluye
+
+Lorenzetti que 'por esta razón la norma constitucional reconoce el derecho a la salud y
+
+encomienda al legislador la implementación efectiva de este recurso: el goce del derecho es
+
+indirecto' (ob. cit., págs. cits.). Es esto último lo que hace la Constitución nacional cuando
+
+dispone, en el inciso primero del artículo 44, que el Estado legislará en todas las cuestiones
+
+relacionadas con la salud e higiene públicas. Es entonces, en este punto de la argumentación,
+
+que cobra protagonismo el principio de separación de poderes, de indudable raigambre
+
+constitucional y de incidencia decisiva, para la dilucidación de la cuestión debatida en autos.
+
+Como sostuvo la Dra. Martínez, integrando la mayoría, en Sentencia No. 201/2014 del T.A.C.
+
+de 6º Turno: 'Entiende la mayoría que el Poder Judicial no está preparado ni llamado a asumir
+
+la responsabilidad de decidir, directamente, sin contar con elementos suficientes, sobre temas
+
+altamente técnicos, como es ponderar si realmente es cierto que determinada solución es la
+
+adecuada, en el contexto general de actuación del Estado, sin perder de vista que cuenta con
+
+recursos limitados y que con ellos debe atender las necesidades de salud de todos los
+
+habitantes. No puede perderse de vista que las políticas de salud las deciden el Poder
+
+Ejecutivo y el Poder Legislativo, en la órbita de sus respectivas competencias'. Sólo el Poder
+
+Legislativo y el Poder Ejecutivo, en la planificación y en la aplicación de las políticas públicas
+
+de salud, pueden valorar adecuadamente el necesario equilibrio entre la cantidad de recursos
+
+destinados a la salud y a otras áreas, priorizando unos gastos sobre otros, porque en ningún
+
+país hay recursos suficientes para todas las necesidades de todas las personas. Se requiere,
+
+pues, una decisión política que opte por atender lo que se considera más necesario o
+
+conveniente, a través de decisiones que contemplen, en el mayor grado de su posible
+
+extensión, el interés general y el principio de igualdad, por un lado, y la sustentabilidad del
+
+sistema, por el otro.
+
+En línea similar, esta Sala de 5º Turno reiteradamente ha expresado que: 'No parece
+
+ajustado a Derecho que por la vía excepcional y sumaria del amparo, el Poder Judicial se
+
+sustituya a los órganos u entidades constitucional y legalmente competentes, en el ejercicio de
+
+funciones que les son naturales y legítimas, con invasión de áreas de política de salud, técnicomédicas
+
+y asistenciales, adoptando opciones de conveniencia y utilidad propias del gobierno y
+
+administración de la salud, cuando no se advierte en la conducta impugnada ilegitimidad que
+
+pueda motivar tan drástica sustitución y, por el contrario, se aprecia que ello podría acarrear
+
+consecuencias perjudiciales para la atención responsable del propio reclamante, para el interés
+
+general y para los derechos de otras personas, por más empatía que puedan suscitar planteos
+
+como el del demandante, que tal vez fuere más fácil atender que rechazar; pues lo que se
+
+estima que corresponde es intentar acudir a la solución de justicia que resulte de la aplicación
+
+del Derecho, como garantía objetiva de protección de todos los derechos e intereses
+
+involucrados en un caso concreto'(cf. sentencia DFA-0004-000573/2017
+
+SEF0004000115/2017).
+
+Si el criterio que parece resultar de la demanda se llevara a sus últimos
+
+extremos,'...bastaría con la indicación médica de un fármaco o tratamiento, o la opinión
+
+exclusivamente médica, para que debiera brindárselo, solución que no es la que resulta de la
+
+normativa incidente, tanto a nivel nacional como internacional, pues se contemplan también
+
+otros factores. Por ejemplo, podrá resultar arduo a los médicos y a los peritos considerar la
+
+variable costo/beneficio, pero desde la misma OMS se aplica, así como en todos los países del
+
+primer mundo; no puede ser obviada, en ningún sistema, porque los fondos que se emplean
+
+para un destino dejan de utilizarse en otro, con opciones de política de salud que en principio
+
+no incumben a los jueces sino a la autoridad administrativa. Cabe preguntarse qué sentido
+
+tendría todo el sistema constitucional, legal y reglamentario establecido para el régimen
+
+nacional de salud y medicamentos de alto costo si la solución fuere en definitiva tener como
+
+suficiente al efecto estar a la indicación médica y que exista apoyo técnico médico...
+
+'( Sentencia N° 84/2018) ".
+
+Se reitera entonces, con la ya citada sentencia Nº 30/20198 que, la no inclusión del fármaco en
+
+el FTM, recientemente revisado principalmente para medicamentos oncológicos, incluyéndose
+
+alrededor de quince, aleja toda conceptualización de manifiesta ilegitimidad como presupuesto
+
+del amparo. "En el mismo sentido ver sentencias 78/2018, 124/2019 y 154/2019 de este
+
+Tribunal.
+
+En suma, pese a comprenderse que naturalmente personas como el actor intenten todo lo
+
+posible ante situaciones como la que padece, no estimándose configurados los supuestos
+
+legales de fundabilidad del amparo ni los requerimientos constitucionales para imponer al
+
+Estado la prestación que se le reclama, se arriba a la revocatoria anunciada.
+
+VII .
+
+Se distribuirán costas y costos del grado por su orden entre los litigantes (arts. 56 del
+
+Código General del Proceso y 688 inciso 2º del Código Civil).
+
+Por los fundamentos y textos normativos precedentemente expuestos; de conformidad
+
+con lo establecido por los arts. 7, 8, 72 y concordantes de la Constitución de la República; por
+
+la Ley Nº 16.011 de 19/12/1988; y demás disposiciones complementarias, el Tribunal,
+
+F A L L A :
+
+Revócase parcialmente la sentencia apelada, desestimándose totalmente la
+
+demanda; sin especial condena en costas y costos de la alzada.
+
+Notifíquese y devuélvase oportunamente estos obrados a la Sede de origen.
+
+Dr. Luis María Simón Dra. Loreley B. Pera Dra. Analía García Obregón.
+
+Ministros
+
+Esc. Patricia Porley Ruiz . Secretaria I
