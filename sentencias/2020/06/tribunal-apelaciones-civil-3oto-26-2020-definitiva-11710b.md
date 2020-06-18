@@ -1,0 +1,94 @@
+# 26/2020 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2020-06-18
+- Ficha: 2-13704/2020
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO CONSTITUCIONAL DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dra. Loreley OPERTTI GALLO Ministro Trib.Apela. Dra. Claudia Giselle KELLAND TORRES Ministro Trib.Apela. Dra. Maria Cecilia SCHROEDER RIUS Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Maria Cecilia SCHROEDER RIUS Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO CONSTITUCIONAL->DERECHO HUMANO->RECONOCIDO EN LA CONSTITUCIÓN->SALUD DERECHO PROCESAL->PARTES->LEGITIMACION Descriptores
+- Resumen: Se revoca parcialmente sentencia de primera instancia desestimando la demanda respecto al FNR. El Tribunal mantiene postura respecto a que el FNR carece de legitimación pasiva para ser demandado por el reclamo de procedimientos médicos no incluídos en el PIAS
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+
+MINISTRA REDACTORA: DRA. CECILIA SCHROEDER
+
+MINISTRAS FIRMANTES: DRA. KELLAND, DRA. OPERTTI, DRA. SCHROEDER
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia, estos autos caratulados: “AA c/Fondo Nacional de Recursos y otro -amparo” IUE 2-13704/2020, venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la co demandada Fondo Nacional de Recursos contra la sentencia N° 20/2020, dictada el día 19 de mayo de 2020 por el Sr. Juez Letrado de Primera Instancia en lo Civil de 5° Turno, Dr. Juan J. Benítez Caorsi;
+
+RESULTANDO:
+
+1- Que por la sentencia impugnada se falló: “haciendo lugar a la pretensión y en su mérito, condenando al FONDO NACIONAL DE RECURSOS y MINISTERIO DE SALUD PÚBLICA a proporcionar al actor AA la cobertura y financiación necesaria para la embolización preoperatoria cubriéndose el procedimiento y materiales necesarios en un plazo no mayor a las 24 horas en el IMAE a elección del accionante, bajo apercibimiento legal. Notifíquese vía electrónica a fin de asegurar el pleno acceso a su contenido sin necesidad de agendarse. Establécese en la suma de cinco bases de prestaciones y contribuciones los honorarios a los solos efectos fiscales. Ejecutoriada, cúmplase, repóngase vicésima; expídase testimonio si se lo solicitare, practíquese los desgloses a que hubiera lugar y oportunamente archívense estos obrados.”
+
+2- Notificadas electrónicamente las partes el mismo día de su dictado, se presentó en tiempo y forma el Fondo Nacional de Recursos interponiendo recurso de apelación. Formuló sus agravios en escrito de fs. 222 y siguientes. Expresó en síntesis que la atacada efectuó una errónea aplicación del derecho así como valoración de la prueba. No aplicó correctamente el derecho por el cual el FNR debería financiar el acto médico objeto de esta litis; no consideró la excepción opuesta de falta de legitimación pasiva desde que el tratamiento solicitado está fuera de las obligaciones de la representada, ni integra el PIAS por lo que la condena es una violación al marco normativo del FNR y al principio de igualdad al no distinguir la naturaleza jurídica de las instituciones demandadas. El PIAS regula las prestaciones que se encuentran a cargo de los prestadores integrales o del FNR. El procedimiento para incorporar eventuales tratamientos o indicaciones a la cobertura del FNR se encuentra establecido por la Ley N° 16.343, de 24 de diciembre de 1992 y su decreto reglamentario N° 358/993 de 5 de agosto de 1993. Se requiere que el MSP haya incluido la técnica en el listado de prestaciones a que refieren los Decretos N°s 465/2008 y 289/009 y Ordenanza N° 289/2018, cosa que no se da respecto de esta técnica. La recurrida considera que está dado el objeto del proceso de amparo en virtud del acto material consistente en la evaluación negativa de la solicitud para la embolización preoperatoria. La representada no está habilitada para cubrir un acto que no se haya incluido previamente bajo su cobertura de acuerdo a su marco normativo regulatorio. Dijo la impugnada que “El protocolo del FNR que no determina la cobertura financiera en caso de necesidad de embolización preoperatoria para casos como el del actor es del todo arbitrario e ilegítimo”. La obligación establecida por el art. 44 de la Constitución no es irrestricta y, aún en el caso de así considerarse, no alcanza al FNR sino al Estado del que el FNR no es parte. La compareciente es una persona pública no estatal, por lo que el artículo 44 de la Constitución no le es aplicable. En el caso se desconocieron las competencias de ambos demandados y se las equiparó con el mismo rango de obligaciones. Se viola el principio de especificidad del FNR endilgándole mayores competencias y responsabilidades que su propia ley de creación dispuso, tornando el fallo de autos una situación ilegítima e inconstitucional. No se expresa cual es la norma jurídica que el FNR ha infringido. No hay una conducta que pueda ser tildada de manifiestamente ilegítima. Solicitó que, previos los trámites de estilo, se eleven las actuaciones al Tribunal que por turno corresponda al que se solicita revoque la recurrida en cuanto condenó al Fondo Nacional de Recursos.
+
+3- Conferido el respectivo traslado, el mismo es evacuado por el actor a fs. 227 y vto. solicitando se confirme la condena impuesta en todos sus términos y por el co demandado Ministerio de Salud Pública a fs. 128 expresando que la sentencia debe ser revocada en lo que respecta a su parte (MSP) por no existir ilegitimidad manifiesta en su actuación.
+
+4- Franqueada la alzada y recibidos los autos por este Tribunal, se asumió competencia, pasando el expediente a estudio de las Sras. Ministras. Completado el estudio, se acordó el dictado de la presente decisión.
+
+CONSIDERANDO:
+
+1- El Tribunal, de conformidad con el número de voluntades requerido legalmente (art. 61 inc.1° LOT), revocará parcialmente la sentencia recurrida, por los fundamentos que se pasan a exponer.
+
+2- El caso se trata de una pretensión contra el Ministerio de Salud Pública y el Fondo Nacional de Recursos por la vía del proceso de amparo (Ley N° 16.011) a efectos de que se condene a las demandadas a la financiación a favor del actor, del procedimiento de embolización con todos los gastos asociados, en un plazo de 24 horas de acuerdo a las indicaciones que formule su equipo médico tratante durante todo el tiempo que se lo indique y en caso de incumplimiento se apliquen las sanciones económicas previstas en el art. 9 lilteral C de la Ley N° 16.011. El actor es un paciente de 48 años, portador de cáncer renal a células claras con metástasis vertebral T11 generando disrupción cortical y compromiso del muro posterior. Su médico tratante tiene planificada una cirugía de resección vertebral y estabilización raquídea, para lo que es imprescindible la realización de una embolización preoperatoria ya que la cirugía propuesta es considerada la mejor opción de tratamiento, pero puede complicarse con una pérdida masiva sanguínea intraoperatoria con riesgo vital si no se realiza previamente la embolización.
+
+En lo que importa a este grado, afirmó que, más allá de las competencias de asesoramiento de la Comisión Asesora que el Fondo Nacional de Recursos integra y del rol atribuido por las normas constitucionales al MSP como órgano rector de las políticas en salud, el órgano máximo del FNR participa protagónicamente en la decisión de inclusión de nuevos fármacos a su cobertura. Eso a su criterio, lo hace responsable y legitimado pasivo en estos autos.
+
+3- Los fundamentos de la sentencia para condenar al Fondo Nacional de Recursos fueron los siguientes: “El Fondo Nacional de Recursos, integra el Estado en 'sentido amplio' y es la institución específica encargada de cubrir los medicamentos y procedimientos de alto costo.” “En todo caso, no se puede soslayar la fuerte participación pública en integración de la Comisión Honoraria de Administración del FNR según el art. 4 de la Ley 16.343. Además la Comisión Técnica Asesora que tiene decidida influencia en la incorporación de nuevos fármacos y técnicas, está integrada por representantes del FNR conforme art. 10 de la misma ley. Por lo referenciado, el escudo defensivo desplegado, alegando presunta ajenidad en la materia, no es justificable.” En el considerando 27 afirmó: “El protocolo del FNR que no determina la cobertura financiera en caso de necesidad de embolización preoperatoria, para casos como el del actor, es del todo arbitrario e ilegítimo.”
+
+4- A criterio de la Sala, el agravio esgrimido por el apelante con relación a su falta de legitimación causal pasiva es de recibo. En lo que refiere a esta cuestión, la Sala mantiene la posición expresada en anteriores pronunciamientos con otra integración, en el sentido de que el Fondo Nacional de Recursos carece de legitimación pasiva en reclamaciones de prestación de medicamentos o procedimientos no incluidos en el PIAS ni en el FTM. A modo de ejemplo, pueden consultarse las sentencias de este Tribunal N° 74/2019 del 12 de junio de 2019 (Dra. Alonso -red-, Dra. Kelland y Dra. Cabrera) y N° 96/2018 del 30 de mayo de 2018 (Dra. Opertti -red- Dra Kelland y Dra. Alonso).
+
+5- El artículo 44 de la Constitución de la República establece la obligación del Estado de legislar en todas las cuestiones relacionadas con la salud e higiene públicas, procurando el perfeccionamiento físico, moral y social de todos los habitantes del país. Todos los habitantes tienen el deber de cuidar de su salud, así como el de asistirse en caso de enfermedad. El Estado proporcionará gratuitamente los medios de prevención y de asistencia tan solo a los indigentes o carentes de recursos suficientes.”
+
+El artículo 186 de la Carta Magna establece que el servicio de Salud Pública -entre otros- no podrán ser descentralizados en forma de entes autónomos, aunque la ley podrá concederles el grado de autonomía que sea compatible con el contralor del Poder Ejecutivo. Este es en última instancia el responsable del contralor de que el servicio de salud en cualquier sistema normativo que se establezca, cumpla con el cometido de asegurar a todos los habitantes del país los medios necesarios relacionados con su salud, que procuren -en palabras del art. 44 de la Constitución- su “perfeccionamiento físico, moral y social”. Dentro del Poder Ejecutivo, es el Ministerio de Salud Pública el específicamente encargado de llevar adelante ese cometido (Ley 9.202, que crea el Ministerio de Salud Pública con el cometido de la organización y dirección de los servicios de asistencia e higiene). Como expresa DELPIAZZO en “Régimen Jurídico de la Asistencia a la Salud” FCU 2009, pág.50, la fórmula constitucional uruguaya es más exigente que la Constitución de la Organización Mundial de la Salud aprobada en 1946, donde se establece que “la salud es un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades”. La Constitución uruguaya “no sólo apunta a 'un estado completo de bienestar' sino al 'perfeccionamiento' del hombre, tanto en su dimensión física (en su poder corporal) y social (en su ser con otros) como también en su dimensión moral (con referencia a la conducta y a los actos humanos desde el punto de vista de su valor, es decir, como buenos o como malos)”.
+
+El diseño legislativo actual del sistema de salud apunta a establecer la “atención integral de todos los habitantes residentes en el país, garantizando su cobertura equitativa y universal” (art. 264 de la Ley 17.930 que crea el Sistema Nacional Integrado de Salud). El principio rector de este nuevo Sistema, como lo establece el art. 3° (lit. c) de la Ley N 18.211 es “la cobertura universal, la accesibilidad y la sustentabilidad de los servicios de salud”.
+
+Expresa el autor citado (ob cit pág 45) que: “lo que define al servicio universal es la ordenación de la actividad de que se trate en procura de tres objetivos: a) un reparto equitativo de las cargas del servicio entre todos los operadores que actúan en el sistema; b) la configuración de un bloque de prestaciones básicas para todos los usuarios, que deben existir sea cual sea el grado de rentabilidad y el interés que puedan tener los operadores por invertir en ellas y mantenerlas; y c) el establecimiento de normas sobre costos y demás aspectos que sean necesarios para fijar el contenido básico de las prestaciones que debe ofrecer cada operador.”
+
+La Ley 18.211 que instauró el SNIS estableció que compete al MSP “elaborar las políticas y normas conforme a las cuales se organizará y funcionará el Sistema Nacional Integrado de Salud y ejercer el contralor general de su observancia” y “aprobar los programas de prestaciones integrales de salud que deberán brindar a sus usuarios los prestadores públicos y privados que integren el Sistema Nacional Integrado de Salud, y mantenerlos actualizados de conformidad con los avances científicos y la realidad epidemiológica de la población”.
+
+El Fondo Nacional de Recursos fue creado por la Ley 16.343 como persona pública no estatal administrado por una Comisión Administradora Honoraria. Esta Comisión está a su vez compuesta por el Ministro de Salud Pública y el Ministro de Economía y Finanzas (o sus representantes), un representante del Banco de Previsión Social, otro de los Institutos de Medicina Altamente Especializados y tres representantes de las Instituciones de Asistencia Médica Colectiva. La finalidad del FNR es asegurar cobertura financiera a un conjunto de procedimientos de medicina altamente especializada para toda la población del país. De acuerdo al artículo 5 de la Ley N° 16.343 establece como cometido de la Comisión Honoraria Administradora la de determinar las afecciones y técnicas que estarán cubiertas por el Fondo Nacional de Recursos. Para la inclusión de nuevas afecciones e introducción de otras técnicas, se requiere el asesoramiento de la Comisión Técnica Asesora creada por el artículo 10. Esta última disposición crea la “Comisión Técnica Asesora sobre Medicina Altamente Especializada” que funciona en la órbita del Ministerio de Salud Pública. La Comisión Administradora Honoraria del FNR forma parte de esta Comisión Técnica Asesora cuya intervención es preceptiva en el caso de introducción y desarrollo de nuevas técnicas y tecnología de alto costo y complejidad al FNR pero quien determina en definitiva la inclusión o no de medicamentos o procedimientos de alto costo es siempre el Ministerio de Salud Pública. El dictamen de la Comisión Administradora Honoraria no es vinculante para el Ministerio de Salud Pública, que es el único responsable sobre la temática descripta. Los cometidos del FNR entonces se encuentran acotados por su objeto y no puede realizar lo que la ley no tiene previsto para ella. Su particular cometido es solventar aquellos medicamentos y procedimientos incluidos en el Formulario Terapéutico de Medicamentos que se encuentran excluidos de las prestaciones básicas mínimas del PIAS exigibles a las instituciones de asistencia médica pero que integren el listado que expresamente sea aprobado por la Comisión Técnica existente al efecto, en la órbita del MSP. La Comisión Administradora Honoraria del FNR no es la única integrante de la Comisión Técnica Asesora del MSP. Esta Comisión Técnica del MSP se encuentra integrada también por un representante de la Facultad de Medicina y un representante del propio Ministerio de Salud Pública. Con el criterio del a quo, también estaría legitimada pasivamente la UDELAR que tiene un representante de la Facultad de Medicina en la Comisión Técnica Asesora. La participación del miembro designado por la Comisión Administradora Honoraria del FNR es la de un tercio de la capacidad de dictamen -no de decisión- referente a la introducción de medicamentos y procedimientos de alto costo en el formulario terapéutico.
+
+Lo solicitado por el actor no se encuentra incluido en las prestaciones del PIAS.
+
+El FNR como persona pública no estatal que es, se encuentra sometida al régimen de las personas jurídicas de derecho privado, que únicamente tienen legitimación para realizar la actividad prevista en su objeto.
+
+En otras palabras, existe un diseño legislativo preciso acerca de la forma como el Estado va a garantizar el cumplimiento de los cometidos conferidos en la Carta en lo referente a la reglamentación general de las distintas modalidades de prestación de los servicios de salud. El Fondo Nacional de Recursos es uno de los sujetos intervinientes en ese andamiaje, con una participación importante pero no única ni decisiva, y, a los efectos de la prestación concreta reclamada, ninguna. El Fondo Nacional de Recursos no integra el Estado, ni de hecho ni de derecho, ni en sentido amplio o restringido, ni puede ser asimilado a él. Tiene una serie de competencias específicas propias, otorgadas por la ley de su creación, de la que no se puede apartar. Asumir el financiamiento de un medicamento o procedimiento no puesto bajo su responsabilidad por el MSP -que es quien determina cuales serán de cargo de esta persona pública no estatal-, sería apartarse de sus competencias propias e incurrir en ilegalidad.
+
+6- Por todo lo expuesto, se revocará parcialmente la sentencia apelada, en cuanto condenó al FNR a financiar la cobertura del procedimiento objeto de la demanda.
+
+7- Corresponde añadir finalmente que lo solicitado por el MSP en oportunidad de evacuar el traslado de la apelación interpuesta por el FNR es francamente improcedente. No dedujo en tiempo recurso de apelación y la oportunidad de evacuar el traslado del recurso interpuesto por la co demandada FNR referido a su legitimación causal pasiva, no podía nunca significar (ni fue su objeto) otorgarle la oportunidad de impugnar la condena recaída a su respecto. Sus alegaciones no tienen valor recursivo de ninguna clase ni por ende ameritan consideración alguna por parte de este Tribunal. La sentencia de primera instancia quedó firme respecto al MSP, desde el momento en que no dedujo en tiempo y forma recurso de apelación, única vía procesal para impugnarla válidamente.
+
+8- La conducta procesal de las partes, no amerita especial condenación en el grado (art. 688 C.Civil y art. 56 C.G.P)
+
+Por los fundamentos expuestos, normas legales citadas y lo dispuesto por los arts. 197, 198 y 257 del C.G.P, el Tribunal FALLA:
+
+Revócase parcialmente la Sentencia impugnada y en su mérito, desestímase la demanda respecto al Fondo Nacional de Recursos.
+
+Sin especial condenación procesal en el grado.
+
+Honorarios Fictos: 6 BPC a efectos de la vicésima a reponer. Oportunamente, devuélvase a la Sede de origen.
+
+Dra.Cecilia Schroeder
+
+Ministra
+
+Dra.Lorely Opertti
+
+Ministra
+
+Dra.Claudia Kelland
+
+Ministra
+
+Esc.Susana De Feo
+
+Secretaria Letrada
