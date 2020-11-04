@@ -1,0 +1,64 @@
+# 272/2020 DEFINITIVA - Tribunal Apelaciones Trabajo 3ºT - OTROS
+
+- Sede: Tribunal Apelaciones Trabajo 3ºT
+- Fecha: 2020-11-04
+- Ficha: 304-117/2018
+- Procedimiento: OTROS
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dra. Lina Silvia FERNANDEZ LEMBO Ministro Trib.Apela. Dra. Monica PEREIRA ANDRADE Ministro Trib.Apela. Dra. Gloria Elisa SEGUESSA MORA Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Lina Silvia FERNANDEZ LEMBO Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PARTES->LEGITIMACION DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO Descriptores
+- Resumen: El Tribunal confirma la sentencia de 1º Instancia que decidió desestimar la excepción de falta de legitimación pasiva opuesta por Antel. Amparar prcialmente la demanda incoada y condenar a la codemandada Cite S.A a abonar a la pare actora la suma total actualizada de $ 1.510.971, por concepto de salario noviembre 2017; salario diciembre 2017; daños y perjuicios preceptivos, indemnizacion por despido y multa art. 29 Ley 18572, incluido reajuste e interés al día de la fecha, más reajuste e interés legal a momento de su efectivo pago. Sin especial condena en costos y con condena en costas a la co-demandada. Condenando a Antel al pago en forma subsidiaria a la parte acora de la suma de $ 318330 en concepto de salarios impagos por el mes de noviembre y los días de diciembre trabajados así como indemnización por despido, incluido reajuste e interés al día de la fecha, más reajuste e interés legal al momento de su efectivo pago.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia N.º 272/2020
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE TERCER TURNO
+
+MINISTROS FIRMANTES: Dras. Gloria Seguessa Mora, Monica Pereira Andrade y Lina Fernández Lembo.-
+
+MINISTRA REDACTORA: Dra. Lina Fernández Lembo.-
+
+Montevideo, 04 de noviembre de 2020
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia, estos autos caratulados "FERREIRA FERREIRA MAURICIO C/ CITE S.A Y OTRO. DEMANDA LABORAL. IUE: 304-117/2018, venidos a conocimiento de este Tribunal por los agravios deducidos contra la sentencia definitiva de primera instancia Nro. 4/2020 de 9 marzo de 2020 fs. 209/224, dictada por la Señora Jueza c cargo del Juzgado Letrado de Paysandú de 5to. Turno, Dra. Mariana Capurro de Areco.
+
+RESULTANDO:
+
+1) El referido pronunciamiento, a cuyo relato de antecedentes procesales ha de estarse, por ser en términos generales adecuados a las resultancias de autos, decidió, en lo medular: desestimar la excepción de falta de legitimación pasiva opuesta por Antel. Amparar prcialmente la demanda incoada y condenar a la codemandada Cite S.A a abonar a la pare actora la suma total actualizada de $ 1.510.971, por concepto de salario noviembre 2017; salario diciembre 2017; daños y perjuicios preceptivos, indemnizacion por despido y multa art. 29 Ley 18572, incluido reajuste e interés al día de la fecha, más reajuste e interés legal a momento de su efectivo pago. Sin especial condena en costos y con condena en costas a la co-demandada. Condenando a Antel al pago en forma subsidiaria a la parte acora de la suma de $ 318330 en concepto de salarios impagos por el mes de noviembre y los días de diciembre trabajados así como indemnización por despido, incluido reajuste e interés al día de la fecha, más reajuste e interés legal al momento de su efectivo pago. Sin especial condena en costos ni costas. (fs. 224).
+
+2) Obra a fs. 227 y ss. escrito deduciendo apelación de ANTEL quien afirma que le agravia: Que se desestimara la excepción de falta de legitimación opuesta por su parte. Dice en síntesis que ANTEL contrató con CITE S.A la colocación de fibra óptica. Y que se trató de un servicio en particular ocasional y no permanente. Que el rubro de la codemandada compareciente son las Telecomunicaciones. Y que se estuvo instalando fibra óptica en todos los hogares del país, debiéndose efectuar zanjados y realizar conexiones. Dice que el acto rno figuró en las nóminas de ninguna dl as obras de construcción de fibra óptica registradas por Antel encomendadas a CITE S.A por lo que la responsabilidad de su mandante queda determinado por los parámetros que surgen de la información obtenida por la empresa CITE. El actor no estuvo afectado a las obras de Antel. Se aplican los límites de responsabilidad dispuestos en los artículos 4 a 7 de la Ley 18251.
+
+En cuanto a los rubros condenados, dice que en el período considerado por la condena el actor no estuvo vinculado por ninguna actividad relativa a ANTEL, y dada la fecha de la renuncia del trabajador el día 8 y su desempeño de lunes a viernes no pudo trabajar cinco días. Pide a revocatoria de la impugnada y el acogimiento de los agravios expresados en el escrito respectivo. (fs. 231). Se concedió traslado del recurso, por auto Nro. 759/2020. Comparecio la parte contraria por medio de su representante en el proceso, abogando por el mantenimiento de la recurrida por las razones que expresó en el escrito respectivo.
+
+3) Se franqueó la alzada por providencia Nro. 1094/2020 de 11 de junio de 2020 (fs. 241). Por providencia 1825 se tuvo a la sindcatura por notificada de la sentencia y se franqueó la alzada con efecto suspensivo (fs. 244). Recibidos los autos en este Tribunal, pasaron a estudio sucesivo, por imposibilidad material de efectuar el estudio simultáneo previsto legalmente (art. 17 ley 18572), por no contarse con los medios técnicos adecuados a ello. Una vez reunido el número de voluntades legalmente requerido (articulo 61 Ley 15750) se acuerda el dictado de sentencia en el día de la fecha.
+
+CONSIDERANDO:
+
+1) La Sala con la unanimidad de voluntades legalmente exigida y coincidente de sus integrantes naturales adopta solución confirmatoria con el alcance y por los fundamentos que a continuación se expresan, en función del contenido de los agravios esgrimidos:
+
+2) La Sala comparte los fundamentos de la sentenciante y los argumentos expresados en el traslado del recurso por la parte actora, en cuanto a que ANTEL está legitimada en autos frente a los reclamos de los trabajadores.
+
+No se trató de un vínculo contractual ocasional (art. 2do. Ley 18251), el encargo se relacionó con uno de los cometidos legales del principal ( artículo 1 de la Ley 18251),en la medida que las obras que ejecutó CITE S.A para beneficio de ANTEL, sirviéndose del trabajo del actor para ello se integran como base y son esenciales al cumplimiento del giro de ANTEL. Mal puede concebirse el desarrollo de la prestación de Telecomunicaciones del modo en que lo planificó y ejecuta ANTEL sin la infraestructura de fibra óptica que requirió, como admite la propia codemandada de obras para la instalación de fibra óptica. La prueba rendida acredita que el actor era capataz, Machuca fs. 172 vto., que en Pasandú se trabajaba para Antel en fibra óptica y que el actor trabjaó en Artigas Salto y Tacuarembó todo vinculado a las obras para ANTEL. Agrega el testigo que el acto rsiguio responsable del galón de la empresa. También resulta que hubo acuerdos celebrados con intervenicond e Antel, para el pago de salarios. Se hizo un acta de devolucon del galón que estuvo bajo control durante la ocupación. Onares corrobra trabajo con el actor para fibra óptica durante el año 2017, (fs. 173 vto). Dice que e mes de octubre elo pagaba Antel, hasta el 31 de octubre de 2017. Mendez dice que el deponente pidió la baja pero que los trabajadores siguieron vinculados a la empresa, el actor era capataz general y encargado regional. Dice que Antel abonó noviembre. Que fue lo negociado. Pero no para de lso medios mando smedios para arriba. Sino solo los jornaleros. Piensa que el actor siguió trabajando y hubo negociaciones durante enero y febrero. Mendez coincide menciona ocupación en noviembre. La envergadura y duración de las obras requeridas por Antel para la colocación de fibra óptica excluye claramente que estemos ante hipótesis de ocasionalidad excluida de las disposiciones del articulo lro. de la Ley 18251. En el caso se trata de subcontratación en la cual las obras han de consideradas integradas como parte del giro principal, y el poder de dirección típico de empleador se situó en la esfera de acción del empresario auxiliar o proveedor. Este contrató a los trabajadores los dirigió y remuneró, al menos parcialmente. La obra fue encargada por quien en el vinculo ocupó el rol de emrpesario principal o comitente, que en los términos de la Ley Nro. 18251 que regula el juego de las responsabilidades de todos quienes de algún modo u otro se benefician del trabajo subordinado. (art. 53 de la Carta y Convenio Internaciones de Trabajo nro. 184, Recomendación 168 del OIT y leyes 18251 y 18099).
+
+Que se trate del Estado o de una Administracion estatal la empresa usuaria en nada obsta a la consideración de la categorización de la vinculación. Los arts. 1 inc. 2do. de la Ley nro. 18099 y artículos 1 y 2 de la Ley 18098, así lo disponen.Basta analizar la documentación aportada en autos a fs. 56 y ss. para advertir que se produjeron llamados para la contratación de servicios en el interior del país, vinculados a los cometidos principales del organismo, el 19 de abril de 2012, (fs. 56) al menos, mencionándose a fs. 56 vto. a la codemandada CITE S.A como parte de las empresas adjudicatarias. Y aún con anterioridad a esa fecha, 59 a 81. Se tata de actividades que abarcaron aproximadamente cinco años, por lo que la hipótesis de ocasionalidad no resiste el menor análisis. La prueba testimonial corrobora la extensión territorial y la duración en el tiempo de las obras para ANTEL, en las cuales participó el actor. Se desestima por lo tanto el agravio por no haberse hecho lugar a la excepción de carencia de legitimación del ente. Las obras contratadas o ejecutadas por CITE S.A se insertan como parte de la actividad normal o propia del establecimiento, con el giro principal de ANTEL.
+
+3) En punto a los agravios por los rubros objeto de condena, la sede A quo relevó a fs. 120 y vto. de acuerdo a los testimonios recabados en autos que el actor trabajó para ANTEL y que tuvo la responsabilidad de instalaciones por los materiales, sin cobrar el salario. Se tiene por acreditado que hubo entrega el día 8. En función del cargo del actor, el régimen que por normativa corresponde a ello en coincidencia con las resultancias de autos se debe tomar en cuenta que el trabajador era mensual. Por lo cual los descansos semanales integran parte de lo retribuido mes a mes. Estando acreditado que el actor prolongó su actividad hasta el día 8, considerado por la A quo, y por la retribución mensual del actor, carece de fundamento el agravio por los días de diferencia alegados por Antel. Cabe agregar que las planillas correspondientes a las nóminas de aportes formulados ante el BPS, no son aptas para suplir la documentación laboral específica, por cuanto se trata de meras declaraciones unilaterales de quien las formula, por lo que son de rechazo los agravios que pretenden hacer valer dichas nóminas (fs. 2299/230), en la pretendida sustición de documentación laboral, recibos de pago, registros de obras, jornales trabajados, que la codemandada ANTEL tuvo en su esfera de disposición requerir a CITE.S.A y controlar razonablemente sin que lo hiciera. Es extemporánea la alegación de la parte actora cuando postula al evacuar el traslado de la apelación de ANTEL que la condena al ente debió ser solidaria, pues si pretendía una revocación en el punto, tratándose de proceso laboral, la estructura aplicable, ello proscribe la posibilidad de adhesión al recurso del contrario o de la coparte. Y no se movilizó apelación en vía autónoma en el punto. Tampoco se alzó en vía de queja la parte actora frente a la providencia obrante a fs. 244, que solo franqueó el recurso de apelación planteado por ANTEL en vía prinicipal (1825/2020). No corresponde por lo tanto ingresar a analizar la cuestión de la responsabilidad subsidiaria o solidaria de ANTEL.
+
+La conducta procesal de las partes no habilita especiales condenas procesales en la instancia (artículos 56 del C.G.P y 688 del Código Civil), costas de cargo de la demandada ( art. 337 Ley 16226).
+
+Por tales fundamentos, normas citadas; arts. 197, 198, 253 y 257 C.G.P y 17 y 18 ley 18572, el Tribunal,
+
+FALLA:
+
+CONFÍRMASE LA SENTENCIA RECURRIDA. SIN ESPECIALES CONDENAS PROCESALES EN LA INSTANCIA.
+
+NOTIFÍQUESE Y OPORTUNAMENTE, DEVUÉLVASE CON COPIA PARA LA DECISORA DE PRIMERA INSTANCIA.
+
+HONORARIOS FICTOS 3 BPC A LOS EFECTOS TRIBUTARIOS QUE CORRESONDIEREN.
+
+REGISTRE LA SECRETARÍA DE LA SALA LAS LICENCIAS DE QUE HICIERON USO LOS SRES. MINISTROS Y LOS DÍAS INHÁBILES QUE CORRESPONDAN. Dra. Lina Fernández Lembo – Ministra, Dra. Gloria Seguessa Mora - Ministra, Dra. Monica Pereira Andrade – Ministra, Esc. Dora Robaina – Secretaria Letrada
