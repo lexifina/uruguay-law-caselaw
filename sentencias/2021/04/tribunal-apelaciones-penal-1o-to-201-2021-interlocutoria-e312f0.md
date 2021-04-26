@@ -1,0 +1,70 @@
+# 201/2021 INTERLOCUTORIA - Tribunal Apelaciones Penal 1º Tº - PROCESO PENAL ORDINARIO
+
+- Sede: Tribunal Apelaciones Penal 1º Tº
+- Fecha: 2021-04-26
+- Ficha: 646-19/2021
+- Procedimiento: PROCESO PENAL ORDINARIO
+- Materias: DERECHO PENAL
+- Firmantes: Nombre Cargo Dr. Alberto Domingo REYES OEHNINGER Ministro Trib.Apela. Dra. Graciela Susana GATTI SANTANA Ministro Trib.Apela. Dr. Sergio TORRES COLLAZO Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Graciela Susana GATTI SANTANA Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL PENAL->NCPP Descriptores
+- Resumen: Se concede redencion de la pena en segunda instancia
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Ministro Redactor:
+
+Dra. Graciela Gatti Santana.-
+
+VISTOS
+
+para interlocutoria de segunda instancia estos autos: “ AA . UN DELITO DE ASISTENCIA A LA ACTIVIDAD DELICTIVA- TESTIMONIO IUE: 2-30517/2020” (IUE 646-19 /2021 ) ; venidos del Juzgado Letrado de Primera Instancia de Ejecución y Vigilancia de Maldonado de 1º Turno, en virtud del recurso interpuesto por la Defensa (Dr. Sebastián Laens), contra la Res. 2490/2020, dictada por la Dra. Vivianna Barlocco, con intervención del M. Público, representado por la Dra. Carolina Dean.
+
+RESULTANDO
+
+I) La hostilizada Res. 2490/2020 dispuso: “...deniégase la solicitud de aplicación del instituto de redención de pena por trabajo y/o estudio, por considerarse inadmisible en el proceso bajo la estructura procesal abreviado, manteniéndose la liquidación obrante a fs. 23” (fs. 18/18 vto.).
+
+II) La Defensa Pública (Dr. Sebastián Laens) interpuso recurso de reposición y apelación – en subsidio-. En lo medular expresó que (fs. 22/27) : a) pretender que Rodríguez no sea beneficiado por el instituto de la redención de la pena no corresponde a derecho. Por cuanto, el artículo 13 de la Ley 17897 se encuentra plenamente vigente, en cuanto a la redención de pena por días de trabajo y/o estudio, no habiendo sido derogado por ninguna disposición del nuevo C.P.P. No encontrando ninguna referencia ni ninguna prohibición en los artículos 271 - 273 de la ley 19293 y sus modificativas, en sede de proceso abreviado. Por lo que el instituto de la redención de pena, se encuentra plenamente vigente, al no encontrarse ni expresa ni tácitamente derogado y no colisionar con ninguna de las normas del nuevo C.P.P. Analizando la finalidad o espíritu de la redención, a efectos de realizar una interpretación teleológica, y necesariamente “in favor reis” , esta norma no es mas que una reglamentación del artículo 26 de la Constitución de la República el cual dispone en su inciso segundo que “En ningún caso se permitirá que las cárceles sirvan para mortificar, y sí sólo para asegurar a los procesados y penados, persiguiendo su reeducación, la aptitud para el trabajo y la profilaxis del delito.” Siendo que la resocialización es la única finalidad admisible en etapa de ejecución penal por expreso mandato constitucional, realicen diversos trabajos y/o estudios en el centro de reclusión a fin de ir logrando su tan necesaria resocialización; b) pretender que no se aplique el instituto de redención de pena porque esto significaría un doble beneficio, carece de asidero legal. Omitiendo considera que estos institutos operan en etapas procesales totalmente diferentes y hasta contemplando diferentes realidades. Al proceso abreviado se llega por un acuerdo abreviado entre Fiscalía e imputado, por lo cual se logra la condena del imputado, en virtud de la admisión de hechos, cerrando así la etapa de conocimiento. Operando estas normas tan solo en la etapa de conocimiento y no en la etapa de ejecución penal. En donde debe operar necesariamente el instituto de redención de pena, por expreso mandato constitucional, el cual se inspira en la necesaria resocialización del penado. Siendo la redención de pena no solo desarrollo del precepto constitucional sino de normas de rango internacional que Uruguay ha suscrito y ratificado, y por tanto forman parte de nuestro ordenamiento jurídico, así como otros preceptos a nivel internacional que son guías y pautas para la aplicación de los institutos de derecho interno. La normativa prevista en el Decreto Ley 14470 y la Ley 17897sobre la redención de pena por días de trabajo y/o estudio no se encuentran derogadas por la nueva redacción del art. 273.5 dada por la Ley 19.653, sino aplicación del expreso mandato constitucional. Considerando que la redención no modifica la pena, cuyo monto punitivo queda determinado definitivamente en la sentencia condenatoria y amparado por la cosa juzgada. La redención únicamente adelanta temporalmente el vencimiento de la pena, nada más, razón por la cual la doctrina la ha considerado como un modo de extinción de la pena y no una modificación de ésta. Por otra parte, el art. 273.5 del CPP en la redacción actual aparece impidiendo modificar solo el acuerdo, pero no la sentencia . Si bien la redención, no modifica el acuerdo, pues la pena determinada no se modifica.
+
+III) Al evacuar el traslado conferido el Ministerio Público expresó (fs. 30/38): a) el art. 273.5 del C.P.P., reza: “En estos procesos, el imputado deberá cumplir de manera efectiva y en todos sus términos con el acuerdo alcanzado con Fiscalía”, lo que fue introducido al mismo por la Ley 19653, de fecha 17 de agosto de 2018. La sanción expresa en la nueva redacción se debió precisamente por la práctica errónea de la aplicación de los beneficios al proceso abreviado, desconociéndose el espíritu, los fundamentos y las consecuencias de dicha estructura procesal. En efecto, el cumplimiento efectivo -que es lo solicitado- debe ser entendido en su sentido natural y obvio; en dicha interpretación el imputado no se limita en un proceso abreviado a prestar el consentimiento en los términos pactados y a allanarse a la imputación, sino que refiere a todos sus aspectos, lo que incluye aceptar el plazo de la pena efectiva acordada, en virtud de lo cual no hay ningún principio vulnerado conforme esgrime la Defensa; b) no resulta aplicable lo establecido en la Ley 17897, en consecuencia de lo establecido en el art. 404 del CPP, ya que en la actualidad el instituto de la redención se encuentra regulado en el art. 291, literal D del CPP, que reedita la solución de la norma primariamente mencionada. Dicha opción -la posibilidad de acceder al beneficio de la redención- se establece para otras estructuras procesales, como lo es, por ejemplo, el juicio oral y no en los casos de procesos abreviados, donde la aplicación de éste ya significó una disminución de la pena, negociada entre las partes, al momento de suscribir el acuerdo, premisa que en la actualidad se encuentra plasmada a texto expreso en el art. 273.5 del CPP. Se realiza una interpretación al amparo de lo establecido en el art. 14 del CPP; c) respecto a que la redención de pena no modificaría ni la condena ni la forma de cumplimiento, sino que refiere únicamente a cómo se liquida el plazo de privación de libertad, uno es consecuencia de lo otro. Resulta ilógico acordar cierta pena en base a diferentes consideraciones, para luego dejar que por ciertas circunstancias la misma no se cumpla de la forma convenida; en efecto, al momento de realizar las negociaciones las partes efectúan el acuerdo en base a un cumplimiento efectivo, no dejándose la misma al arbitrio del penado en la etapa de ejecución. Rodríguez no solo prestó su conformidad para la aplicación del proceso abreviado, sino que acordó la pena a aplicarse al caso, y este elemento tiene que ser distinguido ya que el acuerdo es bilateral y versa sobre el quantum de la pena que va a ser solicitada al órgano jurisdiccional. Así la pena acordada, y recogida en una sentencia ejecutoriada, no admite reliquidaciones, pues su término ya fue liquidado al momento de dictarse la sentencia condenatoria, en el entendido que el imputado optó por acudir por esta vía alternativa, pues era una solución que le convenía a su situación procesal, accediéndose así al beneficio de la reducción de la pena; d) respecto a la mención que hace la Defensa en relación a que la Fiscalía no previó ni declaró inaplicables al caso el beneficio de la redención, resultaría ilógico realizar dicha precisión al momento de la realización del proceso abreviado, ya que el imputado no cuenta aún con el derecho a la redención adquirido, como para poder así acordar renunciar al mismo.
+
+IV) Por Res. Nº 225 de fecha 19.02.2021 (fs. 39), la A-quo (Dra. Vivianna Barlocco) franqueó la Alzada, sin efecto suspensivo. Recibidos los autos, se citó para sentencia , que se acordó previo pasaje a estudio (fs. 46 vto. y ss).
+
+CONSIDERANDO
+
+I) Nuevamente el objeto de revisión radica en interpretar el alcance de la expresión “de cumplimiento efectivo” que incluye el fallo de condena, cuando hace referencia a la pena con la que culminó el proceso abreviado que se tramitó a consecuencia del acuerdo que alcanzaron las partes y naturalmente, fue admitido por la primera instancia.-
+
+II) Al respecto, la Sala mantiene sólida postura favorable a la posición del recurrente, inaugurada a partir de su Sentencia No. 189/2019 y plasmada, más recientemente en sentencia 149/2021, la que refiere a la hipótesis de libertad anticipada pero cuyos fundamentos son aplicables también a la redención de pena por trabajo o estudio (art. 291 Literal “D“ CPP)
+
+En efecto, como se señaló en la sentencia antes referida (149/2021): ….A contrario de lo entendido por el A quo y la jurisprudencia citada en la recurrida, asimilar “cumplimiento efectivo” a prisión efectiva, solo es resorte de Fiscalía (por vía de la instrucción correspondiente, que no vincula al P. Judicial) o del Legislador, que con el art. 86 de la Ley 19.889 -LUC-, luego modificó el art. 13 de la Ley 17.897 (suprimiendo el beneficio con carácter general, para ciertos delitos ). – refiriéndose en este caso a la libertad anticipada – “…Negar su compatibilidad con el procedimiento abreviado solo se hace acudiendo al espíritu del legislador que no corresponde a los jueces, que deben guardarse de adoptar interpretaciones restrictivas de soluciones normativas que no han llegado a plasmarse en un texto legal. Si algo queda claro de los antecedentes parlamentarios de la fórmula “cumplimiento efectivo” introducida por la Ley 19.653, es que ese propósito fue abandonado, quedando una redacción cuya deliberada ambigüedad impide interpretarla como se hizo en el anterior grado (art. 21 CC). Máxime cuando para las normas procesales penales se proscribe la “solución analógica y la interpretación extensiva perjudiciales al interés del imputado” (art. 14.2 CPP).
+
+A igual conclusión arribó luego la doctrina: “…La exclusión del beneficio debería surgir de modo expreso y claro de la regulación de ese beneficio o de la regulación del abreviado. Por ejemplo, indicándose que el cumplimiento efectivo de la sentencia , también debe ser un cumplimiento total o integral y que no da lugar a la aplicación de la libertad anticipada u otro tipo de beneficio. Ello tampoco se excluye expresamente a partir de la redacción dada al art. 273.5 por parte del art. 27 de la Ley No 19.889. En caso de duda entiendo que se debe postular la conservación o vigencia del beneficio” (Soba, Proceso penal uruguayo…La Ley, 2020, p. 121; cf. Long Álvarez, El funcionamiento del abreviado en la etapa de ejecución: libertad anticipada y redención de pena, en XIX Jornadas Nacionales de Derecho Procesal, FCU, 313/319); “…el NCPP no excluye de la liquidación a aquellas penas derivadas de un acuerdo, por tanto, arribar a esa solución introduciría una limitante no establecida en la ley … En cuanto al alcance del término “efectivo” dado por la Instrucción, y como bien interpreta el TAP 1º Turno, no resulta vinculante para el Oficio … Por otra parte, la efectividad de su cumplimiento tiene pleno valor al momento de determinar cómo opera la reducción por la aplicación del instituto, es decir, es la base, el arranque para determinar el cómputo en el cual se va a ver abatido el encierro, por el cual se va a reducir la pena”, y “Para cumplir la pena de manera efectiva, es pertinente la aplicación correcta de cualquier norma que haga a su propia ejecución, sea para su propio desarrollo … su propia función…” (Añasco Viera, Andrés: Redención de pena en el Nuevo Código del Proceso Penal, RUDP 2/2018, p. 680, cf. de la Sala, Res. No 167/2020).
+
+En suma: “...no se puede inferir del término “efectivo”, que diga relación con otra cosa que el acuerdo mismo (o sea, no equivale a cumplimiento efectivo de toda la pena privativa de libertad que se hubiere acordado) introducido por la modificación legislativa que ya estaba vigente al momento de celebrarse el acuerdo: “… en la fase de ejecución penal, la concesión de beneficios al condenado, tales como la libertad anticipada, la redención de la pena por trabajo o estudio o las salidas transitorias -entre otros- no se explicarían desde una concepción puramente retributiva de la pena, en tanto su legitimidad radica en el propósito de reinsertar al individuo…” (Vieiras, Ejecución de la sentencia penal, en Curso sobre el Nuevo Código del Proceso Penal -Ley No 19.293-, Vol. 2, FCU, p. 435; cfm. Conclusiones Mesa Penal de Ejecución, Ana Ma. Guzmán-Sahiana Sena, amu.org.uy)” (Res. No 825/2020).
+
+Por consiguiente y considerando la Sala que los referidos argumentos mantienen plena vigencia, y, como ya se indicara son aplicables no solo a la libertad anticipada sino también a la redención de pena por trabajo o estudio, corresponde revocar la impugnada que impidió la aplicación del instituto último mencionado.
+
+POR CUYOS FUNDAMENTOS, EL TRIBUNAL
+
+RESUELVE :
+
+REVÓCASE LA RECURRIDA Y EN SU LUGAR, PROCÉDASE POR LA SEDE A-QUO A RELIQUIDAR LA PENA, TENIÉNDOSE PRESENTE LA REDENCIÓN DERIVADA DEL TRABAJO O ESTUDIO DE LA CONDENADA.
+
+NOTIFÍQUESE Y DEVUÉLVASE.
+
+Dra. Graciela Gatti Santana
+
+Ministra
+
+Dr. Sergio Torres Collazo
+
+Ministro
+
+Dr. Alberto Reyes Oheninger
+
+Ministro
+
+Esc. Ma. Laura Machín Montañez
+
+Secretaria
