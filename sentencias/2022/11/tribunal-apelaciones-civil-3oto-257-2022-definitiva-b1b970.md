@@ -1,0 +1,582 @@
+# 257/2022 DEFINITIVA - Tribunal Apelaciones Civil 3ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 3ºTº
+- Fecha: 2022-11-29
+- Ficha: 2-52536/2022
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Fernando Raul TOVAGLIARE ROMERO Ministro Trib.Apela. Dr. Alvaro Jose FRANCA NEBOT Ministro Trib.Apela. Dra. Claudia Giselle KELLAND TORRES Ministro Trib.Apela. Dra. Monica Mariella BORTOLI PORRO Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Claudia Giselle KELLAND TORRES Ministro Trib.Apela. Discordes Nombre Cargo Dr. Fernando Raul TOVAGLIARE ROMERO Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->MEDICAMENTOS MACITENTAN y RIOCIGUAT Descriptores
+- Resumen: REVOCA CONDENA IMPUESTA AL F.N.R. MINISTRO DISCORDE PARCIAL: DR. FERNANDO TOVAGLIARE COINCIDE CON FALLO DE 1ª INSTANCIA.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+TRIBUNAL DE APELACIONES EN LO CIVIL DE TERCER TURNO
+
+MINISTRA REDACTORA: DRA. CLAUDIA KELLAND
+
+MINISTROS FIRMANTES: DR. FERNANDO TOVAGLIARE, DR. ALVARO FRANCA, DRA.
+
+MÓNICA BORTOLI, DRA. CLAUDIA KELLAND
+
+MINISTRO DISCORDE PARCIAL: DR. FERNANDO TOVAGLIARE
+
+VISTOS:
+
+Para dictado de Sentencia Definitiva en segunda instancia en autos caratulados" AA
+
+C/ MINISTERIO DE SALUD PÚBLICA Y OTRO- AMPARO-" IUE 2-52536/2022
+
+venidos a conocimiento de este Tribunal,en mérito al recurso de apelación interpuesto por
+
+los codemandados M.S.P. y F.N.R. contra la Sentencia Definitiva N°73/2022, de fecha 5 de
+
+octubre de 2022, dictada por la Sra. Jueza Letrada de Primera Instancia en lo Civil, Dra.
+
+Gabriela Rodríguez - Jueza Subrogante Civil 18-
+
+RESULTANDO:
+
+I) Por la sentencia impugnada la Magistrada actuante desestimó la excepción de falta de
+
+legitimación pasiva opuesta por el F.N.R., amparó la demanda y en su mérito condenó al
+
+M.S.P. y al F.N.R. a suministrar a la Sra. AA los medicamentos
+
+MACITENTAN y RIOCIGUAT de acuerdo a las indicaciones que formule su médico
+
+tratante y durante todo el tiempo que éste lo indique en un plazo de 24 hs.; sin especial
+
+condena procesal en la instancia (fs.344-363).
+
+II) En tiempo y forma comparecen los representantes legales de los condenados
+
+interponiendo recurso de apelación como consta a fs.370-375 el M.S.P. y a fs.377-380 el
+
+F.N.R.Sustanciada la impugnación, la parte actora evacúa el traslado de las apelaciones
+
+y, en el mismo acto interpone excepción de inconstitucionalidad respecto del art.7 inc.2
+
+y 10 de la ley N° 18.335, art.51 literal B y el inciso final del art.45 de la ley 18.211.
+
+La S.C.J por sentencia N°1073/2022 (fs.414) declaró la inconstitucionalidad del arts.7 inc.2
+
+de la ley N°18.335 y el inciso final del art.45 de la ley 18.211, en consecuencia
+
+inaplicables a la amparista.
+
+III) Franqueada la alzada, los autos fueron recibidos por el Tribunal con fecha 28 de
+
+noviembre, encontrándose el mismo desintegrado por licencia de la Sra. Ministra Dra.
+
+Opertti se realizó sorteo, recayendo designación en primer lugar en el Sr. Ministro Dr.
+
+Álvaro Franca.
+
+Pasaron a estudio; habiéndose suscitado discordia parcial respecto de la condena
+
+impuesta al F.N.R., se integró el Tribunal con la Sra. Ministra Dra. Mónica Bortoli (segunda
+
+sorteada), acordándose el dictado de la presente decisión en mayoría, designándose redactora
+
+a la Dra. Claudia Kelland (art.10 de la ley N°16.011).
+
+CONSIDERANDO:
+
+I) El Tribunal integrado y, por el número de voluntades requerido por la ley (art. 61 inc. 1
+
+de la LOT), en la ocasión por mayoría legal,habrá de confirmar la sentencia impugnada
+
+en cuanto a la condena al M.S.P. y revocará la condena impuesta al F.N.R. acogiendo la
+
+excepción de falta de legitimación pasiva opuesta por los fundamentos que dará; sin
+
+especial condena procesal en la instancia.
+
+II) En los Resultandos de la recurrida, la Sra. Jueza a quo efectuó un correcto relato de
+
+actuaciones procesales y sustanciales a los que la Sala se remite por ajustarse a las
+
+emergencias de autos, sin perjuicio de referir a los hechos principales fundantes de la
+
+pretensión.
+
+Tratan las presentes actuaciones de un proceso de amparo iniciado por la Sra. AA contra
+
+el M.S.P. y el F.N.R. para que, se los condene al suministro de los medicamentos de alto precio
+
+MACITENTAN y RIOCIGUAT.
+
+La actora tiene 38 años de edad y padece de Hipertensión Arterial Pulmonar severa, tal como
+
+lo acredita con informe médico realizado por el Dr. Martín Rebella, quien la asiste en el Hospital
+
+de Clínicas.
+
+En la demanda relata los tratamientos que se ha realizado desde el debut de la enfermedad en
+
+el año 2014 hasta el presente, así como fundamenta la pertinencia de la indicación de su
+
+médico.
+
+Actualmente presenta una clase funcional III, ante su situación el equipo médico tratante le
+
+indicó tratamiento con los dos fármacos objeto de autos, como tratamiento puente a un
+
+trasplante pulmonar.
+
+Señala que ambos fármacos están registrados en nuestro país pero no están incluido en
+
+el F.T.M. bajo cobertura del F.N.R
+
+Presentó petición administrativa sin éxito, y no puede asumir el costo del tratamiento que
+
+asciende a $ 300.000 por mes aproximadamente, siendo sus ingresos mensuales $ 10.537
+
+(jubilada por B.P.S.).
+
+En definitiva, afirma que no tuvo otra alternativa que promover la presente acción ( art.1 y 2 de
+
+la ley 16.011).
+
+III) Como se consignó en el Resultando I), la recurrida amparó la demanda condenando
+
+al M.S.P. y al F.N.R.
+
+El F.N.R. interpuso recurso de apelación según agravios que pueden resumirse en: 1- No
+
+tiene legitimación pasiva en la presente causa, pues surge acreditado en autos que los
+
+medicamentos no está incluido en el F.T.M. 2- Que está regido por el principio de especialidad
+
+y legalidad, no puede suministrar ni ser condenado a suministrar un medicamento o tratamiento
+
+que el M.S.P. no haya puesto de su cargo. 3- Refiere al procedimiento que debe seguirse para
+
+la inclusión de un fármaco en el F.T.M., así como cita la normativa que lo rige y, controvierte
+
+que una condena en su contra pueda fundarse en el art.44 de la Constitución porque no integra
+
+el Estado, es una persona pública no estatal.4- Critica la condena impuesta en cuanto la misma
+
+también se funda en el art.409 de la ley 19.889.
+
+Respecto de la condena al F.N.R. se suscitó discordia del integrante natural de la Sala Dr.
+
+Tovagliare, reuniéndose la voluntad legal con la integración de los Dres. Franca, Bortoli
+
+(segunda sorteada) y la redactora.
+
+El Tribunal en mayoría entiende que los agravios del F.N.R son de recibo, remitiéndose a
+
+los fundamentos desarrollados en sentencia No. 237/2021 con anterior integración de la
+
+Sala (entre muchas otras), fundamentos que los Sres. Ministros integrados comparten
+
+en la ocasión, donde se expresara que el F.N.R. carece de legitimación pasiva para el
+
+suministro de fármacos no incluidos en el F.T.M. o para la realización de tratamientos no
+
+incluidos en el P.I.A.S.
+
+En efecto, en el referido pronunciamiento -cuyas consideraciones resultan trasladables al caso
+
+en examen-, se sostuvo que: “... Los cometidos del F.N.R. ... se encuentran acotados por su
+
+objeto y no puede realizar lo que la ley no tiene previsto. Su particular cometido es solventar
+
+aquellos medicamentos y procedimientos incluidos en el F.T.M. y en el P.I.A.S. que se
+
+encuentran excluidos de las prestaciones básicas mínimas exigibles a las instituciones de
+
+asistencia médica pero que integren el listado que expresamente sea aprobado por la Comisión
+
+Técnica existente al efecto, en la órbita del M.S.P. La Comisión Administradora Honoraria del
+
+F.N.R. no es la única integrante de la Comisión Técnica Asesora del M.S.P. Esta Comisión
+
+Técnica del M.S.P. se encuentra integrada también por un representante de la Facultad de
+
+Medicina y un representante del propio Ministerio de Salud Pública. La participación del
+
+miembro designado por la Comisión Administradora Honoraria del F.N.R. es la de un tercio de
+
+la capacidad de dictamen -no de decisión- referente a la introducción de medicamentos y
+
+procedimientos de alto costo en el formulario terapéutico.
+
+Existe un diseño legislativo preciso acerca de la forma cómo el Estado va a garantizar el
+
+cumplimiento de los cometidos conferidos en la Carta en lo referente a la reglamentación
+
+general de las distintas modalidades de prestación de los servicios de salud. El Fondo Nacional
+
+de Recursos es uno de los sujetos intervinientes en ese andamiaje, con una participación
+
+importante pero no única ni decisiva, y, a los efectos de la prestación concreta reclamada,
+
+ninguna. El Fondo Nacional de Recursos no integra el Estado, ni de hecho ni de derecho, ni en
+
+sentido amplio o restringido, ni puede ser asimilado a él. Tiene una serie de competencias
+
+específicas propias, otorgadas por la ley de su creación, de la que no se puede apartar. Asumir
+
+el financiamiento de un medicamento o procedimiento no puesto bajo su responsabilidad por el
+
+M.S.P -que es quien determina cuáles serán de cargo de esta persona pública no estatal-,
+
+sería apartarse de sus competencias propias e incurrir en ilegalidad. ...
+
+... Respecto del art. 409 de la ley N° 19.889 referido por la actora como fundamento de su
+
+pretensión, la Sala en mayoría considera que el legislador estableció que el F.N.R deberá
+
+financiar prestaciones no incluidas en el F.T.M. o P.I.A.S. a través de donaciones de terceros a
+
+cambio de beneficios tributarios (fiscales).
+
+Aún no se ha reglamentado la ley para que se hagan efectivas esas donaciones, los recursos
+
+no han llegado.
+
+No obstante, con la norma citada no se amplía la legitimación pasiva causal para poder
+
+condenar judicialmente al F.N.R. por vía de amparo. Ello, porque en forma independiente al
+
+ingreso de las donaciones referidas con destino a financiar medicamentos y tratamientos de
+
+alto precio, la política sanitaria sigue siendo competencia del M.S.P. que es el obligado
+
+principal en forma independiente del origen de los recursos y quien los administre (Cfme. Sent.
+
+de la Sala 65/2020 entre otras).
+
+La Sala en mayoría considera que la posición que sostiene el F.N.R. se ratificó con lo
+
+establecido por el legislador en el art. 684 de la ley N° 19.924, su competencia y cometidos no
+
+se modificaron. El art. 684 establece todos los requisitos que deben cumplir las donaciones
+
+previstas en la L.U.C y en su inciso final dice "Declárase que las disposiciones del presente
+
+artículo no modifican los cometidos naturales del Fondo Nacional de Recursos, los que se
+
+mantienen de acuerdo a la normativa vigente".
+
+En definitiva, a juicio del Tribunal integrado con las voluntades coincidentes al inicio referidas,
+
+las consideraciones expuestas en sentencia citada, conducen a recibir los agravios del F.N.R. y
+
+recovar la condena a su respecto.
+
+IV) Frente a la condena impuesta en su contra, el M.S.P. introdujo los siguientes
+
+agravios: 1) Señala que surge acreditado que los medicamentos no están incluidos en el
+
+F.T.M. y aún así fue condenado. 2) Refiere al art.7 y 10 de la ley 18.335, que cumple con
+
+la obligación legal garantizando a toda la población el acceso a medicamentos incluidos
+
+en el F.T.M., no teniendo el M.S.P. la competencia ni obligación de suministrar
+
+directamente medicamentos a la población.3) Entiende que no hay en su conducta
+
+actuar que puede ser calificado de ilegítimo y menos de "manifiesta ilegitimidad", que no
+
+ha sido omiso, sino que por el contrario ejerce sus competencias reguladoras, y
+
+considerando los aportes de todos los aspectos necesarios y debidos incluye
+
+medicamentos en el F.T.M. bajo cobertura del F.N.R, definiendo la inclusión de
+
+prestaciones en base a criterios científicos y de costo-eficacia.
+
+Los agravios no son de recibo.
+
+En primer lugar, la Sala con la voluntad coincidente de sus integrantes naturales y voluntad del
+
+Sr. Ministro integrado Dr. Franca señala que, el apelante no introdujo agravios respecto del
+
+diagnóstico de la enfermedad del amparista, el avance de su enfermedad y que el tratamiento
+
+indicado es el correcto, así como tampoco controvirtió que es carente de recursos suficientes
+
+para asumir el costo del tratamiento que le fue indicado por su médico tratante.
+
+No obstante lo dicho, las alegaciones de la Sra. AA fueron acreditadas con la prueba
+
+documental agregada al proceso, informe médico, aclaraciones realizadas por dicho
+
+profesional Dr. Rebella y por la Dra. Chao en audiencia que reafirman la pertinencia de la
+
+indicación médica.
+
+Sin perjuicio de lo evidenciado, el Tribunal analizará los agravios atendiendo a los fundamentos
+
+generales de derecho ensayados por el apelante que hacen a su rol y cometidos.
+
+El Tribunal con anterior integración que la actual ratifica y comparte el Sr. Ministro integrado
+
+en la ocasión, ha tenido oportunidad de pronunciarse sobre la procedencia de la condena al
+
+M.S.P. a suministrar fármacos que no se encuentren registrados en el país, o que no se
+
+encuentran incluidos en el F.T.M. Por economía procesal se transcribe en forma parcial la
+
+Sentencia N°43/2019 de fecha 28 de marzo de 2019, los fundamentos dados en dicha
+
+oportunidad aplican al caso para la decisión confirmatoria.
+
+“...No por obvio ha de omitirse referir que: “El derecho a la salud, expresamente reconocido en
+
+el art. 44 de la Constitución, constituye un derecho humano esencial, inherente a la persona, y
+
+de cuyo pleno goce dependen todos los demás. En este sentido, el derecho a la salud podría
+
+considerarse, conjuntamente con la vida, uno de los derechos absolutos, ya que su
+
+instrumentalidad respecto del segundo nombrado es indiscutible.” (cf. SCJ, Sentencia
+
+396/2016)”.-
+
+“Promovida la presente acción de Amparo, el MSP invoca leyes (Ley orgánica N° 9.202, Ley
+
+15.181, Ley 17.930, Ley 18.211 y Ley 18.355 y sus Decretos Reglamentarios), así como el
+
+Decreto324/999 en su art.5 respecto al registro de medicamentos que deberán realizar las
+
+empresas, normativa que en su criterio impide dar solución al pedido del amparista.-
+
+“A criterio de la Sala, por encima de tal normativa están los art.7 y 44 de la Constitución, que
+
+permiten en el caso puntual acceder a lo solicitado.- Los Derechos Fundamentales a la vida y a
+
+la salud del solicitante, de acuerdo a las emergencias de obrados, deben ser protegidos y es
+
+inminente que de tal modo se proceda (arts. 7o, 44, 72, 82 y 332 de la Constitución; arts. 3. 22 y
+
+25 de la Declaración Universal de Derechos Humanos; arts. 9, 11 y 12 del Pacto Internacional
+
+de Derechos Económicos, Sociales y Culturales más arts. 3 y 6 del Pacto Internacional de
+
+Derechos Civiles y Políticos -ratificados por la Ley No. 13.751-; arts. I y XI de la Declaración
+
+Americana de los Derechos y Deberes del Hombre; arts. 4 y 5 de la Convención Americana
+
+sobre Derechos Humanos -ratificada por el art. 15 de la Ley No. 15.737-; arts. 9 y 10 del
+
+Protocolo Adicional a la Convención Americana sobre Derechos Humanos en Materia de
+
+Derechos Económicos, Sociales y Culturales -ratificado por la Ley No. 16.519-; arts. 1o, 2o y 4o
+
+de la Ley No. 18.211; arts. 2o, 6o, 7o, 10 y 11 de la Ley No. 18.335).- “Máxime cuando, el MSP
+
+no controvirtió al contestar la demanda la eficacia del medicamento, ni el hecho de que fuera el
+
+único adecuado para la enfermedad que padece, con la progresión en que se encuentra” (...).-
+
+“La ausencia de una explicación razonable para dar respuesta negativa a lo solicitud del actor,
+
+en contraste con las demás pruebas de autos que aconsejan el medicamento para la patología
+
+excepcional y poco frecuente en nuestro país que padece el actor, es razón suficiente para
+
+evidenciar una conducta antijurídica patente, en tanto es deber primordial del Estado la
+
+racionalidad de sus decisiones, que han de estar debidamente motivadas.- Ello constituye
+
+omisión relevante para el derecho, verificándose así, el presupuesto objetivo de manifiesta
+
+ilegitimidad”.-
+
+En suma, en el presente proceso el Ministerio de Salud Pública, como representante del
+
+Estado (Ley N° 16.320 art.384), será condenado a cumplir con el mandato constitucional
+
+establecido en el art.44 inc.2, en tanto se encuentra obligado a “proporcionar gratuitamente los
+
+medios de prevención y asistencia” a “los carentes de recursos suficientes” como el actor..".
+
+La sentencia refiere a otro fármaco y situación, pero los fundamentos que ameritan la
+
+condena al apelante son enteramente trasladables al caso en examen, pues la defensa y
+
+agravios del M.S.P es formal.
+
+En el caso a resolver no se pide que se incluyan los medicamentos en el F.T.M. para la
+
+enfermedad que padece AA, lo que obviamente no es competencia del Poder Judicial
+
+disponer; se pide que se suministre los medicamentos a la actora y a través de la presente
+
+decisión se resuelve un caso concreto.
+
+En autos ha quedado evidenciada la ausencia total de argumentos de índole científico que
+
+legitime la decisión denegatoria del demandado M.S.P., deviniendo la misma en arbitraria,
+
+actuando el Estado con ilegitimidad que la Sala califica de manifiesta, en tanto además tipifica
+
+incumplimiento de su deber prestacional de medios de asistencia en salud a la población
+
+carente de recursos (art. 44, inc. 2o de la Constitución); y lesionando los derechos
+
+constitucionales de la actora en cuanto a su deber de cuidar su salud, derecho a la vida y a
+
+una sobrevida digna. No amparar su reclamo es generar una desigualdad basada en la
+
+imposibilidad económica de las personas para costearse por sí mismas tratamientos de alto
+
+precio; situación que justamente está llamado a resolver el Estado, en cumplimiento de su
+
+deber prestacional establecido por el art. 44, inc. 2o de la Constitución.
+
+Dicha norma constitucional establece efectivamente un deber del Estado de proporcionar a
+
+las personas carentes de recursos suficientes los medios de asistencia en salud; de tal
+
+manera, el Tribunal mantiene su consolidada postura respecto a la existencia de dicho deber
+
+prestacional, rechazando el planteo del apelante respecto a que su actuación se limita a la
+
+dirección de las políticas públicas de salud.
+
+Por último, pero no menos importante, el Tribunal señala que el M.S.P. funda su derecho en
+
+normas que fueron declaradas inconstitucionales por la S.C.J. en la presente causa (art.7
+
+inciso 2° de la ley 18.335 y el inciso final del art.45 de la ley 18.211).
+
+Por lo expuesto y fundamentos dados, se confirmará la condena impuesta al M.S.P.
+
+V)La conducta de las partes no amerita sanción procesal en la instancia (art.688 del
+
+C.C, art.261 del C.G.P).
+
+Por los fundamentos dados, normas citadas, art. 197, 198 del C.G.P., el Tribunal integrado y en
+
+mayoría
+
+FALLA:
+
+Confírmase en forma parcial la sentencia impugnada, revócase la condena impuesta al
+
+F.N.R. acogiéndose la excepción de falta de legitimación pasiva, sin especial condena en
+
+la instancia. H.P.F 3 B.P.C.
+
+Notifíquese a las partes, cumplido devuélvase al tribunal a quo.
+
+Dr. Fernando Tovagliare
+
+Dr. Alvaro Franca
+
+Ministro
+
+Ministro
+
+Dra. Mónica Bortoli
+
+Dra. Claudia Kelland
+
+Ministra
+
+Ministra
+
+DISCORDIA PARCIAL DEL SR. MINISTRO DR. FERNANDO TOVAGLIARE
+
+Discorde exclusivamente en lo relativo a la legitimación pasiva del Fondo Nacional de
+
+Recursos, por los siguientes fundamentos:
+
+1 - El suscrito coincide con los fundamentos desarrollados por la Magistrada actuante en
+
+cuanto a que el Fondo Nacional de Recursos, (al igual que el M.S.P.) en cumplimiento de los
+
+fines asignados por la normativa constitucional vigente y disposiciones normativas
+
+complementarias, tienen el deber de proteger el goce del derecho a la vida y a la salud
+
+de los habitantes, especialmente cuando los mismos se encuentran en grave riesgo de
+
+afectación –como en el caso en examen- y no existen razones debidamente fundadas que
+
+impidan su protección.
+
+2 - En efecto, no comparto la defensa ensayada por el codemandado F.N.R., cuando aboga
+
+por su falta de legitimación pasiva aduciendo que el fármaco en cuestión no se encuentra
+
+dentro de la normativa de cobertura del F.N.R., y que por ende nada puede hacer al respecto,
+
+por ser una persona jurídica que no integra el Estado, y que solamente puede hacer aquello
+
+que le está expresamente permitido.
+
+3 - Y ello por cuanto, en primer lugar, si bien el Fondo Nacional de Recursos no integra la
+
+estructura estatal, no obstante, presenta en muchos aspectos de su organización,
+
+características similares a las administraciones públicas. Así, señala claramente
+
+Sayagués, que las personas de Derecho Público no estatal: (a) son creadas por Ley, con
+
+previsión de reglas generales de su organización, funcionamiento y régimen presupuestal; (b)
+
+las autoridades estatales intervienen en cierta medida en su dirección y administración y en el
+
+contralor de su actividad; y (c) tienen a su cargo la ejecución de cometidos públicos o de
+
+interés públicos (‘Tratado de Derecho Administrativo’, Tomo II, F.C.U., 7a edición, págs. 217-
+
+222).
+
+4 - En tal sentido, ha sostenido el TAF 1° que: “... no se puede negar que el FNR está
+
+cumpliendo parte de los fines estatales primarios como es el que se relaciona con la Salud, el
+
+cual es un derecho fundamental (a quien la Persona Pública mayor se los delegó) y ... es a
+
+quien le corresponde financiar el medicamento...”. (Sent. del TAF 1°, del 13/5/2019, CED-
+
+0010-000505/2019. Ver asimismo jurisprudencia del TAC 2°, sents. Nos. 12/2018; 130/2019;
+
+623/2020).
+
+5 - En segundo término, porque es en definitiva un órgano del propio codemandado
+
+F.N.R.(la Comisión Honoraria Administradora) quien determina las prestaciones de medicina
+
+altamente especializada que estarán cubiertas por el F.N.R., por ende, no parece lógico
+
+entender que la no inclusión del fármaco en la lista de medicamentos cubiertos, pueda
+
+considerarse como una cuestión ‘ajena’ o ‘no imputable’ al codemandado F.N.R., sino todo lo
+
+contrario.
+
+6 - En tercer lugar, entiendo que el art. 409 de la Ley No 19.889 en la medida que regula una
+
+forma de obtener recursos para financiar prestaciones y medicamentos de ‘alto precio’ que no
+
+integran el sector del PIAS y/o del F.T.M. de cargo del F.N.R., está admitiendo expresamente
+
+la posibilidad legal de que el F.N.R. financie medicamentos no incluidos en el F.T.M.,
+
+solución ésta que abona claramente a favor de la legitimación pasiva del F.N.R. en situaciones
+
+como la de autos.
+
+Y a criterio del suscrito, nada cambia que se haya dicho en el art. 684 de la ley N° 19.924,
+
+que la competencia y cometidos del F.N.R. no se modificaron, pues se trata de una mera
+
+ficción legal, que no altera la realidad, resultando claro que por vía legal se habilitó al F.N.R. a
+
+financiar medicamentos no incluidos en el F.T.M.
+
+Esc.Susana De Feo
+
+Secretaria Letrada
