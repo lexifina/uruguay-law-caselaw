@@ -1,0 +1,276 @@
+# 1/2023 DEFINITIVA - Tribunal Apelaciones Civil 6ºTº - PROCESO DE AMPARO
+
+- Sede: Tribunal Apelaciones Civil 6ºTº
+- Fecha: 2023-01-02
+- Ficha: 357-266/2022
+- Procedimiento: PROCESO DE AMPARO
+- Materias: DERECHO PROCESAL
+- Firmantes: Nombre Cargo Dr. Adolfo FERNANDEZ DE LA VEGA MENDEZ Ministro Trib.Apela. Dra. Monica Lourdes IVANOVICH OUJO Ministro Trib.Apela. Dra. Sylvia Judith DE CAMILLI HERMIDA Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Adolfo FERNANDEZ DE LA VEGA MENDEZ Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE AMPARO->MEDICAMENTOS->FARMACO Osimertinib Descriptores
+- Resumen: CONDENA AL M.S.P.-
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA 1/2023
+
+TRIBUNAL DE APELACIONES DE FERIA
+
+MINISTRO REDACTOR: DR. ADOLFO FERNÁNDEZ DE LA VEGA MÉNDEZ.
+
+MINISTROS FIRMANTES: DRA. MÓNICA IVANOVICH OUJO, DRA. SYLVIA DE CAMILLI HERMIDA y DR. ADOLFO FERNÁNDEZ DE LA VEGA MÉNDEZ.
+
+Montevideo, 2 de enero de 2023.
+
+VISTOS EN EL ACUERDO:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “AA C/ MSP y otro – AMPARO” Fa. IUE: 357-266/2022, venidos en apelación del Juzgado Letrado de Primera Instancia de Salto de 6o Turno, a cargo del Dr. Luis Imperial Fernández.
+
+RESULTANDO:
+
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la
+
+sentencia apelada procediendo al dictado de la presente.
+
+2) Por sentencia definitiva de primera instancia No 82/2022 dictada en audiencia con
+
+fecha 15 de diciembre de 2022 (fs. 372 a 394), se ampara la excepción de falta de legitimación pasiva del Fondo Nacional de Recursos y se desestima en todos sus términos la demanda promovida contra éste; y se ampara la demanda promovida contra el Ministerio de Salud Pública y en su mérito, se le condena a proporcionar a la actora AA, la cobertura financiera de los costos para el suministro del fármaco Osimertinib de acuerdo a las indicaciones médicas formuladas por el equipo médico tratante por el tiempo que estos determinen, debiendo comenzar el suministro dentro de un plazo de 24 horas. Todo sin especial condenación procesal.
+
+3) Contra dicha decisión se alzó el Ministerio de Salud Pública interponiendo recurso de
+
+apelación, expresando en lo esencial los siguientes agravios:
+
+a) Actuó con entera legitimidad, no habiendo existido acción u omisión por su parte, ya
+
+que ha cumplido con todas las disposiciones Constitucionales, legales y reglamentarias de su cargo.
+
+b) El art. 44 de la Constitución no está consagrando un derecho subjetivo irrestricto al
+
+reclamo de medicamentos, cuando el paciente no tenga recursos, lo que se consagra es el
+
+principio de gratuidad en relación a las prestaciones insertas en las políticas de medicamentos o nuevas tecnologías a través de los mecanismos que el Estado haya dispuesto mediante leyes y decretos. El artículo 7 inciso 2 de la Ley No 18.335 limita el derecho de acceso a los medicamentos autorizados por el MSP e incluidos por éste en el FTM. Para ello, se requieren análisis previos para poder hacer sustentable el sistema y mantener el equilibro de igual acceso a las prestaciones mínimas de salud.
+
+c) No violó ningún derecho reconocido constitucionalmente, ni tampoco su deber de
+
+garantía de salud.
+
+4) La parte actora evacuó de fs. 410 a 417 vto., el traslado de la apelación conferido por
+
+providencia No 4115/2022 (fs. 403), abogando por la confirmatoria de la recurrida.
+
+5) Franqueada la alzada por Decreto No 4193/2022 del 28 de diciembre del 2022 (fs.
+
+418) por el Sr. Juez de Feria (fs. 421), se asigna al TAC de 6o Turno (fs. 425), que lo remite a este Tribunal de Feria Sala y recibidos los autos en el Tribunal el 29 de diciembre de 2022 (fs. 199), se procedió al estudio de precepto y reunido el número de votos suficientes, se procede al dictado de sentencia .
+
+CONSIDERANDO:
+
+I) La Sala por la unanimidad de sus voluntades naturales irá a confirmar la sentencia
+
+apelada, por los fundamentos que seguidamente se expondrán.
+
+II) Que en el caso, el Ministerio de Salud circunscribe sus agravios a sostener que no
+
+incurrió por su parte en ilegitimidad manifiesta, ya que no es dispensador de medicamentos
+
+directamente a la población y el medicamento solicitado no se encuentra incluido en el FTM, pero no controvirtió que la actora fuera portadora de la patología denunciada, la eficacia del medicamento para tratarla, ni su alto costo, ni la imposibilidad económica de la accionante para solventarlos.
+
+Al respecto, la Sala entiende, adhiriendo a calificada jurisprudencia, que los agravios no
+
+resultan de recibo. En primer lugar, debe tenerse en cuenta que no hay duda hoy en día en
+
+nuestro medio, de la consagración del rango constitucional del derecho a la salud como un
+
+derecho humano fundamental, derivado de los derechos a la vida y a la dignidad humana,
+
+siguiendo una tendencia que se reitera en el derecho comparado, reconocido como tal por
+
+diversas normas internacionales y constitucionales: art. 7, 44 y 72 de la Constitución de la
+
+República, art. 25 de la Declaración Universal de Derechos Humanos, art. 12 del el Pacto
+
+Internacional de Derechos Económicos, Sociales y Culturales, art. 10 del Protocolo de San
+
+Salvador que amplía la Convención Americana sobre Derechos Humanos. Es más, se entiende que este tipo de derechos, preexisten al propio sistema jurídico, limitándose el derecho positivo a su reconocimiento.
+
+En sentencia N° 164 del 6.7.2009 la Sala Civil de 1er. Turno señala que: “La preservación del derecho y protección a la vida y a la salud son de rango constitucional ya que están en los arts. 44 y 72 de la Constitución de la República, así como en el Pacto Internacional de Derechos Económicos, Sociales y Culturales ratificados por la Ley 13.751 de 11/7/1969, artículo 12 y en el Protocolo de San Salvador que amplía la Convención Americana sobre Derechos Humanos, ratificado por Ley N° 16.519 de 22/7/1994, art. 10, estando también previsto por la Ley N° 18.335 de 15/8/08 art. 10. De modo que se configura el requisito básico requerido para la admisión del amparo (Ley N° 16.011).”
+
+Sabido es que nuestra Carta vigente, al igual que sus antecesoras, no refiere expresamente a un “derecho a la salud”, lo que no obsta a su reconocimiento constitucional, entendiéndose que está comprendido entre los que son inherentes a la personalidad humana a que refiere el art 72. Explica el Dr. Horacio Cassinelli que esto es congruente con la premisa jusfilosófica en que se ubica el constituyente uruguayo, respecto que los derechos inherentes a la personalidad humana preexisten a su consagración constitucional y son por ende independientes de su mención en la Constitución, pudiendo de acuerdo lo previsto por el art. 332 invocarse directamente ante cualquier autoridad, a pesar de la omisión de la regulación legal respectiva.
+
+Sin perjuicio de lo antedicho, señala el autor citado que existen en la Carta, un cúmulo de
+
+disposiciones directamente referidas a la atención y a los servicios de salud, las que se
+
+aparecen como manifestaciones específicas de normas y principios generales de protección
+
+jurídica de la personalidad humana o de convivencia en una sociedad democrática (cfr.
+
+“Estudio Nacional sobre la Constitución y el derecho a la salud”).
+
+Por otra parte, se ha entendido que el derecho a la protección del goce de la salud,
+
+resulta del art. 7 de la Carta, dado que aunque no refiere expresamente a este derecho, debe
+
+interpretarse en el sentido que consagra un principio aplicable a todos los derechos
+
+preexistentes, entre los que se encuentra el derecho a la salud (cfr. Risso Ferrand en “Algunas garantías básicas de los derechos humanos”, pág. 57; Robaina Raggio en “El derecho fundamental a la salud”, en “Régimen jurídico de la asistencia a la salud”, pág. 24).
+
+El art. 44 de la Constitución, establece la obligación de del Estado de legislar en todas
+
+las cuestiones referentes a la salud e higiene pública, así como de proporcionar gratuitamente los medios de prevención y asistencia no solo a los indigentes, sino también a quienes carezcan de recursos suficientes. Si bien también refiere al deber de los habitantes del país de cuidar su salud y asistirse en caso de enfermedad en parte del mismo, se coincide plenamente con lo afirmado por la Dra. Dora Szafir en cuanto a que: “Pretender que la consagración del deber de cuidar la salud elimina el derecho a la salud es un razonamiento tan incoherente que no resiste el menor análisis. El art. 44 de la Constitución comienza diciendo que el Estado “deberá legislar en las cuestiones relacionadas con la salud procurando el perfeccionamiento físico, moral y social de todos los habitantes del país”. En cumplimiento de esta disposición se ha dictado la Ley Orgánica de Salud Pública y sus modificaciones, así como las reglamentaciones y resoluciones, y todas ellas tienen como finalidad proteger la salud de los habitantes. Parece indudable que lo se protege es un derecho, porque dicha titularidad tiene como contrapartida su protección.” (Cfr. sent. N° 80 del 22.11.2007 del J.L.C. 12° en “Revista de Derecho y Tribunales”, N°10, pág. 154). Por otra parte, se ha entendido que de este art. 44
+
+resulta un concepto de salud más exigente incluso que de la noción resultante del Preámbulo de la Constitución de la Organización Mundial de la Salud, ya que no solo apunta a un estado de completo bienestar sino al perfeccionamiento del hombre, tanto en su dimensión física (ser corporal) y social (en su ser con otros) como también en cuanto sujeto moral (cfr. Carlos Delpiazzo en “Dignidad humana y derecho”, pág. 89 y Andrés Robaina en “El derecho fundamental a la salud” en “Régimen jurídico de asistencia a la salud a propósito del Sistema Nacional Integrado de Salud”, pág. 23).
+
+Pasando al ámbito de las normas internacionales sobre el derecho a la salud, en el
+
+párrafo 1 del art. 25 de la Declaración Universal de Derechos Humanos, se dispone
+
+expresamente que: “toda persona tiene derecho a un nivel de vida adecuado que le asegure,
+
+así como a su familia, la salud y en especial la alimentación, el vestido, la vivienda y los
+
+servicios sociales necesarios”.
+
+El art. 12 del Pacto Internacional de Derechos Económicos, Sociales y Culturales,
+
+ratificado por la Ley N° 13.751 del 11.7.1969, establece que: “1.Los Estados Partes reconocen en el presente pacto el derecho de toda persona al disfrute del mas alto nivel posible de salud física y mental”. Por su parte, el art. 12 del Protocolo Adicional a la Convención Americana sobre Derechos Humanos en materia de Derechos Económicos, Sociales y Culturales, ratificado por Ley N° 16.519 del 22.7.1994 refiera a que: “1. Toda persona tiene derecho a la salud, entendida como el disfrute del más alto nivel de bienestar físico, mental y social”. A continuación ambas normas citadas, enumeran expresamente una serie de medidas a adoptar tendientes a garantizar el derecho de salud que reconocen.
+
+A nivel de legislación nacional, el art. 264 de la Ley 17.930, pone como objetivo del
+
+Sistema Nacional Integrado de Salud a implementarse, el establecer la atención integral de
+
+todos los habitantes residentes en el país, garantizando su cobertura equitativa y universal. A su vez, el literal a del art. 4 de la Ley N° 18.211 expresa que el Sistema Nacional Integrado de Salud tiene como objetivo, entre otros, “alcanzar el más alto nivel posible de salud de la población mediante el desarrollo integrado de actividades dirigidas a las personas y al medio ambiente que promuevan hábitos saludables de vida, y la participación en todas aquellas que contribuyan al mejoramiento de la calidad de vida de la población”. El lit. b) agrega, como objetivo, “implementar un modelo de atención integral basado en una estrategia sanitaria común, políticas de salud articuladas, programas integrales y acciones de promoción, protección, diagnóstico precoz, tratamiento oportuno, recuperación y rehabilitación de la salud de sus usuarios, incluyendo los cuidados paliativos.”
+
+Se comparten las conclusiones del Dr. Daniel Ochs, cuando comentando las disposiciones legales regulatorias en la materia, establece que: “A nivel legal ordinario, tanto el decreto ley del mutualismo N° 15181, como la nueva ley n° 18335, promulgada el pasado 15/8/2008 (que, en lo sustancial no innova el orden jurídico sino que reglamenta el derecho
+
+constitucional a la salud y al bienestar físico y psicológico de las personas, en su eminente
+
+dignidad, reconocida ex ante por el derecho internacional humanitario y el derecho
+
+constitucional), reconocen el derecho a recibir una atención completa e integral.- Ambos actos legislativos emplean vocablos como completo e integral para caracterizar a la cobertura sanitaria (el sentido natural y obvio de dichos términos excluye toda duda razonable en orden a que, siendo lo completo lo que está lleno o colmado sin dejar vacíos, no tienen cabida las restricciones unilateralmente impuestas por las entidades asistenciales).” (cfr. “Estudios Jurídicos”, N° 6, pág. 292).
+
+En consecuencia, queda evidenciado que median en el caso derechos constitucionalmente
+
+reconocidos, a la salud, vida o por lo menos sobrevida digna, tal como requiere el art. 1 de Ley N° 16.011, cuya protección puede hacerse valer como la de cualquier otro derecho inherente a la personalidad humana, para poder deducir la acción de amparo, que eventualmente pudieron haber sido afectados con la negativa al acceso al medicamento, aún cuando pueda tratarse solamente de “cuidados paliativos”,que permitan solamente prolongar dignamente la vida.
+
+Como establece el Dr. Tabaré Sosa, en estos casos, “es indiscutible partir del reconocimiento de la existencia del derecho fundamental a la protección de la salud de las personas; que este debe ser puesto en práctica por el Estado a través de todos los medios disponibles y en beneficio de todas las personas; que se debe garantir el igual acceso de cada persona a los cuidados necesarios de acuerdo con su estado de salud y, particularmente, el derecho de acceso a los medicamentos necesarios forma parte esencial del derecho a la salud” (cfr. sent. N° 101/2007 del T.A.C. 5° en “La Justicia Uruguaya”, c. 15.510).
+
+Por otra parte, se ha destacado que el Art. 44 de la Constitución, resulta muy claro que
+
+el Estado deberá proporcionar gratuitamente los medios de prevención y asistencia de la salud, no solo a los indigentes, sino también a quienes sin estar en dicha situación, carezcan de recursos suficientes para pagarlos.
+
+La Sala Civil de 4° Turno, en sentencia N° 68/2010 redactada por la Dra. Ana M. Maggi,
+
+colacionando a Bidart Campos, destaca que la salud es un bien jurídico íntimamente ligado a la vida, a la integridad corporal, síquica y moral, a la calidad de vida, al desarrollo de la
+
+personalidad. Ante todo el derecho a la salud implica que el ser humano tiene derecho a la
+
+debida atención profesional para cuidarla, prevenir enfermedades, para encontrar dónde
+
+atenderse, dónde recibir los tratamientos necesarios, para su recuperación, etc. (cfr. “El orden socioeconómico en la Constitución”, pág. 306).
+
+Actualmente se postula que la Constitución no es más un conjunto meras directrices
+
+programáticas dirigidas al legislador, sino que el denominado Estado constitucional contiene auténticas normas jurídicas con eficacia directa en el conjunto del ordenamiento jurídico. Los derechos fundamentales son atributos de la personalidad, están garantidos por la Constitución y pueden ser exigidos por parte de las instituciones, autoridades estatales y particulares. Se menciona la motorización de la Constitución entendida como norma jurídica actuante (Sagües en “El tercer poder”, pág. 105). El principio “favor persona” o “pro omine” restringe el alcance de las normas legislativas limitadoras de los derechos debiendo los límites ser interpretados con criterio restrictivo y siempre en el sentido más favorable a la eficacia y concreción del derecho.
+
+La limitación debe ser justificada y de acuerdo al principio de razonabilidad y proporcionalidad (cfr. sent. N° 159/2008 del T.A.C. 2° en “Estudios Jurídicos”, N° 6, pág. 279).
+
+El Dr. Justino Jiménez de Aréchaga, alertaba que: “No obsta al principio de separación
+
+de los poderes, ni obsta al principio de que las decisiones de un Poder son irrevocables por los otros poderes, la posibilidad de que un Poder del Estado sea habilitado por la Constitución para examinar si los actos de otro Poder son regulares: el principio de separación de poderes no obsta el contralor de la regularidad de las competencias. Pero cuidemos bien de afirmar que ese contralor no puede ser sino un contralor de regularidad, de legalidad, de constitucionalidad, pero jamás un contralor de oportunidad o conveniencia” (cfr. “Teoría del Gobierno”, T. II, pág. 296).
+
+Siguiendo estos criterios el T.A.C. de 4° Turno (Maggi ®, Tobía y Turell) en la citada
+
+sentencia N° 68 del 12.4.2010 destaca que: “En el llamado Estado Constitucional se asiste a un cambio trascendente en cuanto la Constitución es ahora entendida como un conjunto de normas jurídicas con eficacia directa en todo el ordenamiento jurídico (Interpretación y
+
+Argumentación Jurídica, Gascón Abellán, Marina, pág. 10).- No puede ignorarse esa cambio, al que Cea Egaña denomina cambio radical en la cultura jurídica y que consiste “en que si por siglos los derechos esenciales eran lo que la ley determinaba, aunque existiera una Constitución dotada de primacía, ahora la ley, el acto de autoridad y la conducta del particular es tal y vale sólo en la medida que regula e implementa el ejercicio de aquellos derechos, respetándolos en los términos proclamados y asegurados en la Carta Fundamental... la Carta Fundamental contemporánea, gira en torno de valores humanistas, que llevan a superar el formalismo, positivo y exegético, para infundir realidad a la libertad e igualdad con justicia, seguridad y otros principios (“Una visión de la Teoría Neo Constitucional”, Anuario Iberoamericano de Justicia N° 8, 2004, pág. 43).- La Suprema Corte de Justicia, ha expresado:
+
+Y el acogimiento de la demanda puede fundamentarse obviamente, en la aplicación al caso de principios generales del derecho de recepción constitucional (arts. 7 y 72 de la Carta) que conforman derechos humanos inherentes a la dignidad de la persona y valores superiores de rango normativo preeminente en relación con las normas legales y reglamentaciones que regulan la función pública.- Señala Guastini (cit. por A. Castro, Judicatura, N° 44, p- 74) que la función de la Constitución es moldear las relaciones y, por tanto, uno de los elementos esenciales del proceso de constitucionalización del orden jurídico es precisamente la difusión en el seno de la cultura jurídica la idea de que toda norma constitucional, independiente de su estructura o de su contenido normativo, es una norma genuina, vinculante y susceptible de producir efectos jurídicos. Y como sostiene la Dra. Castro de la visión meramente legalista se produce una reorientación ideológica y teórica – que en esencia es un viraje político-jurídico – hacia una visión constitucionalista del derecho que implica la sujeción del legislador, el administrador y el juez a las normas constitucionales. Y, precisamente en el caso, la operatividad directa de los derechos, principios y valores de raigambre constitucional, no habrá de verse como puro arbitrio judicial, sino como el fruto de una argumentación jurídica que respeta la eficacia vinculatoria de los principios constitucionales, descartando su carácter meramente programático, en la búsqueda de la justicia del caso concreto, finalidad esencial de
+
+la función juridiccional” (Sent, N° 130/2007 de la S.C.J. comentada por Castro, Alicia en
+
+Argumentación y Constitucionalismo en la fundamentación de sentencias...”, Anuario, T.
+
+XXXIX, pág. 842).”
+
+Szafir señala que se ha entendido que en el supuesto que un órgano estatal violara derechos
+
+constitucionales el amparo o la vía ordinaria actúan como mecanismos de ajuste para encausar la actividad privativa o discrecional, dentro los moldes que fija la Constitución y la ley (cfr. sent. N°80/2007 del J.L.C. 12 en “Revista de Derecho y Tribunales”, N° 10, pág. 155).
+
+También refiere a la importancia del amparo como medio de protección de los derechos
+
+constitucionalmente reconocidos el Dr. Ricardo Lorenzetti cuando establece que: “La salud, la intimidad, la identidad personal, las condiciones generales de los contratos, son subjetivizadas y asistidas de un modo típico mediante la tutela civil inhibitoria. La tutela inhibitoria persigue la prevención y puede ser instrumentada a través del amparo, la medida cautelar, el hábeas data y otros instrumentos procesales que se subsumen dentro de la categoría de los procesos urgentes.- En los derechos fundamentales hay un tiempo propio y distinto que el contemplado en las tradicionales formas de la acción y de la protección sustantiva; están vinculados a la situación existencial del individuo y es por ello que dan lugar a un proceso urgente.- Por esta razón sostenemos que el proceso urgente es el especialmente idóneo para la protección de estos derechos y en especial de la salud. De ahí que probada la lesión del derecho sea procedente el amparo, siendo la vía más apta conforme al requisito constitucional de la idoneidad.- La finalidad es preventiva. En ello se distingue de la tutela resarcitoria consistente en la indemnización del perjuicio sufrido, ya sea in natura o mediante compensación monetaria ...La tutela inhibitoria, en cambio tiene finalidad preventiva. El elemento activante es la posibilidad de ilícito futuro; es la amenaza de la violación.” (Cfr. “Responsabilidad Civil de los Médicos”, tomo I, págs. 141 y 142).
+
+Sobre el punto, cabe citar lo establecido por el T.A.C. de 2° Turno en sentencia N° 39 de
+
+fecha 10.3.2010, en un caso de un paciente que padecía de cáncer de riñón, que reclamaba la entrega por parte de las codemandadas de marras del medicamento Sunitinib, prescrito por su galeno como único tratamiento paliativo para mejorar su sobrevida: “En cuanto al derecho a la salud se ha dicho que “...Es indiscutible a partir del reconocimiento de la existencia del derecho fundamental a la protección de la salud de las personas; que éste debe ser puesto en práctica por el Estado a través de todos los medios disponibles y en beneficio de todas las personas; que se debe garantir el igual acceso de cada persona a los cuidados necesarios de acuerdo al estado de salud, y particularmente el derecho de acceso a los medicamentos forma parte esencial del derecho a la salud.- Tales derechos conforman la legalidad en sentido amplio del Estado constitucional de derecho como normas sustanciales y al igual que el principio de igualdad y otros derechos fundamentales, de modo diverso limitan y vinculan al poder administrador excluyendo o imponiéndole determinados contenido en su accionar reglamentario (discordia de Sent. 101 de 17/VII/07 del TCA 5°, LJU 15510 y recientes fallos de éste Tribunal).- Por tanto es controlable el actuar de la administración en estos casos, sino fuera así cabría preguntarse para estaríamos los jueces sino pudiéramos controlar actuaciones administrativas que afectan derechos fundamentales de los ciudadanos. “Como señala LARENZ (Der. Civ.; Parte General, p. 254 y ss. Jaen, 1978) a los derechos derechos subjetivos le corresponden necesariamente deberes, limitaciones o vinculaciones jurídicas de otras personas o de todas las demás; el derecho subjetivo es equiparado con la posibilidad de su imposición mediante la acción, concluyendo que si la persona tiene un derecho subjetivo a ese bien, ello significa que ello le corresponde conforme a derecho. La ilegítima insatisfacción de un derecho subjetivo para cuya protección procede acudir al Poder Judicial mediante acciones
+
+declarativas o de condena.”
+
+En definitiva, no puede menos que compartirse la conclusión que al respecto estableció
+
+la Sala Civil de 1er. Turno en entre otras, sentencias Nos. 84 de fecha 30.6.2011 y 123 de
+
+fecha 27.9.2011, en que afirma que: “...cuando el juez condena al Estado a entregar un cierto medicamento a un paciente que lo necesita para sobrevivir y no puede adquirirlo a su costo, no está decidiendo políticas de salud –que son indudablemente competencia de otros poderes instituidos- sino solamente reconociendo un derecho humano de rango constitucional y ordenando al Estado que cumpla, en el caso concreto, con la obligación que una norma constitucional le impone.”
+
+III) Ahora bien, en el presente caso, la Dra. María Cecilia Espalter, médica oncóloga, de
+
+cuenta que el ateneo médico que trató el caso de la actora, concluyó que el medicamento
+
+Osimertinib, era el más adecuado para su tratamiento ya que entre otras estudios clínicos a
+
+nivel internacionales concluyeron que comparados con otros, tiene la ventaja que duplicaría la sobrevida. El fármaco ha sido aprobado por la FDA y la EMA, habiendo sido incluido en nuestro medio, entre los que registrados en nuestro país se solicita en las pautas de fecha 28.6.2021, su inclusión en el FTM para el tratamiento de la patología de la actora por la Cátedra de Oncología de la Facultad de Medicina de la UDELAR, en el entendido que han tenido un probado y sostenido beneficio de sobrevida global en primera línea (fs. 280 y ss.). Al respecto cabe destacar que la libertad de opción terapéutica, es un principio fundamental de la medicina liberal y supone en su vigencia una intervención del Estado a fin de asegurar la efectividad del mismo atento a la organización de nuestro sistema de salud. Como estableciera el Dr. Felipe Hounie en su discordia en la sentencia N° 209/2009 de la Sala Civil de 6° Turno: “en estas circunstancias en que la salud de una persona y la posibilidad de que la enfermedad que padece no se agrave depende exclusivamente de un solo medicamento, estimo que el MSP lo debe proporcionar, aun cuando no esté incluido en el vademécum, por lo menos durante el largo y complicado trámite burocrático de inclusión. Ello por la sencilla razón de que el MSP es el encargado de preservar la salud de los habitantes, bien fundamental que no puede estar supeditado a un trámite burocrático de un año de duración ... no puede admitirse que un paciente que necesita un medicamento esencial para su vida tenga que esperar un año a que lo incluyan o no en el vademécum. Por otra parte, el MSP no alegó ninguna razón válida para no incluir la droga en el FTM, por lo que su negativa a suministrarlo, basada meramente, en que no está incluido en el formulario, deviene manifiestamente ilegítima”.
+
+También coadyuva a esta solución, lo expuesto por sentencia N° 123 del 27.9.2011 de la
+
+Sala Civil de 1er. Turno (en mayoría), en el entendido que el punto en realidad no es dilucidar si el medicamento es generalmente eficaz para tratar cierta patología y si tiene efectos adversos, sino de decidir si debe darse a un paciente en concreto, puesto que los criterios generales que representan lineamientos de política sanitaria no deben ser aplicados rígidamente en todos los casos, por cuanto en medicina siempre es posible que para un paciente, cuya patología específica tenga algunas características especiales, cierto
+
+medicamento no incluido en el F.T.M. venga a ser la terapia adecuada, por lo que, en caso de duda, no debe estarse a criterios generales, sino a la opinión del médico tratante y pericias específica, que en el caso, ya establecimos coinciden que para la paciente “el no recibir el nab placlitaxel sería inferior a no recibirlo” (fs. 53).
+
+No hay duda en la necesidad del uso del medicamento, como mejor tratamiento posible
+
+en el caso. Partiendo que en el caso, no se trataría de determinar de si el medicamento
+
+solicitado es generalmente eficaz para tratar cierta patología, sino que pese a no estar incluido actualmente en el F.T.M., es la mejor terapia adecuada para tratar a la paciente de marras, no caben dudas que no otorgárselo sería violar su derecho constitucional a una sobrevida digna.
+
+Finalmente, cabe señalar que la Suprema Corte de Justicia ha declarado inconstitucional
+
+el artículo 45 inciso final de la Ley No 18.211, en el entendido que el mismo viola claramente lo dispuesto por el artículo 44 de la Constitución de la República, ya que el derecho a la salud es un derecho primario y fundamental que impone plena y exhaustiva tutela, que por su naturaleza no es susceptible de menoscabo. Corolario de ello es que dicho derecho no debe ser limitado por la mera diferencia de criterios técnicos, o económicos como se pretende mediante esta norma, ya que tales extremos desconocen claramente la supremacía del derecho a la salud de la persona que debe primar en la interpretación de las normas aplicables. De admitir tal posibilidad estaríamos no sólo asignándoles a las mencionadas autoridades un poder que claramente carecen sino también legitimando la violación de los derechos constitucionales que la Carta Magna garantiza a todos los habitantes (Artículos 7, 8, 10 y 44 de la Constitución). Ello es así por cuanto el inciso referido, al establecer que sólo tendrán derecho a las prestaciones incluidas en el PIAS, limita indebidamente un derecho fundamental consagrado constitucionalmente, ya que al justiciable le asiste derecho a recibir la medicación y procedimientos médicos que efectivamente necesite y no sólo los que el Estado pretenda darle; ya que del claro tenor del artículo 44 de la Constitución no emerge limitación de la obligación de especie alguna.
+
+Todo lo que conlleva a la confirmación de la recurrida.
+
+IV) No se establecerá especial imposición de costas y costos en el grado artículos 56 y
+
+261 del CGP y 688 del Código Civil).
+
+Por lo expuesto y por lo dispuesto en las normas citadas, en los arts. 1, 2, 3, 5, 6, 7, 10,
+
+22 y 23 de la Ley N° 16.011, en las Leyes Nos. 18.211 y 18.335, en los arts. 7, 44, 72 y 332 de la Constitución de la República, en el art. 12 del Pacto Internacional de Derechos Económicos, Sociales y Culturales ratificado por la Ley N° 13.751, en el Protocolo de San Salvador que amplía la Convención Americana sobre Derechos Humanos ratificado por el art. 10 de la Ley N° 16.519 y en los arts. 56, 0, 195, 197, 198, 253, 257 y concordantes del Código General del Proceso, el Tribunal,
+
+FALLA:
+
+HABILÍTASE LA FERIA JUDICIAL MAYOR A TODOS SUS EFECTOS.
+
+CONFÍRMASE LA SENTENCIA APELADA.
+
+SIN ESPECIAL IMPOSICIÓN DE COSTOS Y COSTAS EN EL GRADO.
+
+HONORARIOS FICTOS: CINCO BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+NOTIFÍQUESE ELECTRÓNICAMENTE Y DEVUÉLVASE.
+
+DR. ADOLFO FERNÁNDEZ DE LA VEGA MÉNDEZ
+
+MINISTRO DE FERIA REDACTOR
+
+DRA. SYLVIA DE CAMILLI HERMIDA
+
+MINISTRA DE FERIA
+
+DRA. MÓNICA IVANOVICH OUJO
+
+MINISTRA DE FERIA
+
+ESC. VERÓNICA LAMELA SANTURIO
+
+SECRETARIA LETRADA DE FERIA
