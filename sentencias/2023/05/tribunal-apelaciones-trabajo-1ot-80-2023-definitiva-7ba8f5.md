@@ -1,0 +1,137 @@
+# 80/2023 DEFINITIVA - Tribunal Apelaciones Trabajo 1ºT - PROCESO LABORAL
+
+- Sede: Tribunal Apelaciones Trabajo 1ºT
+- Fecha: 2023-05-03
+- Ficha: 2-39993/2022
+- Procedimiento: PROCESO LABORAL
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Dra. Ana Karina MARTINEZ LARROSA Ministro Trib.Apela. Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO ABUSIVO no hace lugar DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO DIRECTO DERECHO PROCESAL->PRUEBA->VALORACION DE LA PRUEBA->VALORACION DE LA PRUEBA EN PROCESO LABORAL Descriptores
+- Resumen: El caso de autos, la actora dedujo demanda laboral contra la demandada, demandando el pago de la indemnización por despido abusivo. Sostuvo que se alegaron faltas disciplinarias que no existieron, a la par que no se tomó en cuenta, que no tenía antecedentes en su legajo personal luego de más de 20 años de trabajo. La demandada alego que se trató de un despido por razones de mejor servicio en consideración de razones disciplinarias y de inadecuación de la actora a su rol y al relacionamiento con los usuarios y con los integrantes del equipo de salud. En primera instancia, desestimó la demanda sin especial condenación. El Tribunal entendió acreditado que se verificaron inconvenientes en el desempeño laboral de la demandante, es decir, quejas por parte de los usuarios, señalando, además, problemas de relacionamiento tanto con usuarios como compañeros de trabajo. El Tribunal de Apelaciones de Trabajo de Primer Turno, confirmó la sentencia de primera instancia. En el caso surge acreditado que, el cese de la trabajadora se dispuso por motivos estrictamente laborales relacionados con la disconformidad que tenía la institución médica demandada con el desempeño laboral de la actora.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE PRIMER TURNO.
+
+Ministra Redactora : Dra. María Gabriela Rodríguez Fagián
+
+Ministros Firmantes : Dr. Julio Posada Xavier, Dra. Ana Karina Martínez Larrosa y Dra. María Gabriela Rodríguez Fagián.
+
+VISTOS EN EL ACUERDO:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “APARICIO COLLAZO, LOURDES C/ CASMU INSTITUCIÓN DE ASISTENCIA MEDICA PRIVADA DE PROFESIONAL, PROCESO LABORAL ORDINARIO (LEY 18.572)”, ficha 2-39993/2022 , venidos a conocimiento de esta Sala en virtud del recurso de apelación deducido por la parte actora contra la sentencia definitiva de primera instancia Nro. 66/2022 de fecha 17 de noviembre de 2022, dictada por la Sra. Jueza Letrada de Trabajo de la Capital de 13º Turno, Dra. Ana Aberastegui.
+
+RESULTANDO :
+
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada procediendo al dictado de la presente.
+
+2) Por sentencia definitiva de primera instancia Nro. 66/2022 (fs. 158 a 165) se falló: “Desestimando la demanda sin especial condenación. Consentida o ejecutoriada expídase testimonio si se solicita, efectúense desgloses si correspondiere y oportunamente archívese. Honorarios fictos: Cinco Bases de Prestaciones y Contribuciones. Notifíquese personalmente”.
+
+3) Con fecha 29 de noviembre de 2022, la parte actora a través de su letrada patrocinante interpuso recurso apelación (fs. 168 a 176) agraviándose de la solución de primera instancia en cuanto desestimó la demanda cuyo único objeto era el reclamo de indemnización por despido abusivo.
+
+4) Por auto Nro. 2301/2022 de fecha 30 de noviembre de 2022 (fs. 178), se ordenó conferir traslado del recurso interpuesto por el término legal, el que fue evacuado por la parte demandada en los términos que surgen del escrito de fs. 182 a 185, abogando por la confirmatoria de la sentencia en cuanto desestimó la pretensión ejercida en autos por la actora.
+
+5) Por providencia Nº 2486/2022 (fs. 187) se concedió el recurso de apelación para ante el Tribunal de Apelaciones del Trabajo que por Turno corresponda.
+
+6) Recibidos los autos por el Tribunal (fs. 192 vto.), se fijó fecha para el acuerdo, disponiéndose el pase a estudio de los Sres. Ministros de conformidad con lo establecido en el artículo 17 de la ley 18.572 en la redacción dada por el artículo 6 de la ley 18.847.
+
+7) Producido el estudio de los tres Ministros, se acordó sentencia y en el día de la fecha se procede a su dictado.
+
+CONSIDERANDO:
+
+I) La Sala con el número de voluntades legalmente requeridas, procederá a confirmar la sentencia apelada por considerar que los embates de la parte recurrente no logran conmover la muy correcta y fundada decisión de primera instancia.
+
+II) El caso que nos convoca .
+
+Conforme surge de autos, la actora Sr. Lourdes Aparicio Collazo dedujo demanda laboral contra la institución médica CASMU demandando el pago de la indemnización por despido abusivo. Sostuvo que comenzó a trabajar para la demandada el 3 de octubre del año 2001 desempeñándose como Auxiliar de Enfermería de Primera en el centro médico o policlínica del Cerro, percibiendo al egreso un salario nominal de $ 80.621. Fue despedida el día 8 de diciembre de 2021. Si bien la institución demandada esgrimió que el despido se produjo por razones disciplinarias, ello no se comparte. El despido tuvo características de abusivo, en tanto se basó en razones espurias y antijurídicas siendo especialmente lesivo. En mayo de 2020 asumió como directora de la policlínica del Cerro la Dra. Mariela Copete, momento a partir del cual la referida profesional comenzó una escala ofensiva conta su persona. Intentó sancionarla acusándola de excederse en su tiempo de descanso intermedio solicitando que se la sancionara por ello. En forma reiterada la realizaba reproches por supuestos dichos de terceros hacia su persona, le realizaba amenazas con notas de denuncia, interrogaba sobre su trato para con sus pacientes, siendo la situación vivida de verdadero acoso laboral. Constantemente pretendía encontrar errores en su trabajo e incitaba a los pacientes a realizar notas de denuncias. Fue informada incluso por el Dr. Pablo García, que la referida profesional había solicitado su despido a la empresa.
+
+Nunca fue notificada de queja alguna por parte de ningún usuario dispensándole a los mismos un trato respetuoso. Nunca fue objeto de observación, de ahí que no existieran las razones disciplinarias invocadas por la empleadora para proceder a su despido. Se utilizó una razón espuria, es decir, se alegaron faltas disciplinarias que no existieron, a la par que no se tomó en cuenta, que no tenía antecedentes en su legajo personal luego de más de 20 años de trabajo. Se le causó un daño manifiestamente ilegítimo dado su edad, y las escasas posibilidades de reinserción laboral, todo lo que agrava su situación económica y familiar. Se utilizó el despido con una finalidad desviada e ilícita, por cuanto se comunicó una razón disciplinaria que no existió ya que no se invocó notoria mala conducta. Tiene legítimo derecho a conservar su trabajo y a no ser despedida sin una causa justa. Conforme a lo anterior reclamó el pago de la indemnización por despido abusivo reclamada consistente en 3 unidades de indemnización por despido.
+
+La institución médica demandada controvirtió el reclamo y en lo sustancial alegó, que el desempeño de la actora presentaba dificultades, problemas de relacionamiento tanto con pares como con superiores, así como con los socios o usuarios, existiendo quejas a su respecto, todo lo que en conjunto determinó su despido. Se elevaron notas relatando dificultades de relacionamiento y problemas que se producían a raíz de su comportamiento. En varias oportunidades se hizo necesario llamarle la atención llevando a cabo entrevistas documentadas en aras de encauzar la situación. Existieron a su vez reclamos y quejas de abonados por el trato recibido por la actora, amén de que también se verificaron quejas de personal de jefaturas por actitudes disruptivas de la actora las cuales resultaban negativas para el ambiente de trabajo y la imagen institucional. En la demanda se efectúa un relato de hechos que no se ajusta a la realidad, ya que según la actora la situación de acoso a su respecto habría comenzado por parte de la nueva directora del Centro médico, sin embargo, los problemas de relacionamiento con los integrantes del equipo de salud y con los abonados datan de fecha anterior a mayo de 2020. En definitiva, argumentó, que no existió abuso en la facultad de despedir, ni en los motivos ni en la forma ni en las causas. No existió actitud ilícita. Se trató de un despido por razones de mejor servicio en consideración de razones disciplinarias y de inadecuación de la actora a su rol y al relacionamiento con los usuarios y con los integrantes del equipo de salud. Dichas razones no implicaron notoria mala conducta, motivo por el cual se le abonó la indemnización por despido. Solicitó se desestime la demanda por infundada y no ajustada a derecho.
+
+III) La sentencia de primera instancia recogiendo la postura de la parte accionada desestimó la demanda, por entender que no surgió acreditado que la desvinculación de la actora estuviera rodeada de las irregularidades y abusos que alegó, no evidenciándose según surge del fallo impugnado, situaciones de maltrato o de persecución por parte de la Dra. Copete hacia la demandante, a la vez que entendió, que el despido se debió a temas relacionados exclusivamente con el ámbito de trabajo y desempeño laboral de la actora. Es decir, entendió acreditado que se verificaron inconvenientes en el desempeño laboral de la demandante, es decir, quejas por parte de los usuarios, señalando, además, que los problemas de relacionamiento tanto con usuarios como compañeros de trabajo fueron anteriores a mayo de 2020, fecha en la cual la trabajadora alegó que comenzó la persecución por parte de la directora del centro médico del Cerro. Concluyó, en definitiva, que no se evidenció un abuso en el derecho de despedir que tiene el empleador.
+
+Contra tal decisión se alzó la parte actora interponiendo recurso de apelación, agraviándose de la solución de la sentencia de primera instancia en cuanto desestimó el reclamo de despido abusivo. Puntualmente le reprochó a la sentencia que efectuó una valoración parcial de la prueba producida, sin tomar en cuenta las pruebas que respaldan la demanda. Esgrimió, además, que el solo hecho de contar con 55 años de edad, 20 años de trabajo y ninguna sanción previa, determina que despido sea ilícito. Entendió, asimismo, que de autos surge probado la conducta persecutoria de la directora del centro médico Dra. Copete, en la medida en que los únicos pacientes que presentaron quejas fueron los pacientes de dicha profesional, sin perjuicio de señalar también, que surge acreditado que la aludida profesional ordenó tomar fotografías a la actora para probar un supuesto retiro de su lugar de trabajo, que incitaba a sus pacientes a realizar denuncias en su contra, lo que fue corroborado por la licenciada Antúnez. Si tal como surge de autos la Dra. Copete trataba mal a todo el mundo, no sería extraño que también lo hiciera con la actora, no siendo cierto que la jerarca fuera amable con todos. La relación de la actora con la directora del centro era mucho más que distante como determinó la sentencia , ya que la jerarca no le dirigía la palabra a la actora y además tenía una obsesión con la actora tal como lo refirió una de las deponentes. El despido no puede estar fundado como sostiene la sentencia en el comportamiento de la actora, máxime cuando fue convocada a entrevistas con su jefa, quien únicamente consideró necesario que corrigiera el tono de voz. Las notas presentadas por la empresa son extemporáneas, unas datan del año 2019, otras del 2020, es decir más de un año antes de que se la despidiera y no surge que haya sido sancionada por ello. Hay prueba testimonial que acredita que desempeñaba correctamente su trabajo y que no presenciaron quejas respecto de su persona. En definitiva, entiende, que la sede incurrió en un apartamiento de las reglas de la sana crítica y de la valoración de la prueba, no tomando en cuenta su derecho a conservar el trabajo. La demandada no tuvo ningún motivo lícito para despedirla, estando fundado el mismo en razones espurias y en un particular enojo o desprecio de la directora del centro hacia su persona.
+
+IV) Ahora bien.
+
+Como es sabido, el despido abusivo ha sido definido como la extinción antijurídica del contrato de trabajo dispuesta por el patrono. También se ha dicho, que el despido abusivo se configura cuando existe un abuso en el ejercicio del derecho y esto porque el instituto del despido abusivo en nuestro Derecho Laboral, nació inspirado en la teoría del abuso de derecho elaborada por el derecho común y consagrada en el artículo 1321 del Código Civil, según la cual el que usa de su derecho no daña a otro, “…con tal que no haya exceso de su parte”. De ahí, que, si hay exceso o abuso en el derecho de despedir al punto que éste se convierte en un acto antijurídico que provoca un daño, este debe repararse en su totalidad independientemente de la indemnización por despido tarifada
+
+Barbagelata sostenía que “se entiende que hay despido abusivo, cuando ha sido impuesto en forma dolosa o culpable, con motivo ilícito y en general siempre que ha habido exceso en la facultad de despedir” (“Derecho del Trabajo” Segunda Edición Actualizada con la colaboración de Daniel Rivas, tomo I, volumen 2, 2da. edición actualizada marzo de 1999, página 243).
+
+Por su parte Plá Rodríguez sostenía, que se genera derecho a la indemnización por despido abusivo, “… en los casos en que el empleador ha actuado culpablemente, es decir que supone una actitud particularmente objetable, censurable, e ilícita del empleador y requiere la prueba de los daños reales ” (Biblioteca de Derecho Laboral Nº 10, página 86 y 87, citado en AJL 2014 caso 158.)
+
+También la Dra. Mangarelli y el Dr. Rosenbaum señalan, que para que se configure el despido abusivo tiene que mediar un incumplimiento del empleador o un hecho ilícito distinto del incumplimiento del deber de no despedir sin justa causa; agregando que tanto en la posición que cuestiona el derecho de despedir como en la que lo reconoce libremente, es necesario que el empleador cometa un hecho ilícito o actúe en forma particularmente objetable para que se configure una situación de despido abusivo (“El despido abusivo en el Derecho Uruguayo”, en RDL tomo XXXVIII, octubre-diciembre/1995) .
+
+Como puede apreciarse, la definición que estos autores proponen, pone el acento en una conducta particularmente censurable u objetable del empleador, aluden a un acto ilícito o culpable, reclamando de parte del patrono un obrar doloso o culposo al momento de disponer el despido.
+
+V) Que teniendo en cuenta lo anterior, este Colegiado irá al rechazo del agravio articulado por la accionante y, por tanto, procederá a confirmar la sentencia apelada, por cuanto en el caso surge acreditado que, el cese de la trabajadora se dispuso por motivos estrictamente laborales relacionados con la disconformidad que tenía la institución médica demandada con el desempeño laboral de la actora. Más allá de esto y tal como analizaremos seguidamente, no emerge probado, que la demandada actuara movida por razones extras laborales, es decir, por razones espurias y antijurídicas como indicó la demandante, amén de que tampoco se trató de un despido sin justa causa tal como lo refirió la trabajadora apelante.
+
+En primer lugar y contrariamente a lo que sostiene la apelante, el Tribunal considera de orden señalar, que la circunstancia de que la actora tuviera 55 años de edad, 20 años de antigüedad en la institución y no registrara antecedentes de sanciones en su legajo, no determina que el despido dispuesto haya sido ilícito tal como postula en su escrito recursivo. No explica la recurrente, las razones o fundamentos que la llevan a concluir que ese conjunto de circunstancias en términos generales y en particular en su caso conlleva necesariamente la ilicitud del despido, amén de que en la posición de la apelante, todo empleador que en el uso de su poder de dirección disponga la desvinculación de un trabajador mayor de 50 años o del entorno de la edad de la actora, con varios años de antigüedad en la empresa y sin sanciones previas, estaría incurriendo por esa sola circunstancia en una conducta ilícita que amerita el pago de una indemnización superior o extra que no queda cubierta por la indemnización tarifada, limitándose de este modo y en estas situaciones, el derecho del empleador de decidir libremente la desvinculación de su personal so pena de tener que afrontar el pago de un monto indemnizatorio mayor a la indemnización tarifada prevista en nuestro ordenamiento legal.
+
+En segundo lugar, la Sala considera, que la recurrida lejos de efectuar un análisis parcial de la prueba diligenciada tal como sostiene la parte actora, efectuó un detallado análisis de la prueba producida, que la llevó a tener por acreditadas las razones que tuvo en cuenta la institución demandada para desvincular a la trabajadora, no evidenciándose de la misma, la “persecución” que la accionante invoca como causante de su despido.
+
+Cabe recordar, que la actora indicó en su demanda, que el despido dispuesto fue abusivo porque el mismo se produjo como consecuencia del acoso laboral y la persecución de la que fue objeto por parte de la Dra. Mariela Copete en su carácter de directora del centro médico del Cerro.
+
+Al apelar sostuvo, que las conductas persecutorias llevadas adelante por la referida profesional quedaron acreditadas, en tanto surge probado que la Dra. Copete ordenó tomarle fotografías para acreditar un supuesto retiro del lugar de trabajo y además porque incitaba a sus pacientes a realizar denuncias contra ella, todo lo que fue corroborado según indicó, por la licenciada Antúnez, quien afirmó que los únicos pacientes que habían presentado quejas contra la actora eran pacientes de la mencionada profesional.
+
+No le asiste razón a la apelante, en tanto de autos no surge que la Dra. Mariela Copete hubiera ordenado que se tomaran fotografías a la actora para acreditar el retiro de su lugar de trabajo, sino que lo que surge el documento de fs. 41 y que se menciona en el referido informe o comunicación cursada al Presidente del Consejo Directivo del Casmu por parte de la aludida profesional, es que la Sra. Aparicio había sido fotografiada por sus compañeras de trabajo cuando salía irregularmente del centro médico del Cerro, no emergiendo que fuera la Dra. Copete la que hubiera ordenado registrar dicha conducta mediante tomas fotográficas. Desde esta perspectiva es claro entonces, que tal hecho no puede atribuírsele a la jerarca y, por consiguiente, dicho hecho no puede constituirse en un elemento acreditante del acoso o persecución alegada por la demandante.
+
+Tampoco surge ningún elemento probatorio que avale que la Dra. Copete incitara a sus pacientes a que presentaran denuncias o quejas contra la Sra. Aparicio tal como se afirma en la recurrencia. Lo dicho por la testigo Antúnez en punto a que todos los usuarios que realizaron denuncias eran pacientes de la Dra. Copete, no habilita concluir que los reclamos o quejas se hayan presentados a instancias o conminados por la referida profesional.
+
+A ello cabe agregar, que lo manifestado en este punto por la testigo Antúnez se ve desvirtuado, en la medida en que las quejas de usuarios o pacientes que obran glosadas en autos (fs. 49 y fs. 50) son anteriores a que la Dra. Copete asumiera la dirección de la policlínica del Cerro en mayo de 2020. Si como indicó la accionante, la persecución y acoso de la mencionada profesional comenzó en mayo de 2020 luego de que la misma asumió la dirección del centro, mal puede ser demostrativo de una maniobra persecutoria en contra de la actora por parte de dicha profesional, las quejas o reclamos que fueron presentados en una fecha anterior.
+
+Por otra parte, no es serio pretender como lo hace la actora en su apelación, que se tenga por acreditado el despido abusivo reclamado por una supuesta persecución o acoso laboral, a través de inferencias y meras deducciones. No debe perderse de vista, que el instituto del despido abusivo es de recepción “excepcional” a nivel jurisprudencial y que para que se configure el mismo se requiere una prueba seria y contundente y no meras inferencias.
+
+Lo que postula la parte actora, en punto a que si tal como lo indicó la testigo Lamancha la Dra. Copete trataba mal a todo el mundo (fs. 125 vto.) ello permitiría tener por acreditado, que la actora se encontraba dentro del universo de personas maltratadas por la referida profesional y consecuentemente, tener acreditada una situación de hostigamiento o persecución. A juicio del Tribunal, lo declarado por la testigo Lamancha constituye una declaración “aislada” que no se ve refrendada por ningún otro testimonio, amén de que la declaración no puede considerarse útil ni con peso convictivo suficiente, en la medida en que la deponente es sumamente genérica en su afirmación y no describe ninguna situación en concreto que permita avizorar como posible y cierto el comentario realizado por la deponente.
+
+Tampoco el hecho de que la directora del centro médico del Cerro no fuera amable con todas las personas, puede ser un elemento a tomar en cuenta a la hora de acreditar la conducta persecutoria de dicha profesional hacia la actora. De igual modo, el hecho de que tuviera un trato distante con la Sra. Aparicio como refirió la sentencia o bien que en alguna oportunidad no se dirigiera a la misma como indicó la testigo Antúnez (fs. 128 vto. y fs. 129), no es motivo suficiente para acreditar la situación de acoso a la que se alude en la demanda y menos para concluir, que el despido dispuesto obedece a motivo espurio por el desprecio o enojo de la directora del centro hacia la actora.
+
+VI) Contrariamente a lo que señala la recurrente, este Colegiado entiende, que en autos se produjeron múltiples testimonios que fueron correctamente analizados por la atacada de fs. 162 vto. a fs. 164 y se agregaron documentos presentados a la institución demandada por usuarios y compañeros de trabajo de la Sra. Aparicio (fs. 48 vto. a fs. 54) que ilustran acabadamente acerca de la conducta disruptiva en el ámbito de trabajo de la reclamante. Se trata de hechos de entidad, lesivos de derechos de dichos terceros, ya que degradaban el ambiente de trabajo y/o constituían una mala atención de pacientes, es decir, de personas que concurren en una situación de vulnerabilidad a atender su salud, y cuya adecuada atención y alivio constituye el objeto de la institución empleadora.
+
+Cabe señalar, además, que la accionante hace foco en su derecho al trabajo, y la afectación que le produce el despido a los 55 años y después de 20 años de trabajo, pero es razonable que la institución ponderara, además de los derechos de la trabajadora, la correcta prestación del servicio que debe brindar a sus afiliados, y las obligaciones que por su parte tiene ante los demás trabajadores, compañeros de labor de la Sra. Aparicio, a quienes debe asegurar un ambiente de trabajo seguro y saludable.
+
+En otro orden se impone precisar, que la actora califica como razones espurias y antijurídicas la supuesta persecución de la directora del centro de salud donde desarrollaba sus tareas, pero no puede atribuir esas razones a la institución CASMU. Lo que pretende significarse es, que no puede atribuirse intencionalidad espuria en la decisión del despido, porque la decisión de desvincularla fue adoptada por la directiva o el consejo directivo del CASMU y no por la directora del centro Dra. Copete, la que a lo sumo lo que pudo hacer fue informar a la directiva lo sucedido.
+
+Y es en este sentido que debe tenerse presente, que los informes o quejas que elevó la directora constituyeron tan sólo uno de los insumos para tomar la decisión, ya que también hubo reclamos o quejas de usuarios del servicio quejándose del trato de la actora (fs. 48 vto. a fs. 51) y consecuentes notas de la supervisora del Centro Cerro y del Departamento de Calidad a fin de que la jerarca directa hablara con la Sra. Aparicio (fs. 52 y 53).
+
+Dichas instancias previas, y la observación que relata la testigo Antúnez evidencian que, si bien no se impusieron sanciones a la trabajadora, la misma tenía pleno conocimiento de la disconformidad que existía respecto de su desenvolvimiento laboral.
+
+VII) Finalmente sólo resta señalar, que, en función de los criterios de distribución de la carga de la prueba, la existencia del despido abusivo debía ser probada por la accionante, demostrando en forma fehaciente que se han configurado los motivos que acreditan el exceso o abuso en la facultad de despedir, lo que no ha logrado demostrar.
+
+Es decir, tal como lo señaló la sentencia de primera instancia, no se acreditó que su desvinculación estuvo rodeada de las irregularidades y abusos que invocó. No surgieron evidenciadas tampoco las situaciones de maltrato o persecución de la directora del centro médico del Cerro hacia la actora, no emergiendo tampoco de estos obrados motivos antijurídicos para disponer el despido o bien que el mismo haya sido dispuesto con la finalidad o intención de causarle un daño ya sea moral o económico a la accionante. Por el contrario, el cúmulo probatorio reunido pone en evidencia, que el despido estuvo justificado en motivos laborales, asociados tal como viene de verse, al ámbito del trabajo y concretamente al quehacer cotidiano y al desenvolvimiento y actitud de la accionante en su trabajo y en el relacionamiento con sus pares y usuarios del sistema de salud.
+
+En definitiva, no hay elementos para sostener que la institución médica demandada actuó de manera ilegítima o abusiva al disponer su despido. Por ello este Colegiado concluye, que la Sra. Lourdes Aparicio fue despedida por razones de mejor servicio y como consecuencia de algunos inconvenientes o problemas de relacionamiento y tonos inadecuados para con sus compañeros de trabajo y afiliados que venían ocurriendo desde ya hacía un buen tiempo y de lo cual estaba al tanto la trabajadora; todo lo que habilitaba a la empleadora a despedirla y abonarle la indemnización por despido común como lo hizo.
+
+Todo lo señalado naturalmente conlleva, que se desestime el agravio de la parte actora por no hacerse lugar a la indemnización por despido abusivo reclamada en autos.
+
+VIII) La actuación de las partes no merece condenas accesorias especiales, siendo las costas de oficio y los costos de la instancia en el orden causado.
+
+Por los fundamentos expuestos, normas legales citadas, artículos 17 y 18 de la ley 18.572, su modificativa ley 18.847 y artículos 197 y 198 del CGP, el Tribunal de Apelaciones de Trabajo de 1º Turno, FALLA :
+
+CONFIRMASE LA SENTENCIA DE PRIMERA INSTANCIA.
+
+COSTAS DE OFICIO Y SIN ESPECIAL CONDENACIÓN EN COSTOS.
+
+NOTIFIQUESE PERSONALMENTE Y FECHO DEVUÉLVASE A LA SEDE DE ORIGEN.
+
+HONORARIOS FICTOS, 3 BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+MARÍA GABRIELA RODRÍGUEZ FAGIÁN
+
+PRESIDENTA
+
+DR.JULIO ALFREDO POSADA XAVIER
+
+MINISTRO
+
+DRA. ANA KARINA MARTÍNEZ LARROSA
+
+MINISTRA
+
+ESC. ADRIANA AGUIRRE MEDEROS
+SECRETARIA LETRADA
