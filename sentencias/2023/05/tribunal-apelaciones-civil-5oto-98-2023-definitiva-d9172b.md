@@ -1,0 +1,130 @@
+# 98/2023 DEFINITIVA - Tribunal Apelaciones Civil 5ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 5ºTº
+- Fecha: 2023-05-17
+- Ficha: 2-17524/2021
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Analia GARCIA OBREGON Ministro Trib.Apela. Dra. Gabriela Milka RODRIGUEZ MARICHAL Ministro Trib.Apela. Dra. Maria Cecilia SCHROEDER RIUS Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Analia GARCIA OBREGON Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PRUEBA->MEDIOS DE PRUEBA MENSAJE DE WHATS APP DERECHO CIVIL->CONTRATOS->REQUISITOS ESENCIALES->OBJETO DEL CONTRATO->OBJETO ILICITO DERECHO CIVIL->CUASICONTRATOS->ENRIQUECIMIENTO INJUSTO DERECHO CIVIL->TEORIA DEL ACTO PROPIO Descriptores
+- Resumen: Por la sentencia interlocutoria recurrida, dictada en audiencia preliminar, se admitió como prueba documental el contenido de las comunicaciones de whatsapp agregadas por la parte actora. Esta sentencia es revocada parcialmente por el Tribunal, rechazando la prueba "mensajes de Whats app entre terceros que no son parte en este proceso, asemejándolos a la prueba por "Cartas misivas". La sentencia definitiva amparó la excepción de falta de legitimación activa promovida en autos en relación al reclamo por daño moral promovido por el Sr. Guidobono. Desestimó la defensa de falta de legitimación pasiva planteada por el accionado, haciendo lugar parcialmente a la demanda y, en su mérito, condenando a CASMU I.A.M.P.P. a abonar a Gerolux S.A. la suma dineraria resultante del procedimiento incidental del art. 378 de CGP, desestimando la demanda de lo demás. El Tribunal revoca la sentencia definitiva apelada y en su lugar, desestima la demanda.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia 98/2023 IUE 2-17524/2021
+
+Montevideo 17 de mayo de 2023
+
+Ministra Redactora: Dra. Analía García Obregón
+
+Ministros Firmantes: Dra Gabriela Rodríguez Marichal, Dra. Cecilia Schroeder Rius, Dra. Analía García Obregón
+
+VISTOS
+
+Para sentencia definitiva de segunda instancia, estos autos caratulados: “Gerolux S.A. c/CASMU-IAMPP. Cobro de pesos"; IUE N° 2-17524/2021, venidos a conocimiento de la Sala en virtud de los recursos de apelación deducidos por la demandada, contra la Sentencia Interlocutoria s/n de fecha 3/11/2021 (fs. 161 vto./162) y la Sentencia Definitiva No. 74/2022 de fecha 118/08/2022 (fs. 272/282), dictadas por el Sr. Juez Letrado de Primera Instancia en lo Civil de 20o. Turno, Dr. Pablo Benítez.
+
+RESULTANDO
+
+I. Por la sentencia interlocutoria recurrida, dictada en audiencia preliminar, a fs. 161 vto., se admitió como prueba documental el contenido de las comunicaciones de whatsapp agregadas por la parte actora. Mediante la sentencia definitiva No. 74/2022, se falló: "Ampárase la excepción de falta de legitimación activa promovida en autos en relación al reclamo por daño moral promovido por el Sr. Guidobono. Desestímase la defensa de falta de legitimación pasiva planteada por el accionado. Haciendo lugar parcialmente a la demanda y, en su mérito, condenando a CASMU I.A.M.P.P. a abonar a Gerolux S.A. la suma dineraria resultante del procedimiento incidental del art. 378 de CGP de conformidad con lo establecido en el Considerando V de la presente decisión, con más reajustes e intereses desde la fecha de la demanda y hasta su efectivo pago. Desestimando la demanda de lo demás. Sin especial condenación procesal en el grado. Consentida o ejecutoriada, practíquense los desgloses y expídanse los testimonios que se solicitaren, dejándose las debidas constancias. HPU: 15 BPC para cada parte. Folíese correctamente la causa desde fs. 155 en adelante. Notifíquese personalmente en los domicilios electrónicos constituidos en autos, en el día de la fecha."
+
+II. A fs. 287/298 vta. comparece la parte demandada CASMU IAMPP fundando el recurso de apelación anunciado contra la sentencia interlocutoria referida e interponiendo recurso de apelación contra la sentencia definitiva. Respecto al proveído interlocutorio considera que no es admisible la agregación de comunicaciones por Whatsapp cuando están dirigidas a terceros que ni siquiera fueron citados a declarar, siendo análogas a las "cartas misivas dirigidas a terceros" (art. 175.2 del CGP). En relación con la sentencia definitiva, manifiesta que CASMU carece de legitimación pasiva; no se probó vínculo contractual entre dicha sociedad médica y Gerolux, así como tampoco se acreditaron extremos que ameriten el reclamo por responsabilidad extracontractual; no es correcto el monto establecido en calidad de "comisión" en la sentencia , debiendo eventualmente determinarse en el proceso de liquidación de sentencia (art. 378 del CGP).
+
+Solicita que se revoquen ambas recurridas.
+
+III. Sustanciada la recurrencia, comparece de fs. 302 a fs. 330, la parte actora, evacuando el traslado conferido, aboga por la confirmatoria, expresando, en síntesis, que no se advierte crítica razonada en el libelo recursivo de la contraria, evitando ingresar en la prueba producida sobre la gestión para la captación de afiliados y su conocimiento por Casmu desde 2019; se probó que la campaña de captación generó su propia dinámica contextualizando la relación comercial entre Gerolux SA y Casmu Iampp, resultando que la demandada supervisó la acción de la actora; otras empresas de servicios externas a Comett trabajaron en la campaña de afiliación y trataban con Casmu; se acreditó el número de afiliados obtenido y la comisión pactada, así como que tuvieron lugar tratativas para un compromiso de pago; respecto de la admisión de comunicaciones de whatsapp: se citó al Gerente Comercial de Casmu, Sr. Barrios, al Sr. Pazos (funcionario de la demandada); otros documentos públicos fueron reconocidos por testigos como el Sr. Pulleso y el Dr. Millán y todos los autores de los mensajes fueron citados a declarar en calidad de testigos y ninguno desconoció que fueran mensajes enviados por ellos desde dispositivos electrónicos, siendo especialmente relevantes los reconocidos en juicio por el Gerente Comercial de Casmu, Dr. Osvaldo Barrios.
+
+IV. Franqueada la alzada, se elevaron los autos, que fueron recibidos en este Tribunal el 18/10/2022, pasando a estudio de las Sras. Ministras con fecha 21/11/2022. Por auto 53/2023, se dispuso poner en conocimiento de las partes la circunstancia allí consignada, y vencido el término respectivo se continúo con el estudio de rigor, completado el cual, se acordó en sesión del 19.04.2023 sentencia por unanimidad, designándose redactora.
+
+CONSIDERANDO
+
+I. La Sala revocará parcialmente la providencia interlocutoria y en todos sus términos la definitiva recurrida; en mérito a los fundamentos que se expondrán a continuación.
+
+II. En la sub causa, Gerolux SA promovió demanda contra Casmu Iampp por incumplimiento de la pretensa contraprestación a su cargo en favor de la accionante, consistente en el pago de 3,5 cápitas por cada afiliado captado en el departamento de Treinta y Tres, durante el periodo de apertura del corralito mutual del año 2020.
+
+La parte demandada, por su parte, se opuso al progreso de la acción, expresando en lo medular, que no existió relación contractual entre las partes, el vínculo de Casmu siempre fue con Comett, ésta pagaba a Casmu los costos generados por la atención de los afiliados de Comett en Casmu y Casmu pagaba a Comett un 40% de las cápitas correspondientes, por la asistencia del primer nivel de atención de los afiliados a Casmu que realizaba Comett.
+
+III. Analizado lo resuelto en audiencia respecto a los mensajes de whatsapp, cuya agregación se dispuso, considera la Sala, que los agravios son de parcial recibo, razón por la cual, procederá a la revocatoria (parcial) anunciada.
+
+En efecto, los mensajes intercambiados entre los Sres. Gustavo Guidobono, Giacomo Di Mateo y Tomás Casas (documentos de fs. 16 a 19) resultan inadmisibles, atento a que sus destinatarios son terceros, siendo de aplicación analógicamente las normas que disciplinan las cartas misivas, y ello conforme lo edictado por los artículos 146.2, 175.2, 24 numeral 6 y 144.1 del CGP.
+
+Sí resultan admisibles, en cambio, las comunicaciones entre personas integrantes de las partes o dependientes de las mismas.
+
+En virtud de ello se procederá a la revocatoria parcial anunciada, teniendo por no agregados los documentos glosados de fs. 16 a 19, disponiéndose su desglose.
+
+IV. En relación con lo resuelto por la sentencia definitiva resistida, considera la Sala, que no se acreditó en autos, la existencia del contrato ni la configuración del instituto subsidiario alegado por la sociedad accionante, razón por la cual se procederá a la revocatoria anunciada.
+
+El fundamento de la pretensión, la causa de pedir, es el cumplimiento de una obligación de origen contractual. La demandada controvirtió la existencia del contrato invocado así como la prueba propuesta para acreditarlo. En virtud de ello, opuso como excepción la manifiesta falta de legitimación activa y, como defensa de fondo su falta de legitimación pasiva.
+
+Se expresó en el escrito introductorio, que GEROLUX SA celebró un contrato el 15 de enero de 2017 con la Cooperativa Médica de Treinta y Tres (COMETT -IAMPP) a los efectos de realizar la gestión de afiliaciones mutuales y generar nuevos socios en el mes de la apertura del corralito mutual. El 1° de abril de 2019, celebró un compromiso complementario, a los efectos de realizar la gestión de afiliaciones mutuales y generar nuevos socios en el mes de la apertura del corralito mutual. GEROLUX a su vez, tenía contrato vigente, renovado automáticamente presentado ante la JUNASA años previos a las aperturas mutuales, donde se especificaba que GEROLUX SA cobraría 3,5 cápitas por cada afiliación que se realizara. Y agrega: “En un principio Gerolux le iba a prestar el servicio descrito a Comett, sin embargo, por problemas logísticos referidos al sistema informático del MSP “MORE”, COMETT y CASMU acordaron que los nuevos socios se ingresarían en el padrón de socios de CASMU y éste posteriormente giraría ese dinero para que luego COMETT pagara a GEROLUX SA la comisión acordada.”(fs. 108 vto., subrayado de la Sala).
+
+Y continúa la demanda: “Gerolux cumple con lo acordado, logra exitosamente captar socios para el padrón de CASMU y luego CASMU no paga nada por la gestión comercial de captación de socios.
+
+Para la captación e incorporación de nuevos afiliados a FONASA (desde enero de 2020) el MSP estableció en ese período un sistema informático denominado MORE que implicaba:
+
+1. Se debía afiliar sólo desde Sedes identificadas y computadores informados al MSP.
+
+2. Se debía incorporar a cada computadora un lector de huella digital y cámara para identificación del funcionario actuante y de la persona que quería afiliarse a la institución
+
+3. Sólo podían afiliar funcionarios de la institución.”
+
+Atento a que COMETT no tenía nodo informático operativo (por lo que no podía hacer socios), en reunión acordada entre COMETT (Dr. Jorge Massa) y el Dr. Rodríguez (presidente de CASMU), “convinieron que CASMU habilitaría la conexión con el MSP en Treinta y Tres y en Vergara para que se pudieran afiliar a CASMU puesto que era la IAMPP habilitada -y que reintegraría a COMETT el importe recibido por sus cápitas en una operación donde todos obtenían ventajas, CASMU daba los primeros pasos para establecer una sede secundaria en el interior donde hay un crecimiento genuino de socios más viable que en Montevideo, reducía el riesgo de baja en el padrón social puesto que todo lo que ingresara era sumar, al tener pocos socios en el interior, COMETT recibía el dinero correspondiente a las capitas de los socios nuevos y le contrataba los servicios de nivel 2 y 3 (mayor complejidad) a CASMU en Montevideo con la consabida utilidad de su parte. (fs. 105).
+
+Más adelante expresó (fs. 105 vto.): “Por otra parte, de acuerdo a las exigencias del MSP estableció que solo podrían realizar afiliaciones trabajadores de la Institución, CASMU en acuerdo con GEROLUX SA, incorporó a personal de la actora en su planilla. Fue el caso de (….). Todos fueron dados de baja cuando terminó la campaña de afiliaciones de Gerolux para Comett y Casmu.” (…) Dado que estábamos en esta cronología en febrero 2020, con la presión para interconectar los equipos informáticos, no hubo tiempo para plasmaar un contrato escrito este acuerdo, por el cual la compareciente (Gerolux SA) prestaba sus servicios para COMETT y CASMU con el marco contractual referido en el numeral 1 de este escrito.” (en referencia al contrato de 2017 celebrado entre Gerolux SA y COMETT) (fs. 106).
+
+No se demandó a COMETT sino a CASMU.
+
+La demandada CASMU agregó con su contestación dos contratos:
+
+El primero, fechado el 21 de Noviembre de 2019, celebrado entre CASMU y COMETT, por el cual, la primera pone a disposición de los socios de la segunda sus estructuras de primer nivel en el territorio nacional y también sus estructuras de Segundo y Tercer Nivel, con un plazo de vigencia de 90 días a partir de su otorgamiento, prorrogándose por períodos iguales y consecutivos, salvo preaviso de 45 días mediante cualquier medio fehaciente de comunicación (fs. 134-135). El segundo, fechado el 6 de febrero de 2020, celebrado entre las mismas partes (CASMU y COMETT), con el objeto de prestar servicios de asistencia médica por parte de COMETT a los afiliados de CASMU, sin implicar en ningún caso sustitución en la relación contractual del CASMU con sus afiliados. Se pactó un plazo de 3 meses renovable automáticamente por períodos iguales salvo preaviso con 60 días de anticipación. (fs. 136-137).
+
+Por lo tanto, atento a lo afirmado por el propio accionante y relevado el material probatorio allegado a la causa, tanto documental como testimonial, la Sala arriba a la conclusión de que el vínculo contractual tuvo lugar entre Comett y Gerolux y entre Comett y Casmu, pero no entre Gerolux y Casmu.La sociedad accionante, desplegó las tareas que refiere a efectos de cumplir la obligación asumida con su co-contratante Comett, no con la finalidad de beneficiar a Casmu (razón por la cual no procede el accionamiento subsidiario deducido) ni en virtud de obligación contractual asumida con dicha Institución, sino a los efectos de cumplir su obligación contractual asumida con Comett (de gestión comercial y atención al socio).
+
+De los contratos suscritos entre Comett y Gerolux (de fecha 15/1/2017 y 1/4/2019) surge la obligación asumida por Gerolux de realizar la gestión comercial y atención al socio de Comett en Treinta y Tres, a cambio de lo cual, Comett abonaría un precio (3,5 cápitas/socio), que es el reclamado en autos a Casmu. Es más, en la cláusula Décimo del contrato celebrado el 1-4-2019 se pactó: “DECIMO. Exclusividad. - GLX (Gerolux) no podrá realizar gestiones similares a las aquí previstas para otras instituciones de asistencia médica colectiva en el departamento de Treinta y Tres y Lavalleja, sin la expresa autorización de Comett”. Razón por la cual, mal puede alegarse haber realizado gestiones en el Departamento de Treinta y Tres para otra institución de asistencia médica colectiva, como lo sería Casmu, que implicaría un actuar contrario a lo por ella misma pactado, vulnerando la expresa manifestación de voluntad consignada en el documento.
+
+Expuso el Homólogo de Primer Turno en Sentencia Nº 146/2010: “La teoría del acto propio postula una conducta congruente o coherente de cada sujeto frente a quienes se relacionan con él y en consecuencia, no admite actitudes (actos realizados con enfoques) contradictorios con los precedentes o previos en la medida en que estos eran síntomas eficaces de un modo determinado de comportamiento (Conf. Adolfo Gelsi Bidart Revista Estudiantil Año III Nº 5 pág.18).-
+
+Y esto determina que no se pueda adoptar una posición y luego cambiarla según las circunstancias le sean más o menos favorables. El fundamento de dicha teoría recae en un principio reconocido por nuestro ordenamiento procesal que es el de la buena fe, puesto que no es lícito hacer valer un derecho en contradicción con su anterior conducta, cuando ésta, interpretada objetivamente según la ley, las buenas costumbres o la buena fe, justifica la conclusión que no hará valer el derecho o cuando el ejercicio posterior choque contra la ley, las buenas costumbres o la buena fe (Conf. ENNECCERUS y NIPPERDEY 'Tratado de Derecho Civil Parte General', tomo I volumen 2, pág.482) (Laura Barbieri La doctrina de los Actos Propios y Nuestra Jurisprudencia' en A.D.C.U. tomo XXX, págs. 767/775).
+
+Desde la época del derecho romano se condenaba la conducta de ir contra su propio acto, señalándose que a nadie le es lícito volverse contra sus propios actos (Conf. Isabel Pizza de Luna 'La Doctrina de los Actos Propios y su aplicación en las legislaciones modernas' en Estudios en Memoria de Eduardo J.Couture, pág.556) (sentencias Nos.80/2005, 91/2005 en A.D.C.U. tomo XXXVI, c. 1092 pág. 504, 187/2008 en A.D.C.U. tomo XXXIX c.964. pág 592, entre otras del Tribunal).-” (Citado por esta Sala, con anterior integración, en sentencia N.º 140/2016).
+
+Consecuentemente, en aplicación de las reglas que deben regir la interpretación de los contratos, previstas en los art. 1291 y ss. del Código Civil, de acuerdo con los términos en que fue deducida la demanda, y la valoración conforme al criterio de la sana crítica de la prueba diligenciada en autos, arriba la Sala a la conclusión de que la demandada carece de legitimación pasiva, como oportunamente alegó. Como lo señala Gamarra "... Si el contrato es un ‘todo coherente’, un ‘organismo coherente’, debe existir necesariamente armonía entre las diversas cláusulas que lo componen... cada elemento singular debe entenderse en función de los otros, en función del todo del cual es parte integrante..." (T.D.C.U. T. XVIII, Ed. Año 1992, p. 232).
+
+Los contratos forman una regla a la que las partes deben someterse como a la ley misma. Como expresa la SCJ en Sent 92/2004. Gutiérrez (red). Van Rompaey. Parga. Rodriguez Caorsi. Troise, “ las cláusulas que integran los contratos son normas jurídicas en la medida que conforme a la regla que consagra el art 1291 del CC – principio de asimilación del contrato a la ley- constituyen normas que vinculan a las partes como la ley misma.”
+
+Para deducir la voluntad contractual, se debe considerar que la interpretación judicial del contrato es una actividad reglada por una serie de preceptos que fijan los criterios que deben presidir la labor. Y de estos métodos o criterios lógico-jurídicos el magistrado no puede apartarse (Conf. Jorge Gamarra “Tratado del Derecho Civil Uruguayo” Tomo XVIII, pág.193; Andrés Mariño López “La Interpretación del Contrato en el Derecho Uruguayo” en A.D.C.U Tomo XXVIII, pág. 602) (sentencias Nº 14/2001, Nº 19/2001 en A.D.C.U Tomo XXXII, c.487, pág. 221; Nº58 /2003 en A.D.C.U Tomo XXXIV, c.450, pág.195; Nº 618/2003, Nº16/2004 en A.D.C.U Tomo XXXV, c. 459, pág. 208; Nº 216/2004 y Nº 111/2007 en A.D.C.U Tomo XXXVIII, c. 469, págs. 236/237).
+
+En efecto, de acuerdo con lo preceptuado por el art. 1297 del CC las palabras de los contratos deben entenderse en el sentido que les de el uso general, y a lo pactado deberán estar las partes. “En sede de negocios jurídicos, se trata al decir de Betti de las cargas de sagacidad y claridad, que perfilan la necesidad de una cierta y determinada forma de comportamiento, a riesgo de soportar las consecuencias desfavorables de su actuar. En las palabras del jurista: "Para evitar luego que la eficacia del negocio se extienda más allá de los confines previstos, incumbe a la parte un ejercicio vigilante y sagaz de la autonomía, que el Derecho le reconoce, desde luego en su favor, pero también a su propio riesgo.”
+
+“En el acto que da vida a un negocio jurídico le incumbe a la parte estar atenta a cuanto dice o hace, además, de conocer los términos y el significado de la declaración que emite y representarse exactamente la situación de hecho sobre cuya base se determina el negocio; le incumbe, sobre todo, una carga de claridad, en el sentido de fijar de manera inequívoca y fácilmente reconocible, en cuanto le interesa, el valor vinculante del negocio que concluye. El negocio es un acto humano de importancia social, fruto de consciente iniciativa y por tanto de libertad; es un acto a cuyas consecuencias aún las onerosas, debe el autor someterse en el mundo social, y por tanto, fuente de auto responsabilidad" (extracto de Teoría General del Negocio Jurídico, en IUDAU Año VII Nº 20 ps. 69-70).
+
+V. Por otra parte, la obligación dineraria reclamada, solo admite prueba por escrito (art. 1594 CC), la que en este caso no se aportó. No puede considerarse como principio de prueba por escrito que podría dar lugar a la testimonial, el documento o “memo” de fs. 78, que no está firmado, se desconoce su autoría y además, y principalmente, no es emanado de la contraparte,como exige la norma. A lo que se adiciona que lo allí consignado: “Casmu se hará cargo de lo adeudado por Comett a Gerolux como consecuencia de la gestión comercial del mes de febrero a valores a negociar entre ambas empresas” (destacado de la Sala), no aporta elementos que permitan concluir en la existencia de una obligación previa (a setiembre de 2020) de Casmu hacia Gerolux, sino por el contrario, de Comett hacia Gerolux.
+
+Tampoco se configura ninguna de las eximentes previstas por el art. 1598 del C. Civil, en especial, la del numeral 2°.
+
+VI. La autoridad sanitaria, según lo expresado en la demanda, a partir de enero de 2020 exige que el traspaso de socios de una prestadora de salud a otra no se realice a través de la captación de afiliados realizada por terceros. La solicitud de afiliación debe hacerse por funcionarios de la institución prestadora de salud que recibe al socio, a través de un sistema informático que busca asegurar que dicha situación se cumpla, imponiendo requisitos de identificación del funcionario que formula la solicitud.
+
+Con dicha normativa vigente, Gerolux SA, se encontraba impedida de realizar la actividad para la cual reclama a un tercero, la contraprestación que alegó fue pactada. Cuando el contrato celebrado tiene objeto ilícito, es nulo absolutamente. Y es ilícito cuando la prestación comprometida está prohibida por el derecho (arts. 1261 inciso 3°, 1284 inciso 3° 1286 del C.C.). En este caso, la actividad de captación de socios para una prestadora de salud solamente la puede hacer la propia prestadora de salud con sus funcionarios y no es posible que la realice un tercero.
+
+La consecuencia jurídica del negocio nulo por objeto o causa ilícita es la imposibilidad legal de exigir la contraprestación en caso de incumplimiento. (art. 1565 C. Civil).
+
+Tratándose de una actividad ilícita, de ningún modo podría, eventualmente, ser fuente de enriquecimiento sin causa, instituto previsto para el caso de actividades lícitas.
+
+La Sala en anterior integración, que la actual comparte, ha expresado:
+
+"El art. 1308 del CC edicta que “Todo hecho lícito del hombre que hace mejor la condición de una persona en daño de otro, sin que haya mediado intención de hacer liberalidad, da origen a un cuasicontrato que obliga al que ha mejorado su condición a devolver la suma o la cosa controvertida en provecho”. Así se ha sostenido que para que se asista a un supuesto de enriquecimiento sin causa se requiere: a) existencia de un hecho lícito, b) empobrecimiento del acreedor, c) el correlativo enriquecimiento del deudor, d) una relación causal entre ambos, y e) ausencia de causa que justifique el desprendimiento patrimonial. En este sentido, si existe un antecedente lícito como una causa por la cual se produjo la relación enriquecimiento-empobrecimiento, el interesado deberá ocurrir por la vía pertinente. Esta acción tiene un alcance residual, subsidiario, y esto importa que no existan otros medios para obtener los mismos resultados económicos. Es de precisar que la referida acción no sólo procede cuando el patrimonio del demandado recibe un incremento, sino también cuando se provoca un ahorro de gastos o se evitara éste, con sacrificio personal del actor (Messineo, Manual de Derecho Civil y Comercial, Tomo IV, p. 465).
+
+Tal tesitura es compartida por Gamarra para quien el enriquecimiento no tiene un significado técnico preciso, sino que el mismo se aproxima a su sentido vulgar, comprendido todo provecho o beneficio que de cualquier manera o forma recibe el sujeto.(Estudio sobre obligaciones, p. 67). Sobre esta base legal y conceptual, se colige que en la especie, no puede prosperar el instituto del enriquecimiento sin causa, porque es un instituto subsidiario, esto es a falta de otro ( sentencia N° 174/2019)." ( sentencia N° 20/2021, TAC5, Ministros: Dra. L. Pera, Dr. L.M. Simón, Dra. A. García [r]).
+
+VII. La conducta procesal de las partes no amerita especial condena en costos y costas del grado, los que se distribuirán por su orden entre los litigantes, en aplicación de lo edictado por los arts. 688 del CC y 56 del CGP. Por los fundamentos expuestos, de conformidad con lo establecido por los arts. 117, 137 y ss., 195 y ss., 248 y ss., 338 y ss del Código General del Proceso, normativa citada y concordante, el Tribunal, actuando a distancia FALLA:
+
+Revócase parcialmente la providencia interlocutoria s/n, dictada en audiencia a fs. 161 vto., en cuanto tuvo por incorporada a la causa la documentación obrante de fs. 16 a 19, disponiéndose su desglose y entrega correspondiente. Revócase la sentencia definitiva apelada y en su lugar, desestímase la demanda. Sin especial condena en costas y costos de la Alzada.
+
+Establécese en la suma de $ 40.000 los honorarios por el patrocinio letrado de cada parte en la segunda instancia, a los efectos fiscales. Devuélvanse oportunamente estos obrados a la Sede de origen, con copia para el Sr. Juez actuante.
+
+Dra Cecilia Schroeder Rius – Dra. Gabriela Rodríguez Marichal - Dra. Analía García Obregón.
+
+Ministras
+
+Esc. Patricia Porley Ruiz – Secretaria I
