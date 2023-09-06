@@ -1,0 +1,140 @@
+# 191/2023 DEFINITIVA - Tribunal Apelaciones Civil 2ºTº - PROCESO CIVIL ORDINARIO
+
+- Sede: Tribunal Apelaciones Civil 2ºTº
+- Fecha: 2023-09-06
+- Ficha: 2-39242/2015
+- Procedimiento: PROCESO CIVIL ORDINARIO
+- Materias: DERECHO CIVIL
+- Firmantes: Nombre Cargo Dra. Maria Rosario SAPELLI FERBER Ministro Trib.Apela. Dra. Maria Adriana DE LOS SANTOS ARIGONI Ministro Trib.Apela. Dra. Patricia Elizabeth HERNANDEZ SANCHEZ Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Maria Rosario SAPELLI FERBER Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO CIVIL->ACCION DE REIVINDICACION->LEGITIMACION CAUSAL DERECHO CIVIL->PRESCRIPCION->PRESCRIPCION EXTINTIVA->DE BIENES INMUEBLES DERECHO CIVIL->PRESCRIPCION->PRESCRIPCION ADQUISITIVA->DE BIENES INMUEBLES DERECHO CIVIL->POSESION->ELEMENTOS->ANIMUS DOMINI Descriptores
+- Resumen: La sentencia de primera instancia ampara la excepción de prescripción extintiva opuesta y en su virtud, desestima la demanda de reivindicación. Asimismo, desestima la demanda por falta de legitimación activa. En otro orden, acoge la reconvención y declara que los demandados han adquirido por el modo prescripción adquisitiva el inmueble de autos de la ciudad de Montevideo. La parte perdidosa interpone recurso de apelación, agraviándose en que la legitimación activa está suficientemente colmada, que la acción es imprescriptible y que los demandados no pueden prescribir por no contar con ánimo de dueños. El Tribunal revoca la sentencia apelada en cuanto hizo lugar a la falta de legitimación activa de la Intendencia de Montevideo, así como el amparo de la excepción de prescripción extintiva de la acción reivindicatoria (la excepción de prescripción extintiva de la acción de dominio, basada en el art. 1215 del C.C. resulta no prescriptible), confirmándose en todo lo demás.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+Sentencia No. 191/2023
+
+Tribunal de Apelaciones en lo Civil de Segundo Turno
+
+Ministro redactor: Dra. Rosario Sapelli
+
+Ministros Firmantes: Dra. Adriana de los Santos, Dra. Patricia Hernández y Dra. Rosario Sapelli
+
+Montevideo, 6 de setiembre de 2023
+
+V I S T O S:
+
+Para Sentencia definitiva en segunda instancia en autos caratulados: “INTENDENCIA DE MONTEVIDEO C/ RODRÍGUEZ, Aníbal y OTROS. Acción reivindicatoria” IUE: 2-39242/2015, venidos a conocimiento de este Tribunal en mérito al recurso de apelación interpuesto por la parte actora contra la sentencia No. 129/22 de 20 de diciembre de 2022, dictada por el Señor Juez Letrado de Primera Instancia en lo Civil de 16º Turno, Dr. Hugo Roundie
+
+R E S U L T A N D O:
+
+I.- La apelada (fs. 413-437), a cuya exacta relación de antecedentes procesales útiles se hace remisión, ampara la excepción de prescripción extintiva opuesta y en su virtud, desestima la demanda de reivindicación. Asimismo, desestima la demanda por falta de legitimación activa.
+
+En otro orden, acoge la reconvención y declara que: Aníbal, Alfredo, Miriam, Evangelina y Ricardo Rodríguez han adquirido por el modo prescripción adquisitiva el inmueble de autos padrón No. 121.983 de la ciudad de Montevideo.
+
+II.- Contra la misma se alza la parte perdidosa y expresa agravios a fs. 441-442; en síntesis, manifiesta que la legitimación activa está suficientemente colmada, que la acción es imprescriptible y que los demandados no pueden usucapir por no contar con ánimo de dueños.
+
+III.- Se contestaron los agravios (fs. 447-448 v. y 451-455 v.) y se franqueó la alzada (No. 523/23 de fecha 2/III/23).
+
+IV.- Recibido el proceso en el Tribunal, los autos se giraron a estudio en forma sucesiva y en acuerdo celebrado a los efectos (art. 203.4 in fine y 204.2 CGP –red. Ley 19090-), por unanimidad de votos se resolvió el dictado de decisión anticipada (art. 200 CGP –red. Ley 19090-).
+
+C O N S I D E R A N D O:
+
+I.- El Tribunal, con el voto coincidente de sus miembros naturales (art. 61 Ley No. 15.750), se pronunciará por revocar la declaración de falta de legitimación activa de la Intendencia de Montevideo, así como el amparo de la excepción de prescripción extintiva de la acción reivindicatoria y se confirmará la declaración de prescripción adquisitiva introducida por reconvención por los demandados, por los siguientes fundamentos.
+
+II.- En autos, compareció el 8 de setiembre del 2015, la Intendencia de Montevideo, promoviendo un proceso reivindicatorio del bien inmueble de su propiedad padrón No. 121.983, sito en calle Atahona nro. 3520 (anterior No. 3924), contra la Sra Delma Rodríguez, el Sr Aníbal Rodríguez Rodríguez; y Alfredo Rodríguez Rodríguez. Posteriormente la accionante modifica su demanda, pues tomó conocimiento que la Sra Delma Rodríguez había fallecido previo al inicio de esta acción. Ante esto solicita se de traslado de la demanda a sus sucesores, sin solicitar emplazamiento genérico.
+
+Previamente la promotora había pretendido el desalojo por ocupante precario de los demandados, IUE 2-48293/2012, ante Juzgado Paz Departamental 6º Turno, en el que fue amparada la excepción de posesión opuesta por los accionados. Dichas actuaciones fueron acordonadas. Ante esto es que inicia la acción de reivindicación.
+
+Sustanciada la demanda, a fs. 69, comparecen los Sres. Aníbal Rodríguez Rodríguez, Alfredo Rodríguez Rodríguez, Miriam Rodriguez Rodriguez, Evangelina Rodriguez Rodriguez y Ricardo Rodriguez Rodriguez, todos manifiestan ser poseedores del bien objeto de marras, dicen ser hijos legítimos del matrimonio entre Ricardo Rodríguez Soto y Delma Rodríguez, el que se celebró en 1964. Además de estos cinco comparecientes el matrimonio tuvo dos hijos más, los Sres. Andrés y Carolina Rodríguez Rodríguez, quienes no comparecen a contestar la demanda y se solicita su emplazamiento.
+
+Los comparecientes al contestar la demanda: opusieron la excepción de prescripción extintiva de la acción reivindicatoria; y dedujeron reconvención con pretensión declarativa de prescripción adquisitiva, en susidio de ambas y para el caso de no admitirse su pretensión, solicita la devolución de las mejoras efectuadas en el bien, con la consiguiente retención de este mientras las mejoras no le sean abonadas. Acompañaron la documentación correspondiente, testimonio de partidas de Estado Civil, fs. 58 a 66, plano de mensura del bien que se pretende prescribir, fs.67, cedula catastral entre otros.
+
+Ante esta comparecencia y pretensiones, el trámite tuvo un sinfín de observaciones, cuya solución insumió muchos años, habiéndose finalmente acreditado en obrados el certificado de resultancias de autos de la sucesión de Ricardo Rodríguez Soto, como la Delma Rodriguez (fs.259/260), padres de los demandados, que el derecho de posesión sobre el bien de marras fue incluido en la declaración de bienes de dichas sucesiones, la calidad de herederos de los comparecientes así como de los Sres. Andrés y Carolina Rodríguez. Estos último no comparecieron personalmente, pero se acredito acorde a derecho que cedieron sus derechos posesorios en el bien, a su hermano Ricardo Rodríguez, mediante la documentación correspondiente. (fs.109). Se agrego el certificado registral del Registro de Propiedad inmueble, del que surge como último propietario, la IDM. fs.159. Asimismo, se cumplió con los emplazamientos dispuestos por el art.127 del CGP, y por interlocutoria saneadora No. 2024 del 31 de agosto del 2020, se ordena se expidan los edictos de estilo, se notifique a los linderos propietarios, todo a los efectos de cumplir con la normativa legal referente a la acción declarativa de prescripción adquisitiva. Del certificado registral de la propiedad inmueble agregado, resulta que la actora es la última propietaria del inmueble de obrados. Cumplidos, todos los extremos exigidos, vencidos los emplazamientos sin que ningún otro interesado se presentase, por auto 978 del 8 de abril del 2022, se designo defensora de oficio a la Dra Carolina Blanco, quien compareció a fs.342, aceptando el cargo y formulando respuesta de expectativa.
+
+Trabada efectiva y correctamente la litis, se convocó a las partes a la audiencia preliminar correspondiente, la que se celebró el 23 de agosto del 2022, fs. 349/351, donde se fijó el objeto del proceso y de la prueba, se dispuso el diligenciamiento de la prueba ofrecida por las partes. Todo lo cual fue cumplido. Concluida la causa, se dictó la sentencia definitiva la que hizo lugar a la excepción de prescripción extintiva opuesta, desestimando en su mérito la demanda de reivindicación. Asimismo se desestimó la demanda de reivindicación por omitirse probar en forma la legitimación activa y en definitiva amparó la reconvención y en su mérito declaró a ANIBAL, ALFREDO, MIRIAM, EVANGELINA Y RICARDO RODRÍGUEZ RODRÍGUEZ , titulares por el modo prescripción adquisitiva del inmueble identificado con el No de padrón 121983, del departamento de Montevideo, de la localidad catastral Montevideo, cuyos demás datos surgen del plano inscripto en forma provisoria en el dirección nacional de catastro de Montevideo con el No. 1906 de fecha 20 de junio del 2016. (fs.67). Ordeno también la inscripción en el registro respectivo.
+
+Esta decisión fue recurrida en tiempo y forma por la accionante quien interpuso recurso de apelación. (fs.441/442). En primer lugar, le agravia la sentencia en cuanto declara la falta de legitimación activa de su parte, también en cuanto amparó la excepción de prescripción extintiva de la acción reivindicatoria y por último por haber admitido la reconvención y en su mérito declarado la adquisición del bien inmueble en cuestión por el modo prescripción. III). En virtud de los agravios esgrimidos, corresponde en primer lugar el análisis de la falta de legitimación activa atribuida a la actora por la hostigada.
+
+Conforme enseña GUILLOT (Comentarios..., De la Posesión y De La Reivindicación, p. 251, Sureda, 1926) la reivindicación es la acción real por excelencia, aun cuando comprenda acciones personales. En cuanto a las condiciones esenciales para que proceda, señala el citado autor que la primera de ellas es que el demandante sea propietario y el único caso de excepción, es el previsto para la acción publiciana que no es la acción que se moviliza en autos.
+
+En ese sentido, se coincide con jurisprudencia de fuste (T.A.C. 1º sent. 12/II/87 Marabotto –r-, Parga, Pereira Núñez, en L.J.U. c. 10817) que señala que “Para ejercitar la acción reivindicatoria se requiere que el actor sea propietario y como sólo él la puede ejercitar, es lógico que el que la interponga haya de justificar su dominio actual sobre el bien reclamado.”
+
+El propietario tiene el derecho de gozar y disponer de la cosa arbitrariamente y el derecho de propiedad comprende el derecho de poseer, es evidente que el que reclama la propiedad de su cosa, reclama por esto mismo el derecho completo, el goce, la posesión de esa cosa; así, pues, por la reivindicación recuperamos la propiedad y la posesión de las cosas que nos pertenecen.
+
+Por otra parte, como la reivindicación se da contra cualquiera que posea la cosa y pretenda retenerla, claro es que la condición esencial para que proceda dicha acción, es que el propietario no esté en posesión de la cosa. Es así que la accionante promueve la reivindicación del inmueble que se encuentran en poder adversario.
+
+En la especie: la Intendencia de Montevideo, al promover la demanda de marras, solamente adjunto un certificado notarial (fs.3) con el que pretendió probar su calidad de propietario. La sede: tanto la oficina actuaria y el tribunal a lo largo del proceso exigieron un sinfín de documentación relativa a los demandados, pero nada observaron respecto a este punto. La recurrida entiende y con razón que la actora debió acreditar en forma fehaciente su calidad de propietaria con la demanda, lo que no hizo y tampoco le fue observado oportunamente (art.119 del CGP). Por otra parte, los demandados durante varios años fueron agregando prueba y subsanando observaciones, lo que le fue admitido. Por tanto, y en virtud del principio de igualdad y bilateralidad, la Sala tomando en consideración toda la documentación agregada en la causa, concluye que la actora es la propietaria del bien de autos y posee la legitimación que invoca. Así, del expediente agregado por cuerda, actuaciones tramitadas ante el Juzgado de Paz, en virtud del desalojo oportunamente promovido (IUE 2-48293/2012), surge agregada la copia certificada de la escritura pública de expropiación del inmueble por parte de la IDM (fs.15 a fs. 22 de dicho acordonado). Adicionalmente en estos obrados se agregó el certificado del Registro de la Propiedad por este padrón, del que surge la inscripción de aquella escritura pública del 27/12/1954 con el No. 70, Fo. 435, el 11/1/1955 (fs. 159).-
+
+Por su parte, todos los demandados también admitieron y conocían el proceso expropiatorio del bien de marras, por el cual la actora adquirió el inmueble, pero que luego nunca reivindico hasta el presente. Consecuentemente a la luz de la prueba producida; el cúmulo probatorio agregado a la causa, esta Sala concluye que se ha cumplido con acreditar en forma suficiente la legitimación activa del promotor, por lo que se amparara el agravio introducido por la Intendencia de Montevideo.
+
+IV.- En cuanto al agravio, respecto al amparo de la excepción de prescripción extintiva de la acción reivindicatoria, la Sala considera asiste razón al agraviado, desestimando dicha excepción por los siguientes fundamentos.
+
+Tal como lo sustenta la apelada, la excepción de prescripción extintiva de la acción de dominio, basada en el art. 1215 del C.C. resulta no prescriptible, aún con el transcurso del plazo de 30 años (hoy 20 Ley 19.889). Tal como lo ha sostenido el Prof. Walter Howard, citado en la recurrida, posición a la que adhiere este Tribunal: “la titularidad dominial no se pierde por el no uso de su titular, o lo que es prácticamente lo mismo, no se extingue prescriptivamente, puesto que el dominio se puede ejercitar aún con el no uso”. En honor a la brevedad, se remite a las posiciones doctrinarias citadas por el Juez aquo, por adecuarse a la posición que detenta esta Sala.
+
+Por tanto, se concluye que el no uso, por sí solo no extingue el dominio. Si no se usa la cosa y ésta es poseída por otro, el titular dominial tendrá las acciones correspondientes, reivindicatoria y posesoria, para excluir de su bien a quien lo detenta. Pero la propia ley admite que quien posee un bien ajeno, con las condiciones y por el tiempo estatuido, adquiere el dominio por usucapión y desplaza de la titularidad de la cosa al que era su dominus. Pero si éste último no opone su derecho, el actor siempre podrá reclamar su propiedad.
+
+Consecuencialmente con lo anterior, se entiende que no procede amparar la excepción de prescripción extintiva de la acción de reivindicación, sino deberá estarse a la prueba sobre la adquisición de derecho de propiedad por el modo prescripción adquisitiva por parte demandada, pretensión introducida por los accionados, que pudieren hacer perder el derecho de propiedad de la actora así como la imposibilidad de reivindicar.
+
+V. Como corolario de lo anterior, corresponde ingresar al análisis respecto de si los demandados adquirieron o no el bien inmueble en cuestión por el modo prescripción, tal como fuere reconocido por la recurrida y que la actora cuestiona. Medularmente la accionante controvierte la existencia de “animo de dueño”, en la persona de los demandados.
+
+Resulta de obrados que los abuelos de los demandados, en los años 30 del siglo pasado, ingresaron al bien en litis en calidad de arrendatarios y que con el transcurso del tiempo dejaron de pagar la renta sin que por ella se interesase el propietario, en virtud de la expropiación de 1954. Y que a partir de 1973 (año en que fallece el abuelo), los padres de los demandados comenzaron la ocupación con ánimo de dueños hasta el fallecimiento de éstos, continuándola ahora los reclamados reconvinientes. De ese modo, sucintamente, invocan haber intervertido el título de meros tenedores a poseedores. (alegación inicial de la demanda fs.70 y ss.)
+
+Debe recordarse que por interversión se entiende la mutación del título o causa, lo que produce el cambio de mero tenedor a poseedor. Doctrina que puede convocarse en lo que hace al tema (YGLESIAS, en A.D.C.U., t. XXIII, p. 627), ha sostenido que el art. 1199 de mención no refiere al ánimo ni al cambio de ánimo, sino de “causa procedente de un tercero”; por lo que, lo importante es el título o causa de vinculación, siendo la mutación de ese título o causa, lo que hace migrar de un lugar a otro (en el caso, de mero tenedor a poseedor).
+
+La interversión opera por dos vías de acuerdo con la norma comentada: a) por causa procedente de un tercero; o b) por oposición que haya hecho al derecho del propietario.
+
+Como enseña HOWARD (Modos de adquirir, p. 406, Universidad de Montevideo, Montevideo, 2010) e ilustra la jurisprudencia (T.A.C. 6º, No. 9/07): “El art. 654 inc. 2 prevé la presunción de continuidad en el carácter de mero tenedor de la cosa. Por esta razón, éste no podrá jamás prescribir; y efectivamente no puede hacerlo en tanto continúe en su antedicho carácter. Pero la presunción referida es ‘iuris tantum’ y el tenedor (o sus sucesores a título universal) pueden mudar (intervertir) su mera detentación en posesión, si ocurre alguna de las circunstancias previstas por el art. 1199, provocando de esta forma el abatimiento de aquella presunción.
+
+La norma contenida en el art. 1199 recibe la máxima romana ‘Nemo sibi ipse causam possessionis mutare potest’, esto es, nadie puede mutar por sí mismo la causa de su posesión, por lo que la interversión sólo procede en los supuestos previstos en la disposición (en referencia al art. 1199 del C.C.). Y el propio precepto prevé dos supuestos para ello. En primer término, si muda su tenencia en posesión por causa proveniente de un tercero. En esta hipótesis la interversión se funda en un negocio jurídico y tiene lugar cuando un tercero, sin legitimación para disponer de la cosa, la enajena a favor del tendedor. Como corolario de esa enajenación, que en virtud de la ausencia de poder de disposición el enajenante no transmitió la titularidad dominial, quien se vinculaba a la cosa en virtud de una mera situación de detentación muta su calidad a la de poseedor por la tradición realizada a ‘non dominus’, por lo que podrá usucapir el bien. La segunda posibilidad que brinda el artículo es que la interversión se produzca por la oposición que el tenedor (o sus herederos) haga al derecho del propietario. Se trata de una hipótesis de mayor dificultad de comprobación que la anterior, en tanto aquella resulta de un negocio jurídico y ésta normalmente es una cuestión solo de hecho”.
+
+En el mismo sentido, YGLESIAS, citado por MIRANDA (La posesión y su prueba, en Rev. Jur. C.E.D., 3ª ép., año 2, N° 2, p. 21-22) expresa que “cuando el Código nos dice cómo se transita de la mera tenencia a la posesión en el art. 1199 del C.C., señala la vía para ello: ‘por causa procedente de un tercero’ o ‘por la oposición ... al derecho del propietario’. El art. 1199 no da ninguna relevancia a la voluntad del sujeto o de los posibles cambios de su intención o voluntad, sino que atiende únicamente a la ‘causa’ procedente de un tercero, como puede serlo una enajenación que un tercero le haga o a los actos de ‘oposición’ que vienen a contraponerse de un modo exitoso a la causa de mera tenencia que hasta ese momento tenía y que derivaba del ‘derecho de propietario’ a lograr que quien, hasta ese momento era un mero tenedor le restituya la cosa”.
+
+De consuno con lo que viene de exponerse, a criterio de la Sala y tal como fuere relevado en la fundada sentencia recurrida, los demandados lograron probar la intervención del ánimo de sus progenitores. Estos no revestían ni revistieron jamás la calidad de inquilinos (meros tenedores), y al ocurrir la expropiación por parte de la actora, éstos asumieron una actitud diferente y proactivo respecto del bien.
+
+De las actuaciones acordonadas, tramitadas en virtud del desalojo como precarios promovida por la actora, surge claro que los demandados pudieron acreditar y probar que ocupaban el bien en calidad de poseedores. Lograron así repeler el desalojo promovido.
+
+De las resultancias de obrados y tal como lo reseño en forma explícita por el sentenciante de primera instancia, los demandados cumplieron con acreditar todas las exigencias legales a los efectos de obtener una sentencia declarativa de su adquisición por prescripción del bien inmueble de marras.
+
+Los testigos fueron contundentes en que la familia ha vivido desde siempre en dicho bien, que tanto Ricardo Rodríguez Soto, como Delma Rodríguez, se comportaban como dueños, que sus siete hijos nacieron y vivieron siempre allí. En audiencia del 12 de octubre del 2022, fs. 385 y ss, los testigos Wilman Lesana, Gabriela González, Francisco Gaglione y Luis Acuña, fueron contestes en sostener al igual que lo hicieron al declarar ante la sede de Paz, en ocasión del proceso de desalojo, (acordonado IUE 2-48293/2012), que el Sr Ricardo Rodríguez Soto, contrato en la década de 1980 al Sr Mattos para que realizara la colocación de toda la cañería del inmueble y de la sanitaria. Así, el Sr Mattos sostuvo que el pensaba que su cocontratante era el propietario del inmueble, pues fue quien además le pago por todo su trabajo, (declaración del acordonado, fs.128). El testigo Acuña, fue quien se encargó de la reparación de los techos de dicha casa, de arreglar los tirantes de madera, colocación del cielorraso de la cocina, cambio de tejas y de cañería en general, además de realizar arreglos de artefactos eléctricos, siendo contratado para tales tareas por la Sra. Delma Rodríguez, quien también le abono por su trabajo. Este testigo dice que siempre vio viviendo en esa casa a la Sra Delma y la consideraba su dueña. Por su parte el testigo. Gonzalo González (fs.131) puntualizó que conoce a los demandados de toda la vida, pues vivió siempre en el barrio, agregando que además de los demandados también lo hicieron en la vivienda sus padres y sus abuelos paternos. Indicó que en su momento realizó tareas de pintura en la vivienda, las que fueron solicitadas por el padre de los comparecientes y abonadas por el mismo Ricardo Rodríguez. Todos los deponentes sostuvieron que consideraban a los demandados como los propietarios de la finca, pues así se comportaban respecto de esta. La testigo Gabriela González (fs.134), también relato sobre la permanencia de la familia demandada en el bien, ocupándose ininterrumpidamente de los arreglos y reparaciones (sobre todo de la instalación del saneamiento), todo lo que emerge de su calidad de vecina. En igual sentido declararon Mario y Alberto Lasena. Finalmente, el Sr. Francisco Gaglianone (fs. 138) reiteró los dichos de los anteriores declarantes.
+
+Asimismo, la inspección judicial realizada el pasado 13 de octubre de 2022 (acta de fs. 337), también se constató por la sede la calidad del inmueble, tratándose de una finca de construcciones antiguas, bien mantenida, con instalaciones de luz y agua corriente, pocas habitaciones, de apariencia humilde y habitada por varios de los comparecientes.
+
+En consonancia con todo lo anterior, la prueba documental respalda los dichos de los testigos, acreditando la realización de los trámites para la instalación de la sanitaria, (fs. 23 a 36), donde la familia Rodríguez hizo las gestiones y trámites correspondientes ante la actora, quien admitió su realización y lo aprobó. Aunado a los anterior se agrega de fs. 37 a 57 inclusive, pago del impuesto de contribución inmobiliaria del padrón No. 121.983. Dichos pagos demuestran la permanencia del interés por el bien durante el transcurso del tiempo, dado que se trata de varios pagos, todos en diferentes períodos, entregándose distintos tipos de recibos. No fue un pago solo.
+
+Por su parte la Sra. Defensora de Oficio en sus alegatos de bien probado, destaco que de los testimonios de partidas de Estado Civil, incorporados con la contestación de la demanda, la madre de los comparecientes Sra. Delma Rodríguez, al fallecer el pasado 20 de mayo de 2014 (fs. 59) vivía en la finca sita en la calle Atahona 3924 (actualmente Atahona 3250, fs. 365), pues así luce en dicho documentos. También se probó que dicho domicilio ya era el de la fallecida en el año 1965 (fs.61) al momento de nacer su hija la compareciente Miriam Rodríguez Rodríguez, y también cuando nacieron todos y cada uno de sus siete hijos. (ver testimonio de las partidas de Estado Civil. fs.62 a 66 inclusive)
+
+De todo lo expuesto, La Sala considera que la intervención del ánimo de Ricardo Rodríguez y Delma Rodríguez (padres de los demandados), ha quedado demostrado con meridiana claridad; los actos materiales probados como realizados, mencionados utsupra; sanitaria, refacción de techos y pago de contribución inmobiliaria, no los realiza un mero tenedor de un inmueble, sino el propietario. Se trata de tareas, con su consiguiente pago, que no revisten la naturaleza locativa, no son inherentes a la calidad de arrendatario o mero tenedor, sino de alguien que interpreta que su vínculo con el bien inmueble es de mayor alcance y diversa, la instalación sanitaria de baño y cocina así como reparación del techo, las hace el dueño (la experiencia indica que no es inquilino que realiza tales obras); y tal indicio se complementa con la prueba documental del pago del Impuesto de Contribución Inmobiliaria por años de la casa.
+
+Por todo lo expuesto, dado que el agravio a este respecto por parte actora se centró en que los demandados excepcionantes no probaron el ánimo de dueño, lo que, a criterio del Tribunal, no es de recibo, corresponde en su mérito confirmar la recurrida.
+
+VI Sin perjuicio de lo anterior, acreditada la intervención del ánimo, y con esto la calidad de poseedores de los accionantes, la Sala procederá al análisis de la prescripción declarada y su efecto erga omnes. Así, en cuanto a los requisitos formales exigidos para poder obtener la sentencia declarativa de prescripción, tal como se releva por el Considerando 2, de la sentencia recurrida, los demandados reconvinientes, adjuntaron el plano de mensura, fs.67, hicieron las publicaciones por edictos, notificaron a los linderos propietarios del bien, se designó defensor de oficio de los posibles interesados, no existiendo oposición alguna, salvo del último propietario registral: la parte actora, contra quien se probó haber cumplidos con los requisitos de fondo para poder adquirir el bien.
+
+No hay duda de que los demandados han permanecido en el bien de marras en forma continua, y no interrumpida, pacífica y publica, no equivoca y en concepto de propietario, tal como lo exige el art. 1196 del Código Civil. Los demandados acreditaron su calidad de herederos de sus padres; Ricardo Rodríguez y Delma Rodríguez. Los no comparecientes: Andrés y Carolina Rodriguez Rodríguez, cedieron sus derechos mediante documentación presentada en obrados, fs.109, por lo cual la calidad detentada y los derechos adquiridos por los demandados comparecientes han sido correctamente acreditados.
+
+Ante esto, la Sala confirmara la recurrida, declarando operada la prescripción del bien por los demandados, tal como se resolvió por la recurrida
+
+VII.- La solución acordada y la correcta conducta procesal de las litigantes en el grado, imponen que las costas y costos de la presente instancia deban sufragarse por su orden (arts. 56 y 261 C.G.P. y 688 C. Civil).
+
+Por los fundamentos expuestos y normas citadas, el Tribunal,
+
+F A L LA:
+
+Revocando la Sentencia No. 129/2022, en cuanto hizo lugar a la falta de legitimación activa de la Intendencia de Montevideo, así como el amparo de la excepción de prescripción extintiva de la acción reivindicatoria, confirmándose en todo lo demás.
+
+Sin especiales sanciones procesales en el grado.
+
+Ejecutoriada, devuélvase.
+
+Patricia Hernández
+
+Ministra
+
+Rosario Sapelli.
+
+Ministra
+
+Adriana de los Santos
+
+Ministra
