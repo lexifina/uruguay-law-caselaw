@@ -1,0 +1,96 @@
+# 237/2023 DEFINITIVA - Tribunal Apelaciones Trabajo 1ºT - PROCESO LABORAL
+
+- Sede: Tribunal Apelaciones Trabajo 1ºT
+- Fecha: 2023-11-10
+- Ficha: 2-69575/2022
+- Procedimiento: PROCESO LABORAL
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Dra. Ana Karina MARTINEZ LARROSA Ministro Trib.Apela. Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->NOTORIA MALA CONDUCTA DERECHO LABORAL->PROCESO LABORAL->CONDENA EN DAÑOS Y PERJUICIOS PRECEPTIVOS Descriptores
+- Resumen: Se confirma la sentencia apelada que condenó a la demandada al pago de lso rubros reclamados y entendiò configurada la notoria mala conducta. Se revoca en cuanto la sentencia recurrida fijó los daños y perjuicios previstos por el art. 4 de la ley 10.449 en un 10% y en su lugar fíjanse los mismos en un 20% sobre los rubros de naturaleza salarial amarados. La parte actora interpuso recurso de apelación agraviándose por: a) La indemnización por despido y b) el porcentaje de daños y perjuicios preceptivos La Sala concluye que de la prueba testimonial y docuemntal obrante en autos queda claro que las faltas efectivamente se cometieron y que el responsable de las mismas fue el actor y fueron múltiples faltas y la mayor parte de ellas refieren a errores en el manejo de la máquina de la cual era responsable en su turno (fs. 53 a 59), lo que no es admisible para quien estaba debidamente capacitado y que tenía experiencia en el manejo de la misma desde que la máquina fue instalada en el año 2018 y que las dos últimas faltas o errores graves en el manejo de la misma se produjeron en el año 2022, o sea cuando ya contaba con cuatro años de experiencia en el manejo de la misma. Por otra parte, es claro que los errores fueron graves y, surge de los documentos de fs. 56, 67 y 68 que además se produjeron importantes perjuicios económicos que supuso para la empresa sobre todo el último error cometido por el actor (U$S 4.612), lo que fue corroborado por las declaraciones de los testigos Cerminatti y Melián. Adicionalmente, la gravedad e importancia de la última falta cometida y el grave error imputable exclusivamente a la actuación del actor, fue admitida por éste en el audio enviado a uno de sus supervisores, el que fue reproducido en audiencia,
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE PRIMER TURNO.
+
+Ministro Redactor: Dr. Julio Alfredo Posada Xavier.
+
+Ministros Firmantes: Dra. María Gabriela Rodríguez Fagián. Dr. Julio A. Posada Xavier. Dra. Ana Karina Martínez Larrosa
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “HERNANDEZ, JULIO C/ IMPRIMEX S.A. – PROCESO LABORAL ORDINARIO (LEY 18.572) ” IUE 2-69575/2022 venidos a conocimiento de esta Sala en virtud del recurso de apelación deducido por la parte actora contra la sentencia definitiva de primera instancia Nº 33/2023 del 29 de agosto de 2023 (fs. 237 a 247) dictada por la Sr. Juez Letrado de Primera Instancia de Pando de 5º. Turno Dra. Rossana Re Fraschini Benítez.
+
+RESULTANDO:
+
+1º) Que por el referido pronunciamiento a cuya relación de antecedentes cabe remitirse se amparó parcialmente la demanda y en su mérito se condenó a la parte demandada a pagar a la parte actora los rubros y montos según liquidación del Considerando V, incluyéndose un 10% por concepto de daños y perjuicios preceptivos. Desestimó las restantes pretensiones. Dispuso que las sumas objeto de la condena se reajustarán y generarán intereses desde su exigibilidad y hasta su efectivo pago, con costras a cargo de la demandada y sin especial condenación en costos.
+
+2º) Con fecha 7/09/2023 la parte actora interpuso recurso de apelación (fs. 250 a 254 vta.) agraviándose por: a) La indemnización por despido y b) el porcentaje de daños y perjuicios preceptivos. Solicitó que en definitiva se revoque la recurrida, haciéndose lugar a sus agravios.
+
+3º) Por auto Nº 1128/2023 del 8/09/23(fs. 255) se confirió traslado a la contraparte del recurso de apelación interpuesto, evacuándolo la parte demandada el día28/09/2023 (fs. 257 a 260 vta.) abogando por el rechazo de los agravios y la confirmación de la recurrida en todos sus términos.
+
+4º) Por auto Nº 1197/2023 del 2/10/23 (fs. 261) se franqueó la alzada, con efecto suspensivo. El día 18/10/2023 se recibieron los autos en esta Sede (fs. 271), fijándose fecha para el acuerdo, disponiéndose el pase a estudio de los Sres. Ministros y procediéndose de conformidad con lo dispuesto por el art. 17 de la Ley Nº 18.572.
+
+CONSIDERANDO:
+
+I) La parte actora se agravia porque la recurrida no hizo lugar a la indemnización por despido. En lo sustancial sostiene que el actor fue contratado para realizar tareas de Medio Oficial troquelador y ese fue el trabajo que realizó durante toda la relación laboral. En ningún momento se admitió, consintió o se afirmó, que las tareas desempeñadas fueran las de oficial troquelador como sostiene la recurrida. A partir de allí la demandada era quien debía probar la naturaleza de las tareas que cumplía el actor y nada hizo al respecto. Se pasa por alto que Imprimex S.A. luego de controvertir la categoría que figura en los recibos de sueldo, no acreditó que es lo que dicen al respecto las planillas de trabajo, pues incumplió con la intimación que se realizara. También refiere que los testigos Mora y Garrido afirman que Hernández era medio oficial y que existían otros operarios que si eran oficiales. Y si bien la remuneración del actor era mayor a la prevista en el laudo, la empleadora no probó en qué momento y bajo qué circunstancias cambiaron las tareas para las que había sido contratado. Entonces, bajo la conclusión de que el actor era medio oficial troquelador y no oficial troquelador las sanciones que se le impusieron no eran procedentes, fueron ilegítimas pues se aplicaron por la violación de una obligación que no estaba a cargo del trabajador, como es el control de la producción y poniendo a su cargo una responsabilidad – la producción- que no tenía. Sostiene también que tampoco es aplicable a su respecto la teoría del acto propio.
+
+Si bien es cierto que la recurrida al analizar la situación parte de una premisa errónea, cual es, que las partes están contestes en que el actor desempeñaba tareas de oficial troquelador, hecho sobre el cual las partes discrepan, dado que el actor en todo momento afirmó que tenía la categoría de medio oficial troquelador, de todas formas, el Tribunal comparte las conclusiones de la impugnada en el sentido de que en el caso de autos de todos modos se configuró la eximente de notoria mala conducta invocada por la demandada en su contestación de fs. 69 vta. y ss.
+
+En efecto, surge de autos que el actor en ningún momento, ni siquiera al apelar, niega o controvierte haber realizado mal los trabajos por los cuales fue sancionado en reiteradas ocasiones, tal como lo detalló la demandada en su contestación a fs. 71. Tampoco ha cuestionado la afirmación del numeral 16 de fs. 71 en cuanto a que, en setiembre de 2022, un mes después de haber cometido un error grave y por el cual fue suspendido por 10 días (como surge de fs. 2), vuelve a realizar un trabajo mal hecho, lo cual generó un perjuicio económico importante y una mala imagen de la empresa frente al cliente.
+
+Pero, además de ello, en cuanto a la categoría laboral, el Tribunal entiende que contrariamente a lo que señala el recurrente y a pesar de las formalidades, de lo que surge de los recibos y de lo que podría surgir de las planillas de trabajo, es aplicable el principio de primacía de la realidad, y en autos la demandada logró acreditar que efectivamente la categoría laboral del actor, en los hechos era la de “oficial troquelador”. Ello surge no solamente del monto del salario percibido, superior incluso al de un oficial troquelador (que puede constituir un elemento probatorio más de que en realidad revestía en una categoría superior a la que figura en los recibos), sino también resulta de lo que surge de la prueba testimonial y documental diligenciada en autos.
+
+En efecto, la testigo Samantha Benzo a fs. 205 declaró que el actor era el que operaba la máquina de post impresión llamada “Cartes” describiendo las tareas y procesos que cumplía la misma. Diego Mora a fs. 206 también afirmó que el actor Sr. Julio Hernández trabajaba en la máquina llamada Cartes y a pesar de que utilizó la expresión “tengo entendido” que el actor era medio oficial, también manifestó que el actor era uno de los tres empleados que “manejaban esa máquina”, que trabajaban uno por turno. En el mismo sentido el testigo José Garrido declaró a fs. 207 que el actor era “responsable de la máquina Cartes en su turno” y que sabía que tenía la categoría 7, que según surge de fs. 63 corresponde entre otras categorías a la de “oficial máquina troqueladora”. Y dodos estos testigos fueron propuestos por el propio actor en su demanda (fs. 47 vta.).
+
+Por su parte, los testigos propuestos por la parte demandada también declararon en el mismo sentido, así Nicolás Cerminatti (supervisor de la empresa conjuntamente con Leonardo Melian) a fs. 207 y 208 afirmó que el actor cumplía tareas de oficial troquelador en la máquina Cartes y desconocía el motivo por el cual en el recibo figuraba como medio oficial, agregando que el accionante estaba capacitado en esa categoría para esa máquina porque vino un técnico italiano que llegó con la máquina en el año 2018 y que se encargó de capacitar al actor y dos compañeros más (Jorge Martínez y Oscar Mier) que eran los responsables en los otros turnos. Agregó que la capacitación duro dos o tres semanas y que posteriormente vino un técnico de Chile (fs. 208). Y el testigo Leonardo Melián, también declaró que el actor se desempeñó en la máquina de troquelados desde que la misma llegó en el año 2018 y que el actor recibió capacitación en dicha máquina por parte del técnico que llegó de Italia, que fue el mismo que la instaló y que al tiempo llegó otro de Chile, dando cuenta además que también recibieron esa capacitación Martínez y Mier y que cada uno trabajaba con dicha máquina en un turno (fs. 208). El testigo José Garrido también señaló a fs. 207, que un par de veces vinieron de Italia a capacitar.
+
+En consecuencia, de la prueba testimonial diligenciada resulta por demás claro que el actor en su turno era el único maquinista u operador de la máquina de troquelado y que tal como lo afirmó el testigo Garrido “era el responsable de la máquina Cartes en su turno”. Ninguno de los testigos dio cuenta de que en su turno el actor trabajara supervisado por algún oficial como se pretende sostener, por lo tanto, era él el responsable. De hecho, la circunstancia de ser el único operario que manejaba la máquina en su turno, claramente lo posiciona como “oficial troquelador” y como responsable de la misma, tal como lo afirmaron los testigos, por lo que es claro que no debía actuar supervisado como sostiene el recurrente. En tal sentido, la supervisión que ejercían Melián y Cerminatti era de índole más general y respecto de todos los trabajadores y no referidas estrictamente a aspectos técnicos en el manejo de la máquina Cartes que operaba el actor.
+
+Tampoco es cierto lo afirmado por el actor de que no hubiera sido capacitado respecto delo manejo de la máquina puesto que de los testimonios anteriormente mencionados surge que sí fue capacitado específicamente para el manejo de esa máquina, fueron 3e los operarios capacitados para la utilización correcta de la máquina y que por lo tanto eran los responsables de la misma en sus respectivos turnos. No surge de autos, que otra persona fuera la responsable de la misma en el turno del actor de 14 a 22 horas.
+
+Todo ello, sumado al hecho no menor de que su salario era superior incluso al de un oficial troquelador, demuestra que a pesar de lo que surge de los recibos de salarios, el actor en los hechos era y tenía las responsabilidades de un oficial de troquelado, que al tenor de lo que surge del documento de fs. 220 vta. importa ser “el responsable por la preparación y atención de la troqueladora”, contando además con capacitación y experiencia en el manejo de la misma. Siendo así, no existen excusas atendibles que sirvan para mitigar los errores y las faltas disciplinarias que ameritaron las sanciones que surgen de fs. 2 a 6 y de fs. 53 a 59, pues las faltas en las que incurrió no eran ajenas a sus tareas y responsabilidades. A ello se suma el hecho de que el propio actor aceptó la responsabilidad en los hechos que ameritaron las mismas, al no haber efectuado descargos en su momento. Por consiguiente, el argumento de que las sanciones impuestas por los errores cometidos y el mal desempeño o errónea ejecución de sus tareas en la máquina Cartes fueron ilegítimas, carece de todo asidero, además de ser un argumento extemporáneo. No es lógico cuestionar las sanciones años después de su aplicación, haciendo caudal de la asimetría de poder entre empleador y trabajador, porque de sostenerse tal posición, ello implicaría admitir que teniendo la posibilidad de articular descargos en tiempo y forma al momento de ser notificado de la imposición de una sanción y dentro de un plazo razonable, se pueda diferir su cuestionamiento para recién luego de verificado el egreso del trabajador, el cual puede ocurrir varios años después de ello o mucho tiempo después, lo que colide con lo que normalmente acontece y con el principio de la seguridad jurídica. Es más, en la sanción aplicada con fecha 5 de enero de 2022 (fs. 59) el actor sí hizo descargos alegando el mal estado de los materiales que se le habían proporcionado, sin perjuicio de lo cual asumió su responsabilidad en lo ocurrido, aceptó su error, lo que demuestra que siempre pudo hacer descargos y que además ya había reconocido que suya era la responsabilidad por los errores cometidos en el manejo de esa máquina.
+
+En consecuencia, es claro que las faltas efectivamente se cometieron y que el responsable de las mismas fue el actor y fueron múltiples faltas y la mayor parte de ellas refieren a errores en el manejo de la máquina de la cual era responsable en su turno (fs. 53 a 59), lo que no es admisible para quien estaba debidamente capacitado y que tenía experiencia en el manejo de la misma desde que la máquina fue instalada en el año 2018 y que las dos últimas faltas o errores graves en el manejo de la misma se produjeron en el año 2022, o sea cuando ya contaba con cuatro años de experiencia en el manejo de la misma.
+
+Por otra parte, es claro que los errores fueron graves y, surge de los documentos de fs. 56, 67 y 68 que además se produjeron importantes perjuicios económicos que supuso para la empresa sobre todo el último error cometido por el actor (U$S 4.612), lo que fue corroborado por las declaraciones de los testigos Cerminatti y Melián.
+
+Adicionalmente, la gravedad e importancia de la última falta cometida y el grave error imputable exclusivamente a la actuación del actor, fue admitida por éste en el audio enviado a uno de sus supervisores, el que fue reproducido en audiencia, según resulta de la constancia de fs. 209 y reconocido su contenido por el receptor del mismo (testigo Melián). El mensaje de audio surge transcripto en el numeral 17 de la contestación de la demanda y no surge de autos que el actor haya impugnado, se haya opuesto ni a la agregación del CD que contenía la grabación ni a la reproducción del mismo en audiencia, ni que haya negado haber envidado ese mensaje. Y del texto del mismo se infiere la magnitud de la falta cometida y de lo consciente que era el actor de su grave error admitiendo que “hice todo mal”, que “está todo mal” y que “hasta acá llegué entonces”, “si es roja mala suerte” (fs. 71).
+
+De acuerdo a todo ello, el Tribunal entiende que la conducta del actor puede calificarse como una notoria mala conducta que exime a la empleadora del pago de la indemnización por despido. Ello por cuanto el trabajador fue sancionado en varias oportunidades por el mal desempeño en su trabajo y no corrigió su accionar. No se trató – especialmente las dos últimas faltas – de pequeños errores, sino de errores o fallas de entidad, que eran evitables y que evidencian poca concentración en el trabajo, falta de control y debida atención en las tareas que se realizaban, máxime tomando en consideración la capacitación y su experiencia en el manejo de la máquina, lo que evidencia poca constricción al trabajo y escasa voluntad para mejorar y superar sus errores no advirtiendo la trascendencia de sus responsabilidades y las consecuencias que su mal desempeño pueden provocar, dañando a su empleador, generándole la pérdida de una importante suma de dinero o incluso la eventual pérdida de clientes o el descrédito de la empresa.
+
+Las sanciones aplicadas se fueron imponiendo de manera escalonada y gradual y la repetición de las mismas y sobre todo la entidad y gravedad de las mismas en el último año (2022) determinan que sus faltas encuadren en el concepto de notoria mala conducta por todo lo cual no corresponde el pago de la indemnización por despido ni del aguinaldo de egreso, no siendo de recibo el agravio articulado en autos.
+
+• II) Por último, se entiende que si es procedente el agravio de la parte actora referido al porcentaje del 10% fijado por la impugnada en concepto de daños y perjuicios denominados preceptivos (art. 4 de la ley No. 10.449 de 12/X/1943) ya que contrariamente a lo expresado por la recurrida a fs. 245 el trabajador si acreditó en autos tener cargas familiares (dos hijas), tal como surge de los documentos que obran agregados a fs. 8 y 9. De acuerdo a ello y aplicando los criterios jurisprudenciales para casos similares, se entiende adecuado por el Tribunal establecer el porcentaje de daños y perjuicios en un veinte por ciento (20%) sobre los rubros de naturaleza salarial objeto de la condena guarismo que fuera reclamado en la demanda a fs. 46 vta..
+
+III) Se impondrán las costas a cargo de la parte demandada (art. 337 de la Ley Nº 16226), no existiendo mérito para la imposición de condena en costos (arts. 56.1, 261 del C.G.P. y 688 del C.Civil).
+
+Por lo expuesto, los fundamentos expresados, las normas legales citadas y lo establecido por los artículos 197, 198 y 344 del C.G.P. y art. 17 de la ley 18.572 en la redacción dada por el art. 6 de la ley 18.847
+
+EL TRIBUNAL FALLA:
+
+CONFIRMASE LA SENTENCIA APELADA, EXCEPTO EN CUANTO FIJO LOS DAÑOS Y PERJUICIOS PREVISTOS POR EL ART. 4 DE LA LEY No.10.449 EN UN DIEZ POR CIENTO (10%) Y EN SU LUGAR FIJANSE LOS MISMOS EN UN VEINTE POR CIENTO (20%) SOBRE LOS RUBROS DE NATURALEZA SALARIAL AMPARADOS.
+
+COSTAS A CARGO DE LA PARTE DEMANDADA Y SIN ESPECIAL CONDENACIÓN EN COSTOS.
+
+HONORARIOS FICTOS: CINCO BASES DE PRESTACIÓN Y CONTRIBUCIÓN.
+
+Y OPORTUNAMENTE DEVUÉLVASE A LA SEDE DE ORIGEN.
+
+MARÍA GABRIELA RODRÍGUEZ FAGIÁN
+
+PRESIDENTA
+
+DR.JULIO ALFREDO POSADA XAVIER
+
+MINISTRO
+
+DRA. KARINA MARTÍNEZ LARROSA MINISTRA
+
+ESC. ADRIANA AGUIRRE MEDEROS
+
+SECRETARIA LETRADA
