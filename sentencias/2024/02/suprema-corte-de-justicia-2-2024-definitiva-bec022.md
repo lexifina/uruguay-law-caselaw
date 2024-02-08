@@ -1,0 +1,38 @@
+# 2/2024 DEFINITIVA - Suprema Corte de Justicia - PROCESO DE INCONSTITUCIONALIDAD
+
+- Sede: Suprema Corte de Justicia
+- Fecha: 2024-02-08
+- Ficha: 2-117851/2023
+- Procedimiento: PROCESO DE INCONSTITUCIONALIDAD
+- Materias: DERECHO CONSTITUCIONAL
+- Firmantes: Nombre Cargo Dra. Elena MARTINEZ ROSSO PRESIDENTE S.C. de J. Dr. Tabare SOSA AGUIRRE MINISTRO S.C. de J. Dra. Bernadette Josefina MINVIELLE SANCHEZ MINISTRO S.C. de J. Dr. John PEREZ BRIGNANI MINISTRO S.C. de J. Dra. Doris Perla MORALES MARTINEZ MINISTRO S.C. de J. Dra. Gabriela FIGUEROA DACASTO Secretario Letrado Discordes Nombre Cargo Dra. Elena MARTINEZ ROSSO PRESIDENTE S.C. de J. Dra. Bernadette Josefina MINVIELLE SANCHEZ MINISTRO S.C. de J. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->OBJETO DE LA DECLARACION->NORMA INCLUIDA ARTS. 461 LEY 19.355, ART. 7 LEY 18.335, ART. 45 LEY 18.211 DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->ACEPTACION ARTS. 7 INC. 2 DE LA LEY Nº 18.335 Y ART. 45 INCISO FINAL DE LA LEY Nº 18.211 DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->DESESTIMACION ARTS. 51 LITERAL B DE LA LEY Nº 18.211, 10 DE LA LEY Nº 18.335, 461 Y 462 DE LA LEY Nº 19.355 DERECHO PROCESAL->RESOLUCION JUDICIAL->DECISION ANTICIPADA->CAUSAL DE DECISION ANTICIPADA->JURISPRUDENCIA ANTERIOR SENTENCIAS Nº 75/2021, 135/2021, 37/2021 DERECHO PROCESAL->PROCESO DE INCONSTITUCIONALIDAD DE LA LEY->PROCEDIMIENTO->VIA DE EXCEPCION O DEFENSA Descriptores Sentencias Similares Número Sede 462/2024 Suprema Corte de Justicia 1422/2024 Suprema Corte de Justicia 1007/2024 Suprema Corte de Justicia 1143/2024 Suprema Corte de Justicia 1127/2024 Suprema Corte de Justicia 1468/2024 Suprema Corte de Justicia 977/2024 Suprema Corte de Justicia 4/2024 Suprema Corte de Justicia 181/2024 Suprema Corte de Justicia 939/2024 Suprema Corte de Justicia 525/2024 Suprema Corte de Justicia 888/2024 Suprema Corte de Justicia 280/2024 Suprema Corte de Justicia 372/2024 Suprema Corte de Justicia 693/2024 Suprema Corte de Justicia 258/2024 Suprema Corte de Justicia 618/2024 Suprema Corte de Justicia 315/2024 Suprema Corte de Justicia 20/2024 Suprema Corte de Justicia 1554/2024 Suprema Corte de Justicia 1070/2024 Suprema Corte de Justicia 519/2024 Suprema Corte de Justicia 137/2024 Suprema Corte de Justicia 1498/2024 Suprema Corte de Justicia 172/2024 Suprema Corte de Justicia 669/2024 Suprema Corte de Justicia 293/2024 Suprema Corte de Justicia 436/2024 Suprema Corte de Justicia 256/2024 Suprema Corte de Justicia 984/2024 Suprema Corte de Justicia 135/2024 Suprema Corte de Justicia 774/2024 Suprema Corte de Justicia 369/2024 Suprema Corte de Justicia 971/2024 Suprema Corte de Justicia 1619/2024 Suprema Corte de Justicia 1585/2024 Suprema Corte de Justicia 267/2024 Suprema Corte de Justicia 168/2024 Suprema Corte de Justicia 2/2024 Suprema Corte de Justicia 77/2024 Suprema Corte de Justicia 425/2024 Suprema Corte de Justicia 221 y 222/2024 Suprema Corte de Justicia 1323/2024 Suprema Corte de Justicia 1531/2024 Suprema Corte de Justicia 376/2024 Suprema Corte de Justicia 1592/2024 Suprema Corte de Justicia 477/2024 Suprema Corte de Justicia 568/2024 Suprema Corte de Justicia 285/2024 Suprema Corte de Justicia 537/2024 Suprema Corte de Justicia 1564/2024 Suprema Corte de Justicia 622/2024 Suprema Corte de Justicia 300/2024 Suprema Corte de Justicia 389/2024 Suprema Corte de Justicia 516/2024 Suprema Corte de Justicia 1026/2024 Suprema Corte de Justicia 936/2024 Suprema Corte de Justicia 44/2024 Suprema Corte de Justicia 1580 A 1582/2024 Suprema Corte de Justicia 780/2024 Suprema Corte de Justicia 639/2024 Suprema Corte de Justicia 514/2024 Suprema Corte de Justicia 116/2024 Suprema Corte de Justicia 1248/2024 Suprema Corte de Justicia 47/2024 Suprema Corte de Justicia 1536/2024 Suprema Corte de Justicia 788/2024 Suprema Corte de Justicia 71/2024 Suprema Corte de Justicia 864/2024 Suprema Corte de Justicia 661/2024 Suprema Corte de Justicia 147/2024 Suprema Corte de Justicia 1621/2024 Suprema Corte de Justicia 208/2024 Suprema Corte de Justicia 1032/2024 Suprema Corte de Justicia 298/2024 Suprema Corte de Justicia 667/2024 Suprema Corte de Justicia 288/2024 Suprema Corte de Justicia 1163/2024 Suprema Corte de Justicia 216/2024 Suprema Corte de Justicia 924/2024 Suprema Corte de Justicia 11/2024 Suprema Corte de Justicia 123/2024 Suprema Corte de Justicia 499/2024 Suprema Corte de Justicia 418/2024 Suprema Corte de Justicia 349 Y 350/2024 Suprema Corte de Justicia 111/2024 Suprema Corte de Justicia 609/2024 Suprema Corte de Justicia 1320/2024 Suprema Corte de Justicia 400/2024 Suprema Corte de Justicia 444/2024 Suprema Corte de Justicia 224/2024 Suprema Corte de Justicia 1172/2024 Suprema Corte de Justicia 903/2024 Suprema Corte de Justicia 1074/2024 Suprema Corte de Justicia 579/2024 Suprema Corte de Justicia 601/2024 Suprema Corte de Justicia 1145/2024 Suprema Corte de Justicia 176/2024 Suprema Corte de Justicia 159/2024 Suprema Corte de Justicia 570 A 571/2024 Suprema Corte de Justicia 204/2024 Suprema Corte de Justicia 800/2024 Suprema Corte de Justicia 792/2024 Suprema Corte de Justicia 633/2024 Suprema Corte de Justicia 629/2024 Suprema Corte de Justicia Resumen
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+VISTOS:
+
+Para sentencia , estos autos caratulados: “AA C/ MINISTERIO DE SALUD PÚBLICA Y OTRO - AMPARO - EXCEPCIÓN DE INCONSTITUCIONALIDAD – ARTS. 7 INCISO 2 Y 10 DE LA LEY Nº 18.335, ARTS. 51 LITERAL B Y 45 INCISO FINAL DE LA LEY Nº 18.211, ARTS. 461 Y 462 DE LA LEY Nº 19.355” – IUE: 2-117851/2023.
+
+CONSIDERANDO:
+
+1.- Que, de acuerdo con lo dispuesto por el art. 519 del Código General del Proceso, la Suprema Corte de Justicia se encuentra legalmente facultada para resolver las cuestiones de inconstitucionalidad que le fueren elevadas, en cualquier estado de los procedimientos y con prescindencia de la situación en que se encontrare el trámite respectivo, siempre que exista jurisprudencia sobre el caso planteado y a juicio de la Corte corresponda mantener su anterior criterio.
+
+2.- Por Sentencias Nos. 75/2021 y 135/2021 la Corporación por mayoría declaró inconstitucionales los arts. 7 inc. 2º de la Ley Nº 18.335 y el inciso final del art. 45 de la Ley Nº 18.211 y desestimó el excepcionamiento respecto de los arts. 51 literal B de la Ley Nº 18.211 y 10 de la Ley Nº 18.335 en términos que por su exacta adecuación al caso se tendrán por reproducidos y como parte integrante de esta decisión.
+
+3.- A su vez, por sentencia Nº 37/2021 la Corporación desestimó la inconstitu-cionalidad de los arts. 461 y 462 de la Ley Nº 19.355 en términos enteramente trasladables al subcausa.
+
+Por lo expuesto, la Suprema Corte de Justicia, por mayoría,
+
+FALLA:
+
+DECLÁRANSE INCONSTITUCIONALES LOS ARTS. 7 INC. 2º DE LA LEY Nº 18.335 Y EL INCISO FINAL DEL ARTÍCULO 45 DE LA LEY Nº 18.211 Y, EN CONSECUENCIA, INAPLICABLES A LA PARTE ACTORA.
+
+DESESTÍMASE EL EXCEPCIONAMIENTO RESPECTO A LOS ARTÍCULOS 51 LITERAL B DE LA LEY Nº 18.211, 10 DE LA LEY Nº 18.335 Y 461 Y 462 DE LA LEY Nº 19.355.
+
+LÍBRESE MENSAJE AL PODER LEGISLATIVO, CON TESTIMONIO DE LA PRESENTE RESOLUCIÓN.
+
+LAS COSTAS EN EL ORDEN CAUSADO, SIENDO DE OFICIO LAS CAUSADAS POR LA PARTE DEMANDADA, EXPÍDASE TESTIMONIO Y OPORTUNAMENTE, DEVUÉLVASE.
+
+Sras. Ministras Dra. ELENA MARTÍNEZ y DRA. BERNADETTE MINVIELLE Discordes parciales : por cuanto consideramos que respecto del art. 7 inc. 2 de la Ley Nº 18.335 y el inciso final del art. 45 de la Ley Nº 18.211, corresponde desestimar la solicitud de declaración de inconstitucionalidad por los fundamentos expuestos en discordias a las sentencias Nos. 75/2021 y 135/2021..
