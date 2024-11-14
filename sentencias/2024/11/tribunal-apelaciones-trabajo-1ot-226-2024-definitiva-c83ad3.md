@@ -1,0 +1,168 @@
+# 226/2024 DEFINITIVA - Tribunal Apelaciones Trabajo 1ºT - PROCESO LABORAL
+
+- Sede: Tribunal Apelaciones Trabajo 1ºT
+- Fecha: 2024-11-14
+- Ficha: 2-127343/2023
+- Procedimiento: PROCESO LABORAL
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Dra. Ana Karina MARTINEZ LARROSA Ministro Trib.Apela. Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->EMPLEADOR DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO DIRECTO DERECHO LABORAL->PRINCIPIOS DEL DERECHO DEL TRABAJO->PRINCIPIO DE PRIMACIA DE LA REALIDAD DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->SALARIO VACACIONAL DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->LICENCIA DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->PRESTACIONES EMERGENTES DEL CONTRATO DE TRABAJO->AGUINALDO Descriptores
+- Resumen: El caso de autos, la parte actora dedujo demanda laboral reclamando el pago de los rubros licencia, salario vacacional, aguinaldo e indemnización por despido. En primera instancia, condenó a la parte demandada al pago de la suma de $ 406.852 por concepto de rubros laborales e indemnizatorios adeudados, más los reajustes legales e intereses devengados, hasta el efectivo pago. El Tribunal de Apelaciones de Trabajo de 1º Turno, condenó a la parte demandada al pago de la indemnización por despido conforme a la liquidación practicada en la contestación de demanda, absolviéndosela de la condena al pago del 1% de interés mensual sobre dicho rubro y de conformidad con lo dispuesto en el artículo 222.2 del CGP y tratándose de errores materiales o puramente numéricos, dispuso la corrección de los montos liquidados por la sentencia de primera instancia en relación con los rubros licencia, salario vacacional y aguinaldo.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE PRIMER TURNO.
+
+Ministra Redactora: Dra. María Gabriela Rodríguez Fagián
+
+Ministros Firmantes: Dr. Julio Posada Xavier, Dra. Ana Karina Martínez Larrosa y Dra. María Gabriela Rodríguez Fagián.
+
+VISTOS EN EL ACUERDO:
+
+Para Sentencia Definitiva de Segunda Instancia estos autos caratulados: “ACOSTA LOPEZ, CARMEN C/ BELLUOMINI BARCELO, YOVANA Y OTRO, PROCESO LABORAL ORDINARIO (LEY 18.572)”, ficha 2-127343/2023, venidos a conocimiento de esta Sala en virtud del recurso de apelación deducido por la parte demandada contra la sentencia definitiva de primera instancia Nº 26/2024 de fecha 13 de agosto de 2024, dictada por el Sr. Juez Letrado de Primera Instancia de Las Piedras de 4º Turno, Dra. Gaspar Aleczey Ardao.
+
+RESULTANDO:
+
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada procediendo al dictado de la presente.
+
+2) Por sentencia definitiva de primera instancia Nro. 26/2024 (fs. 155 a 159) se falló: “Acógese parcialmente la demanda impetrada, y en su mérito condénase a Panda Soluciones Empresariales SAS y a Yovana Rosa Belluomini Barceló al pago de la suma de $ 406.852 (pesos uruguayos cuatrocientos seis mil ochocientos cincuenta y dos) por concepto de rubros laborales e indemnizatorios adeudados, más los reajustes legales e intereses devengados, hasta el efectivo pago. Costas y costos por el orden causado. Ejecutoriada, expídase testimonio si se solicitare y oportunamente archívese. Honorarios Fictos: 3 BPC”.
+
+Dicha sentencia fue aclarada por providencia Nº. 818/2024 (fs. 163), en virtud de la cual se determinó, que la sentencia definitiva dictada contemplaba el interés previsto en el artículo 8 de la ley 12.597, desestimándose la solicitud de correcciones requeridas por la parte actora, ordenándose que a tales efectos ocurriera por la vía recursiva pertinente.
+
+3) Con fecha 9 de setiembre de 2024 y en tiempo y forma compareció la parte demandada a través de su letrado patrocinante, interponiendo recurso de apelación (fs. 165 a 169), agraviándose de la solución de primera instancia en los siguientes puntos: a) por la condena a la Sra. Belluomini cuando resultó probado que es socia de sociedad comercial demandada Panda Soluciones Empresariales SAS, careciendo de responsabilidad laboral en virtud de lo establecido en el artículo 8 de la ley 19.820; b) por concluir la sentencia que el tiempo en el subsidio por desempleo no debe considerarse para el cálculo de los jornales de indemnización por despido y condenar al pago de 150 jornales por tal concepto y c) por la condena a abonar el interés del 1% mensual sobre la indemnización por despido.
+
+4) Por decreto Nº 925/2024 (fs. 172), se ordenó conferir traslado del recurso interpuesto por la parte demandada por el término legal, el que fue evacuado por la parte actora en los términos que surgen del escrito de fs. 176 a 178, abogando por el rechazo de los agravios introducidos por la parte accionada y a su vez, reiterando su pedido de corrección de errores materiales de la sentencia definitiva que ya había denunciado.
+
+5) Sustanciado el recurso de apelación deducido por la parte demandada, por providencia N.º 1041/2024 (fs. 180) se ordenó el franqueo del mismo con efecto suspensivo para ante el Tribunal de Apelaciones del Trabajo que por Turno corresponda.
+
+6) Recibidos los autos por este Tribunal con fecha 24 de octubre de 2024 (fs. 184), el mismo día se fijó fecha para el acuerdo, disponiéndose el pase a estudio de los Sres. Ministros (fs. 186).
+
+7) Producido el estudio, se acordó sentencia y en el día de la fecha se procede a su dictado.
+
+CONSIDERANDO:
+
+I) La Sala con la voluntad unánime de sus integrantes naturales, procederá a confirmar la sentencia definitiva apelada, salvo en cuanto a la liquidación de la indemnización por despido, y en cuanto condenó a la parte demandada a pagar un interés del 1% mensual sobre la indemnización por despido por aplicación del artículo 8 de la ley 12.597, en lo que se revocará y en su lugar, se condenará a la parte demandada al pago de la indemnización por despido conforme a la liquidación practicada en la contestación de demanda, absolviéndosela de la condena al pago del 1% de interés mensual sobre dicho rubro. De conformidad con lo dispuesto en el artículo 222.2 del CGP y tratándose de errores materiales o puramente numéricos, se habrá de disponer la corrección de los montos liquidados por la sentencia apelada en relación con los rubros licencia, salario vacacional y aguinaldo, estándose a los montos que surgirán de la presente sentencia .
+
+II) El caso que nos convoca.
+
+La Sra. Carmen Verónica Acosta dedujo demanda laboral contra la empresa Panda Soluciones Empresariales SAS y contra Yovana Rosa Belluomini Barceló reclamando el pago de los rubros licencia, salario vacacional, aguinaldo e indemnización por despido. Afirmó, que desde el año 1998 se vinculó con la Sra. Belluomini cuando desarrollaba tareas en una empresa unipersonal como vendedora en su tienda. Luego de ello comenzó a trabajar nuevamente a partir del 2/2/2007 desempeñándose para su actividad empresarial dedicada al bordado de prendas. La empresa fue creciendo hasta transformarse en lo que es actualmente, es decir, una empresa dedicada a la confección, corte, bordado y venta al público de uniformes. Percibía al egreso la suma de $ 1.599,36 el jornal, más $ 14.000 mensuales que se le abonaban por fuera del recibo y sin aportes. Su categoría era de operaria de control, trabajando de lunes a viernes de 8 a 16:30 horas. Fue enviada al seguro de desempleo el 30/6/2023 y el 31/10/2023 cuando se aprestaba a regresar fue despedida.
+
+Refirió finalmente, que durante los años de trabajo se realizó el cambio de nombre de la empresa, pero siempre su única y real empleadora fue la Sra. Yovana Belluomini, por ser quien la contrató, quien se benefició de su trabajo, quien le daba las órdenes y quien le pagaba el salario, siendo los sucesivos cambios de razón social ajenos a su parte, en tanto la formalidad en cuanto a la razón social sólo se realizó buscando encubrir que la única propietaria y empleadora fue la persona física demandada. Reclamó en consecuencia, se condene a la parte demandada al pago de los rubros objeto del presente proceso.
+
+A su turno la parte demandada contestó la demanda oponiéndose al reclamo en los términos referidos por la accionante, a la par, que la persona física demandada Sra. Yovana Belluomini opuso como defensa de fondo su falta de legitimación pasiva alegando en lo sustancial, que fue empleadora de la actora hasta el 3 de setiembre de 2020, pero a partir del 4 de setiembre de 2020 la actora fue absorbida por la empresa Panda Soluciones Empresariales SAS, reconociéndosele su antigüedad. La creación de la SAS importó la existencia desde entonces de otro sujeto empleador diferente a la persona física, a la cual no corresponde que se le imputen los actos y sus consecuencias jurídicas, ya que como socia de la SAS no responde ni tiene responsabilidad alguna frente a los créditos laborales.
+
+Controvirtió que adeudara suma alguna por concepto de salario por fuera de los recibos oficiales y reconoció adeudar los rubros salariales y la indemnización por despido reclamada, no así los importes pretendidos por la trabajadora por tales conceptos. Practicó liquidación alternativa y en definitiva solicitó, se ampare la defensa de falta de legitimación pasiva respecto de la persona física, amparando la demanda únicamente contra la SAS por los rubros y montos liquidados en su escrito.
+
+III) La sentencia de primera instancia falló amparando parcialmente la demanda y en su mérito, condenando a ambas demandadas al pago de la suma de $ 406.852 por los rubros salariales e indemnizatorios reclamados, más reajustes e intereses hasta el efectivo pago, estableciendo por dispositivo Nº 818/2024, que la sentencia contempla el interés previsto en el artículo 8 de la ley 12.597.
+
+Contra tal decisión se alzó la parte demandada interponiendo recurso de apelación agraviándose: a) por la condena a la Sra. Belluomini cuando resultó probado que es socia de sociedad comercial demandada Panda Soluciones Empresariales SAS, careciendo de responsabilidad laboral en virtud de lo establecido en el artículo 8 de la ley 19.820; b) por concluir la sentencia que el tiempo en el subsidio por desempleo no debe considerarse para el cálculo de los jornales de indemnización por despido y condenar al pago de 150 jornales por tal concepto y c) por la condena a abonar el interés del 1% mensual sobre la indemnización por despido.
+
+Acorde a lo que viene de relacionarse, corresponde analizar cada uno de los agravios articulados por la parte demandada.
+
+IV) En primer lugar la parte demandada dedujo agravios porque la sentencia condenó a la Sra. Yovana Belluomini a abonar los rubros salariales y la indemnización por despido reclamada por la actora. Y fundando agravios expresó, que se condenó a ambas accionadas por igual, desatendiendo la sentencia que en autos resultó probado que la Sra. Belluomini es socia de Panda Soluciones Empresariales SAS y como tal, y de conformidad con lo establecido en el artículo 8 de la ley 19.820 carece de responsabilidad por las deudas laborales. Afirmó, además, que es incorrecto e inaceptable afirmar que la persona física se pretendió disociar de Panda Soluciones Empresariales SAS, primero porque por imperio de lo establecido en el artículo 8 de la mencionada ley los socios carecen de responsabilidad y, en segundo lugar, porque no se pretendió desvincular la persona física de la SAS, pues ella es la única socia y ello es legal. Criticó también, que el juez no tuviera en cuenta los fines que se persiguieron con la ley 19.820, que fue justamente la promoción de los emprendedores y de las pequeñas empresas, al punto de establecerse que los socios carecen de responsabilidad, salvo en caso de fraude, siendo además conocida por la actora la figura de la SAS.
+
+En opinión de la Sala no le asiste razón a la parte recurrente y ello por varios órdenes de razones.
+
+Pero como primer apunte cabe considerar y traer a colación, que conforme resulta de la demanda la Sra. Yovana Belluomini fue demandada en calidad de empleadora, manifestando la actora en su acto de proposición que dicha codemandada siempre fue su “única y real empleadora” (fs. 55 vto.in fine), pese a que se llevó a cabo el cambio de nombre de la empresa o razón social, afirmando además, que con la creación de la SAS se le reconoció la antigüedad, pero nada cambió, porque la empleadora siguió siendo la misma, siendo además ajeno a su parte los sucesivos cambios en la razón social de la empresa.
+
+Y en función de lo expresado por la trabajadora accionante, para juzgar el caso y edificar su decisión, el sentenciante a-quo apeló al principio de primacía de la realidad y fundamentó con las declaraciones de los testigos Faliú, Gómez y Silveira que la Sra. Yovana Belluomini era la dueña de la empresa; que fue quien contrató al último de los testigos referido; que fue además la que le dio órdenes y lo despidió, concluyendo, que no es lícito a ésta “desmarcarse” de Panda Soluciones Empresariales SAS, de la cual es propietaria y actuó como tal.
+
+La parte recurrente tal como viene de señalarse, se agravió porque la solución de la sentencia no consideró su argumento defensista de que el artículo 8 de la ley 19.820 dispone que el socio de la SAS no tiene responsabilidad por las deudas laborales, pero tal como se anunció, el argumento de la apelante no resulta de recibo, porque la persona física no fue demandada en su calidad de socia, sino de empleadora como claramente expuso la accionante en su demanda. Y esa fue la legitimación pasiva que le atribuyó la sentencia , es decir, se la condenó como la empleadora “real” y permanente desde su ingreso, y ello pese a los cambios en la titularidad formal de la empresa ocurridos en el correr del tiempo.
+
+Claramente a ello remite la aplicación del “principio de primacía de la realidad” por el que aboga la recurrida y constituye el eje central o base de sus fundamentos. Es decir, la sentencia alude a esa permanencia en los hechos de la actora desde su ingreso en la dirección del negocio o empresa, ejerciendo actos típicos de empleador. Antes como responsable personal y directa por ser titular de una empresa unipersonal, y luego porque pese a haber convertido la unipersonal en una SAS (ver certificado de fs. 66), de la cual es la única socia (fs. 66 vto.), nada cambió para la trabajadora, porque la codemandada continuó ejecutando los mismos actos en la misma forma.
+
+Y en este punto cabe destacar, que la recurrente no controvirtió específicamente los argumentos de la demanda en cuanto a que más allá de los cambios de nombre y titularidad de la empresa, la persona física permaneció como única y real empleadora, lo que se buscó encubrir con el cambio de razón social. Vale decir, que la defensa transcurrió por la vía de negar su responsabilidad como socia de la SAS con fundamento en el artículo 8 de la ley 19.820 y a partir de allí y por ese mero argumento formalista afirmar que dejó de ser empleadora. Y lo mismo es lo que pretende hacer en su apelación, donde vuelve a insistir en el argumento formalista, sin mencionar ni atacar la realidad de los hechos y el principio de primacía de la realidad en el que basó el juez a-quo para considerar que a pesar del cambio formal continuaba siendo la empleadora real de la demandante.
+
+Véase que la sentencia determinó claramente que en el Derecho Laboral es preponderante el principio de primacía de la realidad. Dijo, además, que en ocasiones se adoptan formas jurídicas tratando de disimular realidades que son constatables en el terreno de lo fáctico, de ahí la necesidad de estudiar la prueba y determinar si la adopción de la nueva forma jurídica no constituyó un ardid para evadir responsabilidades. Y en base a ese argumento y priorizando la realidad de los hechos construyó su sentencia y determinó tal como se dijo, que a pesar de las formas jurídicas la recurrente siguió siendo la empleadora de la actora, argumento que no logra ser rebatido por la impugnante por la mera afirmación de que ella desde el punto de vista documental no era quien personalmente figuraba como dueña o responsable del negocio.
+
+A lo anterior cabe agregar, que no hay una crítica enderezada a tratar de rebatir que en los hechos no era la empleadora real de la actora. Tampoco aludió la recurrente, a cómo y de qué manera ese cambio formal pudo ser apreciable por la trabajadora, desde que debe convenirse, que los recibos de sueldos con posterioridad al año 2020 no hacen ninguna referencia a la razón social ni a ningún tipo societario en especial, desde que solo figura consignado “Panda Soluciones Empresariales”, lo que bien puede obedecer a un mero nombre de fantasía como postuló la trabajadora, además de no argumentar siquiera, que en lo cotidiano realmente se produjo algún cambio sustancial apreciable para los trabajadores luego del cambio de nombre o forma societaria de la empresa.
+
+No argumentó tampoco la persona física demandada que le hubiera comunicado o dado a conocer a los empleados el cambio en la “forma”, además y conforme lo declarado por el testigo Silveira (fs. 149 y 150), resulta evidente que, en los hechos, era la Sra. Belluomini quien seguía al frente del negocio y ejerciendo en los hechos el rol de empleadora.
+
+V) No toma en cuenta la impugnante tampoco, que en esta rama del Derecho donde la doctrina y la jurisprudencia ha delineado un concepto amplio de empleador, perfilando lo que se ha denominado “personería laboral del empleador”, para llegar a un concepto amplio y flexible de empleador, realmente los aspectos formales no pueden revestir la importancia que le atribuye y no pueden por eso mismo, servir de argumento para el desamparo de los eventuales derechos de la trabajadora, debiendo priorizarse por encima de todo, lo que ocurre en el plano de los hechos, es decir, el principio de primacía de la realidad, tal como concluyó el juez a-quo.
+
+Y la teoría de la personería laboral implica aceptar, que, desde el punto de vista del trabajador para reclamar sus derechos en juicio, le alcanza con ir contra quien se presenta ostensiblemente ante sus ojos como empleador. Por ello, el cambio en la estructura formal de la empresa, no tiene por qué incidir en los derechos de los trabajadores que como la actora siempre entendieron que su empleadora en los hechos y a pesar de los cambios formales siguió siendo la Sra. Belluomini. Además, de que tampoco puede exigírsele a la trabajadora, que conozca la forma jurídica o realidad negocial de su empleador. “En materia laboral es la verdad la que debe de rescatarse, sobre las formalidades, que en lo que respecta al dependiente, su subordinación proviene de aquella persona que le da órdenes, le distribuye el trabajo y le abona la remuneración” (Cfme. AJL 2005 caso 328).
+
+Resulta enteramente aplicable al caso lo expresado por María Josefina Plá en nota jurisprudencial publicada en RDL Nº 101 analizando el tema de la personería laboral del empleador, la que afirmaba que “…la solución en caso de dudas sobre quién es el verdadero empleador, debe ser resuelta en materia laboral con un criterio uniforme derivado de los principios propios de esta disciplina, especialmente el de primacía de la realidad (…).El principio protector, el principio de continuidad y el principio de razonabilidad ayudarán también al Juez en la tarea…”.
+
+Cabe significar, asimismo, que, frente a la sucesión del empleador o sucesión de empresas en el plano formal, que fue la invocación de la accionante, supuesto también reconocido en la contestación de demanda (fs. 89) y de hecho refrendado con el reconocimiento de la antigüedad de la trabajadora, ello plantea varias cuestiones a dilucidar desde el punto de vista laboral, entre ellas, el tema de la tutela de los créditos laborales. Y en este sentido y tal como lo señala nuestra mejor doctrina, las legislaciones establecen un régimen de responsabilidad solidaria entre el enajenante y el adquirente del establecimiento por las deudas laborales.
+
+Afirmaba Alejandro Castello en solución perfectamente aplicable al presente caso, que la jurisprudencia laboral uruguaya ha tratado el tema de la transferencia del establecimiento comercial dentro del concepto y fenómeno de la sucesión de empresas. Y en esta noción no solamente se comprenden las modalidades de auténtica transmisión de activos de la empresa (enajenación de establecimiento, escisión, etc.) en las que enajenante y adquirente son sujetos formal y sustancialmente independientes, sino también todas aquellas situaciones de sustitución formal pero no real del titular del establecimiento, como claramente ocurrió infolios. Y continua el autor afirmando, que en la realidad uruguaya “es común que una empresa deje formalmente de explotar un establecimiento y sea inmediatamente seguida por otra al frente del mismo, que responde a un mismo centro de dirección e interés, manteniéndose el giro, el asiento físico, los instrumentos y la maquinaria de trabajo, la clientela, las marcas y el personal”, intentando de esa forma evadir el pago del pasivo que tiene la empresa sustituida (Cfme. “Responsabilidad Solidaria en el Derecho del Trabajo”, FCU, diciembre de 2004, 1ª edición, página 93). Y ante ese fenómeno Castello afirma, que la jurisprudencia se maneja con un principio rector y es que la sustitución de patronos no puede perjudicar los derechos del trabajador a percibir lo que se le debe por la prestación de sus servicios, siendo los trabajadores “ajenos a los cambios que en la esfera empresarial o comercial se sucedan en la empresa”, tal como lo esgrimió la accionante en su demanda. De ahí que se sostenga, como bien refiere el autor, que “En aplicación de los principios de continuidad, primacía de la realidad y protector, la jurisprudencia sostiene que, si existe sucesión de empresas, pero se mantiene el mismo establecimiento, todas las empresas son solidariamente responsables de las deudas laborales”. De esta manera se evita según Castello, el artilugio de abrir y cerrar sucesivamente empresas que son formalmente distintas, pero sustancialmente idénticas -al punto que en el caso la recurrente reconoció y surge de autos (fs. 66 vto.) que es la única socia de la nueva sociedad empleadora- pueda provocar la lesión de los derechos laborales. (Obra citada, página 94); todo lo que en opinión del Cuerpo determina que el agravio no sea de recibo.
+
+VI) También se agravió la parte demandada porque la sentencia entendió que el tiempo de amparo al subsidio por desempleo no debe considerarse o no se computa a los efectos del cálculo de la indemnización por despido y por condenar al pago de 150 jornales de indemnización por este concepto.
+
+Y en este punto la Sala considera que le asiste plena razón a la parte impugnante, desde que el sentenciante a-quo incurrió en error al considerar el tiempo trabajado computable a los efectos de la indemnización por despido. Y ello, porque no tuvo en cuenta lo establecido en el artículo 1º de la ley 12.597, la que luego de establecer el derecho a una indemnización parcial para el jornalero que no compute 240 jornadas en el año, dispone en el inciso segundo que “Al solo efecto del cómputo de los jornales se calculará año a año, partiendo del día del despido hacia atrás”. En el mismo sentido se pronuncia Leonardo Slinger analizando las bases para la determinación de los jornales trabajados a los efectos del cálculo de la indemnización por despido para los jornaleros, señalando que “A los solos efectos del despido la ley establece que los años a tomar en cuenta se conforman partiendo del despido hacia atrás. En consecuencia, lo primero que debe hacerse es conformar los años trabajados partiendo del día del egreso…” (“Aspectos prácticos del cálculo de la indemnización por despido” en Derecho del Trabajo, tomo II, Juan Raso Delgue y Alejandro Castello, FCU, 2ªedición noviembre de 2015, FCU, página 294). En igual orientación se pronuncian Santiago y Matías Pérez del Castillo, afirmando que “El año a considerar es el año cronológico a partir del momento del despido hacia atrás” (“Manual Práctico de Normas Laborales, FCU, 14ª edición, diciembre de 2020, página 182).
+
+Por tanto, si el último período de la relación laboral de la actora, previo al despido, transcurrió amparada al subsidio por desempleo, ese período igualmente debe computarse como parte del año que debe contarse desde el despido hacia atrás, es decir, no puede saltearse ni ignorarse. Lo que señala la parte actora al evacuar el traslado del recurso de apelación (fs. 177), en punto a que no pueden contabilizarse hacia atrás los períodos tomando como punto de partida la fecha del despido, sino que el punto de partida es la fecha en la que la trabajadora fue al seguro de desempleo, no es correcto y violenta la clara letra de la ley.
+
+Lo que no se considera de ese período a los efectos del cálculo de la indemnización por despido es para contar los jornales trabajados, lo cual es lógico, porque en ese tiempo no se trabajó y no se generaron jornales computables. Acorde a lo expuesto, los jornales a computar en ese año que va desde el 31 de octubre de 2023 (fecha del egreso) hacia atrás y hasta el 31 de octubre de 2022, serán los efectivamente laborados entre el 30 de junio de 2023 y el 31 de octubre de 2022, ya que según surge de infolios la accionante estuvo amparada al subsidio por desempleo los meses completos de julio a octubre de 2023 (fs. 52); todo lo cual determina que el agravio sea de total recibo.
+
+Y en cuanto a la condena a abonar 150 jornales de indemnización por despido, en opinión del Tribunal el cuestionamiento de la parte demandada también resulta compartible y habrá de ser amparado.
+
+En este sentido es de ver, que la sentencia estuvo a la liquidación de la parte actora, pero no puede soslayarse, que en su acto de proposición y al liquidar el rubro, la demandante no explicitó por qué correspondía dicha cantidad de jornales (150 jornales). Es decir, no se brindó una explicación mínima de las razones por las cuales consideró que en cada año trabajó 240 jornadas o más para tener derecho al máximo de la indemnización por despido prevista en el caso de los trabajadores jornaleros.
+
+En cambio, la liquidación efectuada por la parte demandada consideró los jornales declarados como trabajados ante el BPS, los cuales coinciden y no fueron desconocidos ni impugnados por la reclamante.
+
+Ahora bien.
+
+Compulsados los jornales que emergen de la historia laboral de la trabajadora se aprecia, que efectivamente todos los años, salvo de octubre de 2023 a noviembre de 2022 y de octubre de 2020 a noviembre de 2019 (en los que laboró respectivamente 179 y 218 jornales), la accionante laboró un total de 240 jornadas, lo que determina que no en todo los años se generó un total de 25 jornales de indemnización, sino que en algunos años, los jornales generados fueron menos, no arrojando por tanto, un total de 150 jornales de indemnización por despido, sino un total de 131,76 (132) jornales de despido, tal como lo calculó la demandada.
+
+Y en este sentido se impone considerar, que aunque la parte empleadora no acompañó la totalidad de los recibos de sueldos, de todas formas el insumo para determinar el número de días trabajados a los efectos del cómputo de los jornales de indemnización por despido, surgen de la Historia Laboral de la trabajadora, reiterándose en este aspecto, que la accionante no mencionó en ningún momento que lo declarado ante el BPS no correspondiera a la realidad; todo lo que naturalmente lleva a concluir, que los jornales declarados son correctos y se ajustan a la realidad, lo que consecuentemente determina que se deba estar estar al cálculo de la indemnización por despido efectuada por la parte demandada.
+
+VII) Finalmente, la demandada dedujo agravios por la condena al pago del 1% mensual de interés sobre la indemnización por despido, argumentando en lo sustancial, que lo establecido en el artículo 8 de la ley 12.597 fue tácitamente derogado por la ley 18.572.
+
+Si bien es de considerar que la Sala no logró encontrar ni jurisprudencia ni doctrina que abordaran el estudio del artículo 8 de la ley 12.597, que en principio aparece como vigente, se comparte con la parte demandada, que la norma del artículo 16 de la ley 18.572 establece de manera “general”, para todos los rubros laborales que conforman “el monto líquido del crédito reconocido por sentencia ”, que generarán un interés del 6% anual contado desde su exigibilidad, siendo dicha norma posterior en el tiempo. Y en este sentido es claro para la Sala, que el legislador quiso unificar el criterio y resolver el punto relativo a la actualización de los créditos del trabajador de manera “uniforme” estableciendo una única tasa de interés, que en el caso es la del 6% anual que surge del artículo 16 de la ley 18.572.
+
+A lo anterior cabría agregar incluso, que el legislador bien pudo establecer y dejar a salvo, lo establecido en el artículo 8 de la ley 12.597 y sin embargo no lo hizo, resolviendo el punto de manera integral y uniforme para todos los créditos laborales con una tasa de interés del 6% anual; todo lo que en conjunto determina que el agravio sea de recibo y se absuelva a la empleadora del pago de dicho recargo mensual.
+
+VIII) Finalmente resta considerar, que la parte actora al evacuar el traslado del recurso de apelación nuevamente reiteró el planteo que había formulado por vía del recurso de aclaración y ampliación, en punto a la corrección de ciertos errores materiales en los que habría incurrido la sentencia de primera instancia (fs. 163).
+
+En opinión de la Sala le asiste plena parte razón a dicha parte en la existencia de errores puramente numéricos, desde el momento que la argumentación de la sentencia no se corresponde con el resultado monetario que consigna, es decir, con la suma a la que condena.
+
+Y estos errores, conforme a lo establecido en el artículo 222.2 del CGP pueden ser corregidos en esta instancia, aun cuando no fueran planteados mediante recursos de apelación, ya que solo requieren “petición de parte”, sin perjuicio de que pueden ser corregidos de oficio, y hasta en etapa de ejecución.
+
+Es de ver entonces, que en cuanto a la licencia la sentencia dijo estar a la liquidación de la demandada, que a fs. 90 vto. entendió que le corresponden a la actora, por el año 2022 20,48 jornales de licencia y que habiendo gozado 19, le restan 1,48, a los que deben sumarse los 10,56 jornales generados en el año 2023. Y la sentencia determinó que “Siendo el jornal de cese de $ 223,32 es correcta la liquidación de $ 18.866,07” (fs. 158 in fine y fs. 158 vto.).
+
+Sin embargo, $ 223,32 x 8 horas = $ 1.786,56 x 12,04 (1,48 + 10,56) jornales de licencia = $ 21.510 y no la suma referida en la sentencia .
+
+En cuanto al salario vacacional, también le asiste razón a la parte actora en que el error anterior se arrastra a este rubro, porque la sentencia resta a la cifra errónea anteriormente referida el 21,1% de aportes.
+
+A criterio de la Sala deben restarse de $ 21.510 los aportes, lo que arroja un total por concepto de salario vacacional de $ 16.971.
+
+Y en cuanto al aguinaldo, la Sentencia se remitió a la liquidación de fs. 91, que asciende a $ 1.202,40 (fs. 158 vto.), pero tal como señala la actora, hay errores en el cálculo del planteo porque $ 31.812,94/12 = $ 2.651. Y restando a dicha cifra los aportes del 21,1 % da un importe de $ 559, que restado a los $ 2.651, da una suma por concepto de aguinaldo de $ 2.092.
+
+En mérito a lo expuesto se entiende acorde a derecho incluir la corrección de los errores numéricos en la presente sentencia , en los términos que vienen de referirse.
+
+IX) La actuación de las partes no merece condenas accesorias especiales, siendo las costas de la instancia de cargo de la demandada y los costos en el orden causado.
+
+Por los fundamentos expuestos, normas legales citadas, artículos 17 y 18 de la ley 18.572, su modificativa ley 18.847 y artículos 197 y 198 del CGP, el Tribunal de Apelaciones de Trabajo de 1º Turno, FALLA:
+
+CONFIRMASE LA SENTENCIA APELADA, SALVO EN CUANTO A LA LIQUIDACION DE LA INDEMNIZACION POR DESPIDO, Y EN CUANTO CONDENÓ A LA PARTE DEMANDADA A PAGAR UN INTERES DEL 1% MENSUAL SOBRE LA INDEMNIZACION POR DESPIDO, EN LO QUE SE REVOCA, Y EN SU LUGAR, CONDENASE A LA PARTE DEMANDADA AL PAGO DE LA INDEMNIZACION POR DESPIDO CONFORME A LA LIQUIDACION PRACTICADA POR LA PARTE DEMANDADA Y ABSUELVESE A DICHA PARTE DE LA CONDENA AL PAGO DEL INTERES DEL 1% MENSUAL SOBRE LA INDEMNIZACION POR DESPIDO POR APLICACIÓN DEL ARTÍCULO 8 DE LA LEY 12.597, DEBIENDO ESTARSE A LO ESTABLECIDO EN EL ARTÍCULO 16 DE LA LEY 18.572.
+
+ASIMISMO, CORRIGESE LOS ERRORES MATERIALES O PURAMENTE NUMERICOS EN LOS QUE INCURRIÓ LA SENTENCIA RESPECTO DEL CALCULO DE LICENCIA, SALARIO VACACIONAL Y AGUINALDO, ESTANDOSE A LA LIQUIDACIÓN DE ESTOS RUBROS QUE SURGE DE LA PRESENTE SENTENCIA .
+
+COSTAS DE LA INSTANCIA DE CARGO DE LA PARTE DEMANDADA Y SIN ESPECIAL CONDENACION EN COSTOS.
+
+NOTIFIQUESE PERSONALMENTE Y FECHO DEVUÉLVASE A LA SEDE DE ORIGEN.
+
+HONORARIOS FICTOS, 5 BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+DRA. KARINA MARTÍNEZ LARROSA
+
+PRESIDENTA
+
+DR.JULIO ALFREDO POSADA XAVIER
+
+MINISTRO
+
+DRA. MARÍA GABRIELA RODRÍGUEZ FAGIÁN
+
+MINISTRA
+
+ESC. ADRIANA AGUIRRE MEDEROS
+
+SECRETARIA LETRADA
