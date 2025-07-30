@@ -1,0 +1,140 @@
+# 171/2025 DEFINITIVA - Tribunal Apelaciones Trabajo 1ºT - PROCESO LABORAL
+
+- Sede: Tribunal Apelaciones Trabajo 1ºT
+- Fecha: 2025-07-30
+- Ficha: 2-42344/2024
+- Procedimiento: PROCESO LABORAL
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Dra. Ana Karina MARTINEZ LARROSA Ministro Trib.Apela. Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO PROCESAL->DEMANDA->REQUISITOS DE LA DEMANDA->NARRACION DE HECHOS->TEORÍA DE LA SUSTANCIACIÓN DERECHO PROCESAL->PRUEBA->CARGA DE LA PRUEBA DERECHO LABORAL->PROCESO LABORAL->DEMANDA Descriptores
+- Resumen: El Tribunal confirmó la sentencia apelada por la cual se rechazó la demanda laboral por la cual se reclamó por parte del actor el pago de los rubros salarios impagos, horas extras, licencia (2023 y 2024), salario vacacional por igual período, aguinaldo de egreso, e indemnización por despido en la modalidad de indirecto, más multa legal, daños y perjuicios preceptivos, reajustes e intereses. La Sala entendió que era el propio actor el que debió haber cuestionado la validez del acuerdo (por el cual se les otorgaba la administración de la empresa a los trabajadores) que él mismo requirió incorporar al proceso y, sin embargo, no lo hizo.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA.
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE PRIMER TURNO.
+
+Ministra Redactora: Dra. María Gabriela Rodríguez Fagián
+
+Ministros Firmantes: Dr. Julio Posada Xavier, Dra. Ana Karina Martínez Larrosa y Dra. María Gabriela Rodríguez Fagián.
+
+VISTOS EN EL ACUERDO:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “BARBOZA, JUAN C/ FP ASCENSORES LTDA, PROCESO LABORAL ORDINARIO”, IUE: 2-42344/2024, venidos a conocimiento de esta Sala en virtud del recurso de apelación deducido por la parte actora contra la sentencia definitiva de primera instancia N.º 16/2025 de fecha 3 de abril de 2025, dictada por la Sra. Jueza Letrada de Trabajo de 14º Turno, Dra. Adriana M. Cittadino de Pérez.
+
+RESULTANDO:
+
+1) La Sala acepta el relato de antecedentes procesales que se consignan en la sentencia apelada procediendo al dictado de la presente.
+
+2) Por sentencia definitiva de primera instancia Nro. 16/2025 de fecha 3 de abril de 2025 (fs. 193 a 201) se falló: “Recházase la demanda. Expídase testimonio, autorizándose los desgloses que correspondan y oportunamente, archívese. Sin especial condenación. H.F parte demandada: 3 BPC. Consentida o ejecutoriada, cúmplase. Notifíquese electrónicamente”.
+
+3) Con fecha 21 de abril de 2025, compareció la parte actora a través de su letrado patrocinante interponiendo recurso de apelación (fs. 223 a 237), agraviándose de la solución de primera instancia, atribuyéndole a la recurrida error en la aplicación del derecho sustancial y procesal, así como error en la valoración de la prueba, todo lo que en conjunto la condujo a la solución desestimatoria de la demanda.
+
+4) Por decreto N.º 543/2025 de fecha 28 de abril de 2025 (fs. 239), se ordenó conferir traslado del recurso de apelación interpuesto a la contraparte FP Ascensores Ltda. por el término legal, traslado que además se concretó con la notificación a las Sras. Yeny Figarola, Mabel González, María Ángeles Poppiti y María Teresa Figarola (fs. 241 a 243), lo que determinó la comparecencia de la Sra. Teresa Figarola -sin ser parte demandada- a evacuar el traslado del recurso de apelación, conforme surge del escrito de fs. 250 a 255.
+
+5) Sustanciado el recurso de apelación, por providencia N.º 894/2025 de fecha 4 de junio de 2025 (fs. 266), se ordenó el franqueo del mismo para ante el Tribunal de Apelaciones del Trabajo que por Turno corresponda.
+
+6) Recibidos los autos por este Tribunal con fecha 16 de junio de 2025 (fs. 272), se fijó fecha para el acuerdo, disponiéndose el pase a estudio de los Sres. Ministros, de conformidad con lo establecido en el artículo 17 de la ley 18.572 en la redacción dada por el artículo 6 de la ley 18.847 (fs. 273).
+
+7) Producido el estudio, se acordó sentencia y en el día de la fecha se procede a su dictado.
+
+CONSIDERANDO:
+
+I) La Sala por la voluntad unánime de sus integrantes naturales procederá a confirmar en todos sus términos la sentencia de primera instancia, por considerar que ninguno de los embates críticos del apelante logra desestabilizar la meditada y muy correcta decisión adoptada en el grado anterior.
+
+II) El caso de autos.
+
+El Sr. Juan Pablo Barboza -previa solicitud de medidas preparatorias cuyas resultancias obran glosadas en autos- dedujo demanda laboral contra la empresa FP Ascensores SRL reclamando el pago de los rubros salarios impagos, horas extras, licencia (2023 y 2024), salario vacacional por igual período, aguinaldo de egreso, e indemnización por despido en la modalidad de indirecto, más multa legal, daños y perjuicios preceptivos, reajustes e intereses. Indicó, que trabajó para la empresa demandada cuyo giro principal es la conservación, instalación y mantenimiento de ascensores, desde el 14 de mayo de 1990. Señaló, que se desempeñó como Oficial X percibiendo al egreso un salario de $ 110.638, refiriendo que el cese de la relación laboral se produjo en el mes de abril de 2024. Afirmó también, que el 17 de abril de 2024 citó a audiencia ante el MTSS a los efectos de encontrar una solución a su situación laboral con la empresa y sus herederos, la que se arrastra desde larga data. Refirió a la compleja situación de la misma, la que según indicó, se arrastra desde el año 2015 cuando comenzaron las desavenencias entre los socios que determinaron la solicitud de disolución de la sociedad ante la justicia civil, procedimientos que continúan hasta la solicitud de liquidación de la empresa. Dio cuenta, asimismo, que en el año 2018 y aún en vida de uno de los socios de la empresa (Sr. Figarola) comenzaron conversaciones con los trabajadores, y en aras de evitar el pago de la indemnización por despido, se les ofreció la cesión de la SRL por su parte y con los herederos del socio Poppiti, todo mientras la empresa estaba intervenida por disposición de la justicia. Afirmó, que finalmente se alcanzó un acuerdo extrajudicial que les otorgaba la administración de la empresa a los trabajadores y planteaba a su vez distintas obligaciones para las partes a fin de lograr la cesión de las cuotas sociales de la empresa demandada. Mencionó a su vez, una citación de las herederas de la sociedad ante la justicia de paz, y que en el marco de la audiencia allí realizada se informó que se cumplió con la solicitud de la rehabilitación de la empresa, y que esa actuación judicial trajo aparejado que no “pudiéramos cobrar” desde el mes de enero de 2024 los salarios y tampoco cobrar los trabajos realizados, indicando que no se podía continuar en esas condiciones. Agregó finalmente, que la propiedad de la empresa sigue siendo de quienes siempre la han detentado, que son sus propietarias. Reclamó, en definitiva, el pago de los rubros objeto de reclamo.
+
+III) Verificado el traslado de la demanda (fs. 110 y 11), la parte demandada no compareció a juicio ni contestó la demanda, lo que determinó que por providencia Nº 2090/2025 (fs. 114), la sede a-quo tuviera por no contestada la demanda, fijara el objeto del proceso y de la prueba y acorde a lo establecido en el artículo 13 de la ley 18.572, señalara fecha para el dictado de sentencia definitiva para el día 4 de diciembre de 2024.
+
+La fecha del dictado de la sentencia fue suspendida en mérito al planteo de nulidad promovido por las Sras. González y Poppiti. Culminado dicho incidente y desestimado el mismo, se señaló nueva fecha de dictado de sentencia para el día 3 de abril de 2025 (fs. 178).
+
+En la fecha indicada se dictó la sentencia de primera instancia, por la cual se desestimó la demanda.
+
+Contra tal decisión se alzó la parte actora (fs. 223 a 237), interponiendo recurso de apelación, atribuyéndole a la recurrida, error en la aplicación del derecho sustancial y procesal, así como error en la valoración de la prueba; todo lo que en conjunto la condujo a la solución desestimatoria de la demanda.
+
+IV) Acorde a lo que viene de relacionarse, corresponde analizar cada uno de los agravios articulados por el apelante, dejando asentado desde ya, que si bien el actor parece esbozar dos agravios por separado en su escrito recursivo; esto es; por un lado, error en la aplicación del derecho sustancial y procesal y por otro, error en la valoración de la prueba, en realidad, todos los cuestionamientos y argumentos del recurrente están íntimamente relacionados y están encaminados todos ellos, a refutar la conclusión de la sentencia que desestimó la demanda.
+
+Y la primera crítica que realizó el recurrente, es que la sentencia entendiera que la demanda fue imprecisa, es decir, que no detalló los elementos de la relación laboral, y en ese marco postuló el apelante, que la sentencia hostilizada no aplicó correctamente el derecho sustancial ni el procesal, a la par, que no valoró adecuadamente la prueba producida, al no catalogar o encartar su situación como una relación laboral. A tales efectos acudió a lo dispuesto en la Recomendación 198 de la OIT, afirmando, en definitiva, que, a diferencia de lo postulado en la sentencia , la demanda ha sido clara, en la misma se han precisado los hechos, por lo que se ha cumplido adecuadamente con la carga de sustanciación.
+
+En opinión del Tribunal, la sentencia de primera instancia fue lo suficientemente clara y señaló concretamente los puntos relevantes que entendió omitidos en el relato del actor, poniendo asimismo en evidencia, las contradicciones en sus propias alegaciones de hechos, las que a la postre resultaron decisivas para desestimar la pretensión.
+
+En primer lugar, se impone señalar, que la particular o singular situación de autos y en especial, la alegación del reclamante de haber celebrado un acuerdo extrajudicial con su empleadora y sucesores en el año 2020, en virtud del cual quedó conjuntamente con otros trabajadores a cargo de la administración de la empresa (fs. 100 vto.) y con diversas obligaciones a su cargo, con miras a efectivizar el acuerdo de cesión de cuotas sociales de la misma, requería un detalle muy específico y detallado de lo acontecido en la empresa luego de la suscripción de tal acuerdo de cesión de cuotas, debiendo por ello el actor argumentar especialmente, por qué entendía que pesar de admitir la existencia de dicho acuerdo y de su rol de administrador, continuó siendo a su vez un trabajador dependiente, además de que se omitió toda fundamentación o mención a alguna norma de derecho.
+
+Es decir, si el actor entendió que luego de la firma del tal acuerdo que él mismo trajo al proceso en forma previa y a través del diligenciamiento de una medida preparatoria (documento de fs. 46 a 54) siguió siendo trabajador dependiente, debió necesariamente detallar qué hechos concretos y objetivos demostraban que seguía teniendo u ostentando la calidad de trabajador subordinado y ello claramente no lo hizo.
+
+Vale recordar, que en virtud del acuerdo suscrito entre el socio de la empresa FP Ascensores SRL, Sr. Ferminiano Figarola y demás sucesores o cuotapartistas de la SRL y el actor y otros trabajadores, de fecha 14 de diciembre de 2020 (fs. 46 a 54), el actor a partir de esa fecha y en su calidad de futuro cesionario de la empresa, tomó la tenencia de la misma, asumiendo a partir de la fecha de suscripción del documento la responsabilidad en el pago de diversas obligaciones de la empresa FP Ascensores Ltda., tales como el pago de BPS (nóminas), DGI, BSE, tarifas e impuestos del local, tributos domiciliarios, contribución inmobiliaria, tarifas de UTE, OSE, etc.; además de hacerse responsable “del pago de salarios de los empleados y de las eventuales reclamaciones de los mismos” (cláusula novena), así como el pago de los honorarios de diversos profesionales y en general “toda deuda que involucre a FP Ascensores Ltda.” (fs. 49). Se acordó finalmente, que los futuros cesionarios -entre ellos el actor- continuarán abonando los aportes patronales de los socios hasta el momento de la Cesión de Cuotas Sociales (cláusula décima de fs. 50).
+
+En tal escenario, debe convenirse, que el actor debió explicar qué intervención siguieron teniendo, si efectivamente así fue, los titulares o representantes de la SRL empleadora, o si él y los demás futuros socios se manejaban solos y con total autonomía en la empresa. Debió explicar, asimismo, si fruto del acuerdo se repartieron las ganancias obtenidas y en su caso quién se hizo de las mismas. En definitiva, debió ilustrar la dinámica de funcionamiento de la empresa en ese período intermedio entre la firma del acuerdo en el año 2020 y la fecha en que se consideró indirectamente despedido, y especialmente, debió ser descriptivo en todo lo relacionado con su trabajo en la empresa, ya que según surge del mentado acuerdo y de lo invocado por el propio actor en la demanda, “logramos un acuerdo extrajudicial”, que les otorgaba a él y otras personas (Hugo Héctor Badaro y Jorge Figarola) la administración de la empresa demandada, asumiendo consecuentemente, las obligaciones propias de un empleador. A vía de ejemplo, pudo y debió explicar, quién trataba con los clientes, quién decidía los precios de los servicios, quién percibía los mismos, etc. Y como bien señaló la recurrida, debió indicar, qué fue lo que pasó en concreto para que sostenga que hasta diciembre de 2023 cobró el salario y a partir de enero de 2024 ya no pudo hacerlo, máxime ostentando el cargo o el rol de administrador de la empresa, acorde al documento que fue incorporado al proceso a instancias suya.
+
+Desde esta perspectiva, resulta de toda evidencia que la demanda no fue clara, precisa ni consistente y que adolece de serias deficiencias argumentales que en el caso en particular dificultan comprender la verdadera situación o posición del actor al momento del inicio del presente accionamiento, pudiendo inferirse tal como lo sostuvo la recurrida, que se verificaba cierta confusión en su persona de las calidades de accionante y accionado. Se comparte asimismo con la sentencia , que claramente el actor evitó hacer afirmaciones respecto a cómo se desarrollaba la tarea, acerca de quién le impartía órdenes si es que alguien lo hacía, eventualmente en qué consistían las mismas, si debía cumplir un horario de trabajo, etc., nada de lo cual fue explicitado o surge de la demanda.
+
+Y estos hechos resultaban fundamentales o de vital importancia para el despeje de la situación, o al menos para poder comprender el reclamo y resolver la procedencia del mismo. Es decir, para determinar si a pesar del acuerdo alcanzado, el actor efectivamente en los hechos y en la faz ejecutiva, seguía teniendo y comportándose como un empleado dependiente, o bien ejerciendo en su rol de administrador prerrogativas propias de un empleador.
+
+No pueden existir dos opiniones, en punto a que el acto de alegación requiere que los hechos se expliciten en forma clara, precisa, explícita, lo cual determina que la demanda debe ser coherente, consistente y sobre todo completa, porque la falta de explicitación suficiente pone en entredicho la invocación del demandante, además de limitar en cierta medida el derecho de defensa del adversario. Desde esta óptica no le asiste razón al recurrente cuando postula y pretende refutar las conclusiones de la recurrida, afirmando que su demanda fue clara y precisa; todo lo que sella adversamente la suerte de tal cuestionamiento.
+
+V) En íntima relación con lo que viene de señalarse, el recurrente pretendió que todas las omisiones y contradicciones que fueron puestas de relieve por la recurrida, podrían haberse “salvado” mediante el diligenciamiento de la prueba ofrecida y por ello en su argumentación de fs. 225 puntualmente le reprocha a la sentencia de primera instancia que “haya cercenado” el diligenciamiento de prueba testimonial o por oficio, la que, en su versión, podría avalar su postura.
+
+En opinión de este Colegiado, dos son los errores que se desprenden o se deslizan de la argumentación del agraviado.
+
+Un primer error, es el relativo a una evidente confusión entre la carga de la sustanciación y la carga de la prueba. Y en tal sentido basta ver, que, si la sentencia concluyó como lo hizo, que la carga de la sustanciación fue incumplida, la prueba ofrecida nunca podría subsanar las omisiones en el relato de los hechos por parte del accionante. Es decir, si pretendía que los testigos relataran todos los aspectos antes referidos y que fueron omitidos en su relato y sobre los que claramente permanece la incógnita, parece evidente que el actor falló en su estrategia, pues es consabido, que los hechos del proceso deben ser introducidos por las partes y no pueden ingresar al proceso por boca de los testigos, quienes nunca pueden suplir la actividad alegatoria que es propia o connatural de lis litigantes. En adición, cabe señalar, que la postura del recurrente importa desconocer que conforme a lo establecido en el artículo 137 del CGP, los hechos objeto de prueba y que corresponde probar, son los “que invoquen las partes” ; por lo que deviene imposible que los testigos sirvieran para mejorar su postura en el proceso aportando datos o insumos para el despeje de la situación, que no fueron proporcionados por el actor en su acto pretensivo, conforme a lo establecido en el artículo 8 de la ley 18.572 y artículo 117.4 del CGP.
+
+Por otro lado, si hubiera cumplido con la carga de sustanciar correctamente su demanda, la incontestación de la demanda habría dejado con valor de certeza los hechos que se hubieran relatado. Por esa razón, es que no se convoca a audiencia ni se diligencia prueba a tal fin, porque justamente la incontestación de la demanda trae como consecuencia que los hechos aportados al proceso en el acto de proposición por el actor se tienen por ciertos. De ahí deriva, asimismo, la incorrección del apelante de agraviarse del tracto procesal seguido por la sentenciante a-quo, porque verificado el supuesto de incontestación de la demanda tal como ocurrió en el caso, el artículo 13 de la ley 18.572 pauta claramente el itinerario a seguir y ese no era otro que el señalamiento de sentencia . Por esa misma razón, no puede compartirse que la decisora de primera instancia “haya cercenado” alguna prueba, porque en el caso y tal como se vio, ante la falta de contestación de la demanda, el tracto procesal que legalmente correspondía seguir, fue el dispuesto en el grado anterior, sin posibilidad alguna de que la a-quo pudiera disponer el diligenciamiento de la prueba testimonial o por oficios solicitada por el actor, desde que la disposición normativa citada establece en forma diáfana que “En caso de allanamiento total a la pretensión o cuando no se hubiera contestado la demanda en tiempo y sin necesidad del diligenciar prueba, el Tribunal fijará fecha para el dictado de la sentencia definitiva”.
+
+Y el segundo error del recurrente se aprecia, en el hecho de que pretende querer equiparar u otorgar valor similar a la contestación de la demanda por parte de los comparecientes que denomina “terceros sucesores”, tanto en la diligencia preparatoria como al promover lo que se tramitó como incidente de nulidad; comparecencias que en su opinión “atacan” el objeto del proceso y que por ello, deben asimilarse a una controversia o contestación de la demanda que legítimamente habría habilitado el diligenciamiento de prueba como postula. La Sala se permite disentir con tal postura, pues en modo alguno las comparecencias que emergen de autos y del expediente acordonado, permiten inferir que hubo contestación de demanda, pues ninguno de los denominados “terceros sucesores” compareció en representación de la empresa FP Ascensores SRL, que fue la única demandada.
+
+VI) Por otra parte, el actor también señaló, que constituye un error de la sentencia considerar válido el acuerdo agregado y asumir como válidas las responsabilidades que asumió fruto de ese acuerdo y, ello, porque no estuvo asesorado, además de estar en situación de subordinación económica con salarios adeudados.
+
+Sin embargo, considera la Sala, que era el propio actor el que debió en todo caso haber cuestionado la validez del acuerdo que él mismo requirió incorporar al proceso y, sin embargo, no lo hizo. Es decir, en ningún momento indicó ninguna de las cuestiones que ahora invoca en su apelación para atacar la validez del acuerdo. Es más, tal como fuera referido y se desprende de autos, fue él el que solicitó la incorporación de tal documento al proceso, mediante una diligencia preparatoria, a efectos de supuestamente acreditar su legitimación activa, sin mencionar en ninguna oportunidad (ni en la diligencia preparatoria, ni en su demanda), ninguna cuestión relativa a la falta de validez del mentado acuerdo; por lo que lo dicho en la apelación deviene en un argumento extemporáneo, que no puede ser siquiera considerado por el Tribunal, a la luz de lo establecido en el artículo 257.2 del CGP.
+
+Cabe consignar, además, que incluso ahora al apelar el actor afirmó que su egreso fue “ficto” por no abonar BPS ni salarios, cuando antes invocó haberse considerado indirectamente despedido; lo que importa una evidente contradicción con lo afirmado en su acto pretensivo.
+
+En cuanto a lo que titula error en la valoración de la prueba, el apelante refirió concretamente, que la sentencia no tomó en consideración ni valoró en debida forma los recibos de salarios incorporados a la causa de fs. 95 a 99, los que según su versión, dan cuenta de que se le abonaba y aportaba como trabajador y no como empleador, indicando que dicha prueba es la documental por excelencia que da cuenta de la existencia de una relación laboral, lo que no fue tenido en cuenta ni valorado en debida forma por la a-quo.
+
+La Sala considera en cambio, que si los recibos de salarios incorporados a la causa fueron extendidos por quien o quienes dirigían la empresa y estaban a cargo de la gestión y administración de la misma en esos momentos, Sres. Jorge Figarola, Hugo Badaro y el propio actor según se desprende del relato de la demanda (numerales 6 y 7 de fs. 100 vto.), la expedición de dichos recibos para sí mismo no puede obviar ni pasar por alto el trasfondo de la situación particular que surge del acuerdo extrajudicial incorporado y además tampoco puede obviar la falta de claridad del planteo de la demanda que destacó la recurrida.
+
+Acudió el recurrente a los principios del Derecho Laboral, que según indicó, no se tomaron en cuenta para valorar el acuerdo, pero no advierte el apelante, que justamente uno de los principios de cardinal importancia en el ámbito del Derecho Laboral es el principio de primacía de la realidad sobre las formas. Y acorde al mismo, y por más que no se haya concretado formalmente la cesión de cuotas de la SRL titular del negocio o empresa donde desde el año 1990 el actor cumplió funciones de mantenimiento de ascensores, todo indica que, el actor y dos personas más asumieron la administración, dirección y explotación del emprendimiento y negocio, y asumieron a su vez, la calidad de empleadores, obligándose al pago de salarios y a afrontar eventuales reclamos de trabajadores. Por ello, tal como señaló la recurrida, es notoria la confusión de roles entre la calidad de trabajador y empleador del accionante.
+
+Luego de ello, el recurrente argumentó que es perfectamente posible que se verifique relación laboral aún sin relación jerárquica y que en su caso nadie dirigió su trabajo porque sabía como hacerlo dada su experticia adquirida desde el año 1990, tratando claramente de quitar relevancia al elemento subordinación como elemento esencial a la hora de tener por acreditada una relación de trabajo de tipo dependiente. Pero poniendo el foco exclusivamente en la subordinación técnica y no precisando en ningún momento, nada que ilustre acerca de la subordinación jurídica y económica respecto de la empresa demandada, respecto de la cual él mismo admitió que asumió su administración. Analizó asimismo los indicios de laboralidad de la Recomendación 198 de la OIT y en función de ello y en aras de demostrar su condición de trabajador dependiente, indicó que sólo recibía salario, y no estipendios, ni ganancias, por lo que había ajenidad.
+
+No obstante, no dimensiona ni logra advertir el recurrente, que justamente todos estos elementos o indicios son lo que precisamente debió referir en su demanda dada la particular situación en la que se encontraba inserto y, sin embargo, no lo hizo. Por lo que todo lo expresado al momento de apelar, se trata de una alegación extemporánea. En la misma línea argumentó, además, que surgía probado que cumplía un horario de trabajo tal como se desprende de los recibos de sueldos, pero esto también debió invocarlo expresamente en la demanda, y en particular, debió explicitar, que seguía cumpliendo un horario determinado de trabajo luego del acuerdo suscrito en el año 2020, si es que pretendía seguir siendo empleado dependiente de la SRL. De igual forma y en caso de haber seguido desarrollando un horario, debió indicar quién le controlaba el horario, máxime cuando era él uno de los responsables o encargados de dirigir la empresa a partir de la suscripción del acuerdo.
+
+VII) Por último, volvió a reiterar que no se convocó a audiencia y que no se produjo prueba, aspecto sobre el cual la Sala se remite a lo ya relacionado en los considerandos anteriores.
+
+Y refirió, además, a las comparecencias de las Sras. Poppiti y González como equiparables a una contestación de demanda o intento de esgrimir defensas; lo que en esencia debe reconocerse que es real, pero tal como se señaló, el actor no puede invocar tales comparecencias en su favor, cuando éstas tal como se dijo, ni siquiera comparecieron en representación de la empresa demandada.
+
+Postuló también, que merced a la actitud de las herederas que no describió ni detalló como hubiera correspondido, no pudo continuar facturando, ni emitiendo la nómina; expresiones que lejos de posicionarlo como un trabajador, traslucen prerrogativas inherentes a un empleador, como puede observarse del simple hecho de que reconoce que facturaba y emitía la nómina ante el BPS; elementos que también conspiran para el progreso de su reclamo.
+
+En síntesis, en el escenario por demás complejo que surge de autos y en particular del acuerdo del año 2020, parece claro que el actor erró en su estrategia, pues ni siquiera invocó la nulidad de tal acuerdo, al menos para que la misma fuera resuelta incidenter tantum, quedando tal como lo relevó la sentencia de primera instancia, muchos aspectos sin aclarar. A vía de ejemplo, no surge para nada claro si los socios de la SRL siguieron teniendo intervención después de firmado el acuerdo en el año 2020, si firmaban actuaciones formales de la empresa para DGI, BPS, etc.; nada de lo cual fue precisado por el agraviado; por lo que, en ese escenario, no cabe más que desestimar los agravios y confirmar la lúcida decisión de primera instancia.
+
+VIII) La actuación de las partes no merece condenas accesorias especiales, siendo las costas de la instancia de oficio y los costos en el orden causado.
+
+Por los fundamentos expuestos, normas legales citadas, artículos 17 y 18 de la ley 18.572, su modificativa ley 18.847 y artículos 197 y 198 del CGP, el Tribunal de Apelaciones de Trabajo de 1º Turno, FALLA:
+
+CONFIRMASE EN TODOS SUS TÉRMINOS LA SENTENCIA APELADA.
+
+COSTAS DE LA INSTANCIA DE OFICIO Y SIN ESPECIAL CONDENACIÓN EN COSTOS.
+
+NOTIFÍQUESE PERSONALMENTE Y FECHO DEVUÉLVASE A LA SEDE DE ORIGEN.
+
+HONORARIOS FICTOS, 3 BASES DE PRESTACIONES Y CONTRIBUCIONES.
+
+DR. JULIO POSADA XAVIER
+
+PRESIDENTE
+
+DRA. KARINA MARTÍNEZ LARROSA
+
+MINISTRA
+
+DRA. GABRIELA RODRÍGUEZ FAGIÁN
+
+MINISTRA
+
+ESC. ADRIANA AGUIRRE MEDEROS
+
+SECRETARIA LETRADA.-
