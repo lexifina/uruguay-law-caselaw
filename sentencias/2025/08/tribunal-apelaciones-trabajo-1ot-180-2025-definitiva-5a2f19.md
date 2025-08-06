@@ -1,0 +1,130 @@
+# 180/2025 DEFINITIVA - Tribunal Apelaciones Trabajo 1ºT - PROCESO LABORAL
+
+- Sede: Tribunal Apelaciones Trabajo 1ºT
+- Fecha: 2025-08-06
+- Ficha: 2-76304/2024
+- Procedimiento: PROCESO LABORAL
+- Materias: DERECHO LABORAL
+- Firmantes: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Dra. Ana Karina MARTINEZ LARROSA Ministro Trib.Apela. Dra. Maria Gabriela RODRIGUEZ FAGIAN Ministro Trib.Apela.
+- Redactores: Nombre Cargo Dr. Julio Alfredo POSADA XAVIER Ministro Trib.Apela. Abstract Camino
+- Descriptores: Abstract DERECHO LABORAL->CESE DE LA RELACION LABORAL->DESPIDO DIRECTO->INDEMNIZACION Desestima DERECHO LABORAL->RELACION DE TRABAJO->CONTRATO DE TRABAJO->MODALIDADES->CONTRATO CON PLAZO->CONTRATO CON PLAZO DETERMINADO Descriptores
+- Resumen: El Tribunal de Apelaciones de Trabajo de 1º Turno, confirmó la sentencia de primera instancia, excepto en cuanto condeno al pago de la indemnización por despido e incidencias, en lo que se revoca, absolviéndose a las codemandadas de dicha condena. A criterio del Tribunal, en el caso de autos la actora estaba sujeta a una contratación a término y fue desvinculada por haber llegado el vencimiento de ese término. Por lo tanto, no generó derecho al pago de la indemnización por despido.
+- Fuente: Base de Jurisprudencia Nacional Pública, Poder Judicial (<https://bjn.poderjudicial.gub.uy/>)
+
+---
+
+SENTENCIA DEFINITIVA
+
+TRIBUNAL DE APELACIONES DEL TRABAJO DE PRIMER TURNO
+
+Ministro Redactor: Dr. Julio Alfredo Posada Xavier.
+
+Ministros Firmantes: Dra. María Gabriela Rodríguez Fagián. Dr. Julio A. Posada Xavier. Dra. Ana Karina Martínez Larrosa
+
+VISTOS:
+
+Para sentencia definitiva de segunda instancia estos autos caratulados: “AA C/ BB Y OTRO – PROCESO LABORAL ORDINARIO (LEY 18.572)” IUE: 2-76304/2024 venidos a conocimiento de esta Sala en virtud del recurso de apelación deducido por las partes contra la sentencia definitiva de primera instancia Nº 17/2025 del 8 de mayo de 2025 dictada por el Sr. Juez Letrado del Trabajo de la Capital de 9o Turno Dr. Pablo Misa Reboledo.
+
+RESULTANDO:
+
+1º) Que por el referido pronunciamiento a cuya relación de antecedentes cabe remitirse se condenó a las codemandadas BB y Ministerio del Interior-Dirección Nacional de Sanidad Policial (DNSP) en forma solidaria, al pago a la actora AA, de los rubros: indemnización por despido e incidencias, multa legal, reajustes e intereses, en la suma total de $ 95.446, desde la exigibilidad al efectivo pago, menos descuentos legales correspondientes. No hizo lugar al reclamo de despido abusivo. Con costas y costos por su orden.
+
+2º) Con fecha 12/05/2025 la parte actora interpuso recurso de apelación (fs. 3289 a 343) agraviándose por la incorrecta valoración de la prueba e incorrecta aplicación del derecho que determinaron la desestimatoria del despido abusivo. Solicitó que en definitiva se revoque la recurrida, haciéndose lugar a sus agravios.
+
+3º) El día 22/05/2025 también interpuso recurso de apelación la codemandada BB (fs. 350 a 351) agraviándose por: a) El número de jornales de indemnización por despido objeto de condena. y b) La inclusión de intereses en la base de cálculo de la multa legal. Solicitó la revocación de la recurrida de acuerdo a sus agravios.
+
+4º) El mismo día 22/05/2025 dedujo recurso de apelación el codemandado Estado- Ministerio del Interior – Hospital Policial (fs. 353 a 357) agraviándose por: a) La atribución de responsabilidad solidaria y no subsidiaria. y b) La condena al pago de la indemnización por despido común e incidencias. Solicita la revocación de la recurrida de acuerdo a sus agravios.
+
+5º) Sustanciados los recursos de apelación, por auto Nº 943/2025 del 18 de junio de 2025 (fs. 3386) se franqueó la alzada, con efecto suspensivo. El día 16 de julio de 2025 se recibieron los autos en esta Sede (fs. 392), fijándose fecha para el acuerdo, disponiéndose el pase a estudio de los Sres. Ministros y procediéndose de conformidad con lo dispuesto por el art. 17 de la Ley Nº 18.572.
+
+CONSIDERANDO:
+
+I) El codemandado Estado – Ministerio del Interior – Hospital Policial se agravia por la condena al pago de la indemnización por despido común e incidencias (fs. 355 y ss.). En lo sustancial discrepa con las conclusiones de las recurridas a las que arriba en base a un razonamiento que parte de la base de la existencia de un contrato de trabajo a término, cuyas condiciones resultan efectivamente reflejadas en el desarrollo del vínculo laboral, siendo un cargo contratado de “suplente”, teniendo la Sra. AA libertad de elegir los días a cubrir ante las ausencias del personal fijo, pero finaliza concluyendo que existe en el caso una relación laboral con notas de estabilidad y permanencia que justifican el pago de la indemnización por despido.
+
+Señala que a fs. 56 y ss. luce el contrato de trabajo a término suscrito por la propia actora el 27 de diciembre de 2022, del cual surge claramente que ingresó a desempeñarse como Auxiliar de Salud Suplente, siendo su convocatoria a fin de cubrir las certificaciones laborales, ausencias y licencias del personal, además el horario sería a requerimiento de la empresa. La cláusula 4ª. establece de forma expresa que la contratación será a término por 1 año y/o el tiempo que sean necesarios los servicios de su categoría laboral por la DNSP, pudiendo terminar, además, por la disminución del número de trabajadores solicitados por la DNSP a la empresa CC. Por ende, no existió el aludido despido, sino que simplemente hubo un contrato que llegó a su término, tal cual las partes lo acordaron, por lo cual no se genera derecho al pago de la indemnización por despido. Sostiene que la actora en su demanda confunde lo que implica el vencimiento del plazo del contrato a término suscrito por ella misma con la empresa con el término del contrato existente entre CC y la DNSP, cuando el hecho de que BB continúe prestando servicios de limpieza a la DNSP nada tiene que ver con el vencimiento del plazo de un año del contrato individual de trabajo firmado entre la trabajadora y la empresa. Debe verse que el documento fue firmado por la accionante siendo plenamente consciente de los términos de la contratación, por lo que es imposible que sostenga que era una empleada permanente y que pretenda el pago de la indemnización por despido y refiere al principio de razonabilidad y a la teoría del acto propio abogando por la revocación de la impugnada.
+
+Pues bien surge de autos que a fs. 28 y ss. la Sra. AA promueve demanda laboral contra el Estado – Poder Ejecutivo – Ministerio del Interior – Dirección Nacional de Sanidad Policial (Hospital Policial) alegando que fue contratada por la empresa de BB cuyo nombre de fantasía es “CC”, con fecha 27/12/2022, prestando servicios de limpieza en el Hospital Policial, haciéndolo en la categoría de auxiliar de salud dentro del Grupo 19, subgrupo empresas de limpieza. Indicó que a finales de octubre de 2023 se formó el sindicato de trabajadores siendo elegida delegada sindical y a partir de allí comenzó el hostigamiento y persecución laboral por esa condición de delegada sindical. Así afirmó que se vio afectado su salario porque dejaron de convocarla los 26 jornales por mes que trabajaba desde el inicio, pasando a laborar un promedio de 12 jornales por mes. Se la aisló y eliminó del ambiente laboral para que no tuviera contacto con sus compañeros. Se le impuso una suspensión injustamente por bajo rendimiento. Y finalmente fue despedida luego de que realizó la denuncia ante el sindicato, que derivó en una audiencia tripartita ante la DINATRA para aclarar su situación laboral, realizada en noviembre de 2023, siendo despedida como represalia por su actividad sindical el 27/12/2023. Y reclamó el pago de la indemnización por despido común, despido abusivo y los rubros de egreso licencia, salario vacacional y aguinaldo. Alegó, asimismo, que a pesar de que se la desvinculó argumentando término del contrato, la empresa siguió prestando servicios en el Hospital Policial y todos sus compañeros siguen trabajando, lo que evidencia la discriminación de la que fue objeto por su actividad sindical, agregando que nunca firmó documentos que indicaran que su contrato era con plazo y que no tendría derecho a la indemnización por despido y que tampoco firmó contrato que dijera que se la contrataba como suplente.
+
+A fs. 84 y ss. contestó la demanda la codemandada BB controvirtiendo la pretensión de la Sra. AA afirmando que la accionante era una trabajadora a término, que la contratación fue por un año o por el tiempo que fueran necesarios los servicios de su categoría en la DNSP, o bien, hasta que la referida Dirección solicitara la disminución de los trabajadores de su empresa. Y agregó a fs. 56 y ss. el contrato de trabajo suscrito por la actora e invocó que al tratarse de un contrato a término (cláusula 4ª.) no tiene derecho a indemnización por despido. Controvirtió además que la actora fuera delgada sindical y que se haya dispuesto su cese o desvinculación por esa actividad sindical.
+
+Por su parte el codemandado Ministerio del Interior (DNSP) a fs. 115 y ss. contestó afirmando que, si bien el plazo de la contratación con la empresa de BB se encontraba vencido, el mismo se seguía ejecutando porque fracasaron los dos procedimientos contratación posteriores. Controvirtió la responsabilidad solidaria que se le atribuye argumentando que los incumplimientos denunciados no son controlables a través de la documentación que requiere la ley de tercerizaciones y que ejerció válidamente el derecho a la información. Y respecto de la indemnización por despido común asumió actitud de expectativa, en tanto manifestó que los hechos invocados se vinculan con la relación empleador-trabajador.
+
+La recurrida a fs. 310 y 311 estableció que el contrato de fs. 56 a 58 se realizó toando en cuenta el procedimiento licitatorio CDE# 25/2021, pero al tener el contrato un plazo de un año y la codemandada BB seguir prestando sus servicios a la DNSP (como surge del análisis de la prueba testimonial) las tareas de la actora no estarían atadas directamente a los plazos de la licitación. YU si bien las licitaciones del Estado generalmente son a término, las condiciones que rigen para la proveedora no pueden trasladarse al vínculo laboral que de regla es continuo y dotado de estabilidad. De lo contrario se estaría abriendo una puerta a la precarización del trabajo en el marco de las leyes de tercerización. Y de autos surge claramente que la finalización de la relación contractual no expiró como resultado de la existencia de dicho procedimiento licitatorio por finalización del plazo en la licitación DEE 25/21, sino que se dio por aplicación del plazo de un año estipulado en el contrato de trabajo (fs. 56-58) el cual se celebró como resultado del procedimiento licitatorio CDE 25/2021. Por lo que admitir la posición de las codemandadas de estar frente a un contrato a término, sería desdibujar uno de los elementos principales que tiene la figura del contrato de trabajo que es la estabilidad.
+
+II) Pues bien, el Tribunal entiende que los argumentos esgrimidos por el codemandado Estado-Ministerio del Interior- Hospital Policial a fs. 355 y ss. son de recibo por lo que acogerá el agravio y revocará la recurrida en cuanto condenó a las codemandadas a pagar a la actora la indemnización por despido común e incidencias.
+
+En efecto, en primer lugar, es absolutamente inadmisible que la trabajadora, que además alegó ser delegada sindical, afirmara ignorar o desconocer que había firmado un contrato de trabajo a término como claramente lo es el que obra agregado de fs. 56 a 68. Claramente las afirmaciones de los numerales 79 y 80 de la demanda (fs. 34 vta.) resultan totalmente desmentidas por el documento (contrato de trabajo a término) firmado por la propia trabajadora agregado de fs. 56 a 58.
+
+Y debe verse que cuando se dispuso la agregación del referido contrato de trabajo, la actora en ningún momento se opuso a ello y tampoco impugnó el mismo ni postuló su falsedad ideológica ni argumentó que el mismo era insincero. De modo que no es para nada creíble que la trabajadora desconociera que firmó un contrato de trabajo con plazo o a término y que desconociera o ignorara que fue contratada como suplente, cuando, además, de los recibos de sueldos que ella misma agregó a fs.6 y ss. surge claramente su condición de suplente.
+
+En suma, es claro y evidente entonces que la trabajadora firmó un contrato de trabajo a término (fs. 56 a 58), por el cual acordó según la clausula 4ª. que su contratación era a término, en principio por un año o bien por el tiempo que fueran requeridos los servicios de la categoría laboral de la actora o hasta que disminuyera el número de trabajadores requeridos por el organismo DNSP del Hospital Policial. De modo entonces que la existencia de dicho contrato y los términos del mismo desmienten completamente lo afirmado por la accionante en cuanto a que nunca suscribió un contrato a término y a que tampoco suscribió nada que era contratada como suplente, siendo que esa condición de trabajadora suplente y a convocatoria, surge del propio contrato en el que se especifica que era contratada para cubrir certificaciones laborales ausencias y/o licencias del personal. Ello resulta además de todos los recibos de sueldos agregados en autos por la propia actora a fs. 6 a 13 y a fs. 76 a 78, así como de la planilla de trabajo incorporada por la empleadora y de las declaraciones de las testigos DD (fs. 174 a 176) y EE (a fs. 178 a 182).
+
+La actora argumenta que como trabajaba casi todos los días del mes y regularmente era una trabajadora permanente, sin embargo, el hecho de que trabajara todos los días de la semana o un importante promedio de jornales al mes, no necesariamente incide en la calificación del vínculo laboral, esto es, contrato a término o relación laboral permanente. Así, bien puede suceder que incluso un trabajador zafral o un changador trabaje todos los días de la semana y ello no lo transforma en trabajador permanente. Es más, dentro del sector de la construcción los obraros generalmente trabajan de lunes a viernes 44 horas semanales y sin embargo, es normal que sean contratados para una obra determinada, es decir, que no sean permanentes.
+
+En definitiva, a criterio del Tribunal es claro que la actora estaba sujeta a una contratación a término y que fue desvinculada por haber llegado el vencimiento de ese término. Por lo tanto, no generó derecho al pago de la indemnización por despido.
+
+El Tribunal advierte que en realidad el meditado fundamento de la sentencia de primer grado confunde, mezcla el carácter de suplente con el que fue contratada la actora, con la cláusula referida al término o plazo pactada de la contratación. Y el carácter de trabajadora contratada a plazo o con contrato de trabajo a término no se vincula con la calidad de suplente. La oposición es entre trabajadora contratada como permanente, sin plazo para la finalización del vínculo laboral, o trabajadora contratada a término, es decir, con plazo para la finalización del vínculo. En una u otra modalidad la trabajadora puede ser o bien titular o bien suplente. En el caso de autos, la actora fue contratada a término y en calidad de suplente.
+
+El hecho de haber sido contratada como suplente en realidad se diferencia u opone a la situación de quien es contratado para un puesto de trabajo fijo, determinado, como titular, que va a desempeñarse en todas las jornadas laborales, sin perjuicio de sus días de descanso semanal, mientras que la suplente va a laborar cuando sea convocada, cuando deba suplir la ausencia de algún trabajador fijo, por alguna circunstancia (descanso, licencia, enfermedad, etc.).
+
+III) Del contrato de trabajo celebrado entre la actora y la empresa BB “CC”, incluso surge de su denominación que se trata de un “Contrato de trabajo a término”, y del mismo resulta que la actora fue contratada con la categoría de Auxiliar de Salud “suplente”, y todavía se aclara lo que ello implica: “Su convocatoria se realizará exclusivamente a fin de cubrir las certificaciones laborales, ausencias y/0 licencias del personal”. Se establece también que prestará servicios en el Hospital Policial donde la empresa brinda servicio tercerizado bajo contrato resultante del procedimiento licitatorio CDE 25/21.
+
+Y en la cláusula cuarta se establece el término o plazo de la contratación: “la contratación será a término, por 1 año y/o el tiempo que sean necesarios los servicios de su categoría laboral en la institución que se menciona en la cláusula tercera, pudiendo terminar además por la disminución del número de trabajadores solicitada por la empresa contratante a la empresa “CC”.
+
+La recurrida, además de confundir el carácter de suplente de la actora, analizando el número de jornales por los que efectivamente fue convocada, luego también relaciona, fundada pero incorrectamente el plazo de la licitación por el cual fue contratada la empresa empleadora (que fue un año, que se encontraba vencido al momento de desvincular con la actora, pero la empresa de BB continuaba prestando servicio), con el plazo del contrato de trabajo que vinculaba a la trabajadora con la empresa empleadora de BB. Es decir, llega a la conclusión de que el contrato de trabajo de la actora necesariamente estaba ligado al plazo de la licitación y que por ello al haber continuado prestando servicios la empresa de BB para el Hospital Policial, esa cláusula 4ª “desdibuja uno de los elementos principales que tiene la figura del contrato de trabajo que es la estabilidad”. Sin embargo, este razonamiento no es correcto ya que el plazo o término del contrato de trabajo de la actora en modo alguno se ve desdibujado o desvirtuado por el hecho de que la vinculación de la empresa empleadora de BB haya continuado vinculada a la DNSP Hospital Policial.
+
+En efecto, nada impide que pueda pactarse un contrato de trabajo a término que dure lo que dure la licitación que concede un servicio al empleador del trabajador, puesto que la licitación prevé un plazo determinado y eventuales prórrogas posibles, con un plazo final o vencimiento determinado, pero nada impide que esa empresa que gano la licitación también contrate trabajadores a término por plazos menores al de la licitación, lo que por ejemplo es habitual en la rama de la construcción, sin que por ello se pueda sostener que se trata de contratos de trabajo que necesariamente están vinculados a la licitación y que por ello esos plazos o términos desdibujen el o los contratos de trabajo.
+
+Una cosa, es que el Derecho Laboral tenga preferencia por los contratos de duración indefinida, en aplicación del principio de la continuidad (Pla Rodríguez, Curso de Derecho Laboral T.I. Volumen 1) y otra cosa es que el principio de continuidad impida la existencia de contratos a término. Debe verse que en realidad el contrato de trabajo de la actora no se prolongó más allá de la fecha o del hecho previsto, por lo cual mal puede aplicarse la conclusión de que se haya convertido automáticamente en un contrato de duración indeterminada. El contrato de la Sra. AA finalizó precisamente en la fecha prevista expresamente como de término de su contrato, no fue más allá, lo que si fue más allá fue la vinculación de la empresa de BB con Sanidad Policial.
+
+Se reitera, nada impide que una empresa pueda contratar a un trabajador término por un plazo menor, aunque su vinculación con la empresa usuaria o principal se extienda más allá. Esa sola circunstancia en modo alguno determina la nulidad, invalidez o insinceridad de esa contratación a término.
+
+Y en el caso de autos, la empleadora lo que alegó fue que desvinculó a la actora porque venció el plazo previsto en el contrato de trabajo, no el de la licitación, lo que surge claramente de fs. 84. Es el plazo de un año, que inició el 27/12/2022 y finalizó el 27/12/2023 el que motivó el cese de la actora en esta última fecha. Por lo que nada tiene que ver el plazo de la licitación, que en realidad prevé que se puede exigir al adjudicatario que mantenga el servicio después de vencido el plazo, hasta que se realice nueva contratación (fs. 101), que fue precisamente lo que sucedió, según manifestación del codemandado Ministerio del Interior (fs. 115).
+
+Se trata entonces de una cláusula contractual, la de contrato a término por un año, que la actora conoció y aceptó al suscribir el contrato de trabajo y las otras dos hipótesis de cese que prevé la cláusula 4ª del contrato de trabajo si bien están vinculadas al desenvolvimiento del contrato entre el Ministerio del Interior y la empresa subcontratada, están previstas como eventuales causas de cese que pueden verificarse antes de que venza el año del término contractual, pero el ‘termino vencido es el del año expresamente pactado, fijado contractualmente, y es por ello que la actora fue cesada, por término de contrato, lo que no genera derecho a la indemnización por despido.
+
+Por último, el Tribunal advierte que la fundamentación de la recurrida para concluir que en realidad la actora era una trabajadora permanente y no a término, ni siquiera fue alegada por la actora en su demanda, pues en esta la accionante nunca sostuvo que su calidad de trabajadora permanente derivara del hecho de que su empleadora directa de BB o “CC” haya continuado vinculada con la empresa principal o usuaria Ministerio del Interior, Sanidad Policial más allá del plazo de la licitación, sino que su calidad de empleada permanente fue invocada, sin más, sin explicación alguna (fs. 30), es más, afirmó, injustificadamente que “nunca firmé un documento que dispusiera que despedida o cumplido algún plazo no tendría derecho a indemnización…” y que “de ninguna forma podemos hablar de contrato de suplencia, nunca firmé un contrato que dijera a quien iba a suplir”(fs. 34. Vta.).
+
+Es cierto que a fs. 31 dijo: “La empresa al despedirme argumentó término de contrato, cuando en realidad siguió en el Hospital con normalidad…” pero en realidad en ningún momento planteó que su calidad de trabajadora permanente derivara de esa circunstancia, es decir que su contratación necesariamente estuviera relacionada a esa licitación.
+
+En definitiva, como expresó este Tribunal en la reciente sentencia No. 86/2025 del 7/05/2025 en B.J.N. “Como expresó el Maestro Plá Rodríguez (en su Curso de Derecho Laboral, tomo II, volumen I, FCU, pág 200 y sig.), tratándose de un contrato zafral, que nació con una fecha de extinción o término de vigencia claro, cuando se produce la condición, plazo, o circunstancia pactada en el contrato, no es necesaria la declaración de voluntad del empleador de rescindir el mismo, porque el cese se produce automáticamente por el cumplimiento de la condición o circunstancia pactada desde el inicio del contrato. De ahí que a nivel doctrinario se afirme que, en estas situaciones o modalidad de contratación, no hay propiamente despido, ya que en definitiva el cese no se considera que es consecuencia de la voluntad rescisoria del empleador, sino el cumplimiento de la condición o circunstancia pactada en el contrato”.
+
+“También el profesor Raso Delgue afirma que en estos casos se habla de “extinción del contrato” y no de despido, por lo que no se genera derecho a indemnización alguna (La Contratación Atípica del Trabajo, Ed. Amalio Fernández, 2.000, pág 79)”.
+
+“El Tribunal homólogo de 4º turno, en Sentencia No. 128/2019 (en BJN), afirmó: “Ahora bien, el cese de la actora acaeció cuando finalizó el término estipulado en el referido contrato, por lo tanto, en principio, cumplido el término estipulado por las partes, el contrato se agota naturalmente y no corresponde el pago de las indemnizaciones tarifarias impuestas en la ley. Tal conclusión determinó la solución de la apelada ante la prueba rendida al proceso y la legitimidad de los contratos a término que no encubran evasión de las normas laborales de orden público tendientes a proteger el derecho del trabajador en el empleo”.
+
+“Por todo lo cual, al no haberse probado situación de encubrimiento de la relación temporal, el cese de la actora, fenecido el plazo contractual, no genera derecho a indemnización de despido alguna.”.
+
+De acuerdo a lo expuesto, se acogerá este agravio y se revocará la recurrida en cuanto condenó a las codemandadas BB y Ministerio del Interior – Dirección Nacional de Sanidad Policial (DNSP) al pago de la indemnización por despido común e incidencias
+
+IV) Y como consecuencia de que en realidad no hubo despido sino finalización del contrato por vencimiento del plazo pactado, tampoco corresponde la indemnización por despido abusivo por lo que no corresponde ingresar al análisis de los agravios articulados por la parte actora, quedando sin objeto los demás agravios deducidos también por la codemandada BB referidos a la cantidad de jornales de indemnización por despido considerados por la sentencia y la inclusión de los intereses en el cálculo de la multa, así como el agravio del Ministerio del interior referido a su condena solidaria.
+
+V) Las costas serán de oficio, no existiendo mérito para la imposición de condena en costos (arts. 56.1, 261 del C.G.P. y 688 del C.Civil).
+
+Por lo expuesto, los fundamentos expresados, las normas legales citadas y lo establecido por los artículos 197, 198 y 344 del C.G.P. y art. 17 de la ley 18.572 en la redacción dada por el art. 6 de la ley 18.847
+
+EL TRIBUNAL FALLA:
+
+CONFIRMASE LA SENTENCIA APELADA, EXCEPTO EN CUANTO CONDENO A LAS CODEMANDADAS BB Y MINISTERIO DEL INTERIOR – DIRECCIÓN NACIONAL DE SANIDAD POLICIAL (DNSP) AL PAGO DE LA INDEMNIZACIÓN POR DESPIDO E INCIDENCIAS, EN LO QUE SE REVOCA, ABSOLVIÉNDOSE A LAS CODEMANDADAS DE DICHA CONDENA.
+
+COSTAS DE OFICIO Y SIN ESPECIAL CONDENACIÓN EN COSTOS.
+
+HONORARIOS FICTOS: CINCO BASES DE PRESTACIÓN Y CONTRIBUCIÓN.
+
+NOTIFÍQUESE Y OPORTUNAMENTE DEVUÉLVASE A LA SEDE DE ORIGEN.
+
+DR. JULIO ALFREDO POSADA XAVIER
+
+PRESIDENTE
+
+DRA. MARIA GABRIELA RODRÍGUEZ FAGIÁN
+
+MINISTRO
+
+DRA. ANA KARINA MARTÍNEZ LARROSA
+
+MINISTRO
+
+ESC. ADRIANA AGUIRRE MEDEROS
+
+SECRETARIA LETRADA
