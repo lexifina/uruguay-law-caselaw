@@ -1,4 +1,4 @@
-# Uruguay: jurisprudencia (privado)
+# Uruguay: jurisprudencia
 
 Decisiones de los tribunales del Uruguay tomadas de la Base de Jurisprudencia Nacional Pública del Poder Judicial
 (https://bjn.poderjudicial.gub.uy/), con los nombres de las partes anonimizados por el propio Poder Judicial. Un
